@@ -2,7 +2,7 @@ name: Update Market Data
 
 on:
   schedule:
-    # Every 30 minutes during market hours (13:30-20:30 UTC, Mon-Fri)
+    # Every 30 minutes during US market hours
     - cron: '*/30 13-20 * * 1-5'
   workflow_dispatch:
 
@@ -35,6 +35,12 @@ jobs:
         PYTHONUNBUFFERED: 1
       run: |
         python scripts/fetch_market_data.py
+
+    - name: Refresh live quotes
+      env:
+        PYTHONUNBUFFERED: 1
+      run: |
+        python scripts/fetch_quotes.py
 
     - name: Commit and push changes
       run: |
