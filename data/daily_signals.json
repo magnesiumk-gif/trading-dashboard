@@ -1,43 +1,43 @@
 {
-  "last_updated": "2026-12-11T13:15:14.940656-05:00",
+  "last_updated": "2026-12-11T13:20:44.267330-05:00",
   "universe_size": 44,
   "coverage": 44,
   "signals": [
     {
       "ticker": "IBM",
-      "price": 275.76,
+      "price": 275.26,
       "signal": "STRONG BUY",
       "score": 4.5,
       "trend": "Strong Uptrend",
-      "rsi": 78.2,
-      "macd_histogram": 3.501,
+      "rsi": 77.8,
+      "macd_histogram": 3.469,
       "atr": 11.03,
-      "atr_percent": 4.0,
+      "atr_percent": 4.01,
       "rvol": 1.55,
-      "performance_1w": 1.9,
-      "performance_1m": 11.09,
-      "performance_3m": 11.47,
-      "relative_strength_1m": 17.65,
+      "performance_1w": 1.72,
+      "performance_1m": 10.89,
+      "performance_3m": 11.27,
+      "relative_strength_1m": 17.51,
       "entry_zone": {
-        "low": 270.25,
-        "high": 277.97
+        "low": 269.75,
+        "high": 277.47
       },
-      "stop_loss": 253.71,
-      "target": 308.84,
+      "stop_loss": 253.21,
+      "target": 308.34,
       "why": [
-        "Strong Uptrend structure (price $275.76 vs SMA20 $251.97)",
-        "RSI 78.2 strong but stretched",
+        "Strong Uptrend structure (price $275.26 vs SMA20 $251.95)",
+        "RSI 77.8 strong but stretched",
         "MACD histogram positive",
-        "Outperforming SPY by 17.6% over 1M",
+        "Outperforming SPY by 17.5% over 1M",
         "Volume expansion 1.55x with rising slope"
       ],
-      "sma_20": 251.97,
-      "sma_50": 244.55,
+      "sma_20": 251.95,
+      "sma_50": 244.54,
       "sma_200": 242.05,
       "bollinger": {
-        "upper": 292.99,
-        "mid": 251.97,
-        "lower": 210.96
+        "upper": 292.91,
+        "mid": 251.95,
+        "lower": 210.99
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -120,32 +120,32 @@
         286.19,
         283.59,
         278.38,
-        275.76
+        275.26
       ]
     },
     {
       "ticker": "V",
-      "price": 431.62,
+      "price": 431.55,
       "signal": "STRONG BUY",
       "score": 4.0,
       "trend": "Strong Uptrend",
       "rsi": 73.6,
-      "macd_histogram": 0.005,
+      "macd_histogram": 0.001,
       "atr": 8.17,
       "atr_percent": 1.89,
       "rvol": 0.73,
-      "performance_1w": 0.15,
-      "performance_1m": 1.43,
-      "performance_3m": 15.23,
-      "relative_strength_1m": 7.98,
+      "performance_1w": 0.14,
+      "performance_1m": 1.41,
+      "performance_3m": 15.21,
+      "relative_strength_1m": 8.03,
       "entry_zone": {
-        "low": 427.54,
-        "high": 433.25
+        "low": 427.47,
+        "high": 433.19
       },
-      "stop_loss": 415.29,
-      "target": 456.12,
+      "stop_loss": 415.22,
+      "target": 456.05,
       "why": [
-        "Strong Uptrend structure (price $431.62 vs SMA20 $424.47)",
+        "Strong Uptrend structure (price $431.55 vs SMA20 $424.47)",
         "RSI 73.6 strong but stretched",
         "MACD histogram positive",
         "Outperforming SPY by 8.0% over 1M"
@@ -154,7 +154,7 @@
       "sma_50": 411.43,
       "sma_200": 355.71,
       "bollinger": {
-        "upper": 446.04,
+        "upper": 446.03,
         "mid": 424.47,
         "lower": 402.91
       },
@@ -239,48 +239,54 @@
         437.47,
         439.72,
         430.51,
-        431.62
+        431.55
       ]
     },
     {
       "ticker": "AVGO",
-      "price": 350.85,
+      "price": 350.32,
       "signal": "STRONG BUY",
       "score": 3.75,
       "trend": "Uptrend (developing)",
-      "rsi": 66.3,
-      "macd_histogram": 1.958,
+      "rsi": 66.2,
+      "macd_histogram": 1.924,
       "atr": 18.12,
-      "atr_percent": 5.16,
+      "atr_percent": 5.17,
       "rvol": 1.81,
-      "performance_1w": 10.62,
-      "performance_1m": 1.63,
-      "performance_3m": 1.96,
-      "relative_strength_1m": 8.18,
+      "performance_1w": 10.45,
+      "performance_1m": 1.48,
+      "performance_3m": 1.81,
+      "relative_strength_1m": 8.1,
       "entry_zone": {
-        "low": 341.79,
-        "high": 354.47
+        "low": 341.26,
+        "high": 353.94
       },
-      "stop_loss": 314.61,
-      "target": 405.2,
+      "stop_loss": 314.08,
+      "target": 404.68,
       "why": [
-        "Uptrend (developing) structure (price $350.85 vs SMA20 $326.74)",
-        "RSI 66.3 in momentum sweet spot",
+        "Uptrend (developing) structure (price $350.32 vs SMA20 $326.72)",
+        "RSI 66.2 in momentum sweet spot",
         "MACD histogram positive",
-        "Outperforming SPY by 8.2% over 1M",
+        "Outperforming SPY by 8.1% over 1M",
         "Volume expansion 1.81x with rising slope",
         "Elevated ATR 5.2% \u2014 size down"
       ],
-      "sma_20": 326.74,
-      "sma_50": 334.6,
+      "sma_20": 326.72,
+      "sma_50": 334.59,
       "sma_200": 366.29,
       "bollinger": {
-        "upper": 362.38,
-        "mid": 326.74,
-        "lower": 291.1
+        "upper": 362.28,
+        "mid": 326.72,
+        "lower": 291.15
       },
       "earnings_date": "2027-03-03",
       "news": [
+        {
+          "title": "Broadcom Climbs 8% as Citi Says \u2018Google Demand Is Increasing,\u2019 Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-climbs-8-citi-says-180837542.html",
+          "published": 1797012517
+        },
         {
           "title": "Record Backlogs and a $38.7 Billion Quarterly Forecast Cap a Big Week for AI Hardware",
           "publisher": "CNW Group",
@@ -292,12 +298,6 @@
           "publisher": "24/7 Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-pays-cfo-20-2m-174519804.html",
           "published": 1797011119
-        },
-        {
-          "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html",
-          "published": 1797010889
         }
       ],
       "sparkline": [
@@ -360,7 +360,7 @@
         312.04,
         316.37,
         322.66,
-        350.85
+        350.32
       ]
     },
     {
@@ -374,10 +374,10 @@
       "atr": 0.89,
       "atr_percent": 3.32,
       "rvol": 1.09,
-      "performance_1w": 9.32,
+      "performance_1w": 9.33,
       "performance_1m": 6.83,
-      "performance_3m": 9.1,
-      "relative_strength_1m": 13.38,
+      "performance_3m": 9.11,
+      "relative_strength_1m": 13.46,
       "entry_zone": {
         "low": 26.29,
         "high": 26.91
@@ -388,7 +388,7 @@
         "Uptrend (developing) structure (price $26.73 vs SMA20 $25.56)",
         "RSI 62.2 in momentum sweet spot",
         "MACD histogram positive",
-        "Outperforming SPY by 13.4% over 1M"
+        "Outperforming SPY by 13.5% over 1M"
       ],
       "sma_20": 25.56,
       "sma_50": 23.75,
@@ -484,30 +484,30 @@
     },
     {
       "ticker": "PG",
-      "price": 174.48,
+      "price": 174.51,
       "signal": "STRONG BUY",
       "score": 3.25,
       "trend": "Strong Uptrend",
-      "rsi": 67.7,
-      "macd_histogram": -0.416,
+      "rsi": 67.8,
+      "macd_histogram": -0.414,
       "atr": 2.38,
       "atr_percent": 1.36,
       "rvol": 0.95,
-      "performance_1w": -0.8,
-      "performance_1m": 4.06,
-      "performance_3m": 20.19,
-      "relative_strength_1m": 10.61,
+      "performance_1w": -0.78,
+      "performance_1m": 4.08,
+      "performance_3m": 20.21,
+      "relative_strength_1m": 10.7,
       "entry_zone": {
-        "low": 173.29,
-        "high": 174.96
+        "low": 173.32,
+        "high": 174.99
       },
-      "stop_loss": 169.72,
-      "target": 181.62,
+      "stop_loss": 169.75,
+      "target": 181.65,
       "why": [
-        "Strong Uptrend structure (price $174.48 vs SMA20 $172.96)",
-        "RSI 67.7 in momentum sweet spot",
+        "Strong Uptrend structure (price $174.51 vs SMA20 $172.96)",
+        "RSI 67.8 in momentum sweet spot",
         "MACD histogram negative",
-        "Outperforming SPY by 10.6% over 1M"
+        "Outperforming SPY by 10.7% over 1M"
       ],
       "sma_20": 172.96,
       "sma_50": 164.2,
@@ -598,43 +598,43 @@
         177.08,
         176.53,
         173.73,
-        174.48
+        174.51
       ]
     },
     {
       "ticker": "HD",
-      "price": 348.28,
+      "price": 348.64,
       "signal": "STRONG BUY",
       "score": 3.25,
       "trend": "Strong Uptrend",
-      "rsi": 60.9,
-      "macd_histogram": -1.867,
+      "rsi": 61.1,
+      "macd_histogram": -1.844,
       "atr": 7.87,
       "atr_percent": 2.26,
       "rvol": 0.76,
-      "performance_1w": -2.39,
-      "performance_1m": -0.21,
-      "performance_3m": 12.77,
-      "relative_strength_1m": 6.34,
+      "performance_1w": -2.28,
+      "performance_1m": -0.11,
+      "performance_3m": 12.89,
+      "relative_strength_1m": 6.51,
       "entry_zone": {
-        "low": 344.35,
-        "high": 349.85
+        "low": 344.71,
+        "high": 350.21
       },
-      "stop_loss": 332.55,
-      "target": 371.88,
+      "stop_loss": 332.91,
+      "target": 372.24,
       "why": [
-        "Strong Uptrend structure (price $348.28 vs SMA20 $348.26)",
-        "RSI 60.9 in momentum sweet spot",
+        "Strong Uptrend structure (price $348.64 vs SMA20 $348.28)",
+        "RSI 61.1 in momentum sweet spot",
         "MACD histogram negative",
-        "Outperforming SPY by 6.3% over 1M"
+        "Outperforming SPY by 6.5% over 1M"
       ],
-      "sma_20": 348.26,
-      "sma_50": 329.03,
+      "sma_20": 348.28,
+      "sma_50": 329.04,
       "sma_200": 325.0,
       "bollinger": {
-        "upper": 363.68,
-        "mid": 348.26,
-        "lower": 332.85
+        "upper": 363.7,
+        "mid": 348.28,
+        "lower": 332.86
       },
       "earnings_date": "2027-02-23",
       "news": [
@@ -717,46 +717,52 @@
         348.43,
         350.62,
         345.15,
-        348.28
+        348.64
       ]
     },
     {
       "ticker": "ABBV",
-      "price": 292.85,
+      "price": 292.92,
       "signal": "STRONG BUY",
       "score": 3.25,
       "trend": "Strong Uptrend",
-      "rsi": 58.4,
-      "macd_histogram": -0.125,
+      "rsi": 58.5,
+      "macd_histogram": -0.12,
       "atr": 6.13,
       "atr_percent": 2.09,
       "rvol": 1.16,
-      "performance_1w": 1.14,
-      "performance_1m": -0.72,
-      "performance_3m": 12.56,
-      "relative_strength_1m": 5.83,
+      "performance_1w": 1.16,
+      "performance_1m": -0.7,
+      "performance_3m": 12.59,
+      "relative_strength_1m": 5.92,
       "entry_zone": {
-        "low": 289.79,
-        "high": 294.08
+        "low": 289.86,
+        "high": 294.15
       },
-      "stop_loss": 280.6,
-      "target": 311.23,
+      "stop_loss": 280.67,
+      "target": 311.3,
       "why": [
-        "Strong Uptrend structure (price $292.85 vs SMA20 $290.41)",
-        "RSI 58.4 in momentum sweet spot",
+        "Strong Uptrend structure (price $292.92 vs SMA20 $290.42)",
+        "RSI 58.5 in momentum sweet spot",
         "MACD histogram negative",
-        "Outperforming SPY by 5.8% over 1M"
+        "Outperforming SPY by 5.9% over 1M"
       ],
-      "sma_20": 290.41,
+      "sma_20": 290.42,
       "sma_50": 286.29,
       "sma_200": 244.8,
       "bollinger": {
-        "upper": 298.84,
-        "mid": 290.41,
-        "lower": 281.99
+        "upper": 298.85,
+        "mid": 290.42,
+        "lower": 281.98
       },
       "earnings_date": "2027-02-03",
       "news": [
+        {
+          "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+          "publisher": "CNW Group",
+          "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
+          "published": 1797012480
+        },
         {
           "title": "International Biotechnology Trust\u2019s Apogee agrees to AbbVie buyout",
           "publisher": "Proactive",
@@ -768,12 +774,6 @@
           "publisher": "Trefis",
           "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-priced-against-drug-peers-134725577.html",
           "published": 1796996845
-        },
-        {
-          "title": "AbbVie Inc. (ABBV) Is a Trending Stock: Facts to Know Before Betting on It",
-          "publisher": "Zacks",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-inc-abbv-trending-stock-130005636.html",
-          "published": 1796994005
         }
       ],
       "sparkline": [
@@ -836,161 +836,42 @@
         290.91,
         291.54,
         293.04,
-        292.85
-      ]
-    },
-    {
-      "ticker": "META",
-      "price": 684.78,
-      "signal": "STRONG BUY",
-      "score": 3.0,
-      "trend": "Uptrend (developing)",
-      "rsi": 80.0,
-      "macd_histogram": 7.783,
-      "atr": 27.13,
-      "atr_percent": 3.96,
-      "rvol": 1.01,
-      "performance_1w": 9.44,
-      "performance_1m": 8.91,
-      "performance_3m": 2.96,
-      "relative_strength_1m": 15.46,
-      "entry_zone": {
-        "low": 671.21,
-        "high": 690.2
-      },
-      "stop_loss": 630.51,
-      "target": 766.17,
-      "why": [
-        "Uptrend (developing) structure (price $684.78 vs SMA20 $628.21)",
-        "RSI 80.0 strong but stretched",
-        "MACD histogram positive",
-        "Outperforming SPY by 15.5% over 1M"
-      ],
-      "sma_20": 628.21,
-      "sma_50": 654.45,
-      "sma_200": 626.84,
-      "bollinger": {
-        "upper": 684.77,
-        "mid": 628.21,
-        "lower": 571.64
-      },
-      "earnings_date": "2027-01-27",
-      "news": [
-        {
-          "title": "Can New Independence and Supply Chain Investment Unlock Honeywell Aerospace\u2019s (HONA) Growth?",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/independence-supply-chain-investment-unlock-175529072.html",
-          "published": 1797011729
-        },
-        {
-          "title": "Market Jitters Ahead of GTA VI Release Pressured \u00a0Take-Two Interactive Software (TTWO) in Q3",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/market-jitters-ahead-gta-vi-175331714.html",
-          "published": 1797011611
-        },
-        {
-          "title": "Martin Marietta Materials (MLM): Post-Acquisition Pullback Presents Strong Value Opportunity",
-          "publisher": "Insider Monkey",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/martin-marietta-materials-mlm-post-174859204.html",
-          "published": 1797011339
-        }
-      ],
-      "sparkline": [
-        665.23,
-        741.25,
-        736.6,
-        744.1,
-        777.59,
-        751.66,
-        715.62,
-        738.79,
-        725.18,
-        725.93,
-        728.08,
-        741.9,
-        738.88,
-        721.31,
-        720.89,
-        718.67,
-        742.96,
-        762.5,
-        737.54,
-        736.72,
-        709.33,
-        705.44,
-        694.25,
-        697.52,
-        648.85,
-        642.62,
-        630.56,
-        620.19,
-        612.49,
-        624.52,
-        614.99,
-        606.73,
-        621.03,
-        630.0,
-        605.08,
-        610.15,
-        641.37,
-        641.39,
-        628.77,
-        623.61,
-        641.69,
-        626.41,
-        618.87,
-        616.38,
-        596.22,
-        560.84,
-        597.6,
-        589.82,
-        609.89,
-        628.96,
-        633.47,
-        647.97,
-        646.3,
-        627.51,
-        625.7,
-        650.6,
-        660.62,
-        651.17,
-        649.34,
-        684.78
+        292.92
       ]
     },
     {
       "ticker": "MA",
-      "price": 663.96,
+      "price": 663.86,
       "signal": "ACCUMULATE",
       "score": 2.5,
       "trend": "Strong Uptrend",
       "rsi": 71.7,
-      "macd_histogram": -0.913,
+      "macd_histogram": -0.919,
       "atr": 12.82,
       "atr_percent": 1.93,
       "rvol": 0.71,
-      "performance_1w": -0.61,
-      "performance_1m": 0.49,
-      "performance_3m": 15.76,
-      "relative_strength_1m": 7.04,
+      "performance_1w": -0.63,
+      "performance_1m": 0.47,
+      "performance_3m": 15.75,
+      "relative_strength_1m": 7.1,
       "entry_zone": {
-        "low": 657.55,
-        "high": 666.52
+        "low": 657.45,
+        "high": 666.42
       },
-      "stop_loss": 638.32,
-      "target": 702.42,
+      "stop_loss": 638.22,
+      "target": 702.32,
       "why": [
-        "Strong Uptrend structure (price $663.96 vs SMA20 $658.11)",
+        "Strong Uptrend structure (price $663.86 vs SMA20 $658.10)",
         "RSI 71.7 strong but stretched",
         "MACD histogram negative",
-        "Outperforming SPY by 7.0% over 1M"
+        "Outperforming SPY by 7.1% over 1M"
       ],
-      "sma_20": 658.11,
-      "sma_50": 635.01,
+      "sma_20": 658.1,
+      "sma_50": 635.0,
       "sma_200": 553.07,
       "bollinger": {
-        "upper": 689.31,
-        "mid": 658.11,
+        "upper": 689.3,
+        "mid": 658.1,
         "lower": 626.91
       },
       "earnings_date": "2027-01-28",
@@ -1074,43 +955,43 @@
         677.43,
         676.7,
         663.34,
-        663.96
+        663.86
       ]
     },
     {
       "ticker": "MCD",
-      "price": 286.77,
+      "price": 286.92,
       "signal": "ACCUMULATE",
       "score": 2.25,
       "trend": "Uptrend (developing)",
-      "rsi": 69.5,
-      "macd_histogram": -0.18,
+      "rsi": 69.6,
+      "macd_histogram": -0.171,
       "atr": 4.92,
       "atr_percent": 1.71,
       "rvol": 0.8,
-      "performance_1w": 0.75,
-      "performance_1m": 5.09,
-      "performance_3m": 12.15,
-      "relative_strength_1m": 11.64,
+      "performance_1w": 0.8,
+      "performance_1m": 5.14,
+      "performance_3m": 12.21,
+      "relative_strength_1m": 11.76,
       "entry_zone": {
-        "low": 284.32,
-        "high": 287.76
+        "low": 284.46,
+        "high": 287.9
       },
-      "stop_loss": 276.94,
-      "target": 301.53,
+      "stop_loss": 277.08,
+      "target": 301.67,
       "why": [
-        "Uptrend (developing) structure (price $286.77 vs SMA20 $277.92)",
-        "RSI 69.5 in momentum sweet spot",
+        "Uptrend (developing) structure (price $286.92 vs SMA20 $277.93)",
+        "RSI 69.6 in momentum sweet spot",
         "MACD histogram negative",
-        "Outperforming SPY by 11.6% over 1M"
+        "Outperforming SPY by 11.8% over 1M"
       ],
-      "sma_20": 277.92,
+      "sma_20": 277.93,
       "sma_50": 261.6,
       "sma_200": 273.15,
       "bollinger": {
-        "upper": 288.76,
-        "mid": 277.92,
-        "lower": 267.08
+        "upper": 288.8,
+        "mid": 277.93,
+        "lower": 267.07
       },
       "earnings_date": "2027-02-11",
       "news": [
@@ -1193,42 +1074,42 @@
         283.35,
         282.3,
         283.32,
-        286.77
+        286.92
       ]
     },
     {
       "ticker": "ACN",
-      "price": 239.54,
+      "price": 239.29,
       "signal": "ACCUMULATE",
       "score": 2.25,
       "trend": "Strong Uptrend",
-      "rsi": 60.3,
-      "macd_histogram": -0.194,
+      "rsi": 60.2,
+      "macd_histogram": -0.211,
       "atr": 10.94,
       "atr_percent": 4.57,
       "rvol": 0.79,
-      "performance_1w": -6.66,
-      "performance_1m": -5.56,
-      "performance_3m": 23.83,
-      "relative_strength_1m": 0.99,
+      "performance_1w": -6.76,
+      "performance_1m": -5.67,
+      "performance_3m": 23.69,
+      "relative_strength_1m": 0.95,
       "entry_zone": {
-        "low": 234.08,
-        "high": 241.73
+        "low": 233.82,
+        "high": 241.47
       },
-      "stop_loss": 217.67,
-      "target": 272.35,
+      "stop_loss": 217.41,
+      "target": 272.09,
       "why": [
-        "Strong Uptrend structure (price $239.54 vs SMA20 $238.63)",
-        "RSI 60.3 in momentum sweet spot",
+        "Strong Uptrend structure (price $239.29 vs SMA20 $238.62)",
+        "RSI 60.2 in momentum sweet spot",
         "MACD histogram negative"
       ],
-      "sma_20": 238.63,
-      "sma_50": 236.77,
-      "sma_200": 189.1,
+      "sma_20": 238.62,
+      "sma_50": 236.76,
+      "sma_200": 189.09,
       "bollinger": {
-        "upper": 260.37,
-        "mid": 238.63,
-        "lower": 216.89
+        "upper": 260.36,
+        "mid": 238.62,
+        "lower": 216.88
       },
       "earnings_date": "2026-12-17",
       "news": [
@@ -1311,43 +1192,162 @@
         251.95,
         243.7,
         240.05,
-        239.54
+        239.29
+      ]
+    },
+    {
+      "ticker": "META",
+      "price": 685.12,
+      "signal": "ACCUMULATE",
+      "score": 2.0,
+      "trend": "Uptrend (developing)",
+      "rsi": 80.0,
+      "macd_histogram": 7.805,
+      "atr": 27.13,
+      "atr_percent": 3.96,
+      "rvol": 1.01,
+      "performance_1w": 9.5,
+      "performance_1m": 8.96,
+      "performance_3m": 3.01,
+      "relative_strength_1m": 15.58,
+      "entry_zone": {
+        "low": 671.55,
+        "high": 690.55
+      },
+      "stop_loss": 630.86,
+      "target": 766.51,
+      "why": [
+        "Uptrend (developing) structure (price $685.12 vs SMA20 $628.22)",
+        "RSI 80.0 overbought \u2014 chase risk",
+        "MACD histogram positive",
+        "Outperforming SPY by 15.6% over 1M"
+      ],
+      "sma_20": 628.22,
+      "sma_50": 654.46,
+      "sma_200": 626.84,
+      "bollinger": {
+        "upper": 684.86,
+        "mid": 628.22,
+        "lower": 571.59
+      },
+      "earnings_date": "2027-01-27",
+      "news": [
+        {
+          "title": "Can New Independence and Supply Chain Investment Unlock Honeywell Aerospace\u2019s (HONA) Growth?",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/independence-supply-chain-investment-unlock-175529072.html",
+          "published": 1797011729
+        },
+        {
+          "title": "Market Jitters Ahead of GTA VI Release Pressured \u00a0Take-Two Interactive Software (TTWO) in Q3",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/market-jitters-ahead-gta-vi-175331714.html",
+          "published": 1797011611
+        },
+        {
+          "title": "Martin Marietta Materials (MLM): Post-Acquisition Pullback Presents Strong Value Opportunity",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/martin-marietta-materials-mlm-post-174859204.html",
+          "published": 1797011339
+        }
+      ],
+      "sparkline": [
+        665.23,
+        741.25,
+        736.6,
+        744.1,
+        777.59,
+        751.66,
+        715.62,
+        738.79,
+        725.18,
+        725.93,
+        728.08,
+        741.9,
+        738.88,
+        721.31,
+        720.89,
+        718.67,
+        742.96,
+        762.5,
+        737.54,
+        736.72,
+        709.33,
+        705.44,
+        694.25,
+        697.52,
+        648.85,
+        642.62,
+        630.56,
+        620.19,
+        612.49,
+        624.52,
+        614.99,
+        606.73,
+        621.03,
+        630.0,
+        605.08,
+        610.15,
+        641.37,
+        641.39,
+        628.77,
+        623.61,
+        641.69,
+        626.41,
+        618.87,
+        616.38,
+        596.22,
+        560.84,
+        597.6,
+        589.82,
+        609.89,
+        628.96,
+        633.47,
+        647.97,
+        646.3,
+        627.51,
+        625.7,
+        650.6,
+        660.62,
+        651.17,
+        649.34,
+        685.12
       ]
     },
     {
       "ticker": "CSCO",
-      "price": 119.27,
+      "price": 118.94,
       "signal": "ACCUMULATE",
       "score": 2.0,
       "trend": "Uptrend (developing)",
-      "rsi": 82.7,
-      "macd_histogram": 2.68,
+      "rsi": 82.6,
+      "macd_histogram": 2.659,
       "atr": 4.74,
-      "atr_percent": 3.98,
+      "atr_percent": 3.99,
       "rvol": 1.12,
-      "performance_1w": 8.96,
-      "performance_1m": 18.37,
-      "performance_3m": 8.79,
-      "relative_strength_1m": 24.92,
+      "performance_1w": 8.66,
+      "performance_1m": 18.04,
+      "performance_3m": 8.49,
+      "relative_strength_1m": 24.66,
       "entry_zone": {
-        "low": 116.9,
-        "high": 120.22
+        "low": 116.57,
+        "high": 119.89
       },
-      "stop_loss": 109.78,
-      "target": 133.5,
+      "stop_loss": 109.45,
+      "target": 133.17,
       "why": [
-        "Uptrend (developing) structure (price $119.27 vs SMA20 $102.66)",
-        "RSI 82.7 overbought \u2014 chase risk",
+        "Uptrend (developing) structure (price $118.94 vs SMA20 $102.64)",
+        "RSI 82.6 overbought \u2014 chase risk",
         "MACD histogram positive",
-        "Outperforming SPY by 24.9% over 1M"
+        "Outperforming SPY by 24.7% over 1M"
       ],
-      "sma_20": 102.66,
-      "sma_50": 105.65,
+      "sma_20": 102.64,
+      "sma_50": 105.64,
       "sma_200": 103.99,
       "bollinger": {
-        "upper": 122.01,
-        "mid": 102.66,
-        "lower": 83.3
+        "upper": 121.94,
+        "mid": 102.64,
+        "lower": 83.34
       },
       "earnings_date": "2027-02-10",
       "news": [
@@ -1430,46 +1430,52 @@
         117.01,
         120.57,
         116.08,
-        119.27
+        118.94
       ]
     },
     {
       "ticker": "LLY",
-      "price": 1380.02,
+      "price": 1378.03,
       "signal": "ACCUMULATE",
       "score": 1.75,
       "trend": "Uptrend (developing)",
-      "rsi": 56.5,
-      "macd_histogram": -6.93,
+      "rsi": 56.1,
+      "macd_histogram": -7.057,
       "atr": 37.88,
-      "atr_percent": 2.74,
+      "atr_percent": 2.75,
       "rvol": 0.98,
-      "performance_1w": -3.09,
-      "performance_1m": -3.87,
-      "performance_3m": 21.38,
-      "relative_strength_1m": 2.68,
+      "performance_1w": -3.23,
+      "performance_1m": -4.01,
+      "performance_3m": 21.21,
+      "relative_strength_1m": 2.61,
       "entry_zone": {
-        "low": 1361.08,
-        "high": 1387.6
+        "low": 1359.09,
+        "high": 1385.6
       },
-      "stop_loss": 1304.26,
-      "target": 1493.66,
+      "stop_loss": 1302.27,
+      "target": 1491.66,
       "why": [
-        "Uptrend (developing) structure (price $1380.02 vs SMA20 $1396.78)",
-        "RSI 56.5 in momentum sweet spot",
+        "Uptrend (developing) structure (price $1378.03 vs SMA20 $1396.68)",
+        "RSI 56.1 in momentum sweet spot",
         "MACD histogram negative",
-        "Outperforming SPY by 2.7% over 1M"
+        "Outperforming SPY by 2.6% over 1M"
       ],
-      "sma_20": 1396.78,
-      "sma_50": 1332.35,
-      "sma_200": 1140.88,
+      "sma_20": 1396.68,
+      "sma_50": 1332.31,
+      "sma_200": 1140.87,
       "bollinger": {
-        "upper": 1450.95,
-        "mid": 1396.78,
-        "lower": 1342.62
+        "upper": 1450.98,
+        "mid": 1396.68,
+        "lower": 1342.38
       },
       "earnings_date": "2027-02-03",
       "news": [
+        {
+          "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+          "publisher": "CNW Group",
+          "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
+          "published": 1797012480
+        },
         {
           "title": "Hims & Hers Just Hit a New 52-Week Low, Down 13% in a Week. Is the Selling Overdone?",
           "publisher": "TIKR",
@@ -1481,12 +1487,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-facing-fresh-171203349.html",
           "published": 1797009123
-        },
-        {
-          "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
-          "publisher": "Investor's Business Daily",
-          "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html",
-          "published": 1797006766
         }
       ],
       "sparkline": [
@@ -1549,7 +1549,7 @@
         1424.1,
         1407.69,
         1369.98,
-        1380.02
+        1378.03
       ]
     },
     {
@@ -1563,10 +1563,10 @@
       "atr": 2.61,
       "atr_percent": 2.08,
       "rvol": 0.81,
-      "performance_1w": -1.01,
-      "performance_1m": -0.15,
+      "performance_1w": -1.0,
+      "performance_1m": -0.14,
       "performance_3m": 15.04,
-      "relative_strength_1m": 6.4,
+      "relative_strength_1m": 6.48,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -1576,7 +1576,7 @@
       "why": [
         "Pullback in Uptrend structure (price $125.49 vs SMA20 $127.88)",
         "MACD histogram negative",
-        "Outperforming SPY by 6.4% over 1M"
+        "Outperforming SPY by 6.5% over 1M"
       ],
       "sma_20": 127.88,
       "sma_50": 122.38,
@@ -1672,19 +1672,19 @@
     },
     {
       "ticker": "MRK",
-      "price": 139.9,
+      "price": 139.98,
       "signal": "WATCH",
       "score": 1.25,
       "trend": "Downtrend (developing)",
-      "rsi": 63.7,
-      "macd_histogram": 0.061,
+      "rsi": 63.8,
+      "macd_histogram": 0.066,
       "atr": 3.54,
       "atr_percent": 2.53,
       "rvol": 0.87,
-      "performance_1w": -3.22,
-      "performance_1m": -4.95,
-      "performance_3m": -2.85,
-      "relative_strength_1m": 1.6,
+      "performance_1w": -3.17,
+      "performance_1m": -4.89,
+      "performance_3m": -2.79,
+      "relative_strength_1m": 1.73,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -1692,17 +1692,17 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend (developing): price $139.90 below SMA20 $141.00",
-        "RSI 63.7 in momentum sweet spot",
+        "Downtrend (developing): price $139.98 below SMA20 $141.01",
+        "RSI 63.8 in momentum sweet spot",
         "MACD histogram positive",
-        "Outperforming SPY by 1.6% over 1M"
+        "Outperforming SPY by 1.7% over 1M"
       ],
-      "sma_20": 141.0,
+      "sma_20": 141.01,
       "sma_50": 143.68,
       "sma_200": 129.8,
       "bollinger": {
         "upper": 148.43,
-        "mid": 141.0,
+        "mid": 141.01,
         "lower": 133.58
       },
       "earnings_date": "2027-02-02",
@@ -1786,23 +1786,23 @@
         143.85,
         141.91,
         139.48,
-        139.9
+        139.98
       ]
     },
     {
       "ticker": "COST",
-      "price": 1063.66,
+      "price": 1062.97,
       "signal": "WATCH",
       "score": 1.25,
       "trend": "Pullback in Uptrend",
-      "rsi": 46.9,
-      "macd_histogram": -7.128,
+      "rsi": 46.6,
+      "macd_histogram": -7.172,
       "atr": 18.12,
       "atr_percent": 1.7,
       "rvol": 1.06,
-      "performance_1w": -3.74,
-      "performance_1m": 0.55,
-      "performance_3m": 19.18,
+      "performance_1w": -3.81,
+      "performance_1m": 0.48,
+      "performance_3m": 19.1,
       "relative_strength_1m": 7.1,
       "entry_zone": {
         "low": 0.0,
@@ -1811,17 +1811,17 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Pullback in Uptrend structure (price $1063.66 vs SMA20 $1081.36)",
+        "Pullback in Uptrend structure (price $1062.97 vs SMA20 $1081.32)",
         "MACD histogram negative",
         "Outperforming SPY by 7.1% over 1M"
       ],
-      "sma_20": 1081.36,
-      "sma_50": 1015.9,
+      "sma_20": 1081.32,
+      "sma_50": 1015.89,
       "sma_200": 958.25,
       "bollinger": {
-        "upper": 1105.98,
-        "mid": 1081.36,
-        "lower": 1056.73
+        "upper": 1106.06,
+        "mid": 1081.32,
+        "lower": 1056.59
       },
       "earnings_date": "2027-03-04",
       "news": [
@@ -1904,142 +1904,24 @@
         1085.86,
         1081.25,
         1066.32,
-        1063.66
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "price": 253.44,
-      "signal": "WATCH",
-      "score": 0.75,
-      "trend": "Range / Mean-Reverting",
-      "rsi": 55.2,
-      "macd_histogram": -0.56,
-      "atr": 8.52,
-      "atr_percent": 3.36,
-      "rvol": 0.82,
-      "performance_1w": -0.42,
-      "performance_1m": -4.78,
-      "performance_3m": -0.04,
-      "relative_strength_1m": 1.77,
-      "entry_zone": {
-        "low": 0.0,
-        "high": 0.0
-      },
-      "stop_loss": 0.0,
-      "target": 0.0,
-      "why": [
-        "RSI 55.2 in momentum sweet spot",
-        "MACD histogram negative",
-        "Outperforming SPY by 1.8% over 1M"
-      ],
-      "sma_20": 256.65,
-      "sma_50": 256.51,
-      "sma_200": 248.64,
-      "bollinger": {
-        "upper": 268.32,
-        "mid": 256.65,
-        "lower": 244.98
-      },
-      "earnings_date": "2027-02-04",
-      "news": [
-        {
-          "title": "Clear Ads Releases Guide to Amazon's Unbranded Reserve Share of Voice Option",
-          "publisher": "TMX Newsfile",
-          "link": "https://finance.yahoo.com/media-advertising/articles/clear-ads-releases-guide-amazons-180500387.html",
-          "published": 1797012300
-        },
-        {
-          "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html",
-          "published": 1797010889
-        },
-        {
-          "title": "Wall St bounces back as oil price slump powers AI recovery",
-          "publisher": "Reuters",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
-          "published": 1797010083
-        }
-      ],
-      "sparkline": [
-        253.71,
-        258.45,
-        254.98,
-        249.27,
-        249.38,
-        249.67,
-        246.15,
-        246.67,
-        249.15,
-        248.23,
-        251.52,
-        251.4,
-        256.29,
-        259.92,
-        254.06,
-        262.43,
-        259.53,
-        258.58,
-        254.08,
-        254.76,
-        250.0,
-        262.45,
-        262.63,
-        262.37,
-        250.38,
-        248.0,
-        249.09,
-        253.1,
-        254.6,
-        243.79,
-        240.35,
-        245.63,
-        250.69,
-        266.03,
-        260.21,
-        259.3,
-        266.93,
-        270.87,
-        266.17,
-        267.44,
-        266.66,
-        257.75,
-        257.89,
-        267.74,
-        257.37,
-        246.82,
-        255.39,
-        252.29,
-        244.43,
-        254.12,
-        258.74,
-        262.48,
-        262.47,
-        258.78,
-        254.52,
-        255.26,
-        259.43,
-        257.55,
-        249.89,
-        253.44
+        1062.97
       ]
     },
     {
       "ticker": "BRK-B",
-      "price": 562.13,
+      "price": 562.34,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Pullback in Uptrend",
-      "rsi": 42.3,
-      "macd_histogram": -3.364,
+      "rsi": 42.5,
+      "macd_histogram": -3.351,
       "atr": 8.11,
       "atr_percent": 1.44,
       "rvol": 1.08,
-      "performance_1w": -3.41,
-      "performance_1m": -4.44,
-      "performance_3m": 9.16,
-      "relative_strength_1m": 2.11,
+      "performance_1w": -3.37,
+      "performance_1m": -4.4,
+      "performance_3m": 9.2,
+      "relative_strength_1m": 2.22,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2047,17 +1929,17 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Pullback in Uptrend structure (price $562.13 vs SMA20 $576.50)",
+        "Pullback in Uptrend structure (price $562.34 vs SMA20 $576.51)",
         "MACD histogram negative",
-        "Outperforming SPY by 2.1% over 1M"
+        "Outperforming SPY by 2.2% over 1M"
       ],
-      "sma_20": 576.5,
-      "sma_50": 555.72,
+      "sma_20": 576.51,
+      "sma_50": 555.73,
       "sma_200": 507.84,
       "bollinger": {
-        "upper": 592.39,
-        "mid": 576.5,
-        "lower": 560.6
+        "upper": 592.36,
+        "mid": 576.51,
+        "lower": 560.65
       },
       "earnings_date": "2027-03-01",
       "news": [],
@@ -2121,7 +2003,7 @@
         577.37,
         571.49,
         563.55,
-        562.13
+        562.34
       ]
     },
     {
@@ -2138,7 +2020,7 @@
       "performance_1w": -1.19,
       "performance_1m": -2.53,
       "performance_3m": 7.08,
-      "relative_strength_1m": 4.02,
+      "relative_strength_1m": 4.1,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2148,7 +2030,7 @@
       "why": [
         "Pullback in Uptrend structure (price $94.58 vs SMA20 $96.28)",
         "MACD histogram negative",
-        "Outperforming SPY by 4.0% over 1M"
+        "Outperforming SPY by 4.1% over 1M"
       ],
       "sma_20": 96.28,
       "sma_50": 93.67,
@@ -2244,19 +2126,19 @@
     },
     {
       "ticker": "LIN",
-      "price": 509.96,
+      "price": 510.38,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 55.8,
-      "macd_histogram": -2.293,
+      "rsi": 56.0,
+      "macd_histogram": -2.266,
       "atr": 9.33,
       "atr_percent": 1.83,
       "rvol": 0.93,
-      "performance_1w": -3.58,
-      "performance_1m": -2.85,
-      "performance_3m": 10.15,
-      "relative_strength_1m": 3.7,
+      "performance_1w": -3.51,
+      "performance_1m": -2.77,
+      "performance_3m": 10.24,
+      "relative_strength_1m": 3.85,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2264,17 +2146,17 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "RSI 55.8 in momentum sweet spot",
+        "RSI 56.0 in momentum sweet spot",
         "MACD histogram negative",
-        "Outperforming SPY by 3.7% over 1M"
+        "Outperforming SPY by 3.8% over 1M"
       ],
-      "sma_20": 518.6,
+      "sma_20": 518.62,
       "sma_50": 508.83,
       "sma_200": 497.56,
       "bollinger": {
-        "upper": 534.83,
-        "mid": 518.6,
-        "lower": 502.36
+        "upper": 534.81,
+        "mid": 518.62,
+        "lower": 502.43
       },
       "earnings_date": "2027-02-04",
       "news": [
@@ -2357,24 +2239,24 @@
         517.4,
         519.96,
         507.98,
-        509.96
+        510.38
       ]
     },
     {
       "ticker": "BMY",
-      "price": 61.06,
+      "price": 61.09,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 58.5,
-      "macd_histogram": -0.089,
+      "rsi": 58.6,
+      "macd_histogram": -0.087,
       "atr": 1.6,
       "atr_percent": 2.62,
       "rvol": 1.02,
-      "performance_1w": -5.9,
-      "performance_1m": -2.95,
-      "performance_3m": -3.76,
-      "relative_strength_1m": 3.6,
+      "performance_1w": -5.84,
+      "performance_1m": -2.89,
+      "performance_3m": -3.71,
+      "relative_strength_1m": 3.73,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2382,9 +2264,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "RSI 58.5 in momentum sweet spot",
+        "RSI 58.6 in momentum sweet spot",
         "MACD histogram negative",
-        "Outperforming SPY by 3.6% over 1M"
+        "Outperforming SPY by 3.7% over 1M"
       ],
       "sma_20": 61.75,
       "sma_50": 61.3,
@@ -2392,7 +2274,7 @@
       "bollinger": {
         "upper": 65.23,
         "mid": 61.75,
-        "lower": 58.27
+        "lower": 58.28
       },
       "earnings_date": "2027-02-04",
       "news": [
@@ -2475,24 +2357,24 @@
         62.08,
         62.35,
         61.0,
-        61.06
+        61.09
       ]
     },
     {
       "ticker": "NFLX",
-      "price": 62.12,
+      "price": 62.15,
       "signal": "NEUTRAL",
       "score": 0.5,
       "trend": "Downtrend (developing)",
-      "rsi": 71.4,
-      "macd_histogram": 0.477,
+      "rsi": 71.5,
+      "macd_histogram": 0.48,
       "atr": 2.0,
       "atr_percent": 3.22,
       "rvol": 0.96,
-      "performance_1w": 7.13,
-      "performance_1m": -3.76,
-      "performance_3m": -22.67,
-      "relative_strength_1m": 2.79,
+      "performance_1w": 7.2,
+      "performance_1m": -3.7,
+      "performance_3m": -22.62,
+      "relative_strength_1m": 2.93,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2500,18 +2382,18 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend (developing): price $62.12 below SMA20 $59.80",
-        "RSI 71.4 strong but stretched",
+        "Downtrend (developing): price $62.15 below SMA20 $59.80",
+        "RSI 71.5 strong but stretched",
         "MACD histogram positive",
-        "Outperforming SPY by 2.8% over 1M"
+        "Outperforming SPY by 2.9% over 1M"
       ],
       "sma_20": 59.8,
       "sma_50": 63.8,
       "sma_200": 78.58,
       "bollinger": {
-        "upper": 62.59,
+        "upper": 62.6,
         "mid": 59.8,
-        "lower": 57.0
+        "lower": 56.99
       },
       "earnings_date": "2027-01-19",
       "news": [
@@ -2594,24 +2476,24 @@
         59.46,
         59.94,
         59.99,
-        62.12
+        62.15
       ]
     },
     {
       "ticker": "JNJ",
-      "price": 260.23,
+      "price": 260.61,
       "signal": "NEUTRAL",
       "score": 0.25,
       "trend": "Pullback in Uptrend",
-      "rsi": 40.1,
-      "macd_histogram": -1.559,
+      "rsi": 40.6,
+      "macd_histogram": -1.535,
       "atr": 6.02,
       "atr_percent": 2.31,
       "rvol": 0.98,
-      "performance_1w": -3.0,
-      "performance_1m": -6.73,
-      "performance_3m": -1.8,
-      "relative_strength_1m": -0.18,
+      "performance_1w": -2.86,
+      "performance_1m": -6.6,
+      "performance_3m": -1.65,
+      "relative_strength_1m": 0.03,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2619,19 +2501,25 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Pullback in Uptrend structure (price $260.23 vs SMA20 $270.02)",
+        "Pullback in Uptrend structure (price $260.61 vs SMA20 $270.04)",
         "MACD histogram negative"
       ],
-      "sma_20": 270.02,
+      "sma_20": 270.04,
       "sma_50": 266.43,
-      "sma_200": 250.27,
+      "sma_200": 250.28,
       "bollinger": {
-        "upper": 283.26,
-        "mid": 270.02,
-        "lower": 256.79
+        "upper": 283.22,
+        "mid": 270.04,
+        "lower": 256.87
       },
       "earnings_date": "2027-01-26",
       "news": [
+        {
+          "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+          "publisher": "CNW Group",
+          "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
+          "published": 1797012480
+        },
         {
           "title": "Citi survey shows EP market share expectations for medtech players",
           "publisher": "Investing.com",
@@ -2643,12 +2531,6 @@
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nanobiotix-enxtpa-nano-stock-leaves-171536117.html",
           "published": 1797009336
-        },
-        {
-          "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-          "publisher": "BioPharma Dive",
-          "link": "https://finance.yahoo.com/healthcare/articles/orbimed-backed-pinnacle-reverse-merges-171200244.html",
-          "published": 1797009120
         }
       ],
       "sparkline": [
@@ -2711,24 +2593,24 @@
         267.84,
         266.58,
         257.19,
-        260.23
+        260.61
       ]
     },
     {
       "ticker": "AAPL",
-      "price": 341.72,
+      "price": 341.42,
       "signal": "NEUTRAL",
       "score": -0.25,
       "trend": "Range / Mean-Reverting",
-      "rsi": 49.2,
-      "macd_histogram": -1.431,
+      "rsi": 48.8,
+      "macd_histogram": -1.45,
       "atr": 7.04,
       "atr_percent": 2.06,
       "rvol": 0.97,
-      "performance_1w": -1.2,
-      "performance_1m": -3.84,
-      "performance_3m": 2.67,
-      "relative_strength_1m": 2.71,
+      "performance_1w": -1.29,
+      "performance_1m": -3.92,
+      "performance_3m": 2.58,
+      "relative_strength_1m": 2.7,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2739,13 +2621,13 @@
         "MACD histogram negative",
         "Outperforming SPY by 2.7% over 1M"
       ],
-      "sma_20": 350.51,
-      "sma_50": 345.88,
+      "sma_20": 350.5,
+      "sma_50": 345.87,
       "sma_200": 308.57,
       "bollinger": {
-        "upper": 360.12,
-        "mid": 350.51,
-        "lower": 340.91
+        "upper": 360.16,
+        "mid": 350.5,
+        "lower": 340.84
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -2828,24 +2710,24 @@
         354.05,
         352.27,
         341.43,
-        341.72
+        341.42
       ]
     },
     {
-      "ticker": "CVX",
-      "price": 199.49,
+      "ticker": "AMZN",
+      "price": 252.99,
       "signal": "NEUTRAL",
       "score": -0.25,
-      "trend": "Pullback in Uptrend",
-      "rsi": 35.0,
-      "macd_histogram": -0.622,
-      "atr": 4.38,
-      "atr_percent": 2.19,
-      "rvol": 1.01,
-      "performance_1w": -6.04,
-      "performance_1m": -5.69,
-      "performance_3m": -5.2,
-      "relative_strength_1m": 0.86,
+      "trend": "Range / Mean-Reverting",
+      "rsi": 54.9,
+      "macd_histogram": -0.588,
+      "atr": 8.52,
+      "atr_percent": 3.37,
+      "rvol": 0.82,
+      "performance_1w": -0.6,
+      "performance_1m": -4.95,
+      "performance_3m": -0.22,
+      "relative_strength_1m": 1.67,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2853,17 +2735,134 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Pullback in Uptrend structure (price $199.49 vs SMA20 $210.96)",
-        "RSI 35.0 weak momentum",
+        "MACD histogram negative",
+        "Outperforming SPY by 1.7% over 1M"
+      ],
+      "sma_20": 256.63,
+      "sma_50": 256.5,
+      "sma_200": 248.63,
+      "bollinger": {
+        "upper": 268.33,
+        "mid": 256.63,
+        "lower": 244.93
+      },
+      "earnings_date": "2027-02-04",
+      "news": [
+        {
+          "title": "Clear Ads Releases Guide to Amazon's Unbranded Reserve Share of Voice Option",
+          "publisher": "TMX Newsfile",
+          "link": "https://finance.yahoo.com/media-advertising/articles/clear-ads-releases-guide-amazons-180500387.html",
+          "published": 1797012300
+        },
+        {
+          "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html",
+          "published": 1797010889
+        },
+        {
+          "title": "Wall St bounces back as oil price slump powers AI recovery",
+          "publisher": "Reuters",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+          "published": 1797010083
+        }
+      ],
+      "sparkline": [
+        253.71,
+        258.45,
+        254.98,
+        249.27,
+        249.38,
+        249.67,
+        246.15,
+        246.67,
+        249.15,
+        248.23,
+        251.52,
+        251.4,
+        256.29,
+        259.92,
+        254.06,
+        262.43,
+        259.53,
+        258.58,
+        254.08,
+        254.76,
+        250.0,
+        262.45,
+        262.63,
+        262.37,
+        250.38,
+        248.0,
+        249.09,
+        253.1,
+        254.6,
+        243.79,
+        240.35,
+        245.63,
+        250.69,
+        266.03,
+        260.21,
+        259.3,
+        266.93,
+        270.87,
+        266.17,
+        267.44,
+        266.66,
+        257.75,
+        257.89,
+        267.74,
+        257.37,
+        246.82,
+        255.39,
+        252.29,
+        244.43,
+        254.12,
+        258.74,
+        262.48,
+        262.47,
+        258.78,
+        254.52,
+        255.26,
+        259.43,
+        257.55,
+        249.89,
+        252.99
+      ]
+    },
+    {
+      "ticker": "CVX",
+      "price": 199.4,
+      "signal": "NEUTRAL",
+      "score": -0.25,
+      "trend": "Pullback in Uptrend",
+      "rsi": 34.9,
+      "macd_histogram": -0.628,
+      "atr": 4.38,
+      "atr_percent": 2.2,
+      "rvol": 1.01,
+      "performance_1w": -6.08,
+      "performance_1m": -5.73,
+      "performance_3m": -5.24,
+      "relative_strength_1m": 0.89,
+      "entry_zone": {
+        "low": 0.0,
+        "high": 0.0
+      },
+      "stop_loss": 0.0,
+      "target": 0.0,
+      "why": [
+        "Pullback in Uptrend structure (price $199.40 vs SMA20 $210.95)",
+        "RSI 34.9 weak momentum",
         "MACD histogram negative"
       ],
-      "sma_20": 210.96,
+      "sma_20": 210.95,
       "sma_50": 215.07,
       "sma_200": 195.59,
       "bollinger": {
-        "upper": 219.36,
-        "mid": 210.96,
-        "lower": 202.55
+        "upper": 219.39,
+        "mid": 210.95,
+        "lower": 202.52
       },
       "earnings_date": "2027-01-29",
       "news": [
@@ -2946,24 +2945,24 @@
         212.45,
         212.37,
         210.08,
-        199.49
+        199.4
       ]
     },
     {
       "ticker": "ABT",
-      "price": 104.68,
+      "price": 104.62,
       "signal": "NEUTRAL",
       "score": -0.25,
       "trend": "Range / Mean-Reverting",
-      "rsi": 53.4,
-      "macd_histogram": -0.198,
+      "rsi": 53.2,
+      "macd_histogram": -0.202,
       "atr": 3.01,
       "atr_percent": 2.88,
       "rvol": 0.74,
-      "performance_1w": 0.84,
-      "performance_1m": -4.22,
-      "performance_3m": 2.17,
-      "relative_strength_1m": 2.33,
+      "performance_1w": 0.78,
+      "performance_1m": -4.27,
+      "performance_3m": 2.11,
+      "relative_strength_1m": 2.35,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2980,7 +2979,7 @@
       "bollinger": {
         "upper": 109.14,
         "mid": 105.35,
-        "lower": 101.56
+        "lower": 101.55
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -3063,24 +3062,24 @@
         107.67,
         105.08,
         103.18,
-        104.68
+        104.62
       ]
     },
     {
       "ticker": "DHR",
-      "price": 223.56,
+      "price": 223.06,
       "signal": "NEUTRAL",
       "score": -0.25,
       "trend": "Range / Mean-Reverting",
-      "rsi": 53.8,
-      "macd_histogram": -0.587,
+      "rsi": 53.2,
+      "macd_histogram": -0.619,
       "atr": 5.86,
-      "atr_percent": 2.62,
+      "atr_percent": 2.63,
       "rvol": 1.08,
-      "performance_1w": -3.89,
-      "performance_1m": -4.99,
-      "performance_3m": 10.19,
-      "relative_strength_1m": 1.56,
+      "performance_1w": -4.1,
+      "performance_1m": -5.21,
+      "performance_3m": 9.94,
+      "relative_strength_1m": 1.42,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3089,15 +3088,15 @@
       "target": 0.0,
       "why": [
         "MACD histogram negative",
-        "Outperforming SPY by 1.6% over 1M"
+        "Outperforming SPY by 1.4% over 1M"
       ],
-      "sma_20": 228.24,
-      "sma_50": 228.0,
+      "sma_20": 228.22,
+      "sma_50": 227.99,
       "sma_200": 201.86,
       "bollinger": {
-        "upper": 235.92,
-        "mid": 228.24,
-        "lower": 220.57
+        "upper": 235.96,
+        "mid": 228.22,
+        "lower": 220.48
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -3180,24 +3179,24 @@
         235.62,
         230.65,
         222.15,
-        223.56
+        223.06
       ]
     },
     {
       "ticker": "TMO",
-      "price": 675.59,
+      "price": 673.73,
       "signal": "TRIM / SELL",
       "score": -0.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 52.0,
-      "macd_histogram": -2.077,
+      "rsi": 51.4,
+      "macd_histogram": -2.196,
       "atr": 19.38,
-      "atr_percent": 2.87,
+      "atr_percent": 2.88,
       "rvol": 1.18,
-      "performance_1w": -4.3,
-      "performance_1m": -5.87,
-      "performance_3m": 10.18,
-      "relative_strength_1m": 0.68,
+      "performance_1w": -4.56,
+      "performance_1m": -6.13,
+      "performance_3m": 9.88,
+      "relative_strength_1m": 0.49,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3207,13 +3206,13 @@
       "why": [
         "MACD histogram negative"
       ],
-      "sma_20": 690.94,
-      "sma_50": 687.58,
-      "sma_200": 569.91,
+      "sma_20": 690.85,
+      "sma_50": 687.55,
+      "sma_200": 569.9,
       "bollinger": {
-        "upper": 714.78,
-        "mid": 690.94,
-        "lower": 667.09
+        "upper": 714.96,
+        "mid": 690.85,
+        "lower": 666.74
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -3296,24 +3295,24 @@
         714.15,
         696.4,
         673.88,
-        675.59
+        673.73
       ]
     },
     {
       "ticker": "UNH",
-      "price": 341.78,
+      "price": 341.3,
       "signal": "TRIM / SELL",
       "score": -1.25,
       "trend": "Downtrend (developing)",
-      "rsi": 53.2,
-      "macd_histogram": 0.571,
+      "rsi": 52.8,
+      "macd_histogram": 0.54,
       "atr": 10.47,
-      "atr_percent": 3.06,
+      "atr_percent": 3.07,
       "rvol": 0.94,
-      "performance_1w": -5.02,
-      "performance_1m": -14.63,
-      "performance_3m": -10.32,
-      "relative_strength_1m": -8.08,
+      "performance_1w": -5.15,
+      "performance_1m": -14.75,
+      "performance_3m": -10.44,
+      "relative_strength_1m": -8.13,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3321,17 +3320,17 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend (developing): price $341.78 below SMA20 $356.41",
+        "Downtrend (developing): price $341.30 below SMA20 $356.38",
         "MACD histogram positive",
         "Underperforming SPY by 8.1% over 1M"
       ],
-      "sma_20": 356.41,
-      "sma_50": 380.24,
-      "sma_200": 368.75,
+      "sma_20": 356.38,
+      "sma_50": 380.23,
+      "sma_200": 368.74,
       "bollinger": {
-        "upper": 399.4,
-        "mid": 356.41,
-        "lower": 313.42
+        "upper": 399.41,
+        "mid": 356.38,
+        "lower": 313.36
       },
       "earnings_date": "2027-01-12",
       "news": [
@@ -3414,24 +3413,24 @@
         361.58,
         359.68,
         346.02,
-        341.78
+        341.3
       ]
     },
     {
       "ticker": "GOOGL",
-      "price": 268.51,
+      "price": 268.0,
       "signal": "TRIM / SELL",
       "score": -1.75,
       "trend": "Breakdown",
-      "rsi": 51.9,
-      "macd_histogram": 0.124,
+      "rsi": 51.6,
+      "macd_histogram": 0.091,
       "atr": 10.38,
-      "atr_percent": 3.86,
+      "atr_percent": 3.87,
       "rvol": 0.94,
-      "performance_1w": -5.84,
-      "performance_1m": -8.43,
-      "performance_3m": -23.09,
-      "relative_strength_1m": -1.88,
+      "performance_1w": -6.02,
+      "performance_1m": -8.6,
+      "performance_3m": -23.24,
+      "relative_strength_1m": -1.98,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3439,20 +3438,26 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Breakdown: price $268.51 below SMA20 $282.26",
+        "Breakdown: price $268.00 below SMA20 $282.24",
         "MACD histogram positive",
-        "Underperforming SPY by 1.9% over 1M"
+        "Underperforming SPY by 2.0% over 1M"
       ],
-      "sma_20": 282.26,
-      "sma_50": 304.85,
+      "sma_20": 282.24,
+      "sma_50": 304.84,
       "sma_200": 334.55,
       "bollinger": {
-        "upper": 301.2,
-        "mid": 282.26,
-        "lower": 263.32
+        "upper": 301.26,
+        "mid": 282.24,
+        "lower": 263.21
       },
       "earnings_date": "2027-02-03",
       "news": [
+        {
+          "title": "Broadcom Climbs 8% as Citi Says \u2018Google Demand Is Increasing,\u2019 Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-climbs-8-citi-says-180837542.html",
+          "published": 1797012517
+        },
         {
           "title": "Why Alphabet Stock Dropped on Friday",
           "publisher": "Motley Fool",
@@ -3460,16 +3465,10 @@
           "published": 1797011999
         },
         {
-          "title": "Goldman Sachs' Latest AI Move Could Reshape Wall Street",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-latest-ai-move-174958746.html",
-          "published": 1797011398
-        },
-        {
-          "title": "Alphabet Stocks Fall 3.74% With a $561 Billion Backlog and Negative Free Cash Flow",
-          "publisher": "GuruFocus.com",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-fall-3-74-174221858.html",
-          "published": 1797010941
+          "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-seven-insiders-sold-175739583.html",
+          "published": 1797011859
         }
       ],
       "sparkline": [
@@ -3532,24 +3531,24 @@
         284.55,
         282.54,
         271.98,
-        268.51
+        268.0
       ]
     },
     {
       "ticker": "TSLA",
-      "price": 346.43,
+      "price": 347.33,
       "signal": "TRIM / SELL",
       "score": -1.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 50.2,
-      "macd_histogram": -6.904,
+      "rsi": 50.5,
+      "macd_histogram": -6.847,
       "atr": 20.94,
-      "atr_percent": 6.05,
+      "atr_percent": 6.03,
       "rvol": 0.93,
-      "performance_1w": -15.64,
-      "performance_1m": -11.36,
-      "performance_3m": -3.49,
-      "relative_strength_1m": -4.81,
+      "performance_1w": -15.42,
+      "performance_1m": -11.13,
+      "performance_3m": -3.24,
+      "relative_strength_1m": -4.51,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3558,16 +3557,16 @@
       "target": 0.0,
       "why": [
         "MACD histogram negative",
-        "Underperforming SPY by 4.8% over 1M",
+        "Underperforming SPY by 4.5% over 1M",
         "Elevated ATR 6.0% \u2014 size down"
       ],
-      "sma_20": 383.93,
-      "sma_50": 381.97,
+      "sma_20": 383.98,
+      "sma_50": 381.99,
       "sma_200": 379.8,
       "bollinger": {
-        "upper": 436.25,
-        "mid": 383.93,
-        "lower": 331.62
+        "upper": 436.16,
+        "mid": 383.98,
+        "lower": 331.8
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -3650,24 +3649,24 @@
         364.7,
         349.02,
         347.87,
-        346.43
+        347.33
       ]
     },
     {
       "ticker": "TXN",
-      "price": 279.42,
+      "price": 278.78,
       "signal": "TRIM / SELL",
       "score": -1.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 54.6,
-      "macd_histogram": -0.79,
-      "atr": 15.55,
-      "atr_percent": 5.57,
+      "rsi": 54.4,
+      "macd_histogram": -0.83,
+      "atr": 15.56,
+      "atr_percent": 5.58,
       "rvol": 0.88,
-      "performance_1w": -0.98,
-      "performance_1m": -9.81,
-      "performance_3m": 6.59,
-      "relative_strength_1m": -3.26,
+      "performance_1w": -1.21,
+      "performance_1m": -10.02,
+      "performance_3m": 6.35,
+      "relative_strength_1m": -3.39,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3676,16 +3675,16 @@
       "target": 0.0,
       "why": [
         "MACD histogram negative",
-        "Underperforming SPY by 3.3% over 1M",
+        "Underperforming SPY by 3.4% over 1M",
         "Elevated ATR 5.6% \u2014 size down"
       ],
-      "sma_20": 283.13,
-      "sma_50": 288.41,
+      "sma_20": 283.1,
+      "sma_50": 288.4,
       "sma_200": 268.53,
       "bollinger": {
-        "upper": 306.59,
-        "mid": 283.13,
-        "lower": 259.67
+        "upper": 306.58,
+        "mid": 283.1,
+        "lower": 259.61
       },
       "earnings_date": "2027-01-26",
       "news": [
@@ -3768,23 +3767,23 @@
         276.17,
         284.52,
         269.79,
-        279.42
+        278.78
       ]
     },
     {
       "ticker": "XOM",
-      "price": 153.31,
+      "price": 153.19,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Downtrend",
-      "rsi": 35.8,
-      "macd_histogram": -0.097,
+      "rsi": 35.6,
+      "macd_histogram": -0.105,
       "atr": 3.33,
-      "atr_percent": 2.17,
+      "atr_percent": 2.18,
       "rvol": 0.82,
-      "performance_1w": -5.54,
-      "performance_1m": -7.46,
-      "performance_3m": -6.54,
+      "performance_1w": -5.61,
+      "performance_1m": -7.53,
+      "performance_3m": -6.62,
       "relative_strength_1m": -0.91,
       "entry_zone": {
         "low": 0.0,
@@ -3793,17 +3792,17 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend: price $153.31 below SMA20 $161.47",
-        "RSI 35.8 weak momentum",
+        "Downtrend: price $153.19 below SMA20 $161.46",
+        "RSI 35.6 weak momentum",
         "MACD histogram negative"
       ],
-      "sma_20": 161.47,
+      "sma_20": 161.46,
       "sma_50": 168.07,
       "sma_200": 155.84,
       "bollinger": {
-        "upper": 168.82,
-        "mid": 161.47,
-        "lower": 154.12
+        "upper": 168.84,
+        "mid": 161.46,
+        "lower": 154.08
       },
       "earnings_date": "2027-01-29",
       "news": [
@@ -3886,24 +3885,24 @@
         162.74,
         163.31,
         161.01,
-        153.31
+        153.19
       ]
     },
     {
       "ticker": "JPM",
-      "price": 303.83,
+      "price": 303.74,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Downtrend",
-      "rsi": 41.9,
-      "macd_histogram": -1.459,
+      "rsi": 41.8,
+      "macd_histogram": -1.464,
       "atr": 7.27,
       "atr_percent": 2.39,
       "rvol": 1.27,
-      "performance_1w": -4.41,
-      "performance_1m": -11.52,
-      "performance_3m": -12.79,
-      "relative_strength_1m": -4.97,
+      "performance_1w": -4.44,
+      "performance_1m": -11.55,
+      "performance_3m": -12.82,
+      "relative_strength_1m": -4.93,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3911,17 +3910,17 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend: price $303.83 below SMA20 $319.95",
+        "Downtrend: price $303.74 below SMA20 $319.94",
         "MACD histogram negative",
-        "Underperforming SPY by 5.0% over 1M"
+        "Underperforming SPY by 4.9% over 1M"
       ],
-      "sma_20": 319.95,
+      "sma_20": 319.94,
       "sma_50": 329.93,
       "sma_200": 323.75,
       "bollinger": {
-        "upper": 340.53,
-        "mid": 319.95,
-        "lower": 299.36
+        "upper": 340.54,
+        "mid": 319.94,
+        "lower": 299.34
       },
       "earnings_date": "2027-01-14",
       "news": [
@@ -4004,24 +4003,24 @@
         311.53,
         312.69,
         303.18,
-        303.83
+        303.74
       ]
     },
     {
       "ticker": "PEP",
-      "price": 135.04,
+      "price": 135.0,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Breakdown",
-      "rsi": 36.5,
-      "macd_histogram": -0.953,
+      "rsi": 36.4,
+      "macd_histogram": -0.955,
       "atr": 2.49,
       "atr_percent": 1.85,
       "rvol": 1.28,
-      "performance_1w": -2.27,
-      "performance_1m": -5.18,
-      "performance_3m": 0.1,
-      "relative_strength_1m": 1.37,
+      "performance_1w": -2.29,
+      "performance_1m": -5.2,
+      "performance_3m": 0.08,
+      "relative_strength_1m": 1.42,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4029,8 +4028,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Breakdown: price $135.04 below SMA20 $139.43",
-        "RSI 36.5 weak momentum",
+        "Breakdown: price $135.00 below SMA20 $139.43",
+        "RSI 36.4 weak momentum",
         "MACD histogram negative",
         "Outperforming SPY by 1.4% over 1M"
       ],
@@ -4038,9 +4037,9 @@
       "sma_50": 135.39,
       "sma_200": 140.31,
       "bollinger": {
-        "upper": 145.06,
+        "upper": 145.07,
         "mid": 139.43,
-        "lower": 133.79
+        "lower": 133.78
       },
       "earnings_date": "2027-02-10",
       "news": [
@@ -4123,144 +4122,24 @@
         137.1,
         136.46,
         134.17,
-        135.04
-      ]
-    },
-    {
-      "ticker": "QCOM",
-      "price": 157.26,
-      "signal": "AVOID",
-      "score": -2.75,
-      "trend": "Breakdown",
-      "rsi": 55.2,
-      "macd_histogram": -0.882,
-      "atr": 8.13,
-      "atr_percent": 5.17,
-      "rvol": 0.81,
-      "performance_1w": -2.91,
-      "performance_1m": -10.44,
-      "performance_3m": -12.22,
-      "relative_strength_1m": -3.89,
-      "entry_zone": {
-        "low": 0.0,
-        "high": 0.0
-      },
-      "stop_loss": 0.0,
-      "target": 0.0,
-      "why": [
-        "Breakdown: price $157.26 below SMA20 $163.38",
-        "RSI 55.2 in momentum sweet spot",
-        "MACD histogram negative",
-        "Underperforming SPY by 3.9% over 1M",
-        "Elevated ATR 5.2% \u2014 size down"
-      ],
-      "sma_20": 163.38,
-      "sma_50": 169.64,
-      "sma_200": 170.4,
-      "bollinger": {
-        "upper": 177.56,
-        "mid": 163.38,
-        "lower": 149.2
-      },
-      "earnings_date": "2027-02-03",
-      "news": [
-        {
-          "title": "Musk Sides Against the Memory Bears: \u201cThe Market Is Often Wrong.\u201d Micron\u2019s December 17 Report Will Test Him",
-          "publisher": "TIKR",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/musk-sides-against-memory-bears-171240936.html",
-          "published": 1797009160
-        },
-        {
-          "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027?",
-          "publisher": "Motley Fool",
-          "link": "https://finance.yahoo.com/technology/articles/amd-vs-qualcomm-ai-bubble-170502629.html",
-          "published": 1797008702
-        },
-        {
-          "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $264 Just Watched It Shrug Off a Qualcomm Warning and Climb 7%. Here\u2019s How Much His Gain Has Grown",
-          "publisher": "24/7 Wall St.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-170216930.html",
-          "published": 1797008536
-        }
-      ],
-      "sparkline": [
-        176.74,
-        193.16,
-        197.18,
-        196.15,
-        193.19,
-        200.85,
-        186.44,
-        183.08,
-        183.02,
-        181.08,
-        183.85,
-        179.79,
-        180.03,
-        176.14,
-        175.04,
-        174.53,
-        173.47,
-        175.88,
-        171.67,
-        177.41,
-        171.16,
-        172.57,
-        174.74,
-        176.98,
-        171.88,
-        174.94,
-        178.61,
-        183.15,
-        181.96,
-        184.39,
-        163.88,
-        161.18,
-        163.52,
-        172.23,
-        155.88,
-        164.5,
-        170.52,
-        172.57,
-        175.59,
-        176.16,
-        171.52,
-        167.59,
-        165.75,
-        158.93,
-        161.12,
-        149.11,
-        164.47,
-        164.05,
-        167.73,
-        178.28,
-        169.79,
-        169.73,
-        165.68,
-        169.03,
-        161.97,
-        155.93,
-        156.7,
-        160.97,
-        151.96,
-        157.26
+        135.0
       ]
     },
     {
       "ticker": "INTC",
-      "price": 55.17,
+      "price": 55.01,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Breakdown",
-      "rsi": 54.6,
-      "macd_histogram": 0.981,
+      "rsi": 54.4,
+      "macd_histogram": 0.971,
       "atr": 4.22,
-      "atr_percent": 7.65,
+      "atr_percent": 7.67,
       "rvol": 0.83,
-      "performance_1w": -5.7,
-      "performance_1m": -11.72,
-      "performance_3m": -43.23,
-      "relative_strength_1m": -5.17,
+      "performance_1w": -5.97,
+      "performance_1m": -11.98,
+      "performance_3m": -43.39,
+      "relative_strength_1m": -5.35,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4268,18 +4147,18 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Breakdown: price $55.17 below SMA20 $56.96",
+        "Breakdown: price $55.01 below SMA20 $56.95",
         "MACD histogram positive",
-        "Underperforming SPY by 5.2% over 1M",
-        "Elevated ATR 7.6% \u2014 size down"
+        "Underperforming SPY by 5.4% over 1M",
+        "Elevated ATR 7.7% \u2014 size down"
       ],
-      "sma_20": 56.96,
+      "sma_20": 56.95,
       "sma_50": 74.29,
       "sma_200": 88.33,
       "bollinger": {
         "upper": 63.11,
-        "mid": 56.96,
-        "lower": 50.8
+        "mid": 56.95,
+        "lower": 50.78
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -4362,24 +4241,24 @@
         55.35,
         57.55,
         53.28,
-        55.17
+        55.01
       ]
     },
     {
       "ticker": "WFC",
-      "price": 76.33,
+      "price": 76.32,
       "signal": "AVOID",
       "score": -3.25,
       "trend": "Downtrend",
       "rsi": 39.6,
-      "macd_histogram": -0.476,
+      "macd_histogram": -0.477,
       "atr": 2.06,
       "atr_percent": 2.7,
       "rvol": 1.35,
-      "performance_1w": -5.29,
-      "performance_1m": -11.04,
-      "performance_3m": -13.45,
-      "relative_strength_1m": -4.49,
+      "performance_1w": -5.3,
+      "performance_1m": -11.05,
+      "performance_3m": -13.46,
+      "relative_strength_1m": -4.43,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4387,10 +4266,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend: price $76.33 below SMA20 $80.81",
+        "Downtrend: price $76.32 below SMA20 $80.81",
         "RSI 39.6 weak momentum",
         "MACD histogram negative",
-        "Underperforming SPY by 4.5% over 1M"
+        "Underperforming SPY by 4.4% over 1M"
       ],
       "sma_20": 80.81,
       "sma_50": 82.09,
@@ -4481,24 +4360,24 @@
         79.4,
         79.37,
         76.81,
-        76.33
+        76.32
       ]
     },
     {
       "ticker": "MSFT",
-      "price": 442.41,
+      "price": 441.58,
       "signal": "AVOID",
       "score": -3.75,
       "trend": "Downtrend",
-      "rsi": 33.6,
-      "macd_histogram": -3.62,
+      "rsi": 33.2,
+      "macd_histogram": -3.673,
       "atr": 15.64,
-      "atr_percent": 3.53,
+      "atr_percent": 3.54,
       "rvol": 0.95,
-      "performance_1w": -1.69,
-      "performance_1m": -14.94,
-      "performance_3m": -12.3,
-      "relative_strength_1m": -8.39,
+      "performance_1w": -1.87,
+      "performance_1m": -15.1,
+      "performance_3m": -12.46,
+      "relative_strength_1m": -8.48,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4506,18 +4385,18 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend: price $442.41 below SMA20 $482.02",
-        "RSI 33.6 weak momentum",
+        "Downtrend: price $441.58 below SMA20 $481.97",
+        "RSI 33.2 weak momentum",
         "MACD histogram negative",
-        "Underperforming SPY by 8.4% over 1M"
+        "Underperforming SPY by 8.5% over 1M"
       ],
-      "sma_20": 482.02,
-      "sma_50": 510.39,
-      "sma_200": 447.14,
+      "sma_20": 481.97,
+      "sma_50": 510.38,
+      "sma_200": 447.13,
       "bollinger": {
-        "upper": 529.12,
-        "mid": 482.02,
-        "lower": 434.91
+        "upper": 529.23,
+        "mid": 481.97,
+        "lower": 434.72
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -4600,24 +4479,24 @@
         476.88,
         457.89,
         441.6,
-        442.41
+        441.58
       ]
     },
     {
       "ticker": "CRM",
-      "price": 167.65,
+      "price": 167.25,
       "signal": "AVOID",
       "score": -3.75,
       "trend": "Downtrend",
-      "rsi": 38.5,
-      "macd_histogram": -1.103,
+      "rsi": 38.2,
+      "macd_histogram": -1.128,
       "atr": 8.36,
-      "atr_percent": 4.98,
+      "atr_percent": 5.0,
       "rvol": 1.28,
-      "performance_1w": -6.98,
-      "performance_1m": -23.1,
-      "performance_3m": -35.26,
-      "relative_strength_1m": -16.55,
+      "performance_1w": -7.2,
+      "performance_1m": -23.28,
+      "performance_3m": -35.42,
+      "relative_strength_1m": -16.66,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4625,18 +4504,18 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend: price $167.65 below SMA20 $188.73",
-        "RSI 38.5 weak momentum",
+        "Downtrend: price $167.25 below SMA20 $188.71",
+        "RSI 38.2 weak momentum",
         "MACD histogram negative",
-        "Underperforming SPY by 16.5% over 1M"
+        "Underperforming SPY by 16.7% over 1M"
       ],
-      "sma_20": 188.73,
-      "sma_50": 214.65,
-      "sma_200": 197.08,
+      "sma_20": 188.71,
+      "sma_50": 214.64,
+      "sma_200": 197.07,
       "bollinger": {
-        "upper": 214.45,
-        "mid": 188.73,
-        "lower": 163.01
+        "upper": 214.5,
+        "mid": 188.71,
+        "lower": 162.92
       },
       "earnings_date": "2027-02-24",
       "news": [
@@ -4719,24 +4598,24 @@
         183.38,
         174.77,
         169.42,
-        167.65
+        167.25
       ]
     },
     {
       "ticker": "AMD",
-      "price": 422.94,
+      "price": 420.7,
       "signal": "AVOID",
       "score": -3.75,
       "trend": "Downtrend",
-      "rsi": 49.8,
-      "macd_histogram": -0.676,
+      "rsi": 49.4,
+      "macd_histogram": -0.819,
       "atr": 34.02,
-      "atr_percent": 8.04,
+      "atr_percent": 8.09,
       "rvol": 0.7,
-      "performance_1w": -6.25,
-      "performance_1m": -23.51,
-      "performance_3m": -14.28,
-      "relative_strength_1m": -16.95,
+      "performance_1w": -6.75,
+      "performance_1m": -23.91,
+      "performance_3m": -14.74,
+      "relative_strength_1m": -17.29,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4744,18 +4623,18 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Downtrend: price $422.94 below SMA20 $454.47",
+        "Downtrend: price $420.70 below SMA20 $454.36",
         "MACD histogram negative",
-        "Underperforming SPY by 17.0% over 1M",
-        "Elevated ATR 8.0% \u2014 size down"
+        "Underperforming SPY by 17.3% over 1M",
+        "Elevated ATR 8.1% \u2014 size down"
       ],
-      "sma_20": 454.47,
-      "sma_50": 511.74,
-      "sma_200": 445.82,
+      "sma_20": 454.36,
+      "sma_50": 511.7,
+      "sma_200": 445.81,
       "bollinger": {
-        "upper": 535.92,
-        "mid": 454.47,
-        "lower": 373.03
+        "upper": 535.99,
+        "mid": 454.36,
+        "lower": 372.73
       },
       "earnings_date": "2027-02-02",
       "news": [
@@ -4838,24 +4717,24 @@
         418.96,
         437.85,
         407.45,
-        422.94
+        420.7
       ]
     },
     {
-      "ticker": "NVDA",
-      "price": 128.29,
+      "ticker": "QCOM",
+      "price": 156.74,
       "signal": "AVOID",
-      "score": -4.25,
+      "score": -3.75,
       "trend": "Breakdown",
-      "rsi": 51.4,
-      "macd_histogram": -0.254,
-      "atr": 11.21,
-      "atr_percent": 8.74,
-      "rvol": 0.73,
-      "performance_1w": -7.58,
-      "performance_1m": -26.04,
-      "performance_3m": -39.09,
-      "relative_strength_1m": -19.49,
+      "rsi": 54.9,
+      "macd_histogram": -0.915,
+      "atr": 8.13,
+      "atr_percent": 5.19,
+      "rvol": 0.81,
+      "performance_1w": -3.23,
+      "performance_1m": -10.74,
+      "performance_3m": -12.51,
+      "relative_strength_1m": -4.12,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4863,18 +4742,137 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Breakdown: price $128.29 below SMA20 $145.60",
+        "Breakdown: price $156.74 below SMA20 $163.35",
         "MACD histogram negative",
-        "Underperforming SPY by 19.5% over 1M",
-        "Elevated ATR 8.7% \u2014 size down"
+        "Underperforming SPY by 4.1% over 1M",
+        "Elevated ATR 5.2% \u2014 size down"
       ],
-      "sma_20": 145.6,
-      "sma_50": 184.59,
+      "sma_20": 163.35,
+      "sma_50": 169.63,
+      "sma_200": 170.4,
+      "bollinger": {
+        "upper": 177.58,
+        "mid": 163.35,
+        "lower": 149.12
+      },
+      "earnings_date": "2027-02-03",
+      "news": [
+        {
+          "title": "Musk Sides Against the Memory Bears: \u201cThe Market Is Often Wrong.\u201d Micron\u2019s December 17 Report Will Test Him",
+          "publisher": "TIKR",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/musk-sides-against-memory-bears-171240936.html",
+          "published": 1797009160
+        },
+        {
+          "title": "AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/technology/articles/amd-vs-qualcomm-ai-bubble-170502629.html",
+          "published": 1797008702
+        },
+        {
+          "title": "A 65-Year-Old Who Bought 1,000 Micron Shares at $264 Just Watched It Shrug Off a Qualcomm Warning and Climb 7%. Here\u2019s How Much His Gain Has Grown",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-170216930.html",
+          "published": 1797008536
+        }
+      ],
+      "sparkline": [
+        176.74,
+        193.16,
+        197.18,
+        196.15,
+        193.19,
+        200.85,
+        186.44,
+        183.08,
+        183.02,
+        181.08,
+        183.85,
+        179.79,
+        180.03,
+        176.14,
+        175.04,
+        174.53,
+        173.47,
+        175.88,
+        171.67,
+        177.41,
+        171.16,
+        172.57,
+        174.74,
+        176.98,
+        171.88,
+        174.94,
+        178.61,
+        183.15,
+        181.96,
+        184.39,
+        163.88,
+        161.18,
+        163.52,
+        172.23,
+        155.88,
+        164.5,
+        170.52,
+        172.57,
+        175.59,
+        176.16,
+        171.52,
+        167.59,
+        165.75,
+        158.93,
+        161.12,
+        149.11,
+        164.47,
+        164.05,
+        167.73,
+        178.28,
+        169.79,
+        169.73,
+        165.68,
+        169.03,
+        161.97,
+        155.93,
+        156.7,
+        160.97,
+        151.96,
+        156.74
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "price": 127.92,
+      "signal": "AVOID",
+      "score": -4.25,
+      "trend": "Breakdown",
+      "rsi": 51.3,
+      "macd_histogram": -0.277,
+      "atr": 11.21,
+      "atr_percent": 8.77,
+      "rvol": 0.73,
+      "performance_1w": -7.85,
+      "performance_1m": -26.25,
+      "performance_3m": -39.27,
+      "relative_strength_1m": -19.63,
+      "entry_zone": {
+        "low": 0.0,
+        "high": 0.0
+      },
+      "stop_loss": 0.0,
+      "target": 0.0,
+      "why": [
+        "Breakdown: price $127.92 below SMA20 $145.58",
+        "MACD histogram negative",
+        "Underperforming SPY by 19.6% over 1M",
+        "Elevated ATR 8.8% \u2014 size down"
+      ],
+      "sma_20": 145.58,
+      "sma_50": 184.58,
       "sma_200": 199.7,
       "bollinger": {
-        "upper": 170.8,
-        "mid": 145.6,
-        "lower": 120.4
+        "upper": 170.83,
+        "mid": 145.58,
+        "lower": 120.33
       },
       "earnings_date": "2027-02-24",
       "news": [
@@ -4957,24 +4955,24 @@
         129.86,
         132.82,
         125.57,
-        128.29
+        127.92
       ]
     },
     {
       "ticker": "ADBE",
-      "price": 206.88,
+      "price": 207.14,
       "signal": "AVOID",
       "score": -4.25,
       "trend": "Breakdown",
-      "rsi": 41.5,
-      "macd_histogram": -1.566,
-      "atr": 8.66,
-      "atr_percent": 4.19,
+      "rsi": 41.7,
+      "macd_histogram": -1.55,
+      "atr": 8.7,
+      "atr_percent": 4.2,
       "rvol": 3.16,
-      "performance_1w": -5.36,
-      "performance_1m": -12.93,
-      "performance_3m": -22.11,
-      "relative_strength_1m": -6.38,
+      "performance_1w": -5.24,
+      "performance_1m": -12.82,
+      "performance_3m": -22.01,
+      "relative_strength_1m": -6.2,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4982,18 +4980,18 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Breakdown: price $206.88 below SMA20 $223.86",
+        "Breakdown: price $207.14 below SMA20 $223.87",
         "MACD histogram negative",
-        "Underperforming SPY by 6.4% over 1M",
+        "Underperforming SPY by 6.2% over 1M",
         "Heavy volume 3.16x on declining slope"
       ],
-      "sma_20": 223.86,
-      "sma_50": 237.0,
+      "sma_20": 223.87,
+      "sma_50": 237.01,
       "sma_200": 243.58,
       "bollinger": {
-        "upper": 246.36,
-        "mid": 223.86,
-        "lower": 201.36
+        "upper": 246.33,
+        "mid": 223.87,
+        "lower": 201.41
       },
       "earnings_date": "2027-03-11",
       "news": [
@@ -5076,24 +5074,24 @@
         220.58,
         208.1,
         204.02,
-        206.88
+        207.14
       ]
     },
     {
       "ticker": "ORCL",
-      "price": 98.43,
+      "price": 98.23,
       "signal": "AVOID",
       "score": -4.25,
       "trend": "Breakdown",
-      "rsi": 47.5,
-      "macd_histogram": -0.289,
+      "rsi": 47.3,
+      "macd_histogram": -0.302,
       "atr": 6.53,
-      "atr_percent": 6.63,
+      "atr_percent": 6.64,
       "rvol": 1.16,
-      "performance_1w": 0.93,
-      "performance_1m": -23.33,
-      "performance_3m": -31.77,
-      "relative_strength_1m": -16.78,
+      "performance_1w": 0.73,
+      "performance_1m": -23.48,
+      "performance_3m": -31.91,
+      "relative_strength_1m": -16.86,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -5101,18 +5099,18 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Breakdown: price $98.43 below SMA20 $106.89",
+        "Breakdown: price $98.23 below SMA20 $106.88",
         "MACD histogram negative",
-        "Underperforming SPY by 16.8% over 1M",
+        "Underperforming SPY by 16.9% over 1M",
         "Elevated ATR 6.6% \u2014 size down"
       ],
-      "sma_20": 106.89,
-      "sma_50": 121.32,
+      "sma_20": 106.88,
+      "sma_50": 121.31,
       "sma_200": 148.9,
       "bollinger": {
-        "upper": 123.38,
-        "mid": 106.89,
-        "lower": 90.41
+        "upper": 123.39,
+        "mid": 106.88,
+        "lower": 90.38
       },
       "earnings_date": "2026-12-14",
       "news": [
@@ -5195,7 +5193,7 @@
         97.18,
         99.35,
         96.76,
-        98.43
+        98.23
       ]
     }
   ]

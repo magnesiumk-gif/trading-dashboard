@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T13:15:14.940656-05:00",
+  "last_updated": "2026-12-11T13:20:44.267330-05:00",
   "items": [
     {
       "ticker": "AAPL",
@@ -45,6 +45,13 @@
     },
     {
       "ticker": "GOOGL",
+      "title": "Broadcom Climbs 8% as Citi Says \u2018Google Demand Is Increasing,\u2019 Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-climbs-8-citi-says-180837542.html",
+      "published": 1797012517
+    },
+    {
+      "ticker": "GOOGL",
       "title": "Why Alphabet Stock Dropped on Friday",
       "publisher": "Motley Fool",
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-alphabet-stock-dropped-friday-175959910.html",
@@ -52,17 +59,10 @@
     },
     {
       "ticker": "GOOGL",
-      "title": "Goldman Sachs' Latest AI Move Could Reshape Wall Street",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-latest-ai-move-174958746.html",
-      "published": 1797011398
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Alphabet Stocks Fall 3.74% With a $561 Billion Backlog and Negative Free Cash Flow",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-fall-3-74-174221858.html",
-      "published": 1797010941
+      "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-seven-insiders-sold-175739583.html",
+      "published": 1797011859
     },
     {
       "ticker": "AMZN",
@@ -192,6 +192,13 @@
     },
     {
       "ticker": "JNJ",
+      "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+      "publisher": "CNW Group",
+      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
+      "published": 1797012480
+    },
+    {
+      "ticker": "JNJ",
       "title": "Citi survey shows EP market share expectations for medtech players",
       "publisher": "Investing.com",
       "link": "https://finance.yahoo.com/healthcare/articles/citi-survey-shows-ep-market-180058554.html",
@@ -203,13 +210,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/nanobiotix-enxtpa-nano-stock-leaves-171536117.html",
       "published": 1797009336
-    },
-    {
-      "ticker": "JNJ",
-      "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
-      "publisher": "BioPharma Dive",
-      "link": "https://finance.yahoo.com/healthcare/articles/orbimed-backed-pinnacle-reverse-merges-171200244.html",
-      "published": 1797009120
     },
     {
       "ticker": "WMT",
@@ -381,6 +381,13 @@
     },
     {
       "ticker": "ABBV",
+      "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+      "publisher": "CNW Group",
+      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
+      "published": 1797012480
+    },
+    {
+      "ticker": "ABBV",
       "title": "International Biotechnology Trust\u2019s Apogee agrees to AbbVie buyout",
       "publisher": "Proactive",
       "link": "https://finance.yahoo.com/healthcare/articles/international-biotechnology-trust-apogee-agrees-143000830.html",
@@ -394,11 +401,11 @@
       "published": 1796996845
     },
     {
-      "ticker": "ABBV",
-      "title": "AbbVie Inc. (ABBV) Is a Trending Stock: Facts to Know Before Betting on It",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-inc-abbv-trending-stock-130005636.html",
-      "published": 1796994005
+      "ticker": "LLY",
+      "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+      "publisher": "CNW Group",
+      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
+      "published": 1797012480
     },
     {
       "ticker": "LLY",
@@ -413,13 +420,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-facing-fresh-171203349.html",
       "published": 1797009123
-    },
-    {
-      "ticker": "LLY",
-      "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html",
-      "published": 1797006766
     }
   ]
 }
