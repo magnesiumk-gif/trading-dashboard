@@ -8,7 +8,7 @@ No API keys. No server. No database.
 
 ## What it actually does
 
-**Pipeline** (`scripts/fetch_market_data.py`)
+**Pipeline** (`scripts/fetch_market_data.py`, `scripts/scoring.py`)
 
 For each ticker in the universe:
 
@@ -35,6 +35,31 @@ For each ticker in the universe:
 | Volatility Squeeze | — | Long Call / Long Put by score sign |
 
 8. Writes `daily_signals.json`, `options_setups.json`, `market_overview.json`, `news_feed.json`.
+
+**Quote refresher** (`scripts/fetch_quotes.py`) writes `data/quotes.json`: one small request per ticker against Yahoo's `v8/finance/chart` endpoint, which returns a much fresher last price than the daily bars. 49 symbols, ~12 KB.
+
+### Why live prices come from a file and not the browser
+
+A browser `fetch` from `github.io` to any Yahoo finance endpoint is **blocked by CORS** — the endpoints send no `Access-Control-Allow-Origin`. This was verified empirically against query1 and query2, chart and quote paths; all four returned `Failed to fetch`. So the page cannot call Yahoo itself. The quote file is the bridge: the pipeline writes it, the browser polls it every 60 s.
+
+**Honest limitation:** this is a *near-live* price, not a streaming tick. Yahoo's free chart endpoint is typically ~1 minute delayed. The dashboard shows the real age ("3m ago") rather than claiming real-time. Anything faster needs a paid feed with an API key.
+
+### Why each stock is a buy or sell
+
+Every ticker carries a `factors` array. Each factor records the measured value, the threshold it crossed, the points awarded, and a sentence explaining the mechanism in plain English. Example, IBM at score +4.50:
+
+| Factor | Measured | Points |
+|---|---|---|
+| Trend structure | Strong Uptrend | +2.00 |
+| RSI-14 | 77.9 | +0.25 |
+| MACD histogram | +3.483 | +0.75 |
+| Relative strength vs SPY (1M) | +17.56 pts | +1.00 |
+| Volume / slope | 1.55x | +0.50 |
+| Volatility (ATR%) | 4.00% | 0.00 |
+
+Clicking any card opens the full breakdown, including a composition bar splitting positive from negative contributions and the raw indicator values.
+
+**No analyst ratings, price targets, or third-party opinions are consumed anywhere.** Every number is computed from that ticker's own price, volume, and volatility series in this pipeline. There is no external sentiment source and no consensus estimate in the scoring path.
 
 ### Two data-quality fixes worth knowing
 
@@ -94,18 +119,11 @@ Extra tickers are appended to the built-in 45-name universe (deduplicated).
 
 ## Schedule
 
-**Currently active:** a local automation runs `scripts/refresh_and_push.py` every 30 minutes during US market hours (`35 13-20 * * 1-5`, America/New_York) and pushes only `data/*.json` to `main`. Pages rebuilds on push.
+**Primary: GitHub Actions.** `.github/workflows/update_data.yml` runs `*/30 13-20 * * 1-5` (UTC), executing the pipeline, the quote refresher, and a commit. Uses a `concurrency` group plus a rebase-retry loop so overlapping pushes cannot fail the job. Verified green end-to-end, including the `Refresh live quotes` step.
 
-**Why not GitHub Actions:** `.github/workflows/update_data.yml` is included in this repo, but committing it requires a token with the `workflow` scope. The OAuth credential in use here has `repo`, `gist`, `read:org` only, so GitHub rejects any push that touches `.github/workflows/`. The Action is therefore **not** in the remote repo and will not run until the file is added by a credential that has that scope.
+**Fallback: local automation.** An `automations` job runs `scripts/refresh_and_push.py` at `:05` and `:35` past the hour in `America/New_York`, offset from the Action so the two do not collide. It uses a real exchange-hours window rather than fixed UTC.
 
-To switch to CI-based refreshing, either:
-
-- authorize the missing scope — `gh auth refresh -h github.com -s workflow` (interactive), then push the workflow file; or
-- paste the file into the GitHub web editor at `.github/workflows/update_data.yml` (web edits bypass the OAuth scope restriction).
-
-Once it lands there, also set **Settings → Actions → General → Workflow permissions → Read and write** so the job can commit back.
-
-Cron is UTC and does not shift with daylight saving, so a UTC schedule drifts an hour relative to the market twice a year. The local automation avoids this by running on an `America/New_York` cron with a real exchange-hours window.
+Write permission is required for the Action to commit: **Settings → Actions → General → Workflow permissions → Read and write**. This is configured.
 
 ---
 
@@ -135,7 +153,7 @@ The pipeline writes into `data/`; the page fetches `data/*.json` with `cache: no
 
 ## Reality check on the data
 
-- **~15 minutes delayed.** Yahoo's free feed. Fine for weekly positioning; useless for scalping.
+- **Near-live, not streaming.** ~1 minute delayed on Yahoo's free chart endpoint; the UI displays actual quote age instead of claiming real-time.
 - **IV is Yahoo's own model**, not a broker's. IV/HV ratio is meaningful as a relative regime signal; the absolute number is not a quote you could trade.
 - **No Greeks, no IV rank history.** The pipeline has no historical IV series, so "IV rank" is genuinely absent rather than faked. IV vs HV30 is the honest substitute.
 - **Max profit/loss assumes the spread fills at mid.** Real fills are worse. The numbers are sizing hints, not promises.
@@ -150,10 +168,12 @@ Nothing here is financial advice, and the scoring model is a deterministic rules
 ```
 index.html                      dashboard (single file, no build step)
 scripts/fetch_market_data.py    pipeline
-scripts/refresh_and_push.py     pipeline + validate + commit + push
+scripts/fetch_quotes.py         near-live quote file
+scripts/scoring.py              scoring + audit trail
+scripts/refresh_and_push.py     pipeline + quotes + validate + commit + push
 scripts/requirements.txt        yfinance, pandas, numpy, requests
-.github/workflows/update_data.yml   included, not yet on the remote (see Schedule)
-data/*.json                     generated; committed on each refresh
+.github/workflows/update_data.yml
+data/*.json                     generated (includes quotes.json)
 watchlist.json                  universe + liquidity config
 active_positions.json           seed template (not live state)
 ```
