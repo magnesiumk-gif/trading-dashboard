@@ -1,0 +1,87 @@
+{
+  "last_updated": "2026-12-11T13:12:23.974766-05:00",
+  "count": 3,
+  "setups": [
+    {
+      "ticker": "MSFT",
+      "strategy": "Bear Put Debit Spread",
+      "trend": "Downtrend",
+      "underlying_price": 441.7,
+      "expiration": "2026-12-24",
+      "dte": 12,
+      "atm_iv": 35.7,
+      "hv30": 39.3,
+      "iv_hv_ratio": 0.91,
+      "legs": {
+        "long_put": 445.0,
+        "short_put": 430.0
+      },
+      "net_debit": 6.43,
+      "net_credit": null,
+      "max_profit": 857.0,
+      "max_loss": 643.0,
+      "breakeven": 438.57,
+      "profit_target": "50% of max profit",
+      "stop_loss": "-40% of debit",
+      "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
+      "rationale": [
+        "IV 35.7% vs HV30 39.3% \u2014 premium is cheap (IV/HV 0.91)",
+        "Downtrend on the daily; underlying $441.70"
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "strategy": "Bear Put Debit Spread",
+      "trend": "Downtrend",
+      "underlying_price": 153.17,
+      "expiration": "2026-12-24",
+      "dte": 12,
+      "atm_iv": 25.7,
+      "hv30": 30.0,
+      "iv_hv_ratio": 0.86,
+      "legs": {
+        "long_put": 155.0,
+        "short_put": 150.0
+      },
+      "net_debit": 2.36,
+      "net_credit": null,
+      "max_profit": 264.0,
+      "max_loss": 236.0,
+      "breakeven": 152.64,
+      "profit_target": "50% of max profit",
+      "stop_loss": "-40% of debit",
+      "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
+      "rationale": [
+        "IV 25.7% vs HV30 30.0% \u2014 premium is cheap (IV/HV 0.86)",
+        "Downtrend on the daily; underlying $153.17"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "strategy": "Bear Put Debit Spread",
+      "trend": "Breakdown",
+      "underlying_price": 128.15,
+      "expiration": "2026-12-21",
+      "dte": 9,
+      "atm_iv": 57.6,
+      "hv30": 108.8,
+      "iv_hv_ratio": 0.53,
+      "legs": {
+        "long_put": 131.0,
+        "short_put": 115.0
+      },
+      "net_debit": 6.16,
+      "net_credit": null,
+      "max_profit": 984.0,
+      "max_loss": 616.0,
+      "breakeven": 124.84,
+      "profit_target": "50% of max profit",
+      "stop_loss": "-40% of debit",
+      "time_exit": "Close/roll at 3 DTE (exp 2026-12-21)",
+      "rationale": [
+        "IV 57.6% vs HV30 108.8% \u2014 premium is cheap (IV/HV 0.53)",
+        "Breakdown on the daily; underlying $128.15"
+      ]
+    }
+  ]
+}

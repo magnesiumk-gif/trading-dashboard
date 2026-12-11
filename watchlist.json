@@ -1,0 +1,18 @@
+{
+  "watchlist": {
+    "description": "Add your custom tickers here. They will be merged with the default universe.",
+    "tickers": []
+  },
+  "active_positions": {
+    "description": "Track your active positions for exit monitoring. Add positions manually or via the UI.",
+    "positions": []
+  },
+  "config": {
+    "min_dte": 7,
+    "max_dte": 45,
+    "min_open_interest": 250,
+    "min_volume": 50,
+    "max_bid_ask_spread_pct": 10,
+    "default_universe_size": 45
+  }
+}

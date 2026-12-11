@@ -1,0 +1,26 @@
+{
+  "last_updated": "2026-12-11T13:12:23.974766-05:00",
+  "benchmarks": [
+    {
+      "symbol": "SPY",
+      "price": 709.94,
+      "change_1d": 0.92,
+      "change_1w": -2.49
+    },
+    {
+      "symbol": "QQQ",
+      "price": 643.93,
+      "change_1d": 1.79,
+      "change_1w": -1.6
+    }
+  ],
+  "breadth": {
+    "counts": {
+      "NEUTRAL": 1,
+      "TRIM / SELL": 1,
+      "AVOID": 4
+    },
+    "pct_above_sma50": 0.0,
+    "avg_score": -2.75
+  }
+}

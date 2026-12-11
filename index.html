@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Swing & Options Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: 'Inter', system-ui, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #0a0a0a; }
+  ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 5px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+  .card { background: #0f1115; border: 1px solid #1f2328; }
+  .card:hover { border-color: #2f3540; }
+  .fade-in { animation: fadeIn .25s ease-out; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  .tab-active { color: #60a5fa; border-color: #3b82f6; background: rgba(59,130,246,.08); }
+  .chip { border: 1px solid transparent; }
+</style>
+</head>
+<body class="bg-[#08090b] text-gray-200 min-h-screen antialiased">
+
+<header class="bg-[#0b0d10]/95 backdrop-blur border-b border-[#1f2328] sticky top-0 z-40">
+  <div class="max-w-[1400px] mx-auto px-4 lg:px-6">
+    <div class="flex items-center justify-between gap-4 py-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 grid place-items-center font-bold text-white shrink-0">W</div>
+        <div class="min-w-0">
+          <h1 class="text-base font-semibold text-white leading-tight truncate">Weekly Swing &amp; Options Desk</h1>
+          <p class="text-[11px] text-gray-500 leading-tight truncate">Equity signals · 7–45 DTE setups · position management</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <span id="mkt-status" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gray-700/40 text-gray-300">—</span>
+        <div class="text-right hidden sm:block">
+          <div class="text-[10px] uppercase tracking-wide text-gray-500">Updated</div>
+          <div id="last-updated" class="text-xs mono text-gray-300">—</div>
+        </div>
+        <button id="refresh-btn" title="Reload data" class="w-8 h-8 grid place-items-center rounded-lg bg-[#15181d] hover:bg-[#1d222a] border border-[#262b33] text-gray-400 hover:text-white transition">⟳</button>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pb-2 text-[11px]">
+      <span class="text-gray-500">Source: Yahoo Finance</span>
+      <span class="text-amber-500/80">~15-min delayed · weekly horizon</span>
+      <span id="breadth-line" class="text-gray-500"></span>
+      <span id="coverage-line" class="text-gray-500"></span>
+    </div>
+
+    <div id="benchmark-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 pb-3">
+      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
+      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
+      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
+      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
+      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
+    </div>
+  </div>
+
+  <nav class="border-t border-[#1f2328] bg-[#0b0d10]">
+    <div class="max-w-[1400px] mx-auto px-2 lg:px-4 flex gap-1 overflow-x-auto no-scrollbar">
+      <button data-tab="signals" class="tab tab-active shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 transition">Equity Signals</button>
+      <button data-tab="options" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">Options Setups</button>
+      <button data-tab="positions" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">Positions</button>
+      <button data-tab="charts" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">Charts</button>
+      <button data-tab="news" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">News &amp; Audit</button>
+    </div>
+  </nav>
+</header>
+
+<main class="max-w-[1400px] mx-auto px-4 lg:px-6 py-5 pb-16">
+
+  <!-- SIGNALS -->
+  <section id="panel-signals" class="panel">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+      <div>
+        <h2 class="text-lg font-semibold text-white">Equity Signals</h2>
+        <p class="text-xs text-gray-500">Composite score: trend structure + RSI regime + MACD + relative strength + volume</p>
+      </div>
+      <div id="signal-filters" class="flex flex-wrap gap-1.5"></div>
+    </div>
+    <div id="signal-counts" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 mb-4"></div>
+    <div id="signals-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
+  </section>
+
+  <!-- OPTIONS -->
+  <section id="panel-options" class="panel hidden">
+    <div class="mb-4">
+      <h2 class="text-lg font-semibold text-white">Options Setups</h2>
+      <p class="text-xs text-gray-500">Liquidity-gated chains · strikes selected from live bid/ask · IV vs HV regime drives debit vs credit</p>
+    </div>
+    <div id="options-list" class="space-y-3"></div>
+  </section>
+
+  <!-- POSITIONS -->
+  <section id="panel-positions" class="panel hidden">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+      <div>
+        <h2 class="text-lg font-semibold text-white">Position &amp; Exit Monitor</h2>
+        <p class="text-xs text-gray-500">Tracked in this browser (localStorage). Exit rules computed against live DTE.</p>
+      </div>
+      <button id="add-pos-btn" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition">+ Add Position</button>
+    </div>
+    <div id="positions-list" class="space-y-3"></div>
+  </section>
+
+  <!-- CHARTS -->
+  <section id="panel-charts" class="panel hidden">
+    <div class="mb-4">
+      <h2 class="text-lg font-semibold text-white">Trajectory</h2>
+      <p class="text-xs text-gray-500">60-session close, updated with each pipeline run</p>
+    </div>
+    <div class="grid grid-cols-1 xl:grid-cols-3 gap-3">
+      <div class="xl:col-span-2 card rounded-xl p-3">
+        <div class="flex items-center justify-between mb-2 px-1">
+          <div id="chart-title" class="text-sm font-semibold text-white">Select a ticker</div>
+          <div id="chart-meta" class="text-xs mono text-gray-400"></div>
+        </div>
+        <div id="main-chart" style="height:380px"></div>
+      </div>
+      <div class="card rounded-xl p-3">
+        <div class="text-sm font-semibold text-white mb-2 px-1">Score Ranking</div>
+        <div id="score-bars" class="space-y-1.5 max-h-[380px] overflow-y-auto pr-1"></div>
+      </div>
+    </div>
+    <div id="chart-picker" class="flex flex-wrap gap-1.5 mt-3"></div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="panel-news" class="panel hidden">
+    <div class="grid grid-cols-1 xl:grid-cols-3 gap-4">
+      <div class="xl:col-span-2">
+        <h2 class="text-lg font-semibold text-white mb-3">Headlines</h2>
+        <div id="news-feed" class="space-y-2"></div>
+      </div>
+      <div>
+        <h2 class="text-lg font-semibold text-white mb-3">Audit Log</h2>
+        <div id="audit-log" class="space-y-2"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Add Position Modal -->
+<div id="pos-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm p-4 overflow-y-auto">
+  <div class="max-w-lg mx-auto mt-10 card rounded-xl p-5">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-base font-semibold text-white">Add Position</h3>
+      <button id="pos-cancel" class="text-gray-500 hover:text-white text-xl leading-none">×</button>
+    </div>
+    <div class="grid grid-cols-2 gap-3 text-sm">
+      <label class="block col-span-2"><span class="text-xs text-gray-400">Ticker</span>
+        <input id="p-ticker" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2 uppercase" placeholder="AAPL"></label>
+      <label class="block col-span-2"><span class="text-xs text-gray-400">Strategy</span>
+        <input id="p-strategy" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="Bull Call Debit Spread"></label>
+      <label class="block"><span class="text-xs text-gray-400">Expiration</span>
+        <input id="p-exp" type="date" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2"></label>
+      <label class="block"><span class="text-xs text-gray-400">Underlying entry</span>
+        <input id="p-entry" type="number" step="0.01" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="245.50"></label>
+      <label class="block"><span class="text-xs text-gray-400">Net debit ($/sh)</span>
+        <input id="p-debit" type="number" step="0.01" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="3.20"></label>
+      <label class="block"><span class="text-xs text-gray-400">Contracts</span>
+        <input id="p-contracts" type="number" step="1" value="1" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2"></label>
+      <label class="block col-span-2"><span class="text-xs text-gray-400">Notes</span>
+        <input id="p-notes" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="optional"></label>
+    </div>
+    <div class="flex gap-2 mt-5">
+      <button id="pos-save" class="flex-1 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">Save</button>
+      <button id="pos-clear" class="px-3 py-2 rounded-lg bg-[#15181d] border border-[#262b33] text-gray-300 text-sm">Clear all</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const state = { overview: null, signals: null, options: null, news: null, positions: [], filter: 'ALL', selected: null };
+const POS_KEY = 'wsd_positions_v1';
+
+const fmt = (n, d = 2) => (n === null || n === undefined || Number.isNaN(n)) ? '—' : Number(n).toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
+const pct = (n, d = 2) => (n === null || n === undefined) ? '—' : `${n >= 0 ? '+' : ''}${fmt(n, d)}%`;
+const money = (n) => (n === null || n === undefined) ? '—' : `$${fmt(n, 2)}`;
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const SIGNAL_STYLE = {
+  'STRONG BUY':   { bg: 'bg-emerald-500/15', fg: 'text-emerald-400', ring: 'ring-emerald-500/30' },
+  'ACCUMULATE':   { bg: 'bg-blue-500/15',    fg: 'text-blue-400',    ring: 'ring-blue-500/30' },
+  'WATCH':        { bg: 'bg-cyan-500/15',    fg: 'text-cyan-400',    ring: 'ring-cyan-500/30' },
+  'NEUTRAL':      { bg: 'bg-gray-500/15',    fg: 'text-gray-400',    ring: 'ring-gray-500/30' },
+  'TRIM / SELL':  { bg: 'bg-orange-500/15',  fg: 'text-orange-400',  ring: 'ring-orange-500/30' },
+  'AVOID':        { bg: 'bg-red-500/15',     fg: 'text-red-400',     ring: 'ring-red-500/30' },
+};
+const sStyle = (s) => SIGNAL_STYLE[s] || SIGNAL_STYLE['NEUTRAL'];
+
+async function getJSON(path) {
+  const res = await fetch(path, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`${path} → HTTP ${res.status}`);
+  return res.json();
+}
+
+async function loadAll() {
+  const results = await Promise.allSettled([
+    getJSON('data/market_overview.json'),
+    getJSON('data/daily_signals.json'),
+    getJSON('data/options_setups.json'),
+    getJSON('data/news_feed.json'),
+  ]);
+  const [ov, sg, op, nw] = results;
+  if (ov.status === 'fulfilled') state.overview = ov.value;
+  if (sg.status === 'fulfilled') state.signals = sg.value;
+  if (op.status === 'fulfilled') state.options = op.value;
+  if (nw.status === 'fulfilled') state.news = nw.value;
+
+  const failed = results.filter(r => r.status === 'rejected');
+  if (failed.length) {
+    console.warn('Some data files failed:', failed.map(f => f.reason?.message));
+    const banner = document.getElementById('coverage-line');
+    if (banner) banner.innerHTML = `<span class="text-red-400">⚠ ${failed.length} data file(s) missing — run the pipeline</span>`;
+  }
+
+  loadPositions();
+}
+
+function loadPositions() {
+  try {
+    const raw = localStorage.getItem(POS_KEY);
+    state.positions = raw ? JSON.parse(raw) : [];
+  } catch { state.positions = []; }
+}
+function savePositions() {
+  try { localStorage.setItem(POS_KEY, JSON.stringify(state.positions)); } catch {}
+}
+
+/* ---------- Header ---------- */
+function renderHeader() {
+  const ov = state.overview;
+  if (!ov) return;
+  document.getElementById('last-updated').textContent = new Date(ov.last_updated).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+  const b = ov.breadth || {};
+  const breadthEl = document.getElementById('breadth-line');
+  if (breadthEl && b.pct_above_sma50 !== undefined) {
+    breadthEl.innerHTML = `Breadth: <span class="mono text-gray-300">${b.pct_above_sma50}%</span> above SMA50 · avg score <span class="mono ${b.avg_score >= 0 ? 'text-emerald-400' : 'text-red-400'}">${b.avg_score}</span>`;
+  }
+  const cov = document.getElementById('coverage-line');
+  const sig = state.signals;
+  if (cov && sig && !cov.innerHTML.includes('⚠')) {
+    cov.textContent = `Coverage: ${sig.coverage}/${sig.universe_size} tickers`;
+  }
+
+  document.getElementById('benchmark-strip').innerHTML = (ov.benchmarks || []).map(x => {
+    const up = x.change_1d >= 0;
+    return `<div class="card rounded-lg p-3">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-medium text-gray-400">${esc(x.symbol)}</span>
+        <span class="text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'}">${pct(x.change_1d)}</span>
+      </div>
+      <div class="text-lg font-bold mono text-white mt-0.5">${fmt(x.price)}</div>
+      <div class="text-[10px] mono text-gray-500">1W ${pct(x.change_1w)}</div>
+    </div>`;
+  }).join('');
+
+  renderMarketStatus();
+}
+
+function renderMarketStatus() {
+  const now = new Date();
+  const et = new Date(now.toLocaleString('en-US', { timeZone: 'America/New_York' }));
+  const day = et.getDay(), mins = et.getHours() * 60 + et.getMinutes();
+  const open = 9 * 60 + 30, close = 16 * 60;
+  let label = 'CLOSED', cls = 'bg-gray-700/40 text-gray-300';
+  if (day >= 1 && day <= 5) {
+    if (mins >= open && mins < close) { label = 'MARKET OPEN'; cls = 'bg-emerald-500/15 text-emerald-400'; }
+    else if (mins >= close && mins < close + 60) { label = 'AFTER HOURS'; cls = 'bg-amber-500/15 text-amber-400'; }
+    else if (mins >= open - 90 && mins < open) { label = 'PRE-MARKET'; cls = 'bg-amber-500/15 text-amber-400'; }
+  }
+  const el = document.getElementById('mkt-status');
+  el.textContent = label;
+  el.className = `px-2.5 py-1 rounded-full text-[11px] font-semibold ${cls}`;
+}
+
+/* ---------- Signals ---------- */
+function sparkline(values, w = 96, h = 26) {
+  if (!values || values.length < 2) return '';
+  const min = Math.min(...values), max = Math.max(...values);
+  const span = (max - min) || 1;
+  const pts = values.map((v, i) => `${(i / (values.length - 1)) * w},${h - ((v - min) / span) * h}`).join(' ');
+  const up = values[values.length - 1] >= values[0];
+  const color = up ? '#34d399' : '#f87171';
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+    <polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>`;
+}
+
+function renderSignalSummary() {
+  const sigs = state.signals?.signals || [];
+  const order = ['STRONG BUY', 'ACCUMULATE', 'WATCH', 'NEUTRAL', 'TRIM / SELL', 'AVOID'];
+  const counts = {};
+  sigs.forEach(s => counts[s.signal] = (counts[s.signal] || 0) + 1);
+
+  document.getElementById('signal-counts').innerHTML = order.map(k => {
+    const st = sStyle(k);
+    return `<button data-filter="${k}" class="filter-count text-left rounded-lg p-2.5 ${st.bg} chip transition hover:ring-1 ${st.ring}">
+      <div class="text-[10px] uppercase tracking-wide ${st.fg} font-semibold">${k}</div>
+      <div class="text-xl font-bold mono text-white">${counts[k] || 0}</div>
+    </button>`;
+  }).join('');
+
+  document.getElementById('signal-filters').innerHTML = ['ALL', ...order].map(f =>
+    `<button data-filter="${f}" class="filter-btn px-2.5 py-1 rounded-md text-[11px] font-medium border transition ${state.filter === f ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${f}</button>`
+  ).join('');
+
+  document.querySelectorAll('[data-filter]').forEach(el => {
+    el.onclick = () => { state.filter = el.dataset.filter; renderSignals(); };
+  });
+}
+
+function renderSignals() {
+  renderSignalSummary();
+  const sigs = state.signals?.signals || [];
+  const list = state.filter === 'ALL' ? sigs : sigs.filter(s => s.signal === state.filter);
+  const grid = document.getElementById('signals-grid');
+
+  if (!list.length) {
+    grid.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500 col-span-full">No tickers in this bucket.</div>`;
+    return;
+  }
+
+  grid.innerHTML = list.map(s => {
+    const st = sStyle(s.signal);
+    const up1w = s.performance_1w >= 0;
+    const why = (s.why || []).slice(0, 4);
+    const hasPlan = s.entry_zone && s.entry_zone.low > 0;
+    return `<div class="card rounded-xl p-4 fade-in flex flex-col">
+      <div class="flex items-start justify-between gap-2">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-bold text-white">${esc(s.ticker)}</span>
+            <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
+          </div>
+          <div class="text-xs text-gray-500 mt-0.5">${esc(s.trend)}</div>
+        </div>
+        <div class="text-right shrink-0">
+          <div class="text-base font-bold mono text-white">${fmt(s.price)}</div>
+          <div class="text-[11px] mono ${up1w ? 'text-emerald-400' : 'text-red-400'}">1W ${pct(s.performance_1w)}</div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between mt-2">
+        <div class="text-[11px] text-gray-500">60-session</div>
+        ${sparkline(s.sparkline)}
+      </div>
+
+      <div class="grid grid-cols-4 gap-1.5 mt-2 text-center">
+        <div class="bg-[#0a0c0f] rounded p-1.5">
+          <div class="text-[9px] uppercase text-gray-500">RSI</div>
+          <div class="text-xs font-semibold mono ${s.rsi > 70 ? 'text-orange-400' : s.rsi < 30 ? 'text-red-400' : 'text-gray-200'}">${fmt(s.rsi, 1)}</div>
+        </div>
+        <div class="bg-[#0a0c0f] rounded p-1.5">
+          <div class="text-[9px] uppercase text-gray-500">ATR%</div>
+          <div class="text-xs font-semibold mono text-gray-200">${fmt(s.atr_percent, 1)}</div>
+        </div>
+        <div class="bg-[#0a0c0f] rounded p-1.5">
+          <div class="text-[9px] uppercase text-gray-500">RVOL</div>
+          <div class="text-xs font-semibold mono ${s.rvol >= 1.3 ? 'text-emerald-400' : 'text-gray-200'}">${fmt(s.rvol, 2)}</div>
+        </div>
+        <div class="bg-[#0a0c0f] rounded p-1.5">
+          <div class="text-[9px] uppercase text-gray-500">vs SPY</div>
+          <div class="text-xs font-semibold mono ${s.relative_strength_1m >= 0 ? 'text-emerald-400' : 'text-red-400'}">${pct(s.relative_strength_1m, 1)}</div>
+        </div>
+      </div>
+
+      <div class="mt-2 space-y-1">
+        ${why.map(w => `<div class="text-[11px] text-gray-400 flex gap-1.5"><span class="text-gray-600 shrink-0">▸</span><span>${esc(w)}</span></div>`).join('')}
+      </div>
+
+      ${hasPlan ? `<div class="mt-2 pt-2 border-t border-[#1f2328] grid grid-cols-3 gap-1.5 text-[10px]">
+        <div><div class="text-gray-500">Entry</div><div class="mono text-gray-200">${fmt(s.entry_zone.low)}–${fmt(s.entry_zone.high)}</div></div>
+        <div><div class="text-gray-500">Stop</div><div class="mono text-red-400">${fmt(s.stop_loss)}</div></div>
+        <div><div class="text-gray-500">Target</div><div class="mono text-emerald-400">${fmt(s.target)}</div></div>
+      </div>` : ''}
+
+      <div class="mt-auto pt-2 flex items-center justify-between text-[10px] text-gray-500">
+        <span class="mono">Score ${fmt(s.score, 2)}</span>
+        ${s.earnings_date ? `<span>Earn ${esc(s.earnings_date)}</span>` : '<span></span>'}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+/* ---------- Options ---------- */
+function legLabel(k) {
+  return k.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+}
+function renderOptions() {
+  const setups = state.options?.setups || [];
+  const el = document.getElementById('options-list');
+  if (!setups.length) {
+    el.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500">No liquid setups passed the filters this run. Chains refresh every pipeline run.</div>`;
+    return;
+  }
+  el.innerHTML = setups.map(o => {
+    const credit = o.net_credit !== null && o.net_credit !== undefined;
+    const legs = Object.entries(o.legs || {}).map(([k, v]) =>
+      `<div class="flex items-center justify-between bg-[#0a0c0f] rounded px-2 py-1.5">
+        <span class="text-[11px] text-gray-400">${legLabel(k)}</span>
+        <span class="text-xs font-semibold mono text-gray-100">$${fmt(v)}</span>
+      </div>`).join('');
+
+    const ivClass = o.iv_hv_ratio >= 1.10 ? 'text-orange-400' : o.iv_hv_ratio <= 0.95 ? 'text-blue-400' : 'text-gray-300';
+    return `<div class="card rounded-xl p-4 fade-in">
+      <div class="flex flex-wrap items-start justify-between gap-2">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-lg font-bold text-white">${esc(o.ticker)}</span>
+            <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-500/15 text-indigo-300">${esc(o.strategy)}</span>
+            <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${credit ? 'bg-emerald-500/15 text-emerald-400' : 'bg-blue-500/15 text-blue-400'}">${credit ? 'CREDIT' : 'DEBIT'}</span>
+          </div>
+          <div class="text-xs text-gray-500 mt-0.5">${esc(o.trend)} · underlying <span class="mono text-gray-300">$${fmt(o.underlying_price)}</span></div>
+        </div>
+        <div class="text-right">
+          <div class="text-xs text-gray-400">Exp ${esc(o.expiration)}</div>
+          <div class="text-sm font-semibold mono text-gray-200">${o.dte} DTE</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+        <div class="space-y-1">${legs}</div>
+        <div class="grid grid-cols-2 gap-1.5 text-center">
+          <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">ATM IV</div><div class="text-sm font-bold mono ${ivClass}">${fmt(o.atm_iv, 1)}%</div></div>
+          <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">HV30</div><div class="text-sm font-bold mono text-gray-300">${fmt(o.hv30, 1)}%</div></div>
+          <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Max Profit</div><div class="text-sm font-bold mono text-emerald-400">${money(o.max_profit)}</div></div>
+          <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Max Loss</div><div class="text-sm font-bold mono text-red-400">${money(o.max_loss)}</div></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-2 text-[10px]">
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Net</div><div class="mono text-gray-200">${credit ? money(o.net_credit * 100) : money(o.net_debit * 100)}</div></div>
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Breakeven</div><div class="mono text-gray-200">${typeof o.breakeven === 'number' ? fmt(o.breakeven) : esc(o.breakeven)}</div></div>
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Target</div><div class="mono text-emerald-400">${esc(o.profit_target)}</div></div>
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Stop</div><div class="mono text-red-400">${esc(o.stop_loss)}</div></div>
+      </div>
+
+      <div class="mt-2 space-y-1">
+        ${(o.rationale || []).map(r => `<div class="text-[11px] text-gray-400 flex gap-1.5"><span class="text-gray-600">▸</span><span>${esc(r)}</span></div>`).join('')}
+        <div class="text-[11px] text-amber-500/80 flex gap-1.5"><span>⏱</span><span>${esc(o.time_exit)}</span></div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+/* ---------- Positions ---------- */
+function dte(exp) {
+  if (!exp) return null;
+  const ms = new Date(exp + 'T16:00:00') - new Date();
+  return Math.ceil(ms / 86400000);
+}
+function posStatus(p) {
+  const d = dte(p.expiration);
+  if (d === null) return { label: 'NO EXP', cls: 'bg-gray-500/15 text-gray-400' };
+  if (d <= 3) return { label: 'CLOSE / ROLL', cls: 'bg-red-500/15 text-red-400' };
+  if (d <= 7) return { label: 'MANAGE', cls: 'bg-amber-500/15 text-amber-400' };
+  return { label: 'HOLD', cls: 'bg-emerald-500/15 text-emerald-400' };
+}
+function renderPositions() {
+  const el = document.getElementById('positions-list');
+  const live = {};
+  (state.signals?.signals || []).forEach(s => live[s.ticker] = s.price);
+
+  if (!state.positions.length) {
+    el.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500">No positions tracked. Click <span class="text-gray-300 font-medium">+ Add Position</span> to start monitoring exits.</div>`;
+    return;
+  }
+
+  el.innerHTML = state.positions.map((p, i) => {
+    const st = posStatus(p);
+    const d = dte(p.expiration);
+    const cur = live[p.ticker];
+    const debit = Number(p.debit) || 0;
+    const ct = Number(p.contracts) || 1;
+    const maxLoss = debit * 100 * ct;
+    const maxProfit = debit > 0 ? debit * 100 * ct : null;
+    const movePct = cur && p.entry ? ((cur / p.entry) - 1) * 100 : null;
+
+    return `<div class="card rounded-xl p-4 fade-in">
+      <div class="flex items-start justify-between gap-2">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-bold text-white">${esc(p.ticker)}</span>
+            <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${st.cls}">${st.label}</span>
+          </div>
+          <div class="text-xs text-gray-500 mt-0.5">${esc(p.strategy || 'Position')}</div>
+        </div>
+        <div class="text-right">
+          <div class="text-xs text-gray-400">Exp ${esc(p.expiration || '—')}</div>
+          <div class="text-sm font-semibold mono ${d !== null && d <= 7 ? 'text-amber-400' : 'text-gray-200'}">${d !== null ? d + ' DTE' : '—'}</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3 text-center">
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Entry</div><div class="text-xs font-semibold mono text-gray-200">${fmt(p.entry)}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Last</div><div class="text-xs font-semibold mono text-gray-200">${cur ? fmt(cur) : '—'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Move</div><div class="text-xs font-semibold mono ${movePct >= 0 ? 'text-emerald-400' : 'text-red-400'}">${movePct !== null ? pct(movePct) : '—'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Max Loss</div><div class="text-xs font-semibold mono text-red-400">${debit ? money(maxLoss) : '—'}</div></div>
+      </div>
+
+      ${p.notes ? `<div class="mt-2 text-[11px] text-gray-500 italic">${esc(p.notes)}</div>` : ''}
+      <div class="mt-2 flex justify-end">
+        <button data-remove="${i}" class="text-[10px] text-gray-500 hover:text-red-400 transition">Remove</button>
+      </div>
+    </div>`;
+  }).join('');
+
+  el.querySelectorAll('[data-remove]').forEach(btn => {
+    btn.onclick = () => {
+      state.positions.splice(Number(btn.dataset.remove), 1);
+      savePositions(); renderPositions();
+    };
+  });
+}
+
+/* ---------- Charts ---------- */
+let chart = null, series = null;
+function renderChartPicker() {
+  const sigs = state.signals?.signals || [];
+  const el = document.getElementById('chart-picker');
+  el.innerHTML = sigs.map(s =>
+    `<button data-ticker="${esc(s.ticker)}" class="px-2.5 py-1 rounded-md text-[11px] font-medium border transition ${state.selected === s.ticker ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${esc(s.ticker)}</button>`
+  ).join('');
+  el.querySelectorAll('[data-ticker]').forEach(b => {
+    b.onclick = () => { state.selected = b.dataset.ticker; renderChartPicker(); drawChart(); };
+  });
+}
+
+function drawChart() {
+  const sigs = state.signals?.signals || [];
+  const s = sigs.find(x => x.ticker === state.selected) || sigs[0];
+  if (!s) return;
+  state.selected = s.ticker;
+
+  const container = document.getElementById('main-chart');
+  container.innerHTML = '';
+  chart = LightweightCharts.createChart(container, {
+    width: container.clientWidth,
+    height: 380,
+    layout: { background: { color: 'transparent' }, textColor: '#9ca3af' },
+    grid: { vertLines: { color: '#1a1d22' }, horzLines: { color: '#1a1d22' } },
+    rightPriceScale: { borderColor: '#262b33' },
+    timeScale: { borderColor: '#262b33' },
+    crosshair: { mode: LightweightCharts.CrosshairMode.Normal },
+  });
+  series = chart.addAreaSeries({
+    lineColor: s.performance_1w >= 0 ? '#34d399' : '#f87171',
+    topColor: s.performance_1w >= 0 ? 'rgba(52,211,153,.25)' : 'rgba(248,113,113,.25)',
+    bottomColor: 'rgba(0,0,0,0)',
+    lineWidth: 2,
+  });
+  const pts = (s.sparkline || []).map((v, i) => ({ time: 1700000000 + i * 86400, value: v }));
+  series.setData(pts);
+  chart.timeScale().fitContent();
+
+  document.getElementById('chart-title').innerHTML = `${esc(s.ticker)} <span class="text-xs font-normal text-gray-500 ml-1">${esc(s.trend)}</span>`;
+  document.getElementById('chart-meta').textContent = `$${fmt(s.price)} · score ${fmt(s.score, 2)}`;
+
+  new ResizeObserver(() => {
+    if (chart) chart.applyOptions({ width: container.clientWidth });
+  }).observe(container);
+
+  // Score bars
+  const sorted = [...sigs].sort((a, b) => b.score - a.score);
+  const maxAbs = Math.max(...sorted.map(x => Math.abs(x.score)), 1);
+  document.getElementById('score-bars').innerHTML = sorted.map(x => {
+    const w = Math.abs(x.score) / maxAbs * 100;
+    const pos = x.score >= 0;
+    return `<div class="flex items-center gap-2 group cursor-pointer" data-ticker="${esc(x.ticker)}">
+      <span class="text-[10px] mono text-gray-400 w-12 shrink-0">${esc(x.ticker)}</span>
+      <div class="flex-1 h-3 bg-[#0a0c0f] rounded overflow-hidden relative">
+        <div class="absolute top-0 h-full ${pos ? 'bg-emerald-500/60 left-1/2' : 'bg-red-500/60 right-1/2'}" style="width:${w / 2}%"></div>
+      </div>
+      <span class="text-[10px] mono ${pos ? 'text-emerald-400' : 'text-red-400'} w-9 text-right shrink-0">${fmt(x.score, 1)}</span>
+    </div>`;
+  }).join('');
+  document.querySelectorAll('#score-bars [data-ticker]').forEach(el => {
+    el.onclick = () => { state.selected = el.dataset.ticker; renderChartPicker(); drawChart(); };
+  });
+}
+
+/* ---------- News / Audit ---------- */
+function renderNews() {
+  const items = state.news?.items || [];
+  const feed = document.getElementById('news-feed');
+  if (!items.length) {
+    feed.innerHTML = `<div class="card rounded-xl p-6 text-center text-sm text-gray-500">No headlines captured this run.</div>`;
+  } else {
+    feed.innerHTML = items.map(n => {
+      const when = n.published ? new Date(n.published * 1000).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
+      return `<a href="${esc(n.link || '#')}" target="_blank" rel="noopener noreferrer"
+        class="card rounded-lg p-3 block hover:border-blue-500/40 transition group">
+        <div class="flex items-center gap-2 mb-1">
+          <span class="px-1.5 py-0.5 rounded bg-[#15181d] text-[10px] font-bold mono text-blue-400">${esc(n.ticker)}</span>
+          <span class="text-[10px] text-gray-500">${esc(n.publisher)}</span>
+          <span class="text-[10px] text-gray-600 ml-auto mono">${esc(when)}</span>
+        </div>
+        <div class="text-sm text-gray-200 group-hover:text-white leading-snug">${esc(n.title)}</div>
+      </a>`;
+    }).join('');
+  }
+
+  const sigs = state.signals?.signals || [];
+  const audit = document.getElementById('audit-log');
+  const now = state.signals?.last_updated ? new Date(state.signals.last_updated).toLocaleString() : '—';
+  audit.innerHTML = `
+    <div class="card rounded-lg p-3">
+      <div class="text-[11px] text-gray-500 mb-1">Pipeline run</div>
+      <div class="text-xs mono text-gray-300">${esc(now)}</div>
+      <div class="text-[11px] text-gray-500 mt-2">Signature</div>
+      <div class="text-xs text-gray-400">Weighted composite: trend (max ±2) + RSI (±1) + MACD (±0.75) + relative strength vs SPY (±1) + volume (±0.5) + ATR penalty (−0.5)</div>
+    </div>
+    ${sigs.slice(0, 12).map(s => `<div class="card rounded-lg p-2.5 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-xs font-semibold text-white w-12">${esc(s.ticker)}</span>
+        <span class="text-[10px] px-1.5 py-0.5 rounded ${sStyle(s.signal).bg} ${sStyle(s.signal).fg}">${esc(s.signal)}</span>
+      </div>
+      <span class="text-[10px] mono text-gray-400">${fmt(s.score, 2)}</span>
+    </div>`).join('')}
+  `;
+}
+
+/* ---------- Tabs ---------- */
+function switchTab(name) {
+  document.querySelectorAll('.tab').forEach(t => {
+    const active = t.dataset.tab === name;
+    t.classList.toggle('tab-active', active);
+    t.classList.toggle('border-transparent', !active);
+    t.classList.toggle('text-gray-400', !active);
+    t.classList.toggle('hover:text-gray-200', !active);
+  });
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== `panel-${name}`));
+  if (name === 'charts') { renderChartPicker(); drawChart(); }
+}
+
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchTab(t.dataset.tab));
+
+/* ---------- Position modal ---------- */
+const modal = document.getElementById('pos-modal');
+document.getElementById('add-pos-btn').onclick = () => modal.classList.remove('hidden');
+document.getElementById('pos-cancel').onclick = () => modal.classList.add('hidden');
+document.getElementById('pos-save').onclick = () => {
+  const ticker = document.getElementById('p-ticker').value.trim().toUpperCase();
+  if (!ticker) { document.getElementById('p-ticker').focus(); return; }
+  state.positions.push({
+    ticker,
+    strategy: document.getElementById('p-strategy').value.trim(),
+    expiration: document.getElementById('p-exp').value,
+    entry: parseFloat(document.getElementById('p-entry').value) || null,
+    debit: parseFloat(document.getElementById('p-debit').value) || null,
+    contracts: parseInt(document.getElementById('p-contracts').value) || 1,
+    notes: document.getElementById('p-notes').value.trim(),
+  });
+  savePositions();
+  ['p-ticker','p-strategy','p-exp','p-entry','p-debit','p-notes'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('p-contracts').value = '1';
+  modal.classList.add('hidden');
+  renderPositions();
+};
+document.getElementById('pos-clear').onclick = () => {
+  if (confirm('Clear all tracked positions in this browser?')) {
+    state.positions = []; savePositions(); renderPositions(); modal.classList.add('hidden');
+  }
+};
+
+/* ---------- Boot ---------- */
+document.getElementById('refresh-btn').onclick = async () => {
+  const b = document.getElementById('refresh-btn');
+  b.style.opacity = '.4';
+  await boot();
+  b.style.opacity = '1';
+};
+
+async function boot() {
+  try {
+    await loadAll();
+    renderHeader();
+    renderSignals();
+    renderOptions();
+    renderPositions();
+    renderNews();
+    if (state.selected) { renderChartPicker(); }
+    setInterval(renderMarketStatus, 60000);
+  } catch (e) {
+    console.error(e);
+    document.getElementById('signals-grid').innerHTML =
+      `<div class="card rounded-xl p-8 text-center text-sm text-red-400 col-span-full">Failed to load data: ${esc(e.message)}<br><span class="text-gray-500">Run the pipeline workflow, then refresh.</span></div>`;
+  }
+}
+window.addEventListener('DOMContentLoaded', boot);
+</script>
+</body>
+</html>
