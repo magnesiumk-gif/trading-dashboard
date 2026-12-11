@@ -41,9 +41,19 @@ def main():
         sys.stderr.write(p.stdout[-2000:] + "\n" + p.stderr[-2000:])
         sys.exit(1)
 
+    # Fast quote file (near-live prices for the dashboard cards)
+    qp = subprocess.run(
+        [sys.executable, os.path.join("scripts", "fetch_quotes.py")],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    if qp.returncode != 0:
+        sys.stderr.write("quote refresh failed:\n" + qp.stderr[-1500:])
+        # non-fatal: stale quotes are better than no data push
+        print("WARNING: quote refresh failed, continuing")
+
     # Sanity: every generated file must be valid JSON with content
     expected = ["daily_signals.json", "options_setups.json",
-                "market_overview.json", "news_feed.json"]
+                "market_overview.json", "news_feed.json", "quotes.json"]
     for name in expected:
         path = os.path.join(ROOT, "data", name)
         if not os.path.exists(path):
@@ -61,7 +71,9 @@ def main():
 
     with open(os.path.join(ROOT, "data", "daily_signals.json"), encoding="utf-8") as f:
         cov = json.load(f).get("coverage")
-    print(f"coverage: {cov} tickers")
+    with open(os.path.join(ROOT, "data", "quotes.json"), encoding="utf-8") as f:
+        nq = json.load(f).get("count")
+    print(f"coverage: {cov} tickers, quotes: {nq}")
 
     # Commit only data files
     run(["git", "add", "data/"])

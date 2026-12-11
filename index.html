@@ -40,8 +40,8 @@
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
         <span id="mkt-status" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gray-700/40 text-gray-300">—</span>
         <div class="text-right hidden sm:block">
-          <div class="text-[10px] uppercase tracking-wide text-gray-500">Updated</div>
-          <div id="last-updated" class="text-xs mono text-gray-300">—</div>
+          <div class="text-[10px] uppercase tracking-wide text-gray-500">Prices</div>
+          <div id="quote-age" class="text-xs mono text-gray-300">—</div>
         </div>
         <button id="refresh-btn" title="Reload data" class="w-8 h-8 grid place-items-center rounded-lg bg-[#15181d] hover:bg-[#1d222a] border border-[#262b33] text-gray-400 hover:text-white transition">⟳</button>
       </div>
@@ -147,6 +147,17 @@
   </section>
 </main>
 
+
+<!-- Ticker detail drawer -->
+<div id="detail" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm overflow-y-auto">
+  <div class="max-w-3xl mx-auto my-6 px-3">
+    <div class="card rounded-xl overflow-hidden">
+      <div id="detail-head" class="p-4 border-b border-[#1f2328]"></div>
+      <div id="detail-body" class="p-4 space-y-4"></div>
+    </div>
+  </div>
+</div>
+
 <!-- Add Position Modal -->
 <div id="pos-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm p-4 overflow-y-auto">
   <div class="max-w-lg mx-auto mt-10 card rounded-xl p-5">
@@ -178,7 +189,7 @@
 </div>
 
 <script>
-const state = { overview: null, signals: null, options: null, news: null, positions: [], filter: 'ALL', selected: null };
+const state = { overview: null, signals: null, options: null, news: null, quotes: null, positions: [], filter: 'ALL', selected: null, detail: null };
 const POS_KEY = 'wsd_positions_v1';
 
 const fmt = (n, d = 2) => (n === null || n === undefined || Number.isNaN(n)) ? '—' : Number(n).toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -208,12 +219,14 @@ async function loadAll() {
     getJSON('data/daily_signals.json'),
     getJSON('data/options_setups.json'),
     getJSON('data/news_feed.json'),
+    getJSON('data/quotes.json'),
   ]);
-  const [ov, sg, op, nw] = results;
+  const [ov, sg, op, nw, qt] = results;
   if (ov.status === 'fulfilled') state.overview = ov.value;
   if (sg.status === 'fulfilled') state.signals = sg.value;
   if (op.status === 'fulfilled') state.options = op.value;
   if (nw.status === 'fulfilled') state.news = nw.value;
+  if (qt.status === 'fulfilled') state.quotes = qt.value;
 
   const failed = results.filter(r => r.status === 'rejected');
   if (failed.length) {
@@ -239,7 +252,10 @@ function savePositions() {
 function renderHeader() {
   const ov = state.overview;
   if (!ov) return;
-  document.getElementById('last-updated').textContent = new Date(ov.last_updated).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+  const lu = document.getElementById('last-updated');
+  if (lu) lu.textContent = new Date(ov.last_updated).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+  const qa = document.getElementById('quote-age');
+  if (qa) qa.textContent = state.quotes ? ageLabel() : 'no quote file';
 
   const b = ov.breadth || {};
   const breadthEl = document.getElementById('breadth-line');
@@ -284,6 +300,25 @@ function renderMarketStatus() {
 }
 
 /* ---------- Signals ---------- */
+function liveQuote(ticker) {
+  return (state.quotes && state.quotes.quotes) ? state.quotes.quotes[ticker] : null;
+}
+
+function quoteAge() {
+  if (!state.quotes || !state.quotes.updated) return null;
+  const ms = Date.now() - new Date(state.quotes.updated).getTime();
+  return Math.round(ms / 1000);
+}
+
+function ageLabel() {
+  const a = quoteAge();
+  if (a === null) return '—';
+  if (a < 60) return a + 's ago';
+  const m = Math.round(a / 60);
+  if (m < 60) return m + 'm ago';
+  return Math.round(m / 60) + 'h ago';
+}
+
 function sparkline(values, w = 96, h = 26) {
   if (!values || values.length < 2) return '';
   const min = Math.min(...values), max = Math.max(...values);
@@ -332,21 +367,24 @@ function renderSignals() {
 
   grid.innerHTML = list.map(s => {
     const st = sStyle(s.signal);
-    const up1w = s.performance_1w >= 0;
-    const why = (s.why || []).slice(0, 4);
-    const hasPlan = s.entry_zone && s.entry_zone.low > 0;
-    return `<div class="card rounded-xl p-4 fade-in flex flex-col">
+    const q = liveQuote(s.ticker);
+    const price = q ? q.price : s.price;
+    const chg = q ? q.change_pct : s.performance_1w;
+    const up = chg >= 0;
+    const live = !!q;
+    return `<div class="card rounded-xl p-4 fade-in flex flex-col cursor-pointer hover:ring-1 hover:ring-blue-500/40" data-open="${esc(s.ticker)}">
       <div class="flex items-start justify-between gap-2">
         <div>
           <div class="flex items-center gap-2">
             <span class="text-lg font-bold text-white">${esc(s.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
+            ${live ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" title="Live quote"></span>' : ''}
           </div>
           <div class="text-xs text-gray-500 mt-0.5">${esc(s.trend)}</div>
         </div>
         <div class="text-right shrink-0">
-          <div class="text-base font-bold mono text-white">${fmt(s.price)}</div>
-          <div class="text-[11px] mono ${up1w ? 'text-emerald-400' : 'text-red-400'}">1W ${pct(s.performance_1w)}</div>
+          <div class="text-base font-bold mono ${up ? 'text-emerald-400' : 'text-red-400'}">${fmt(price)}</div>
+          <div class="text-[11px] mono ${up ? 'text-emerald-400' : 'text-red-400'}">${live ? '' : '1W '}${pct(chg)}</div>
         </div>
       </div>
 
@@ -374,23 +412,162 @@ function renderSignals() {
         </div>
       </div>
 
-      <div class="mt-2 space-y-1">
-        ${why.map(w => `<div class="text-[11px] text-gray-400 flex gap-1.5"><span class="text-gray-600 shrink-0">▸</span><span>${esc(w)}</span></div>`).join('')}
-      </div>
-
-      ${hasPlan ? `<div class="mt-2 pt-2 border-t border-[#1f2328] grid grid-cols-3 gap-1.5 text-[10px]">
-        <div><div class="text-gray-500">Entry</div><div class="mono text-gray-200">${fmt(s.entry_zone.low)}–${fmt(s.entry_zone.high)}</div></div>
-        <div><div class="text-gray-500">Stop</div><div class="mono text-red-400">${fmt(s.stop_loss)}</div></div>
-        <div><div class="text-gray-500">Target</div><div class="mono text-emerald-400">${fmt(s.target)}</div></div>
-      </div>` : ''}
-
       <div class="mt-auto pt-2 flex items-center justify-between text-[10px] text-gray-500">
         <span class="mono">Score ${fmt(s.score, 2)}</span>
-        ${s.earnings_date ? `<span>Earn ${esc(s.earnings_date)}</span>` : '<span></span>'}
+        <span class="text-blue-400/70">Why? →</span>
       </div>
     </div>`;
   }).join('');
+
+  grid.querySelectorAll('[data-open]').forEach(el => {
+    el.onclick = () => openDetail(el.dataset.open);
+  });
 }
+
+/* ---------- Detail drawer with full justification ---------- */
+function openDetail(ticker) {
+  const s = (state.signals?.signals || []).find(x => x.ticker === ticker);
+  if (!s) return;
+  state.detail = ticker;
+
+  const st = sStyle(s.signal);
+  const q = liveQuote(ticker);
+  const price = q ? q.price : s.price;
+  const chg = q ? q.change_pct : s.performance_1w;
+  const up = chg >= 0;
+  const bd = s.score_breakdown || {};
+  const factors = s.factors || [];
+  const pos = factors.filter(f => f.points > 0).reduce((a, f) => a + f.points, 0);
+  const neg = factors.filter(f => f.points < 0).reduce((a, f) => a + f.points, 0);
+
+  const head = document.getElementById('detail-head');
+  head.innerHTML = `
+    <div class="flex items-start justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="text-2xl font-bold text-white">${esc(s.ticker)}</span>
+          <span class="px-2.5 py-1 rounded text-[11px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
+          ${q ? '<span class="text-[10px] text-emerald-400 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>live</span>' : ''}
+        </div>
+        <div class="text-sm text-gray-400 mt-1">${esc(s.trend)}</div>
+      </div>
+      <button id="detail-close" class="text-gray-500 hover:text-white text-2xl leading-none px-2">×</button>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
+      <div class="bg-[#0a0c0f] rounded p-2">
+        <div class="text-[9px] uppercase text-gray-500">Price</div>
+        <div class="text-lg font-bold mono ${up ? 'text-emerald-400' : 'text-red-400'}">${fmt(price)}</div>
+        <div class="text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'}">${pct(chg)} today</div>
+      </div>
+      <div class="bg-[#0a0c0f] rounded p-2">
+        <div class="text-[9px] uppercase text-gray-500">Score</div>
+        <div class="text-lg font-bold mono ${s.score >= 0 ? 'text-emerald-400' : 'text-red-400'}">${fmt(s.score, 2)}</div>
+        <div class="text-[10px] text-gray-500">of ±5.00</div>
+      </div>
+      <div class="bg-[#0a0c0f] rounded p-2">
+        <div class="text-[9px] uppercase text-gray-500">1M vs SPY</div>
+        <div class="text-lg font-bold mono ${s.relative_strength_1m >= 0 ? 'text-emerald-400' : 'text-red-400'}">${pct(s.relative_strength_1m, 1)}</div>
+      </div>
+      <div class="bg-[#0a0c0f] rounded p-2">
+        <div class="text-[9px] uppercase text-gray-500">Quote age</div>
+        <div class="text-lg font-bold mono text-gray-300">${ageLabel()}</div>
+      </div>
+    </div>
+
+    ${q ? `<div class="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-[10px] text-gray-500 mono">
+      <span>Prev ${fmt(q.previous_close)}</span>
+      <span>Day ${fmt(q.day_low)} – ${fmt(q.day_high)}</span>
+      <span>Vol ${q.day_volume ? (q.day_volume / 1e6).toFixed(1) + 'M' : '—'}</span>
+    </div>` : ''}
+  `;
+
+  const body = document.getElementById('detail-body');
+  body.innerHTML = `
+    <div>
+      <h4 class="text-sm font-semibold text-white mb-2">Why this is a ${esc(s.signal)}</h4>
+      <div class="card rounded-lg p-3 mb-3">
+        <div class="flex items-center justify-between text-xs mb-1.5">
+          <span class="text-gray-400">Score composition</span>
+          <span class="mono text-gray-300">${fmt(s.score, 2)} / ±5.00</span>
+        </div>
+        <div class="relative h-3 bg-[#0a0c0f] rounded overflow-hidden">
+          <div class="absolute top-0 bottom-0 left-1/2 w-px bg-gray-600/60"></div>
+          ${neg < 0 ? `<div class="absolute top-0 bottom-0 bg-red-500/70 rounded-sm"
+            style="right:50%; width:${Math.min(50, Math.abs(neg) / 5 * 50)}%"></div>` : ''}
+          ${pos > 0 ? `<div class="absolute top-0 bottom-0 bg-emerald-500/70 rounded-sm"
+            style="left:50%; width:${Math.min(50, pos / 5 * 50)}%"></div>` : ''}
+        </div>
+        <div class="flex items-center justify-between text-[10px] mt-1 mono">
+          <span class="text-red-400">${neg < 0 ? '−' + fmt(Math.abs(neg), 2) : '0.00'}</span>
+          <span class="text-gray-600">0</span>
+          <span class="text-emerald-400">${pos > 0 ? '+' + fmt(pos, 2) : '0.00'}</span>
+        </div>
+      </div>
+
+      <div class="space-y-2">
+        ${factors.map(f => {
+          const fpos = f.points > 0;
+          const fneg = f.points < 0;
+          const tone = fpos ? 'text-emerald-400' : fneg ? 'text-red-400' : 'text-gray-500';
+          const sign = fpos ? '+' : '';
+          return `<div class="card rounded-lg p-3">
+            <div class="flex items-start justify-between gap-2 mb-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-semibold text-gray-200">${esc(f.name)}</span>
+                <span class="text-[10px] mono px-1.5 py-0.5 rounded bg-[#0a0c0f] text-gray-400">${esc(f.threshold)}</span>
+              </div>
+              <span class="text-sm font-bold mono ${tone} shrink-0">${sign}${fmt(f.points, 2)}</span>
+            </div>
+            <div class="text-[10px] text-gray-500 mono mb-1">measured: ${typeof f.value === 'number' ? fmt(f.value, 2) : esc(String(f.value))}</div>
+            <div class="text-[11px] text-gray-400 leading-relaxed">${esc(f.reason)}</div>
+          </div>`;
+        }).join('')}
+      </div>
+    </div>
+
+    ${s.entry_zone && s.entry_zone.low > 0 ? `
+    <div>
+      <h4 class="text-sm font-semibold text-white mb-2">Trade plan</h4>
+      <div class="grid grid-cols-3 gap-2 text-center">
+        <div class="bg-[#0a0c0f] rounded p-2"><div class="text-[9px] uppercase text-gray-500">Entry zone</div><div class="text-xs mono text-gray-200">${fmt(s.entry_zone.low)} – ${fmt(s.entry_zone.high)}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-2"><div class="text-[9px] uppercase text-gray-500">Stop</div><div class="text-xs mono text-red-400">${fmt(s.stop_loss)}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-2"><div class="text-[9px] uppercase text-gray-500">Target</div><div class="text-xs mono text-emerald-400">${fmt(s.target)}</div></div>
+      </div>
+      <div class="text-[10px] text-gray-500 mt-1">Derived from ATR: entry ±0.5/0.2 ATR, stop 2 ATR, target 3 ATR.</div>
+    </div>` : ''}
+
+    <div>
+      <h4 class="text-sm font-semibold text-white mb-2">Raw measurements</h4>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-[10px]">
+        ${[
+          ['SMA 20', fmt(s.sma_20)], ['SMA 50', fmt(s.sma_50)], ['SMA 200', fmt(s.sma_200)],
+          ['RSI-14', fmt(s.rsi, 1)], ['MACD hist', fmt(s.macd_histogram, 3)], ['ATR', fmt(s.atr)],
+          ['ATR %', fmt(s.atr_percent, 2) + '%'], ['RVOL', fmt(s.rvol, 2) + 'x'], ['Slope 14d', fmt(s.slope_14, 3)],
+          ['Perf 1W', pct(s.performance_1w)], ['Perf 1M', pct(s.performance_1m)], ['Perf 3M', pct(s.performance_3m)],
+        ].map(([k, v]) => `<div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">${k}</span><span class="mono text-gray-300">${v}</span></div>`).join('')}
+      </div>
+    </div>
+
+    <div class="text-[10px] text-gray-500 leading-relaxed border-t border-[#1f2328] pt-2">
+      Every point above is computed from this ticker's own price, volume, and volatility
+      series. No analyst ratings, price targets, or third-party opinions are used anywhere
+      in the scoring.
+    </div>
+  `;
+
+  document.getElementById('detail-close').onclick = closeDetail;
+  document.getElementById('detail').classList.remove('hidden');
+}
+
+function closeDetail() {
+  document.getElementById('detail').classList.add('hidden');
+  state.detail = null;
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && state.detail) closeDetail();
+});
 
 /* ---------- Options ---------- */
 function legLabel(k) {
@@ -673,6 +850,20 @@ document.getElementById('pos-clear').onclick = () => {
   }
 };
 
+/* ---------- Live quote refresh ---------- */
+async function refreshQuotes() {
+  try {
+    const q = await getJSON('data/quotes.json');
+    state.quotes = q;
+    const qa = document.getElementById('quote-age');
+    if (qa) qa.textContent = ageLabel();
+    renderSignals();
+    if (state.detail) openDetail(state.detail);
+  } catch (e) {
+    console.warn('quote refresh failed:', e.message);
+  }
+}
+
 /* ---------- Boot ---------- */
 document.getElementById('refresh-btn').onclick = async () => {
   const b = document.getElementById('refresh-btn');
@@ -691,6 +882,13 @@ async function boot() {
     renderNews();
     if (state.selected) { renderChartPicker(); }
     setInterval(renderMarketStatus, 60000);
+    // Live prices: poll the quote file (written by the fast refresher).
+    // 60s cadence is honest about what this actually is.
+    setInterval(refreshQuotes, 60000);
+    setInterval(() => {
+      const qa = document.getElementById('quote-age');
+      if (qa && state.quotes) qa.textContent = ageLabel();
+    }, 15000);
   } catch (e) {
     console.error(e);
     document.getElementById('signals-grid').innerHTML =

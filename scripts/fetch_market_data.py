@@ -18,6 +18,8 @@ import yfinance as yf
 
 import logging
 
+from scoring import score_with_audit
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
@@ -330,85 +332,11 @@ def fetch_news(ticker_symbol: str, limit: int = 4) -> List[Dict]:
 
 def score_equity(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
                  atr_pct, slope14, rel_1m, trend) -> Tuple[float, List[str]]:
-    """Composite score, roughly -5..+5, with human-readable rationale."""
-    score = 0.0
-    why: List[str] = []
-
-    # --- Trend structure (max +/-2.0)
-    trend_points = {
-        "Strong Uptrend": 2.0,
-        "Uptrend (developing)": 1.0,
-        "Pullback in Uptrend": 1.0,
-        "Range / Mean-Reverting": 0.0,
-        "Volatility Squeeze": 0.0,
-        "Downtrend (developing)": -1.0,
-        "Downtrend": -1.5,
-        "Breakdown": -2.0,
-    }.get(trend, 0.0)
-    score += trend_points
-    if trend_points > 0:
-        why.append(f"{trend} structure (price ${price:.2f} vs SMA20 ${sma20:.2f})")
-    elif trend_points < 0:
-        why.append(f"{trend}: price ${price:.2f} below SMA20 ${sma20:.2f}")
-
-    # --- RSI regime (max +/-1.0)
-    if 55 <= rsi <= 70:
-        score += 1.0
-        why.append(f"RSI {rsi:.1f} in momentum sweet spot")
-    elif 70 < rsi <= 80:
-        score += 0.25
-        why.append(f"RSI {rsi:.1f} strong but stretched")
-    elif rsi > 80:
-        score -= 0.75
-        why.append(f"RSI {rsi:.1f} overbought — chase risk")
-    elif 40 <= rsi < 55:
-        score += 0.0
-    elif 30 <= rsi < 40:
-        score -= 0.5
-        why.append(f"RSI {rsi:.1f} weak momentum")
-    else:
-        score -= 1.0
-        why.append(f"RSI {rsi:.1f} oversold / capitulation")
-
-    # --- MACD (max +/-0.75)
-    if macd_hist > 0:
-        score += 0.75
-        why.append("MACD histogram positive")
-    else:
-        score -= 0.75
-        why.append("MACD histogram negative")
-
-    # --- Relative strength vs SPY 1M (max +/-1.0)
-    if rel_1m >= 5:
-        score += 1.0
-        why.append(f"Outperforming SPY by {rel_1m:.1f}% over 1M")
-    elif rel_1m >= 1:
-        score += 0.5
-        why.append(f"Outperforming SPY by {rel_1m:.1f}% over 1M")
-    elif rel_1m <= -5:
-        score -= 1.0
-        why.append(f"Underperforming SPY by {abs(rel_1m):.1f}% over 1M")
-    elif rel_1m <= -1:
-        score -= 0.5
-        why.append(f"Underperforming SPY by {abs(rel_1m):.1f}% over 1M")
-
-    # --- Volume confirmation (max +/-0.5)
-    if rvol >= 1.5 and slope14 > 0:
-        score += 0.5
-        why.append(f"Volume expansion {rvol:.2f}x with rising slope")
-    elif rvol >= 1.5 and slope14 < 0:
-        score -= 0.5
-        why.append(f"Heavy volume {rvol:.2f}x on declining slope")
-    elif rvol <= 0.6:
-        score -= 0.25
-        why.append(f"Volume dry-up {rvol:.2f}x")
-
-    # --- Volatility penalty for chase entries (max -0.5)
-    if atr_pct > 5.0:
-        score -= 0.5
-        why.append(f"Elevated ATR {atr_pct:.1f}% — size down")
-
-    return round(score, 2), why
+    """Backwards-compatible wrapper: returns (score, human-readable reasons)."""
+    total, factors = score_with_audit(
+        price, sma20, sma50, sma200, rsi, macd_hist, rvol,
+        atr_pct, slope14, rel_1m, trend)
+    return total, [f"{f['name']}: {f['points']:+.2f}" for f in factors]
 
 
 def signal_from_score(score: float) -> str:
@@ -455,9 +383,11 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
     rel_1m = perf_1m - spy_1m
 
     trend = classify_trend(price, sma20, sma50, sma200, rsi, macd_hist, atr_pct, slope14)
-    score, why = score_equity(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
-                              atr_pct, slope14, rel_1m, trend)
+    score, factors = score_with_audit(
+        price, sma20, sma50, sma200, rsi, macd_hist, rvol,
+        atr_pct, slope14, rel_1m, trend)
     signal = signal_from_score(score)
+    why = [f["reason"] for f in factors if f["points"] != 0 or f["name"] == "Trend structure"]
 
     if signal in ("STRONG BUY", "ACCUMULATE"):
         entry_low = round(price - atr * 0.5, 2)
@@ -478,6 +408,7 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
         "atr": round(atr, 2),
         "atr_percent": round(atr_pct, 2),
         "rvol": round(rvol, 2),
+        "slope_14": round(slope14, 3),
         "performance_1w": round(perf_1w, 2),
         "performance_1m": round(perf_1m, 2),
         "performance_3m": round(perf_3m, 2),
@@ -486,6 +417,14 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
         "stop_loss": stop_loss,
         "target": target,
         "why": why,
+        "factors": factors,
+        "score_breakdown": {
+            "total": score,
+            "max_possible": 5.0,
+            "min_possible": -5.0,
+            "positive": round(sum(f["points"] for f in factors if f["points"] > 0), 2),
+            "negative": round(sum(f["points"] for f in factors if f["points"] < 0), 2),
+        },
         "sma_20": round(sma20, 2),
         "sma_50": round(sma50, 2),
         "sma_200": round(sma200, 2),
