@@ -2,8 +2,13 @@ name: Update Market Data
 
 on:
   schedule:
-    # Every 30 minutes during US market hours (13:30-20:30 UTC, Mon-Fri)
-    - cron: '*/30 13-20 * * 1-5'
+    # Every 30 min, Mon-Fri, in a window that spans full US market hours
+    # under BOTH daylight-saving offsets:
+    #   EST (UTC-5): 13:00-21:30 UTC = 08:00-16:30 ET  (covers 09:30-16:00)
+    #   EDT (UTC-4): 13:00-21:30 UTC = 09:00-17:30 ET  (covers 09:30-16:00)
+    # The wider window means a few extra off-hours runs; those produce no
+    # data change and exit without committing.
+    - cron: '*/30 13-21 * * 1-5'
   workflow_dispatch:
 
 permissions:
