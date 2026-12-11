@@ -119,11 +119,28 @@ Extra tickers are appended to the built-in 45-name universe (deduplicated).
 
 ## Schedule
 
-**Primary: GitHub Actions.** `.github/workflows/update_data.yml` runs `*/30 13-20 * * 1-5` (UTC), executing the pipeline, the quote refresher, and a commit. Uses a `concurrency` group plus a rebase-retry loop so overlapping pushes cannot fail the job. Verified green end-to-end, including the `Refresh live quotes` step.
+**One lane only: GitHub Actions.** Nothing runs on the local machine.
 
-**Fallback: local automation.** An `automations` job runs `scripts/refresh_and_push.py` at `:05` and `:35` past the hour in `America/New_York`, offset from the Action so the two do not collide. It uses a real exchange-hours window rather than fixed UTC.
+`.github/workflows/update_data.yml` runs `*/30 13-21 * * 1-5` (UTC) and executes the pipeline, the quote refresher, and a commit. Uses a `concurrency` group plus a rebase-retry loop so overlapping pushes cannot fail the job. Verified green end-to-end, including the `Refresh live quotes` step.
+
+### Why the window is 13:00–21:30 UTC and not "exactly market hours"
+
+GitHub cron is UTC-only and does not shift with daylight saving. The window has to cover 09:30–16:00 Eastern under both offsets:
+
+| Offset | 13:00–21:30 UTC becomes | Market covered? |
+|---|---|---|
+| EST (UTC−5, winter) | 08:00–16:30 ET | yes, 1h before open to 30m after close |
+| EDT (UTC−4, summer) | 09:00–17:30 ET | yes, 30m before open to 1.5h after close |
+
+A narrower window — the earlier `13-20` — ended at 15:30 Eastern in winter, **missing the last 30 minutes of every trading day**. Widening it means a few runs land outside market hours, which is harmless: no data changes, so the job exits without committing.
+
+Effective update cadence: every 30 minutes, roughly 08:00–16:30 ET (winter) / 09:00–17:30 ET (summer), weekdays. Outside those hours the site is static until the next window.
 
 Write permission is required for the Action to commit: **Settings → Actions → General → Workflow permissions → Read and write**. This is configured.
+
+### Expected latency
+
+GitHub scheduled crons are best-effort and routinely fire 5–15 minutes late under load. So a given data file may be 30–45 minutes old in practice. Pages then takes ~35–60 s to rebuild. The dashboard shows the real quote age rather than assuming the schedule held.
 
 ---
 
@@ -133,7 +150,7 @@ Write permission is required for the Action to commit: **Settings → Actions �
 python scripts/refresh_and_push.py
 ```
 
-Runs the pipeline, validates that all four JSON files parse and are non-empty, commits only `data/`, and pushes. Exit `0` = pushed, `2` = nothing changed, `1` = failure. This is exactly what the scheduled automation invokes, so a manual run is a faithful test of the schedule.
+Runs the pipeline, validates that all JSON files parse and are non-empty, commits only `data/`, and pushes. Exit `0` = pushed, `2` = nothing changed, `1` = failure. Entirely optional — it exists so a refresh can be forced by hand without waiting for the schedule. Nothing invokes it automatically.
 
 ---
 
