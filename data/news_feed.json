@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-11T14:36:04.021728-05:00",
+  "last_updated": "2026-12-11T15:06:17.579599-05:00",
   "items": [
+    {
+      "ticker": "AAPL",
+      "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sells-four-factor-193320959.html",
+      "published": 1797017600
+    },
     {
       "ticker": "AAPL",
       "title": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d",
@@ -16,11 +23,18 @@
       "published": 1797013372
     },
     {
-      "ticker": "AAPL",
-      "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+      "ticker": "MSFT",
+      "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
       "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-seven-insiders-sold-175739583.html",
-      "published": 1797011859
+      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sells-four-factor-193320959.html",
+      "published": 1797017600
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Bill Gates warns Bitcoin's security is at risk",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bill-gates-warns-bitcoins-security-193241830.html",
+      "published": 1797017561
     },
     {
       "ticker": "MSFT",
@@ -30,18 +44,18 @@
       "published": 1797014126
     },
     {
-      "ticker": "MSFT",
-      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
-      "published": 1797013372
+      "ticker": "GOOGL",
+      "title": "Meta Soars 5% on JPMorgan\u2019s Top 2027 Pick: Analyst Expects 2027 to Mark \u201cPeak Burn\u201d",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
+      "published": 1797018384
     },
     {
-      "ticker": "MSFT",
-      "title": "Microsoft Takes on OpenAI With AI That Costs 90% Less \u2014 Who Will Win the Coding Race?",
-      "publisher": "Benzinga Prediction Markets",
-      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-takes-openai-ai-costs-181924976.html",
-      "published": 1797013164
+      "ticker": "GOOGL",
+      "title": "Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: \u201cPerhaps the Fifth Is xAI\u201d",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-soars-9-chip-rebound-194037961.html",
+      "published": 1797018037
     },
     {
       "ticker": "GOOGL",
@@ -51,18 +65,18 @@
       "published": 1797015595
     },
     {
-      "ticker": "GOOGL",
-      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
-      "published": 1797013372
+      "ticker": "AMZN",
+      "title": "Meta Soars 5% on JPMorgan\u2019s Top 2027 Pick: Analyst Expects 2027 to Mark \u201cPeak Burn\u201d",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
+      "published": 1797018384
     },
     {
-      "ticker": "GOOGL",
-      "title": "Broadcom Climbs 8% as Citi Says \u2018Google Demand Is Increasing,\u2019 Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-climbs-8-citi-says-180837542.html",
-      "published": 1797012517
+      "ticker": "AMZN",
+      "title": "Amazon.com Details Air-Quality Controls for $3 Billion Ohio Data Center Campus",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/technology/articles/amazon-com-details-air-quality-193326862.html",
+      "published": 1797017606
     },
     {
       "ticker": "AMZN",
@@ -72,39 +86,39 @@
       "published": 1797012900
     },
     {
-      "ticker": "AMZN",
-      "title": "AWS and Advertising Expansion Drive Amazon\u2019s (AMZN) Long-Term Growth Thesis",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/aws-advertising-expansion-drive-amazon-180805328.html",
-      "published": 1797012485
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Clear Ads Releases Guide to Amazon's Unbranded Reserve Share of Voice Option",
-      "publisher": "TMX Newsfile",
-      "link": "https://finance.yahoo.com/media-advertising/articles/clear-ads-releases-guide-amazons-180500387.html",
-      "published": 1797012300
-    },
-    {
       "ticker": "NVDA",
-      "title": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25?",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/oklo-lost-26-month-despite-190851187.html",
-      "published": 1797016131
+      "title": "Stock Market Today: Nasdaq Leads Charge As Tech Rebounds; Payments Name Vaults Higher (Live Coverage)",
+      "publisher": "Investor's Business Daily",
+      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html",
+      "published": 1797018358
     },
     {
       "ticker": "NVDA",
       "title": "Stock market today: Dow, S&P 500, Nasdaq rise as falling oil prices offset AI jitters",
       "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-      "published": 1797016080
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+      "published": 1797018145
     },
     {
       "ticker": "NVDA",
-      "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/f06a4ddf-2c7a-3ad3-89b8-ab424fe29aa0/nvidia-makes-changes-to-block.html",
-      "published": 1797016024
+      "title": "Investing.com\u2019s stocks of the week",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-week-194120724.html",
+      "published": 1797018080
+    },
+    {
+      "ticker": "META",
+      "title": "Meta Soars 5% on JPMorgan\u2019s Top 2027 Pick: Analyst Expects 2027 to Mark \u201cPeak Burn\u201d",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
+      "published": 1797018384
+    },
+    {
+      "ticker": "META",
+      "title": "OpenAI's Annualized Revenue Just Went Flat. Here's What It Means for Anthropic's $1.5 Trillion Valuation.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/technology/ai/articles/openais-annualized-revenue-just-went-192201647.html",
+      "published": 1797016921
     },
     {
       "ticker": "META",
@@ -114,18 +128,11 @@
       "published": 1797016435
     },
     {
-      "ticker": "META",
-      "title": "AWS and Advertising Expansion Drive Amazon\u2019s (AMZN) Long-Term Growth Thesis",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/aws-advertising-expansion-drive-amazon-180805328.html",
-      "published": 1797012485
-    },
-    {
-      "ticker": "META",
-      "title": "Can New Independence and Supply Chain Investment Unlock Honeywell Aerospace\u2019s (HONA) Growth?",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/independence-supply-chain-investment-unlock-175529072.html",
-      "published": 1797011729
+      "ticker": "TSLA",
+      "title": "Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-given-back-entire-merger-195334332.html",
+      "published": 1797018814
     },
     {
       "ticker": "TSLA",
@@ -140,13 +147,6 @@
       "publisher": "Barrons.com",
       "link": "https://finance.yahoo.com/m/2e852494-2bf5-3a97-b148-5cd8818d400b/tesla-stock-is-having-a.html",
       "published": 1797013620
-    },
-    {
-      "ticker": "TSLA",
-      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/spacex-vs-tesla-could-only-182001214.html",
-      "published": 1797013201
     },
     {
       "ticker": "UNH",
@@ -234,6 +234,13 @@
     },
     {
       "ticker": "JPM",
+      "title": "Meta Soars 5% on JPMorgan\u2019s Top 2027 Pick: Analyst Expects 2027 to Mark \u201cPeak Burn\u201d",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
+      "published": 1797018384
+    },
+    {
+      "ticker": "JPM",
       "title": "Arcos Dorados Holdings (ARCO) Stock Fair Value Moves Lower After Mixed Analyst Target Changes",
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/arcos-dorados-holdings-arco-stock-191209699.html",
@@ -245,13 +252,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-loses-daniel-182415492.html",
       "published": 1797013455
-    },
-    {
-      "ticker": "JPM",
-      "title": "Preferred Stock ETFs Pay More Than Most Dividend Stocks. What $300,000 in Them Pays a Month, and Why the Price Rarely Grows",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/options/articles/preferred-stock-etfs-pay-more-182148162.html",
-      "published": 1797013308
     },
     {
       "ticker": "V",
@@ -339,6 +339,13 @@
     },
     {
       "ticker": "CVX",
+      "title": "Delta Soars 7% as Oil Falls to Four-Month Lows on Easing Middle East Tensions",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/delta-soars-7-oil-falls-195300419.html",
+      "published": 1797018780
+    },
+    {
+      "ticker": "CVX",
       "title": "Energy Producers Are Selling, Buying and Budgeting Their Way Into 2027",
       "publisher": "CNW Group",
       "link": "https://finance.yahoo.com/energy/articles/energy-producers-selling-buying-budgeting-180300103.html",
@@ -350,13 +357,6 @@
       "publisher": "Barrons.com",
       "link": "https://finance.yahoo.com/m/fd07bf03-0de9-3b26-a301-6133693e9062/netanyahu%E2%80%99s-ouster-sends-oil.html",
       "published": 1797012060
-    },
-    {
-      "ticker": "CVX",
-      "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html",
-      "published": 1797010889
     },
     {
       "ticker": "MRK",
