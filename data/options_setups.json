@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-11T13:20:44.267330-05:00",
+  "last_updated": "2026-12-11T13:21:55.064218-05:00",
   "count": 10,
   "setups": [
     {
       "ticker": "ABBV",
       "strategy": "Bull Put Credit Spread",
       "trend": "Strong Uptrend",
-      "underlying_price": 292.92,
+      "underlying_price": 292.9,
       "expiration": "2027-01-15",
       "dte": 34,
-      "atm_iv": 27.7,
+      "atm_iv": 27.8,
       "hv30": 22.8,
       "iv_hv_ratio": 1.22,
       "legs": {
@@ -17,23 +17,23 @@
         "long_put": 280.0
       },
       "net_debit": null,
-      "net_credit": 3.75,
-      "max_profit": 375.0,
-      "max_loss": 625.0,
-      "breakeven": 286.25,
+      "net_credit": 3.68,
+      "max_profit": 368.0,
+      "max_loss": 632.0,
+      "breakeven": 286.32,
       "profit_target": "50% of max profit",
       "stop_loss": "1.75x credit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 27.7% vs HV30 22.8% \u2014 premium is rich (IV/HV 1.22)",
-        "Strong Uptrend on the daily; underlying $292.92"
+        "IV 27.8% vs HV30 22.8% \u2014 premium is rich (IV/HV 1.22)",
+        "Strong Uptrend on the daily; underlying $292.90"
       ]
     },
     {
       "ticker": "BRK-B",
       "strategy": "Bull Put Credit Spread",
       "trend": "Pullback in Uptrend",
-      "underlying_price": 562.34,
+      "underlying_price": 562.33,
       "expiration": "2027-01-15",
       "dte": 34,
       "atm_iv": 21.0,
@@ -44,26 +44,26 @@
         "long_put": 550.0
       },
       "net_debit": null,
-      "net_credit": 3.28,
-      "max_profit": 328.0,
-      "max_loss": 672.0,
-      "breakeven": 556.72,
+      "net_credit": 3.45,
+      "max_profit": 345.0,
+      "max_loss": 655.0,
+      "breakeven": 556.55,
       "profit_target": "50% of max profit",
       "stop_loss": "1.75x credit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
         "IV 21.0% vs HV30 18.6% \u2014 premium is rich (IV/HV 1.13)",
-        "Pullback in Uptrend on the daily; underlying $562.34"
+        "Pullback in Uptrend on the daily; underlying $562.33"
       ]
     },
     {
       "ticker": "COST",
       "strategy": "Bull Put Credit Spread",
       "trend": "Pullback in Uptrend",
-      "underlying_price": 1062.97,
+      "underlying_price": 1062.91,
       "expiration": "2027-01-15",
       "dte": 34,
-      "atm_iv": 23.1,
+      "atm_iv": 23.2,
       "hv30": 20.6,
       "iv_hv_ratio": 1.13,
       "legs": {
@@ -71,26 +71,26 @@
         "long_put": 1045.0
       },
       "net_debit": null,
-      "net_credit": 8.05,
-      "max_profit": 805.0,
-      "max_loss": 1195.0,
-      "breakeven": 1056.95,
+      "net_credit": 8.02,
+      "max_profit": 802.0,
+      "max_loss": 1198.0,
+      "breakeven": 1056.98,
       "profit_target": "50% of max profit",
       "stop_loss": "1.75x credit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 23.1% vs HV30 20.6% \u2014 premium is rich (IV/HV 1.13)",
-        "Pullback in Uptrend on the daily; underlying $1062.97"
+        "IV 23.2% vs HV30 20.6% \u2014 premium is rich (IV/HV 1.13)",
+        "Pullback in Uptrend on the daily; underlying $1062.91"
       ]
     },
     {
       "ticker": "ACN",
       "strategy": "Bull Put Credit Spread",
       "trend": "Strong Uptrend",
-      "underlying_price": 239.29,
+      "underlying_price": 239.35,
       "expiration": "2027-01-15",
       "dte": 34,
-      "atm_iv": 51.9,
+      "atm_iv": 51.7,
       "hv30": 46.6,
       "iv_hv_ratio": 1.11,
       "legs": {
@@ -98,26 +98,52 @@
         "long_put": 230.0
       },
       "net_debit": null,
-      "net_credit": 4.65,
-      "max_profit": 465.0,
-      "max_loss": 535.0,
-      "breakeven": 235.35,
+      "net_credit": 4.5,
+      "max_profit": 450.0,
+      "max_loss": 550.0,
+      "breakeven": 235.5,
       "profit_target": "50% of max profit",
       "stop_loss": "1.75x credit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 51.9% vs HV30 46.6% \u2014 premium is rich (IV/HV 1.11)",
-        "Strong Uptrend on the daily; underlying $239.29"
+        "IV 51.7% vs HV30 46.6% \u2014 premium is rich (IV/HV 1.11)",
+        "Strong Uptrend on the daily; underlying $239.35"
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "strategy": "Long Call",
+      "trend": "Pullback in Uptrend",
+      "underlying_price": 125.41,
+      "expiration": "2026-12-24",
+      "dte": 12,
+      "atm_iv": 25.5,
+      "hv30": 23.2,
+      "iv_hv_ratio": 1.1,
+      "legs": {
+        "long_call": 125.0
+      },
+      "net_debit": 2.6550000000000002,
+      "net_credit": null,
+      "max_profit": null,
+      "max_loss": 265.5,
+      "breakeven": 127.66,
+      "profit_target": "50% of max profit",
+      "stop_loss": "-40% of debit",
+      "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
+      "rationale": [
+        "IV 25.5% roughly in line with HV30 23.2%",
+        "Pullback in Uptrend on the daily; underlying $125.41"
       ]
     },
     {
       "ticker": "JNJ",
       "strategy": "Long Call",
       "trend": "Pullback in Uptrend",
-      "underlying_price": 260.61,
+      "underlying_price": 260.57,
       "expiration": "2027-01-15",
       "dte": 34,
-      "atm_iv": 26.5,
+      "atm_iv": 26.6,
       "hv30": 25.7,
       "iv_hv_ratio": 1.03,
       "legs": {
@@ -132,74 +158,20 @@
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 26.5% roughly in line with HV30 25.7%",
-        "Pullback in Uptrend on the daily; underlying $260.61"
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "strategy": "Bull Call Debit Spread",
-      "trend": "Range / Mean-Reverting",
-      "underlying_price": 341.42,
-      "expiration": "2026-12-21",
-      "dte": 9,
-      "atm_iv": 25.9,
-      "hv30": 25.8,
-      "iv_hv_ratio": 1.0,
-      "legs": {
-        "long_call": 340.0,
-        "short_call": 347.5
-      },
-      "net_debit": 3.62,
-      "net_credit": null,
-      "max_profit": 388.0,
-      "max_loss": 362.0,
-      "breakeven": 343.62,
-      "profit_target": "50% of max profit",
-      "stop_loss": "-40% of debit",
-      "time_exit": "Close/roll at 3 DTE (exp 2026-12-21)",
-      "rationale": [
-        "IV 25.9% roughly in line with HV30 25.8%",
-        "Range / Mean-Reverting on the daily; underlying $341.42"
-      ]
-    },
-    {
-      "ticker": "HD",
-      "strategy": "Bull Call Debit Spread",
-      "trend": "Strong Uptrend",
-      "underlying_price": 348.64,
-      "expiration": "2027-01-15",
-      "dte": 34,
-      "atm_iv": 28.5,
-      "hv30": 29.9,
-      "iv_hv_ratio": 0.95,
-      "legs": {
-        "long_call": 350.0,
-        "short_call": 360.0
-      },
-      "net_debit": 4.28,
-      "net_credit": null,
-      "max_profit": 572.0,
-      "max_loss": 428.0,
-      "breakeven": 354.28,
-      "profit_target": "50% of max profit",
-      "stop_loss": "-40% of debit",
-      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
-      "rationale": [
-        "IV 28.5% roughly in line with HV30 29.9%",
-        "Strong Uptrend on the daily; underlying $348.64"
+        "IV 26.6% roughly in line with HV30 25.7%",
+        "Pullback in Uptrend on the daily; underlying $260.57"
       ]
     },
     {
       "ticker": "MSFT",
       "strategy": "Bear Put Debit Spread",
       "trend": "Downtrend",
-      "underlying_price": 441.58,
+      "underlying_price": 441.29,
       "expiration": "2026-12-24",
       "dte": 12,
-      "atm_iv": 35.9,
+      "atm_iv": 36.2,
       "hv30": 39.3,
-      "iv_hv_ratio": 0.91,
+      "iv_hv_ratio": 0.92,
       "legs": {
         "long_put": 445.0,
         "short_put": 430.0
@@ -213,18 +185,45 @@
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
       "rationale": [
-        "IV 35.9% vs HV30 39.3% \u2014 premium is cheap (IV/HV 0.91)",
-        "Downtrend on the daily; underlying $441.58"
+        "IV 36.2% vs HV30 39.3% \u2014 premium is cheap (IV/HV 0.92)",
+        "Downtrend on the daily; underlying $441.29"
+      ]
+    },
+    {
+      "ticker": "META",
+      "strategy": "Bull Call Debit Spread",
+      "trend": "Uptrend (developing)",
+      "underlying_price": 685.04,
+      "expiration": "2026-12-24",
+      "dte": 12,
+      "atm_iv": 41.7,
+      "hv30": 46.1,
+      "iv_hv_ratio": 0.9,
+      "legs": {
+        "long_call": 685.0,
+        "short_call": 725.0
+      },
+      "net_debit": 14.1,
+      "net_credit": null,
+      "max_profit": 2590.0,
+      "max_loss": 1410.0,
+      "breakeven": 699.1,
+      "profit_target": "50% of max profit",
+      "stop_loss": "-40% of debit",
+      "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
+      "rationale": [
+        "IV 41.7% vs HV30 46.1% \u2014 premium is cheap (IV/HV 0.90)",
+        "Uptrend (developing) on the daily; underlying $685.04"
       ]
     },
     {
       "ticker": "NVDA",
       "strategy": "Bear Put Debit Spread",
       "trend": "Breakdown",
-      "underlying_price": 127.92,
+      "underlying_price": 127.86,
       "expiration": "2026-12-21",
       "dte": 9,
-      "atm_iv": 60.7,
+      "atm_iv": 61.3,
       "hv30": 108.7,
       "iv_hv_ratio": 0.56,
       "legs": {
@@ -240,35 +239,35 @@
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2026-12-21)",
       "rationale": [
-        "IV 60.7% vs HV30 108.7% \u2014 premium is cheap (IV/HV 0.56)",
-        "Breakdown on the daily; underlying $127.92"
+        "IV 61.3% vs HV30 108.7% \u2014 premium is cheap (IV/HV 0.56)",
+        "Breakdown on the daily; underlying $127.86"
       ]
     },
     {
       "ticker": "INTC",
       "strategy": "Bear Put Debit Spread",
       "trend": "Breakdown",
-      "underlying_price": 55.01,
+      "underlying_price": 55.03,
       "expiration": "2026-12-24",
       "dte": 12,
-      "atm_iv": 75.5,
+      "atm_iv": 75.3,
       "hv30": 135.3,
       "iv_hv_ratio": 0.56,
       "legs": {
         "long_put": 55.0,
         "short_put": 50.0
       },
-      "net_debit": 1.85,
+      "net_debit": 1.8,
       "net_credit": null,
-      "max_profit": 315.0,
-      "max_loss": 185.0,
-      "breakeven": 53.15,
+      "max_profit": 320.0,
+      "max_loss": 180.0,
+      "breakeven": 53.2,
       "profit_target": "50% of max profit",
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
       "rationale": [
-        "IV 75.5% vs HV30 135.3% \u2014 premium is cheap (IV/HV 0.56)",
-        "Breakdown on the daily; underlying $55.01"
+        "IV 75.3% vs HV30 135.3% \u2014 premium is cheap (IV/HV 0.56)",
+        "Breakdown on the daily; underlying $55.03"
       ]
     }
   ]

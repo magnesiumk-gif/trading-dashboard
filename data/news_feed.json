@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-11T13:20:44.267330-05:00",
+  "last_updated": "2026-12-11T13:21:55.064218-05:00",
   "items": [
+    {
+      "ticker": "AAPL",
+      "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-seven-insiders-sold-175739583.html",
+      "published": 1797011859
+    },
     {
       "ticker": "AAPL",
       "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
@@ -16,11 +23,11 @@
       "published": 1797009602
     },
     {
-      "ticker": "AAPL",
-      "title": "She Stays in Her Own Home at 84 With a Robot Companion on the Counter and a Medicaid-Paid Aide, Avoiding the Nursing Home. After She Dies, the State Bills Her Estate $120,000 for the Care at Home",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/healthcare/articles/she-stays-her-own-home-171838445.html",
-      "published": 1797009518
+      "ticker": "MSFT",
+      "title": "Nebius Sinks 6% as Wells Fargo Warns Neocloud \u201cCredit Risk Is Beginning to Translate Into Project Delays\u201d",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-sinks-6-wells-fargo-180512401.html",
+      "published": 1797012312
     },
     {
       "ticker": "MSFT",
@@ -35,13 +42,6 @@
       "publisher": "24/7 Wall St.",
       "link": "https://finance.yahoo.com/news/overlooked-ai-data-stock-could-174722421.html",
       "published": 1797011242
-    },
-    {
-      "ticker": "MSFT",
-      "title": "AI Networking Stock Arista Eyes Double-Digit Earnings Growth Amid Capital Spending Fears",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/858135ac-36c3-3256-8e65-f83ad9cb7afe/ai-networking-stock-arista.html",
-      "published": 1797011165
     },
     {
       "ticker": "GOOGL",
@@ -65,46 +65,11 @@
       "published": 1797011859
     },
     {
-      "ticker": "AMZN",
-      "title": "Clear Ads Releases Guide to Amazon's Unbranded Reserve Share of Voice Option",
-      "publisher": "TMX Newsfile",
-      "link": "https://finance.yahoo.com/media-advertising/articles/clear-ads-releases-guide-amazons-180500387.html",
-      "published": 1797012300
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-11-174129034.html",
-      "published": 1797010889
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Wall St bounces back as oil price slump powers AI recovery",
-      "publisher": "Reuters",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
-      "published": 1797010083
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rise as falling oil prices offset AI jitters",
-      "publisher": "Yahoo Finance",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-      "published": 1797012193
-    },
-    {
-      "ticker": "NVDA",
-      "title": "SK hynix Stocks Fall 8.12% as Buyback Support Nears Its End",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-8-174624997.html",
-      "published": 1797011184
-    },
-    {
-      "ticker": "NVDA",
-      "title": "AI Networking Stock Arista Eyes Double-Digit Earnings Growth Amid Capital Spending Fears",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/858135ac-36c3-3256-8e65-f83ad9cb7afe/ai-networking-stock-arista.html",
-      "published": 1797011165
+      "ticker": "META",
+      "title": "AWS and Advertising Expansion Drive Amazon\u2019s (AMZN) Long-Term Growth Thesis",
+      "publisher": "Insider Monkey",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aws-advertising-expansion-drive-amazon-180805328.html",
+      "published": 1797012485
     },
     {
       "ticker": "META",
@@ -119,13 +84,6 @@
       "publisher": "Insider Monkey",
       "link": "https://finance.yahoo.com/markets/stocks/articles/market-jitters-ahead-gta-vi-175331714.html",
       "published": 1797011611
-    },
-    {
-      "ticker": "META",
-      "title": "Martin Marietta Materials (MLM): Post-Acquisition Pullback Presents Strong Value Opportunity",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/martin-marietta-materials-mlm-post-174859204.html",
-      "published": 1797011339
     },
     {
       "ticker": "TSLA",
@@ -402,13 +360,6 @@
     },
     {
       "ticker": "LLY",
-      "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
-      "publisher": "CNW Group",
-      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
-      "published": 1797012480
-    },
-    {
-      "ticker": "LLY",
       "title": "Hims & Hers Just Hit a New 52-Week Low, Down 13% in a Week. Is the Selling Overdone?",
       "publisher": "TIKR",
       "link": "https://finance.yahoo.com/markets/stocks/articles/hims-hers-just-hit-52-173549785.html",
@@ -420,6 +371,55 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-facing-fresh-171203349.html",
       "published": 1797009123
+    },
+    {
+      "ticker": "LLY",
+      "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
+      "publisher": "Investor's Business Daily",
+      "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html",
+      "published": 1797006766
+    },
+    {
+      "ticker": "PEP",
+      "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/real-estate/articles/couple-sell-rental-house-66-161112166.html",
+      "published": 1797005472
+    },
+    {
+      "ticker": "PEP",
+      "title": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/retiree-bought-1-000-coca-133222030.html",
+      "published": 1796995942
+    },
+    {
+      "ticker": "PEP",
+      "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/could-only-buy-1-value-112002038.html",
+      "published": 1796988002
+    },
+    {
+      "ticker": "KO",
+      "title": "Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-costco-colgate-palmolive-175002696.html",
+      "published": 1797011402
+    },
+    {
+      "ticker": "KO",
+      "title": "4 Dividend Stocks Warren Buffett Picked That Profit From Your Everyday Routine",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/4-dividend-stocks-warren-buffett-172536313.html",
+      "published": 1797009936
+    },
+    {
+      "ticker": "KO",
+      "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/real-estate/articles/couple-sell-rental-house-66-161112166.html",
+      "published": 1797005472
     }
   ]
 }
