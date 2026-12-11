@@ -1,34 +1,34 @@
 {
-  "last_updated": "2026-12-11T13:51:07.399472-05:00",
+  "last_updated": "2026-12-11T18:53:28.512125+00:00",
   "universe_size": 44,
   "coverage": 44,
   "signals": [
     {
       "ticker": "IBM",
-      "price": 275.51,
+      "price": 275.48,
       "signal": "STRONG BUY",
       "score": 4.5,
       "trend": "Strong Uptrend",
-      "rsi": 78.0,
-      "macd_histogram": 3.485,
+      "rsi": 77.9,
+      "macd_histogram": 3.483,
       "atr": 11.03,
       "atr_percent": 4.0,
       "rvol": 1.55,
-      "slope_14": 4.086,
-      "performance_1w": 1.81,
-      "performance_1m": 10.99,
-      "performance_3m": 11.37,
-      "relative_strength_1m": 17.55,
+      "slope_14": 4.085,
+      "performance_1w": 1.8,
+      "performance_1m": 10.98,
+      "performance_3m": 11.36,
+      "relative_strength_1m": 17.56,
       "entry_zone": {
-        "low": 269.99,
-        "high": 277.71
+        "low": 269.97,
+        "high": 277.69
       },
-      "stop_loss": 253.45,
-      "target": 308.59,
+      "stop_loss": 253.43,
+      "target": 308.56,
       "why": [
-        "Price 275.51 sits above SMA20 251.96, which sits above SMA50 244.55 and SMA200 242.05. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
-        "RSI 78.0 is strong but stretched. Momentum is real, though entries here carry reversal risk.",
-        "MACD histogram is +3.485, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Price 275.48 sits above SMA20 251.96, which sits above SMA50 244.54 and SMA200 242.05. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
+        "RSI 77.9 is strong but stretched. Momentum is real, though entries here carry reversal risk.",
+        "MACD histogram is +3.483, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
         "Up 17.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name.",
         "Volume is 1.55x its 20-session average while the 14-session regression slope is positive. Rising price on expanding volume is participatory, not drift."
       ],
@@ -38,25 +38,25 @@
           "value": "Strong Uptrend",
           "threshold": "ordered SMA stack",
           "points": 2.0,
-          "reason": "Price 275.51 sits above SMA20 251.96, which sits above SMA50 244.55 and SMA200 242.05. All three averages are stacked in ascending order, so every timeframe is trending the same way."
+          "reason": "Price 275.48 sits above SMA20 251.96, which sits above SMA50 244.54 and SMA200 242.05. All three averages are stacked in ascending order, so every timeframe is trending the same way."
         },
         {
           "name": "RSI-14",
-          "value": 78.0,
+          "value": 77.9,
           "threshold": "55\u201370 preferred",
           "points": 0.25,
-          "reason": "RSI 78.0 is strong but stretched. Momentum is real, though entries here carry reversal risk."
+          "reason": "RSI 77.9 is strong but stretched. Momentum is real, though entries here carry reversal risk."
         },
         {
           "name": "MACD histogram",
-          "value": 3.485,
+          "value": 3.483,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +3.485, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +3.483, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 17.55,
+          "value": 17.56,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 17.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -84,15 +84,21 @@
         "negative": 0
       },
       "sma_20": 251.96,
-      "sma_50": 244.55,
+      "sma_50": 244.54,
       "sma_200": 242.05,
       "bollinger": {
-        "upper": 292.95,
+        "upper": 292.94,
         "mid": 251.96,
-        "lower": 210.97
+        "lower": 210.98
       },
       "earnings_date": "2027-01-27",
       "news": [
+        {
+          "title": "Bank of America sends strong signal to IBM stock investors",
+          "publisher": "TheStreet",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-strong-signal-184700295.html",
+          "published": 1797014820
+        },
         {
           "title": "IBM Stock Could Get Post-Quantum Security Boost In 2027, Goldman Says Amid Slew Of Bullish Calls From Wall Street",
           "publisher": "Stocktwits",
@@ -104,12 +110,6 @@
           "publisher": "MT Newswires",
           "link": "https://finance.yahoo.com/technology/ai/articles/ibm-seen-positioned-long-term-165248461.html",
           "published": 1797007968
-        },
-        {
-          "title": "IBM's quantum push draws praise and scepticism from analysts after Quantum Day",
-          "publisher": "Proactive",
-          "link": "https://finance.yahoo.com/technology/ai/articles/ibms-quantum-push-draws-praise-162000839.html",
-          "published": 1797006000
         }
       ],
       "sparkline": [
@@ -172,36 +172,36 @@
         286.19,
         283.59,
         278.38,
-        275.51
+        275.48
       ]
     },
     {
       "ticker": "AVGO",
-      "price": 351.45,
+      "price": 352.14,
       "signal": "STRONG BUY",
       "score": 3.75,
       "trend": "Uptrend (developing)",
-      "rsi": 66.4,
-      "macd_histogram": 1.996,
-      "atr": 18.19,
+      "rsi": 66.6,
+      "macd_histogram": 2.04,
+      "atr": 18.23,
       "atr_percent": 5.18,
       "rvol": 1.81,
-      "slope_14": 1.597,
-      "performance_1w": 10.8,
-      "performance_1m": 1.8,
-      "performance_3m": 2.14,
-      "relative_strength_1m": 8.36,
+      "slope_14": 1.617,
+      "performance_1w": 11.02,
+      "performance_1m": 2.0,
+      "performance_3m": 2.34,
+      "relative_strength_1m": 8.58,
       "entry_zone": {
-        "low": 342.35,
-        "high": 355.09
+        "low": 343.02,
+        "high": 355.79
       },
-      "stop_loss": 315.07,
-      "target": 406.02,
+      "stop_loss": 315.67,
+      "target": 406.84,
       "why": [
-        "Price 351.45 is above SMA50 334.61 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
-        "RSI 66.4 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is +1.996, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
-        "Up 8.4 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name.",
+        "Price 352.14 is above SMA50 334.63 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
+        "RSI 66.6 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is +2.040, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Up 8.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name.",
         "Volume is 1.81x its 20-session average while the 14-session regression slope is positive. Rising price on expanding volume is participatory, not drift.",
         "ATR is 5.18% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
       ],
@@ -211,28 +211,28 @@
           "value": "Uptrend (developing)",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 351.45 is above SMA50 334.61 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
+          "reason": "Price 352.14 is above SMA50 334.63 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
         },
         {
           "name": "RSI-14",
-          "value": 66.4,
+          "value": 66.6,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 66.4 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 66.6 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": 1.996,
+          "value": 2.04,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +1.996, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +2.040, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 8.36,
+          "value": 8.58,
           "threshold": "> +1.0",
           "points": 1.0,
-          "reason": "Up 8.4 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
+          "reason": "Up 8.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
         },
         {
           "name": "Volume / slope",
@@ -256,13 +256,13 @@
         "positive": 4.25,
         "negative": -0.5
       },
-      "sma_20": 326.77,
-      "sma_50": 334.61,
+      "sma_20": 326.81,
+      "sma_50": 334.63,
       "sma_200": 366.29,
       "bollinger": {
-        "upper": 362.5,
-        "mid": 326.77,
-        "lower": 291.05
+        "upper": 362.63,
+        "mid": 326.81,
+        "lower": 290.98
       },
       "earnings_date": "2027-03-03",
       "news": [
@@ -345,36 +345,36 @@
         312.04,
         316.37,
         322.66,
-        351.45
+        352.14
       ]
     },
     {
       "ticker": "CMCSA",
-      "price": 26.75,
+      "price": 26.78,
       "signal": "STRONG BUY",
       "score": 3.75,
       "trend": "Uptrend (developing)",
-      "rsi": 62.3,
-      "macd_histogram": 0.07,
+      "rsi": 62.5,
+      "macd_histogram": 0.072,
       "atr": 0.89,
-      "atr_percent": 3.32,
+      "atr_percent": 3.31,
       "rvol": 1.09,
-      "slope_14": 0.116,
-      "performance_1w": 9.43,
-      "performance_1m": 6.93,
-      "performance_3m": 9.21,
-      "relative_strength_1m": 13.49,
+      "slope_14": 0.117,
+      "performance_1w": 9.55,
+      "performance_1m": 7.05,
+      "performance_3m": 9.33,
+      "relative_strength_1m": 13.63,
       "entry_zone": {
-        "low": 26.31,
-        "high": 26.93
+        "low": 26.34,
+        "high": 26.96
       },
-      "stop_loss": 24.98,
-      "target": 29.42,
+      "stop_loss": 25.01,
+      "target": 29.45,
       "why": [
-        "Price 26.75 is above SMA50 23.75 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
-        "RSI 62.3 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is +0.070, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
-        "Up 13.5 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
+        "Price 26.78 is above SMA50 23.75 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
+        "RSI 62.5 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is +0.072, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Up 13.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
         {
@@ -382,28 +382,28 @@
           "value": "Uptrend (developing)",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 26.75 is above SMA50 23.75 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
+          "reason": "Price 26.78 is above SMA50 23.75 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
         },
         {
           "name": "RSI-14",
-          "value": 62.3,
+          "value": 62.5,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 62.3 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 62.5 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": 0.07,
+          "value": 0.072,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +0.070, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +0.072, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 13.49,
+          "value": 13.63,
           "threshold": "> +1.0",
           "points": 1.0,
-          "reason": "Up 13.5 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
+          "reason": "Up 13.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
         },
         {
           "name": "Volume / slope",
@@ -414,10 +414,10 @@
         },
         {
           "name": "Volatility (ATR%)",
-          "value": 3.32,
+          "value": 3.31,
           "threshold": "\u2264 5.0%",
           "points": 0.0,
-          "reason": "ATR 3.32% of price \u2014 normal range, no sizing penalty."
+          "reason": "ATR 3.31% of price \u2014 normal range, no sizing penalty."
         }
       ],
       "score_breakdown": {
@@ -431,9 +431,9 @@
       "sma_50": 23.75,
       "sma_200": 24.85,
       "bollinger": {
-        "upper": 27.14,
+        "upper": 27.15,
         "mid": 25.56,
-        "lower": 23.99
+        "lower": 23.98
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -516,35 +516,35 @@
         27.31,
         27.17,
         26.28,
-        26.75
+        26.78
       ]
     },
     {
       "ticker": "PG",
-      "price": 174.49,
+      "price": 174.45,
       "signal": "STRONG BUY",
       "score": 3.25,
       "trend": "Strong Uptrend",
-      "rsi": 67.7,
-      "macd_histogram": -0.416,
+      "rsi": 67.6,
+      "macd_histogram": -0.418,
       "atr": 2.38,
       "atr_percent": 1.36,
       "rvol": 0.95,
-      "slope_14": 0.369,
-      "performance_1w": -0.79,
-      "performance_1m": 4.06,
-      "performance_3m": 20.19,
+      "slope_14": 0.368,
+      "performance_1w": -0.81,
+      "performance_1m": 4.04,
+      "performance_3m": 20.17,
       "relative_strength_1m": 10.62,
       "entry_zone": {
-        "low": 173.3,
-        "high": 174.96
+        "low": 173.26,
+        "high": 174.93
       },
-      "stop_loss": 169.73,
-      "target": 181.62,
+      "stop_loss": 169.69,
+      "target": 181.59,
       "why": [
-        "Price 174.49 sits above SMA20 172.96, which sits above SMA50 164.20 and SMA200 149.63. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
-        "RSI 67.7 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -0.416, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 174.45 sits above SMA20 172.95, which sits above SMA50 164.20 and SMA200 149.63. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
+        "RSI 67.6 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is -0.418, meaning short-term momentum is decaying relative to the longer average.",
         "Up 10.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -553,21 +553,21 @@
           "value": "Strong Uptrend",
           "threshold": "ordered SMA stack",
           "points": 2.0,
-          "reason": "Price 174.49 sits above SMA20 172.96, which sits above SMA50 164.20 and SMA200 149.63. All three averages are stacked in ascending order, so every timeframe is trending the same way."
+          "reason": "Price 174.45 sits above SMA20 172.95, which sits above SMA50 164.20 and SMA200 149.63. All three averages are stacked in ascending order, so every timeframe is trending the same way."
         },
         {
           "name": "RSI-14",
-          "value": 67.7,
+          "value": 67.6,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 67.7 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 67.6 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": -0.416,
+          "value": -0.418,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.416, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.418, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
@@ -598,12 +598,12 @@
         "positive": 4.0,
         "negative": -0.75
       },
-      "sma_20": 172.96,
+      "sma_20": 172.95,
       "sma_50": 164.2,
       "sma_200": 149.63,
       "bollinger": {
-        "upper": 178.24,
-        "mid": 172.96,
+        "upper": 178.23,
+        "mid": 172.95,
         "lower": 167.68
       },
       "earnings_date": "2027-01-22",
@@ -687,35 +687,35 @@
         177.08,
         176.53,
         173.73,
-        174.49
+        174.45
       ]
     },
     {
       "ticker": "HD",
-      "price": 349.08,
+      "price": 349.18,
       "signal": "STRONG BUY",
       "score": 3.25,
       "trend": "Strong Uptrend",
-      "rsi": 61.4,
-      "macd_histogram": -1.817,
+      "rsi": 61.5,
+      "macd_histogram": -1.81,
       "atr": 7.87,
       "atr_percent": 2.25,
       "rvol": 0.76,
-      "slope_14": -0.319,
-      "performance_1w": -2.16,
-      "performance_1m": 0.02,
-      "performance_3m": 13.03,
-      "relative_strength_1m": 6.58,
+      "slope_14": -0.316,
+      "performance_1w": -2.13,
+      "performance_1m": 0.05,
+      "performance_3m": 13.06,
+      "relative_strength_1m": 6.63,
       "entry_zone": {
-        "low": 345.14,
-        "high": 350.65
+        "low": 345.25,
+        "high": 350.76
       },
-      "stop_loss": 333.34,
-      "target": 372.67,
+      "stop_loss": 333.45,
+      "target": 372.78,
       "why": [
-        "Price 349.08 sits above SMA20 348.30, which sits above SMA50 329.04 and SMA200 325.01. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
-        "RSI 61.4 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -1.817, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 349.18 sits above SMA20 348.31, which sits above SMA50 329.05 and SMA200 325.01. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
+        "RSI 61.5 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is -1.810, meaning short-term momentum is decaying relative to the longer average.",
         "Up 6.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -724,25 +724,25 @@
           "value": "Strong Uptrend",
           "threshold": "ordered SMA stack",
           "points": 2.0,
-          "reason": "Price 349.08 sits above SMA20 348.30, which sits above SMA50 329.04 and SMA200 325.01. All three averages are stacked in ascending order, so every timeframe is trending the same way."
+          "reason": "Price 349.18 sits above SMA20 348.31, which sits above SMA50 329.05 and SMA200 325.01. All three averages are stacked in ascending order, so every timeframe is trending the same way."
         },
         {
           "name": "RSI-14",
-          "value": 61.4,
+          "value": 61.5,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 61.4 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 61.5 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": -1.817,
+          "value": -1.81,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -1.817, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -1.810, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 6.58,
+          "value": 6.63,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 6.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -769,13 +769,13 @@
         "positive": 4.0,
         "negative": -0.75
       },
-      "sma_20": 348.3,
-      "sma_50": 329.04,
+      "sma_20": 348.31,
+      "sma_50": 329.05,
       "sma_200": 325.01,
       "bollinger": {
         "upper": 363.73,
-        "mid": 348.3,
-        "lower": 332.88
+        "mid": 348.31,
+        "lower": 332.89
       },
       "earnings_date": "2027-02-23",
       "news": [
@@ -858,35 +858,35 @@
         348.43,
         350.62,
         345.15,
-        349.08
+        349.18
       ]
     },
     {
       "ticker": "ABBV",
-      "price": 292.41,
+      "price": 292.43,
       "signal": "STRONG BUY",
       "score": 3.25,
       "trend": "Strong Uptrend",
       "rsi": 57.8,
-      "macd_histogram": -0.153,
-      "atr": 6.13,
+      "macd_histogram": -0.152,
+      "atr": 6.12,
       "atr_percent": 2.09,
       "rvol": 1.16,
       "slope_14": -0.124,
       "performance_1w": 0.99,
-      "performance_1m": -0.87,
-      "performance_3m": 12.39,
-      "relative_strength_1m": 5.69,
+      "performance_1m": -0.86,
+      "performance_3m": 12.4,
+      "relative_strength_1m": 5.71,
       "entry_zone": {
-        "low": 289.35,
-        "high": 293.64
+        "low": 289.37,
+        "high": 293.65
       },
-      "stop_loss": 280.16,
-      "target": 310.79,
+      "stop_loss": 280.18,
+      "target": 310.8,
       "why": [
-        "Price 292.41 sits above SMA20 290.39, which sits above SMA50 286.28 and SMA200 244.80. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
+        "Price 292.43 sits above SMA20 290.39, which sits above SMA50 286.28 and SMA200 244.80. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
         "RSI 57.8 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -0.153, meaning short-term momentum is decaying relative to the longer average.",
+        "MACD histogram is -0.152, meaning short-term momentum is decaying relative to the longer average.",
         "Up 5.7 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -895,7 +895,7 @@
           "value": "Strong Uptrend",
           "threshold": "ordered SMA stack",
           "points": 2.0,
-          "reason": "Price 292.41 sits above SMA20 290.39, which sits above SMA50 286.28 and SMA200 244.80. All three averages are stacked in ascending order, so every timeframe is trending the same way."
+          "reason": "Price 292.43 sits above SMA20 290.39, which sits above SMA50 286.28 and SMA200 244.80. All three averages are stacked in ascending order, so every timeframe is trending the same way."
         },
         {
           "name": "RSI-14",
@@ -906,14 +906,14 @@
         },
         {
           "name": "MACD histogram",
-          "value": -0.153,
+          "value": -0.152,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.153, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.152, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 5.69,
+          "value": 5.71,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 5.7 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -1029,35 +1029,35 @@
         290.91,
         291.54,
         293.04,
-        292.41
+        292.43
       ]
     },
     {
       "ticker": "V",
-      "price": 431.25,
+      "price": 431.26,
       "signal": "ACCUMULATE",
       "score": 2.5,
       "trend": "Strong Uptrend",
       "rsi": 73.5,
-      "macd_histogram": -0.019,
+      "macd_histogram": -0.018,
       "atr": 8.17,
       "atr_percent": 1.89,
       "rvol": 0.73,
-      "slope_14": 1.467,
-      "performance_1w": 0.06,
+      "slope_14": 1.468,
+      "performance_1w": 0.07,
       "performance_1m": 1.34,
       "performance_3m": 15.13,
-      "relative_strength_1m": 7.9,
+      "relative_strength_1m": 7.92,
       "entry_zone": {
-        "low": 427.17,
-        "high": 432.88
+        "low": 427.18,
+        "high": 432.89
       },
-      "stop_loss": 414.92,
-      "target": 455.75,
+      "stop_loss": 414.93,
+      "target": 455.76,
       "why": [
-        "Price 431.25 sits above SMA20 424.45, which sits above SMA50 411.42 and SMA200 355.71. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
+        "Price 431.26 sits above SMA20 424.46, which sits above SMA50 411.42 and SMA200 355.71. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
         "RSI 73.5 is strong but stretched. Momentum is real, though entries here carry reversal risk.",
-        "MACD histogram is -0.019, meaning short-term momentum is decaying relative to the longer average.",
+        "MACD histogram is -0.018, meaning short-term momentum is decaying relative to the longer average.",
         "Up 7.9 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -1066,7 +1066,7 @@
           "value": "Strong Uptrend",
           "threshold": "ordered SMA stack",
           "points": 2.0,
-          "reason": "Price 431.25 sits above SMA20 424.45, which sits above SMA50 411.42 and SMA200 355.71. All three averages are stacked in ascending order, so every timeframe is trending the same way."
+          "reason": "Price 431.26 sits above SMA20 424.46, which sits above SMA50 411.42 and SMA200 355.71. All three averages are stacked in ascending order, so every timeframe is trending the same way."
         },
         {
           "name": "RSI-14",
@@ -1077,14 +1077,14 @@
         },
         {
           "name": "MACD histogram",
-          "value": -0.019,
+          "value": -0.018,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.019, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.018, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 7.9,
+          "value": 7.92,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 7.9 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -1111,16 +1111,22 @@
         "positive": 3.25,
         "negative": -0.75
       },
-      "sma_20": 424.45,
+      "sma_20": 424.46,
       "sma_50": 411.42,
       "sma_200": 355.71,
       "bollinger": {
         "upper": 445.99,
-        "mid": 424.45,
+        "mid": 424.46,
         "lower": 402.92
       },
       "earnings_date": "2027-01-26",
       "news": [
+        {
+          "title": "Visa Just Posted Record Revenue. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-just-posted-record-revenue-184742201.html",
+          "published": 1797014862
+        },
         {
           "title": "Liberty All-Star\u00ae Equity Fund November 2026 Monthly Update",
           "publisher": "Business Wire",
@@ -1132,12 +1138,6 @@
           "publisher": "Investor's Business Daily",
           "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html",
           "published": 1797006766
-        },
-        {
-          "title": "Liberty All-Star\u00ae Growth Fund, Inc. November 2026 Monthly Update",
-          "publisher": "Business Wire",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/liberty-star-growth-fund-inc-161800732.html",
-          "published": 1797005880
         }
       ],
       "sparkline": [
@@ -1200,35 +1200,35 @@
         437.47,
         439.72,
         430.51,
-        431.25
+        431.26
       ]
     },
     {
       "ticker": "MA",
-      "price": 663.78,
+      "price": 663.71,
       "signal": "ACCUMULATE",
       "score": 2.5,
       "trend": "Strong Uptrend",
-      "rsi": 71.7,
-      "macd_histogram": -0.924,
+      "rsi": 71.6,
+      "macd_histogram": -0.929,
       "atr": 12.82,
       "atr_percent": 1.93,
       "rvol": 0.71,
-      "slope_14": 1.835,
-      "performance_1w": -0.64,
-      "performance_1m": 0.46,
-      "performance_3m": 15.73,
-      "relative_strength_1m": 7.02,
+      "slope_14": 1.833,
+      "performance_1w": -0.65,
+      "performance_1m": 0.45,
+      "performance_3m": 15.72,
+      "relative_strength_1m": 7.03,
       "entry_zone": {
-        "low": 657.37,
-        "high": 666.34
+        "low": 657.3,
+        "high": 666.27
       },
-      "stop_loss": 638.14,
-      "target": 702.24,
+      "stop_loss": 638.07,
+      "target": 702.17,
       "why": [
-        "Price 663.78 sits above SMA20 658.10, which sits above SMA50 635.00 and SMA200 553.07. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
-        "RSI 71.7 is strong but stretched. Momentum is real, though entries here carry reversal risk.",
-        "MACD histogram is -0.924, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 663.71 sits above SMA20 658.10, which sits above SMA50 635.00 and SMA200 553.07. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
+        "RSI 71.6 is strong but stretched. Momentum is real, though entries here carry reversal risk.",
+        "MACD histogram is -0.929, meaning short-term momentum is decaying relative to the longer average.",
         "Up 7.0 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -1237,25 +1237,25 @@
           "value": "Strong Uptrend",
           "threshold": "ordered SMA stack",
           "points": 2.0,
-          "reason": "Price 663.78 sits above SMA20 658.10, which sits above SMA50 635.00 and SMA200 553.07. All three averages are stacked in ascending order, so every timeframe is trending the same way."
+          "reason": "Price 663.71 sits above SMA20 658.10, which sits above SMA50 635.00 and SMA200 553.07. All three averages are stacked in ascending order, so every timeframe is trending the same way."
         },
         {
           "name": "RSI-14",
-          "value": 71.7,
+          "value": 71.6,
           "threshold": "55\u201370 preferred",
           "points": 0.25,
-          "reason": "RSI 71.7 is strong but stretched. Momentum is real, though entries here carry reversal risk."
+          "reason": "RSI 71.6 is strong but stretched. Momentum is real, though entries here carry reversal risk."
         },
         {
           "name": "MACD histogram",
-          "value": -0.924,
+          "value": -0.929,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.924, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.929, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 7.02,
+          "value": 7.03,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 7.0 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -1286,9 +1286,9 @@
       "sma_50": 635.0,
       "sma_200": 553.07,
       "bollinger": {
-        "upper": 689.3,
+        "upper": 689.29,
         "mid": 658.1,
-        "lower": 626.91
+        "lower": 626.9
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -1371,36 +1371,36 @@
         677.43,
         676.7,
         663.34,
-        663.78
+        663.71
       ]
     },
     {
       "ticker": "MCD",
-      "price": 286.55,
+      "price": 286.33,
       "signal": "ACCUMULATE",
       "score": 2.25,
       "trend": "Uptrend (developing)",
-      "rsi": 69.3,
-      "macd_histogram": -0.194,
+      "rsi": 69.2,
+      "macd_histogram": -0.209,
       "atr": 4.92,
       "atr_percent": 1.72,
       "rvol": 0.8,
-      "slope_14": 0.685,
-      "performance_1w": 0.67,
-      "performance_1m": 5.0,
-      "performance_3m": 12.06,
-      "relative_strength_1m": 11.56,
+      "slope_14": 0.679,
+      "performance_1w": 0.59,
+      "performance_1m": 4.92,
+      "performance_3m": 11.97,
+      "relative_strength_1m": 11.5,
       "entry_zone": {
-        "low": 284.09,
-        "high": 287.53
+        "low": 283.87,
+        "high": 287.31
       },
-      "stop_loss": 276.71,
-      "target": 301.3,
+      "stop_loss": 276.49,
+      "target": 301.08,
       "why": [
-        "Price 286.55 is above SMA50 261.59 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
-        "RSI 69.3 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -0.194, meaning short-term momentum is decaying relative to the longer average.",
-        "Up 11.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
+        "Price 286.33 is above SMA50 261.59 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
+        "RSI 69.2 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is -0.209, meaning short-term momentum is decaying relative to the longer average.",
+        "Up 11.5 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
         {
@@ -1408,28 +1408,28 @@
           "value": "Uptrend (developing)",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 286.55 is above SMA50 261.59 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
+          "reason": "Price 286.33 is above SMA50 261.59 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
         },
         {
           "name": "RSI-14",
-          "value": 69.3,
+          "value": 69.2,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 69.3 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 69.2 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": -0.194,
+          "value": -0.209,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.194, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.209, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 11.56,
+          "value": 11.5,
           "threshold": "> +1.0",
           "points": 1.0,
-          "reason": "Up 11.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
+          "reason": "Up 11.5 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
         },
         {
           "name": "Volume / slope",
@@ -1453,13 +1453,13 @@
         "positive": 3.0,
         "negative": -0.75
       },
-      "sma_20": 277.91,
+      "sma_20": 277.9,
       "sma_50": 261.59,
       "sma_200": 273.15,
       "bollinger": {
-        "upper": 288.71,
-        "mid": 277.91,
-        "lower": 267.11
+        "upper": 288.66,
+        "mid": 277.9,
+        "lower": 267.14
       },
       "earnings_date": "2027-02-11",
       "news": [
@@ -1542,35 +1542,35 @@
         283.35,
         282.3,
         283.32,
-        286.55
+        286.33
       ]
     },
     {
       "ticker": "ACN",
-      "price": 238.79,
+      "price": 238.7,
       "signal": "ACCUMULATE",
       "score": 2.25,
       "trend": "Strong Uptrend",
       "rsi": 59.8,
-      "macd_histogram": -0.242,
+      "macd_histogram": -0.248,
       "atr": 10.94,
       "atr_percent": 4.58,
       "rvol": 0.79,
-      "slope_14": 1.205,
-      "performance_1w": -6.95,
-      "performance_1m": -5.86,
-      "performance_3m": 23.44,
-      "relative_strength_1m": 0.7,
+      "slope_14": 1.202,
+      "performance_1w": -6.99,
+      "performance_1m": -5.9,
+      "performance_3m": 23.39,
+      "relative_strength_1m": 0.68,
       "entry_zone": {
-        "low": 233.32,
-        "high": 240.98
+        "low": 233.23,
+        "high": 240.88
       },
-      "stop_loss": 216.92,
-      "target": 271.6,
+      "stop_loss": 216.82,
+      "target": 271.5,
       "why": [
-        "Price 238.79 sits above SMA20 238.59, which sits above SMA50 236.75 and SMA200 189.09. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
+        "Price 238.70 sits above SMA20 238.59, which sits above SMA50 236.75 and SMA200 189.09. All three averages are stacked in ascending order, so every timeframe is trending the same way.",
         "RSI 59.8 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -0.242, meaning short-term momentum is decaying relative to the longer average."
+        "MACD histogram is -0.248, meaning short-term momentum is decaying relative to the longer average."
       ],
       "factors": [
         {
@@ -1578,7 +1578,7 @@
           "value": "Strong Uptrend",
           "threshold": "ordered SMA stack",
           "points": 2.0,
-          "reason": "Price 238.79 sits above SMA20 238.59, which sits above SMA50 236.75 and SMA200 189.09. All three averages are stacked in ascending order, so every timeframe is trending the same way."
+          "reason": "Price 238.70 sits above SMA20 238.59, which sits above SMA50 236.75 and SMA200 189.09. All three averages are stacked in ascending order, so every timeframe is trending the same way."
         },
         {
           "name": "RSI-14",
@@ -1589,14 +1589,14 @@
         },
         {
           "name": "MACD histogram",
-          "value": -0.242,
+          "value": -0.248,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.242, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.248, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 0.7,
+          "value": 0.68,
           "threshold": "> +1.0",
           "points": 0.0,
           "reason": "Roughly in line with SPY (+0.7 points). No relative edge."
@@ -1627,9 +1627,9 @@
       "sma_50": 236.75,
       "sma_200": 189.09,
       "bollinger": {
-        "upper": 260.33,
+        "upper": 260.32,
         "mid": 238.59,
-        "lower": 216.86
+        "lower": 216.85
       },
       "earnings_date": "2026-12-17",
       "news": [
@@ -1712,35 +1712,35 @@
         251.95,
         243.7,
         240.05,
-        238.79
+        238.7
       ]
     },
     {
       "ticker": "META",
-      "price": 686.49,
+      "price": 686.29,
       "signal": "ACCUMULATE",
       "score": 2.0,
       "trend": "Uptrend (developing)",
-      "rsi": 80.2,
-      "macd_histogram": 7.893,
+      "rsi": 80.1,
+      "macd_histogram": 7.88,
       "atr": 27.18,
       "atr_percent": 3.96,
       "rvol": 1.01,
-      "slope_14": 5.282,
-      "performance_1w": 9.72,
-      "performance_1m": 9.18,
-      "performance_3m": 3.22,
-      "relative_strength_1m": 15.74,
+      "slope_14": 5.277,
+      "performance_1w": 9.68,
+      "performance_1m": 9.15,
+      "performance_3m": 3.19,
+      "relative_strength_1m": 15.73,
       "entry_zone": {
-        "low": 672.9,
-        "high": 691.93
+        "low": 672.7,
+        "high": 691.73
       },
-      "stop_loss": 632.12,
-      "target": 768.04,
+      "stop_loss": 631.92,
+      "target": 767.84,
       "why": [
-        "Price 686.49 is above SMA50 654.48 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
-        "RSI 80.2 is above 80 \u2014 statistically overbought. Chasing here means buying someone else's exit.",
-        "MACD histogram is +7.893, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Price 686.29 is above SMA50 654.48 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
+        "RSI 80.1 is above 80 \u2014 statistically overbought. Chasing here means buying someone else's exit.",
+        "MACD histogram is +7.880, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
         "Up 15.7 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -1749,25 +1749,25 @@
           "value": "Uptrend (developing)",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 686.49 is above SMA50 654.48 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
+          "reason": "Price 686.29 is above SMA50 654.48 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
         },
         {
           "name": "RSI-14",
-          "value": 80.2,
+          "value": 80.1,
           "threshold": "55\u201370 preferred",
           "points": -0.75,
-          "reason": "RSI 80.2 is above 80 \u2014 statistically overbought. Chasing here means buying someone else's exit."
+          "reason": "RSI 80.1 is above 80 \u2014 statistically overbought. Chasing here means buying someone else's exit."
         },
         {
           "name": "MACD histogram",
-          "value": 7.893,
+          "value": 7.88,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +7.893, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +7.880, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 15.74,
+          "value": 15.73,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 15.7 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -1794,13 +1794,13 @@
         "positive": 2.75,
         "negative": -0.75
       },
-      "sma_20": 628.29,
+      "sma_20": 628.28,
       "sma_50": 654.48,
       "sma_200": 626.85,
       "bollinger": {
-        "upper": 685.22,
-        "mid": 628.29,
-        "lower": 571.36
+        "upper": 685.17,
+        "mid": 628.28,
+        "lower": 571.4
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -1883,35 +1883,35 @@
         660.62,
         651.17,
         649.34,
-        686.49
+        686.29
       ]
     },
     {
       "ticker": "CSCO",
-      "price": 118.9,
+      "price": 118.92,
       "signal": "ACCUMULATE",
       "score": 2.0,
       "trend": "Uptrend (developing)",
       "rsi": 82.6,
-      "macd_histogram": 2.656,
+      "macd_histogram": 2.658,
       "atr": 4.74,
       "atr_percent": 3.99,
       "rvol": 1.12,
       "slope_14": 2.2,
-      "performance_1w": 8.62,
-      "performance_1m": 18.0,
-      "performance_3m": 8.45,
-      "relative_strength_1m": 24.56,
+      "performance_1w": 8.64,
+      "performance_1m": 18.02,
+      "performance_3m": 8.47,
+      "relative_strength_1m": 24.6,
       "entry_zone": {
-        "low": 116.53,
-        "high": 119.85
+        "low": 116.55,
+        "high": 119.87
       },
-      "stop_loss": 109.41,
-      "target": 133.13,
+      "stop_loss": 109.43,
+      "target": 133.15,
       "why": [
-        "Price 118.90 is above SMA50 105.64 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
+        "Price 118.92 is above SMA50 105.64 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
         "RSI 82.6 is above 80 \u2014 statistically overbought. Chasing here means buying someone else's exit.",
-        "MACD histogram is +2.656, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "MACD histogram is +2.658, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
         "Up 24.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -1920,7 +1920,7 @@
           "value": "Uptrend (developing)",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 118.90 is above SMA50 105.64 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
+          "reason": "Price 118.92 is above SMA50 105.64 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
         },
         {
           "name": "RSI-14",
@@ -1931,14 +1931,14 @@
         },
         {
           "name": "MACD histogram",
-          "value": 2.656,
+          "value": 2.658,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +2.656, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +2.658, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 24.56,
+          "value": 24.6,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 24.6 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -2054,36 +2054,36 @@
         117.01,
         120.57,
         116.08,
-        118.9
+        118.92
       ]
     },
     {
       "ticker": "LLY",
-      "price": 1377.79,
+      "price": 1377.75,
       "signal": "ACCUMULATE",
       "score": 1.75,
       "trend": "Uptrend (developing)",
       "rsi": 56.1,
-      "macd_histogram": -7.072,
+      "macd_histogram": -7.074,
       "atr": 37.88,
       "atr_percent": 2.75,
       "rvol": 0.98,
-      "slope_14": 0.905,
+      "slope_14": 0.904,
       "performance_1w": -3.25,
-      "performance_1m": -4.02,
-      "performance_3m": 21.19,
-      "relative_strength_1m": 2.53,
+      "performance_1m": -4.03,
+      "performance_3m": 21.18,
+      "relative_strength_1m": 2.55,
       "entry_zone": {
-        "low": 1358.85,
-        "high": 1385.37
+        "low": 1358.81,
+        "high": 1385.33
       },
-      "stop_loss": 1302.03,
-      "target": 1491.43,
+      "stop_loss": 1301.99,
+      "target": 1491.39,
       "why": [
-        "Price 1377.79 is above SMA50 1332.31 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
+        "Price 1377.75 is above SMA50 1332.31 but the averages are not yet fully stacked. Trend is constructive, not confirmed.",
         "RSI 56.1 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -7.072, meaning short-term momentum is decaying relative to the longer average.",
-        "Beating SPY by 2.5 points over a month \u2014 mild outperformance."
+        "MACD histogram is -7.074, meaning short-term momentum is decaying relative to the longer average.",
+        "Beating SPY by 2.6 points over a month \u2014 mild outperformance."
       ],
       "factors": [
         {
@@ -2091,7 +2091,7 @@
           "value": "Uptrend (developing)",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 1377.79 is above SMA50 1332.31 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
+          "reason": "Price 1377.75 is above SMA50 1332.31 but the averages are not yet fully stacked. Trend is constructive, not confirmed."
         },
         {
           "name": "RSI-14",
@@ -2102,17 +2102,17 @@
         },
         {
           "name": "MACD histogram",
-          "value": -7.072,
+          "value": -7.074,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -7.072, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -7.074, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 2.53,
+          "value": 2.55,
           "threshold": "> +1.0",
           "points": 0.5,
-          "reason": "Beating SPY by 2.5 points over a month \u2014 mild outperformance."
+          "reason": "Beating SPY by 2.6 points over a month \u2014 mild outperformance."
         },
         {
           "name": "Volume / slope",
@@ -2225,24 +2225,24 @@
         1424.1,
         1407.69,
         1369.98,
-        1377.79
+        1377.75
       ]
     },
     {
       "ticker": "WMT",
-      "price": 125.56,
+      "price": 125.54,
       "signal": "WATCH",
       "score": 1.25,
       "trend": "Pullback in Uptrend",
-      "rsi": 43.4,
-      "macd_histogram": -0.891,
+      "rsi": 43.3,
+      "macd_histogram": -0.893,
       "atr": 2.61,
       "atr_percent": 2.08,
       "rvol": 0.81,
-      "slope_14": -0.571,
-      "performance_1w": -0.95,
-      "performance_1m": -0.09,
-      "performance_3m": 15.11,
+      "slope_14": -0.572,
+      "performance_1w": -0.96,
+      "performance_1m": -0.1,
+      "performance_3m": 15.09,
       "relative_strength_1m": 6.47,
       "entry_zone": {
         "low": 0.0,
@@ -2251,8 +2251,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 125.56 pulled below SMA20 127.88 while holding above SMA200 118.75. Long-term structure intact, short-term cooling.",
-        "MACD histogram is -0.891, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 125.54 pulled below SMA20 127.88 while holding above SMA200 118.75. Long-term structure intact, short-term cooling.",
+        "MACD histogram is -0.893, meaning short-term momentum is decaying relative to the longer average.",
         "Up 6.5 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -2261,21 +2261,21 @@
           "value": "Pullback in Uptrend",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 125.56 pulled below SMA20 127.88 while holding above SMA200 118.75. Long-term structure intact, short-term cooling."
+          "reason": "Price 125.54 pulled below SMA20 127.88 while holding above SMA200 118.75. Long-term structure intact, short-term cooling."
         },
         {
           "name": "RSI-14",
-          "value": 43.4,
+          "value": 43.3,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 43.4 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 43.3 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -0.891,
+          "value": -0.893,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.891, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.893, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
@@ -2395,25 +2395,25 @@
         126.31,
         126.22,
         124.62,
-        125.56
+        125.54
       ]
     },
     {
       "ticker": "MRK",
-      "price": 139.8,
+      "price": 139.88,
       "signal": "WATCH",
       "score": 1.25,
       "trend": "Downtrend (developing)",
-      "rsi": 63.5,
-      "macd_histogram": 0.055,
+      "rsi": 63.6,
+      "macd_histogram": 0.06,
       "atr": 3.54,
       "atr_percent": 2.53,
       "rvol": 0.87,
-      "slope_14": 0.177,
-      "performance_1w": -3.29,
-      "performance_1m": -5.01,
-      "performance_3m": -2.92,
-      "relative_strength_1m": 1.54,
+      "slope_14": 0.179,
+      "performance_1w": -3.24,
+      "performance_1m": -4.96,
+      "performance_3m": -2.86,
+      "relative_strength_1m": 1.62,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2421,10 +2421,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 139.80 is below SMA20 141.00 and SMA50 143.68. Sellers control the intermediate timeframe.",
-        "RSI 63.5 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is +0.055, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
-        "Beating SPY by 1.5 points over a month \u2014 mild outperformance."
+        "Price 139.88 is below SMA20 141.00 and SMA50 143.68. Sellers control the intermediate timeframe.",
+        "RSI 63.6 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is +0.060, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Beating SPY by 1.6 points over a month \u2014 mild outperformance."
       ],
       "factors": [
         {
@@ -2432,28 +2432,28 @@
           "value": "Downtrend (developing)",
           "threshold": "ordered SMA stack",
           "points": -1.0,
-          "reason": "Price 139.80 is below SMA20 141.00 and SMA50 143.68. Sellers control the intermediate timeframe."
+          "reason": "Price 139.88 is below SMA20 141.00 and SMA50 143.68. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 63.5,
+          "value": 63.6,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 63.5 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 63.6 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": 0.055,
+          "value": 0.06,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +0.055, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +0.060, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 1.54,
+          "value": 1.62,
           "threshold": "> +1.0",
           "points": 0.5,
-          "reason": "Beating SPY by 1.5 points over a month \u2014 mild outperformance."
+          "reason": "Beating SPY by 1.6 points over a month \u2014 mild outperformance."
         },
         {
           "name": "Volume / slope",
@@ -2566,25 +2566,25 @@
         143.85,
         141.91,
         139.48,
-        139.8
+        139.88
       ]
     },
     {
       "ticker": "COST",
-      "price": 1063.67,
+      "price": 1063.73,
       "signal": "WATCH",
       "score": 1.25,
       "trend": "Pullback in Uptrend",
       "rsi": 46.9,
-      "macd_histogram": -7.127,
+      "macd_histogram": -7.123,
       "atr": 18.12,
       "atr_percent": 1.7,
       "rvol": 1.06,
-      "slope_14": -0.647,
+      "slope_14": -0.645,
       "performance_1w": -3.74,
       "performance_1m": 0.55,
-      "performance_3m": 19.18,
-      "relative_strength_1m": 7.1,
+      "performance_3m": 19.19,
+      "relative_strength_1m": 7.13,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2592,8 +2592,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 1063.67 pulled below SMA20 1081.36 while holding above SMA200 958.25. Long-term structure intact, short-term cooling.",
-        "MACD histogram is -7.127, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 1063.73 pulled below SMA20 1081.36 while holding above SMA200 958.25. Long-term structure intact, short-term cooling.",
+        "MACD histogram is -7.123, meaning short-term momentum is decaying relative to the longer average.",
         "Up 7.1 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
       ],
       "factors": [
@@ -2602,7 +2602,7 @@
           "value": "Pullback in Uptrend",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 1063.67 pulled below SMA20 1081.36 while holding above SMA200 958.25. Long-term structure intact, short-term cooling."
+          "reason": "Price 1063.73 pulled below SMA20 1081.36 while holding above SMA200 958.25. Long-term structure intact, short-term cooling."
         },
         {
           "name": "RSI-14",
@@ -2613,14 +2613,14 @@
         },
         {
           "name": "MACD histogram",
-          "value": -7.127,
+          "value": -7.123,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -7.127, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -7.123, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 7.1,
+          "value": 7.13,
           "threshold": "> +1.0",
           "points": 1.0,
           "reason": "Up 7.1 percentage points versus SPY over 21 sessions. Capital is actively rotating into this name."
@@ -2653,7 +2653,7 @@
       "bollinger": {
         "upper": 1105.98,
         "mid": 1081.36,
-        "lower": 1056.73
+        "lower": 1056.74
       },
       "earnings_date": "2027-03-04",
       "news": [
@@ -2736,25 +2736,25 @@
         1085.86,
         1081.25,
         1066.32,
-        1063.67
+        1063.73
       ]
     },
     {
       "ticker": "AMZN",
-      "price": 253.32,
+      "price": 253.17,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 55.1,
-      "macd_histogram": -0.567,
+      "rsi": 55.0,
+      "macd_histogram": -0.577,
       "atr": 8.52,
       "atr_percent": 3.37,
       "rvol": 0.82,
-      "slope_14": 0.125,
-      "performance_1w": -0.47,
-      "performance_1m": -4.83,
-      "performance_3m": -0.08,
-      "relative_strength_1m": 1.73,
+      "slope_14": 0.121,
+      "performance_1w": -0.53,
+      "performance_1m": -4.88,
+      "performance_3m": -0.15,
+      "relative_strength_1m": 1.69,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2762,9 +2762,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 256.65 and SMA50 256.51 are within 2.5% of each other and RSI 55.1 is mid-range. No directional edge either way.",
-        "RSI 55.1 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -0.567, meaning short-term momentum is decaying relative to the longer average.",
+        "SMA20 256.64 and SMA50 256.51 are within 2.5% of each other and RSI 55.0 is mid-range. No directional edge either way.",
+        "RSI 55.0 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is -0.577, meaning short-term momentum is decaying relative to the longer average.",
         "Beating SPY by 1.7 points over a month \u2014 mild outperformance."
       ],
       "factors": [
@@ -2773,25 +2773,25 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 256.65 and SMA50 256.51 are within 2.5% of each other and RSI 55.1 is mid-range. No directional edge either way."
+          "reason": "SMA20 256.64 and SMA50 256.51 are within 2.5% of each other and RSI 55.0 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
-          "value": 55.1,
+          "value": 55.0,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 55.1 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 55.0 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": -0.567,
+          "value": -0.577,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.567, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.577, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 1.73,
+          "value": 1.69,
           "threshold": "> +1.0",
           "points": 0.5,
           "reason": "Beating SPY by 1.7 points over a month \u2014 mild outperformance."
@@ -2818,13 +2818,13 @@
         "positive": 1.5,
         "negative": -0.75
       },
-      "sma_20": 256.65,
+      "sma_20": 256.64,
       "sma_50": 256.51,
-      "sma_200": 248.64,
+      "sma_200": 248.63,
       "bollinger": {
-        "upper": 268.32,
-        "mid": 256.65,
-        "lower": 244.97
+        "upper": 268.33,
+        "mid": 256.64,
+        "lower": 244.95
       },
       "earnings_date": "2027-02-04",
       "news": [
@@ -2907,25 +2907,25 @@
         259.43,
         257.55,
         249.89,
-        253.32
+        253.17
       ]
     },
     {
       "ticker": "BRK-B",
-      "price": 562.41,
+      "price": 562.48,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Pullback in Uptrend",
-      "rsi": 42.5,
-      "macd_histogram": -3.346,
+      "rsi": 42.6,
+      "macd_histogram": -3.342,
       "atr": 8.11,
       "atr_percent": 1.44,
       "rvol": 1.08,
-      "slope_14": -0.747,
-      "performance_1w": -3.36,
-      "performance_1m": -4.39,
-      "performance_3m": 9.22,
-      "relative_strength_1m": 2.17,
+      "slope_14": -0.745,
+      "performance_1w": -3.35,
+      "performance_1m": -4.38,
+      "performance_3m": 9.23,
+      "relative_strength_1m": 2.2,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -2933,8 +2933,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 562.41 pulled below SMA20 576.51 while holding above SMA200 507.84. Long-term structure intact, short-term cooling.",
-        "MACD histogram is -3.346, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 562.48 pulled below SMA20 576.51 while holding above SMA200 507.84. Long-term structure intact, short-term cooling.",
+        "MACD histogram is -3.342, meaning short-term momentum is decaying relative to the longer average.",
         "Beating SPY by 2.2 points over a month \u2014 mild outperformance."
       ],
       "factors": [
@@ -2943,25 +2943,25 @@
           "value": "Pullback in Uptrend",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 562.41 pulled below SMA20 576.51 while holding above SMA200 507.84. Long-term structure intact, short-term cooling."
+          "reason": "Price 562.48 pulled below SMA20 576.51 while holding above SMA200 507.84. Long-term structure intact, short-term cooling."
         },
         {
           "name": "RSI-14",
-          "value": 42.5,
+          "value": 42.6,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 42.5 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 42.6 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -3.346,
+          "value": -3.342,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -3.346, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -3.342, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 2.17,
+          "value": 2.2,
           "threshold": "> +1.0",
           "points": 0.5,
           "reason": "Beating SPY by 2.2 points over a month \u2014 mild outperformance."
@@ -2992,9 +2992,9 @@
       "sma_50": 555.73,
       "sma_200": 507.84,
       "bollinger": {
-        "upper": 592.35,
+        "upper": 592.34,
         "mid": 576.51,
-        "lower": 560.67
+        "lower": 560.68
       },
       "earnings_date": "2027-03-01",
       "news": [],
@@ -3058,25 +3058,25 @@
         577.37,
         571.49,
         563.55,
-        562.41
+        562.48
       ]
     },
     {
       "ticker": "KO",
-      "price": 94.55,
+      "price": 94.56,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Pullback in Uptrend",
-      "rsi": 41.7,
+      "rsi": 41.8,
       "macd_histogram": -0.32,
       "atr": 1.65,
       "atr_percent": 1.75,
       "rvol": 0.91,
       "slope_14": -0.063,
-      "performance_1w": -1.22,
-      "performance_1m": -2.56,
-      "performance_3m": 7.04,
-      "relative_strength_1m": 4.0,
+      "performance_1w": -1.21,
+      "performance_1m": -2.55,
+      "performance_3m": 7.05,
+      "relative_strength_1m": 4.03,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3084,7 +3084,7 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 94.55 pulled below SMA20 96.28 while holding above SMA200 84.06. Long-term structure intact, short-term cooling.",
+        "Price 94.56 pulled below SMA20 96.28 while holding above SMA200 84.06. Long-term structure intact, short-term cooling.",
         "MACD histogram is -0.320, meaning short-term momentum is decaying relative to the longer average.",
         "Beating SPY by 4.0 points over a month \u2014 mild outperformance."
       ],
@@ -3094,14 +3094,14 @@
           "value": "Pullback in Uptrend",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 94.55 pulled below SMA20 96.28 while holding above SMA200 84.06. Long-term structure intact, short-term cooling."
+          "reason": "Price 94.56 pulled below SMA20 96.28 while holding above SMA200 84.06. Long-term structure intact, short-term cooling."
         },
         {
           "name": "RSI-14",
-          "value": 41.7,
+          "value": 41.8,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 41.7 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 41.8 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
@@ -3112,7 +3112,7 @@
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 4.0,
+          "value": 4.03,
           "threshold": "> +1.0",
           "points": 0.5,
           "reason": "Beating SPY by 4.0 points over a month \u2014 mild outperformance."
@@ -3143,7 +3143,7 @@
       "sma_50": 93.67,
       "sma_200": 84.06,
       "bollinger": {
-        "upper": 99.09,
+        "upper": 99.08,
         "mid": 96.28,
         "lower": 93.47
       },
@@ -3228,25 +3228,25 @@
         97.05,
         96.08,
         95.18,
-        94.55
+        94.56
       ]
     },
     {
       "ticker": "LIN",
-      "price": 510.13,
+      "price": 510.15,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Range / Mean-Reverting",
       "rsi": 55.9,
-      "macd_histogram": -2.282,
+      "macd_histogram": -2.281,
       "atr": 9.33,
       "atr_percent": 1.83,
       "rvol": 0.93,
-      "slope_14": -0.609,
+      "slope_14": -0.608,
       "performance_1w": -3.55,
       "performance_1m": -2.82,
-      "performance_3m": 10.18,
-      "relative_strength_1m": 3.74,
+      "performance_3m": 10.19,
+      "relative_strength_1m": 3.76,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3256,8 +3256,8 @@
       "why": [
         "SMA20 518.61 and SMA50 508.83 are within 2.5% of each other and RSI 55.9 is mid-range. No directional edge either way.",
         "RSI 55.9 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -2.282, meaning short-term momentum is decaying relative to the longer average.",
-        "Beating SPY by 3.7 points over a month \u2014 mild outperformance."
+        "MACD histogram is -2.281, meaning short-term momentum is decaying relative to the longer average.",
+        "Beating SPY by 3.8 points over a month \u2014 mild outperformance."
       ],
       "factors": [
         {
@@ -3276,17 +3276,17 @@
         },
         {
           "name": "MACD histogram",
-          "value": -2.282,
+          "value": -2.281,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -2.282, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -2.281, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 3.74,
+          "value": 3.76,
           "threshold": "> +1.0",
           "points": 0.5,
-          "reason": "Beating SPY by 3.7 points over a month \u2014 mild outperformance."
+          "reason": "Beating SPY by 3.8 points over a month \u2014 mild outperformance."
         },
         {
           "name": "Volume / slope",
@@ -3316,7 +3316,7 @@
       "bollinger": {
         "upper": 534.82,
         "mid": 518.61,
-        "lower": 502.39
+        "lower": 502.4
       },
       "earnings_date": "2027-02-04",
       "news": [
@@ -3399,25 +3399,25 @@
         517.4,
         519.96,
         507.98,
-        510.13
+        510.15
       ]
     },
     {
       "ticker": "BMY",
-      "price": 60.63,
+      "price": 60.65,
       "signal": "WATCH",
       "score": 0.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 56.7,
-      "macd_histogram": -0.116,
+      "rsi": 56.8,
+      "macd_histogram": -0.115,
       "atr": 1.61,
       "atr_percent": 2.66,
       "rvol": 1.02,
-      "slope_14": 0.077,
-      "performance_1w": -6.55,
-      "performance_1m": -3.62,
-      "performance_3m": -4.43,
-      "relative_strength_1m": 2.93,
+      "slope_14": 0.078,
+      "performance_1w": -6.52,
+      "performance_1m": -3.59,
+      "performance_3m": -4.4,
+      "relative_strength_1m": 2.99,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3425,10 +3425,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 61.73 and SMA50 61.29 are within 2.5% of each other and RSI 56.7 is mid-range. No directional edge either way.",
-        "RSI 56.7 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
-        "MACD histogram is -0.116, meaning short-term momentum is decaying relative to the longer average.",
-        "Beating SPY by 2.9 points over a month \u2014 mild outperformance."
+        "SMA20 61.73 and SMA50 61.29 are within 2.5% of each other and RSI 56.8 is mid-range. No directional edge either way.",
+        "RSI 56.8 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70.",
+        "MACD histogram is -0.115, meaning short-term momentum is decaying relative to the longer average.",
+        "Beating SPY by 3.0 points over a month \u2014 mild outperformance."
       ],
       "factors": [
         {
@@ -3436,28 +3436,28 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 61.73 and SMA50 61.29 are within 2.5% of each other and RSI 56.7 is mid-range. No directional edge either way."
+          "reason": "SMA20 61.73 and SMA50 61.29 are within 2.5% of each other and RSI 56.8 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
-          "value": 56.7,
+          "value": 56.8,
           "threshold": "55\u201370 preferred",
           "points": 1.0,
-          "reason": "RSI 56.7 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
+          "reason": "RSI 56.8 is in the 55\u201370 momentum band: buyers in control without the exhaustion that comes above 70."
         },
         {
           "name": "MACD histogram",
-          "value": -0.116,
+          "value": -0.115,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.116, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.115, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 2.93,
+          "value": 2.99,
           "threshold": "> +1.0",
           "points": 0.5,
-          "reason": "Beating SPY by 2.9 points over a month \u2014 mild outperformance."
+          "reason": "Beating SPY by 3.0 points over a month \u2014 mild outperformance."
         },
         {
           "name": "Volume / slope",
@@ -3570,25 +3570,25 @@
         62.08,
         62.35,
         61.0,
-        60.63
+        60.65
       ]
     },
     {
       "ticker": "NFLX",
-      "price": 61.99,
+      "price": 61.92,
       "signal": "NEUTRAL",
       "score": 0.5,
       "trend": "Downtrend (developing)",
-      "rsi": 71.1,
-      "macd_histogram": 0.469,
+      "rsi": 70.9,
+      "macd_histogram": 0.465,
       "atr": 2.0,
       "atr_percent": 3.23,
       "rvol": 0.96,
-      "slope_14": 0.077,
-      "performance_1w": 6.92,
-      "performance_1m": -3.94,
-      "performance_3m": -22.81,
-      "relative_strength_1m": 2.61,
+      "slope_14": 0.075,
+      "performance_1w": 6.8,
+      "performance_1m": -4.06,
+      "performance_3m": -22.91,
+      "relative_strength_1m": 2.52,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3596,10 +3596,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 61.99 is below SMA20 59.79 and SMA50 63.80. Sellers control the intermediate timeframe.",
-        "RSI 71.1 is strong but stretched. Momentum is real, though entries here carry reversal risk.",
-        "MACD histogram is +0.469, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
-        "Beating SPY by 2.6 points over a month \u2014 mild outperformance."
+        "Price 61.92 is below SMA20 59.79 and SMA50 63.80. Sellers control the intermediate timeframe.",
+        "RSI 70.9 is strong but stretched. Momentum is real, though entries here carry reversal risk.",
+        "MACD histogram is +0.465, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Beating SPY by 2.5 points over a month \u2014 mild outperformance."
       ],
       "factors": [
         {
@@ -3607,28 +3607,28 @@
           "value": "Downtrend (developing)",
           "threshold": "ordered SMA stack",
           "points": -1.0,
-          "reason": "Price 61.99 is below SMA20 59.79 and SMA50 63.80. Sellers control the intermediate timeframe."
+          "reason": "Price 61.92 is below SMA20 59.79 and SMA50 63.80. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 71.1,
+          "value": 70.9,
           "threshold": "55\u201370 preferred",
           "points": 0.25,
-          "reason": "RSI 71.1 is strong but stretched. Momentum is real, though entries here carry reversal risk."
+          "reason": "RSI 70.9 is strong but stretched. Momentum is real, though entries here carry reversal risk."
         },
         {
           "name": "MACD histogram",
-          "value": 0.469,
+          "value": 0.465,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +0.469, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +0.465, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 2.61,
+          "value": 2.52,
           "threshold": "> +1.0",
           "points": 0.5,
-          "reason": "Beating SPY by 2.6 points over a month \u2014 mild outperformance."
+          "reason": "Beating SPY by 2.5 points over a month \u2014 mild outperformance."
         },
         {
           "name": "Volume / slope",
@@ -3656,9 +3656,9 @@
       "sma_50": 63.8,
       "sma_200": 78.58,
       "bollinger": {
-        "upper": 62.57,
+        "upper": 62.55,
         "mid": 59.79,
-        "lower": 57.01
+        "lower": 57.02
       },
       "earnings_date": "2027-01-19",
       "news": [
@@ -3741,7 +3741,7 @@
         59.46,
         59.94,
         59.99,
-        61.99
+        61.92
       ]
     },
     {
@@ -3759,7 +3759,7 @@
       "performance_1w": -2.77,
       "performance_1m": -6.51,
       "performance_3m": -1.56,
-      "relative_strength_1m": 0.05,
+      "relative_strength_1m": 0.07,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3794,7 +3794,7 @@
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 0.05,
+          "value": 0.07,
           "threshold": "> +1.0",
           "points": 0.0,
           "reason": "Roughly in line with SPY (+0.1 points). No relative edge."
@@ -3915,20 +3915,20 @@
     },
     {
       "ticker": "CVX",
-      "price": 199.93,
+      "price": 200.04,
       "signal": "NEUTRAL",
       "score": 0.25,
       "trend": "Pullback in Uptrend",
-      "rsi": 35.6,
-      "macd_histogram": -0.594,
+      "rsi": 35.7,
+      "macd_histogram": -0.587,
       "atr": 4.38,
       "atr_percent": 2.19,
       "rvol": 1.01,
-      "slope_14": -0.133,
-      "performance_1w": -5.83,
-      "performance_1m": -5.48,
-      "performance_3m": -4.99,
-      "relative_strength_1m": 1.08,
+      "slope_14": -0.13,
+      "performance_1w": -5.78,
+      "performance_1m": -5.43,
+      "performance_3m": -4.93,
+      "relative_strength_1m": 1.15,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -3936,9 +3936,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 199.93 pulled below SMA20 210.98 while holding above SMA200 195.59. Long-term structure intact, short-term cooling.",
-        "RSI 35.6 shows weak momentum. Buyers are absent, not merely quiet.",
-        "MACD histogram is -0.594, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 200.04 pulled below SMA20 210.99 while holding above SMA200 195.59. Long-term structure intact, short-term cooling.",
+        "RSI 35.7 shows weak momentum. Buyers are absent, not merely quiet.",
+        "MACD histogram is -0.587, meaning short-term momentum is decaying relative to the longer average.",
         "Beating SPY by 1.1 points over a month \u2014 mild outperformance."
       ],
       "factors": [
@@ -3947,25 +3947,25 @@
           "value": "Pullback in Uptrend",
           "threshold": "ordered SMA stack",
           "points": 1.0,
-          "reason": "Price 199.93 pulled below SMA20 210.98 while holding above SMA200 195.59. Long-term structure intact, short-term cooling."
+          "reason": "Price 200.04 pulled below SMA20 210.99 while holding above SMA200 195.59. Long-term structure intact, short-term cooling."
         },
         {
           "name": "RSI-14",
-          "value": 35.6,
+          "value": 35.7,
           "threshold": "55\u201370 preferred",
           "points": -0.5,
-          "reason": "RSI 35.6 shows weak momentum. Buyers are absent, not merely quiet."
+          "reason": "RSI 35.7 shows weak momentum. Buyers are absent, not merely quiet."
         },
         {
           "name": "MACD histogram",
-          "value": -0.594,
+          "value": -0.587,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.594, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.587, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 1.08,
+          "value": 1.15,
           "threshold": "> +1.0",
           "points": 0.5,
           "reason": "Beating SPY by 1.1 points over a month \u2014 mild outperformance."
@@ -3992,13 +3992,13 @@
         "positive": 1.5,
         "negative": -1.25
       },
-      "sma_20": 210.98,
-      "sma_50": 215.08,
+      "sma_20": 210.99,
+      "sma_50": 215.09,
       "sma_200": 195.59,
       "bollinger": {
-        "upper": 219.26,
-        "mid": 210.98,
-        "lower": 202.7
+        "upper": 219.24,
+        "mid": 210.99,
+        "lower": 202.73
       },
       "earnings_date": "2027-01-29",
       "news": [
@@ -4081,25 +4081,25 @@
         212.45,
         212.37,
         210.08,
-        199.93
+        200.04
       ]
     },
     {
       "ticker": "AAPL",
-      "price": 341.73,
+      "price": 341.51,
       "signal": "NEUTRAL",
       "score": -0.25,
       "trend": "Range / Mean-Reverting",
-      "rsi": 49.2,
-      "macd_histogram": -1.43,
+      "rsi": 48.9,
+      "macd_histogram": -1.444,
       "atr": 7.04,
       "atr_percent": 2.06,
       "rvol": 0.97,
-      "slope_14": -0.744,
-      "performance_1w": -1.2,
-      "performance_1m": -3.84,
-      "performance_3m": 2.67,
-      "relative_strength_1m": 2.72,
+      "slope_14": -0.751,
+      "performance_1w": -1.26,
+      "performance_1m": -3.9,
+      "performance_3m": 2.61,
+      "relative_strength_1m": 2.68,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4107,8 +4107,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 350.51 and SMA50 345.88 are within 2.5% of each other and RSI 49.2 is mid-range. No directional edge either way.",
-        "MACD histogram is -1.430, meaning short-term momentum is decaying relative to the longer average.",
+        "SMA20 350.50 and SMA50 345.88 are within 2.5% of each other and RSI 48.9 is mid-range. No directional edge either way.",
+        "MACD histogram is -1.444, meaning short-term momentum is decaying relative to the longer average.",
         "Beating SPY by 2.7 points over a month \u2014 mild outperformance."
       ],
       "factors": [
@@ -4117,25 +4117,25 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 350.51 and SMA50 345.88 are within 2.5% of each other and RSI 49.2 is mid-range. No directional edge either way."
+          "reason": "SMA20 350.50 and SMA50 345.88 are within 2.5% of each other and RSI 48.9 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
-          "value": 49.2,
+          "value": 48.9,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 49.2 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 48.9 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -1.43,
+          "value": -1.444,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -1.430, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -1.444, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 2.72,
+          "value": 2.68,
           "threshold": "> +1.0",
           "points": 0.5,
           "reason": "Beating SPY by 2.7 points over a month \u2014 mild outperformance."
@@ -4162,13 +4162,13 @@
         "positive": 0.5,
         "negative": -0.75
       },
-      "sma_20": 350.51,
+      "sma_20": 350.5,
       "sma_50": 345.88,
       "sma_200": 308.57,
       "bollinger": {
-        "upper": 360.11,
-        "mid": 350.51,
-        "lower": 340.91
+        "upper": 360.15,
+        "mid": 350.5,
+        "lower": 340.86
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -4251,25 +4251,25 @@
         354.05,
         352.27,
         341.43,
-        341.73
+        341.51
       ]
     },
     {
       "ticker": "ABT",
-      "price": 104.72,
+      "price": 104.65,
       "signal": "NEUTRAL",
       "score": -0.25,
       "trend": "Range / Mean-Reverting",
-      "rsi": 53.4,
-      "macd_histogram": -0.196,
+      "rsi": 53.3,
+      "macd_histogram": -0.2,
       "atr": 3.01,
       "atr_percent": 2.88,
       "rvol": 0.74,
-      "slope_14": -0.09,
-      "performance_1w": 0.88,
-      "performance_1m": -4.18,
-      "performance_3m": 2.21,
-      "relative_strength_1m": 2.38,
+      "slope_14": -0.092,
+      "performance_1w": 0.81,
+      "performance_1m": -4.24,
+      "performance_3m": 2.14,
+      "relative_strength_1m": 2.34,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4277,9 +4277,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 105.35 and SMA50 104.84 are within 2.5% of each other and RSI 53.4 is mid-range. No directional edge either way.",
-        "MACD histogram is -0.196, meaning short-term momentum is decaying relative to the longer average.",
-        "Beating SPY by 2.4 points over a month \u2014 mild outperformance."
+        "SMA20 105.35 and SMA50 104.83 are within 2.5% of each other and RSI 53.3 is mid-range. No directional edge either way.",
+        "MACD histogram is -0.200, meaning short-term momentum is decaying relative to the longer average.",
+        "Beating SPY by 2.3 points over a month \u2014 mild outperformance."
       ],
       "factors": [
         {
@@ -4287,28 +4287,28 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 105.35 and SMA50 104.84 are within 2.5% of each other and RSI 53.4 is mid-range. No directional edge either way."
+          "reason": "SMA20 105.35 and SMA50 104.83 are within 2.5% of each other and RSI 53.3 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
-          "value": 53.4,
+          "value": 53.3,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 53.4 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 53.3 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -0.196,
+          "value": -0.2,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.196, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.200, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 2.38,
+          "value": 2.34,
           "threshold": "> +1.0",
           "points": 0.5,
-          "reason": "Beating SPY by 2.4 points over a month \u2014 mild outperformance."
+          "reason": "Beating SPY by 2.3 points over a month \u2014 mild outperformance."
         },
         {
           "name": "Volume / slope",
@@ -4333,7 +4333,7 @@
         "negative": -0.75
       },
       "sma_20": 105.35,
-      "sma_50": 104.84,
+      "sma_50": 104.83,
       "sma_200": 100.0,
       "bollinger": {
         "upper": 109.14,
@@ -4421,25 +4421,25 @@
         107.67,
         105.08,
         103.18,
-        104.72
+        104.65
       ]
     },
     {
       "ticker": "TMO",
-      "price": 671.98,
+      "price": 671.68,
       "signal": "TRIM / SELL",
       "score": -0.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 50.8,
-      "macd_histogram": -2.307,
+      "rsi": 50.7,
+      "macd_histogram": -2.327,
       "atr": 19.38,
-      "atr_percent": 2.88,
+      "atr_percent": 2.89,
       "rvol": 1.18,
-      "slope_14": 0.117,
-      "performance_1w": -4.81,
-      "performance_1m": -6.37,
-      "performance_3m": 9.59,
-      "relative_strength_1m": 0.19,
+      "slope_14": 0.109,
+      "performance_1w": -4.85,
+      "performance_1m": -6.41,
+      "performance_3m": 9.55,
+      "relative_strength_1m": 0.16,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4447,8 +4447,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 690.76 and SMA50 687.51 are within 2.5% of each other and RSI 50.8 is mid-range. No directional edge either way.",
-        "MACD histogram is -2.307, meaning short-term momentum is decaying relative to the longer average."
+        "SMA20 690.74 and SMA50 687.50 are within 2.5% of each other and RSI 50.7 is mid-range. No directional edge either way.",
+        "MACD histogram is -2.327, meaning short-term momentum is decaying relative to the longer average."
       ],
       "factors": [
         {
@@ -4456,25 +4456,25 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 690.76 and SMA50 687.51 are within 2.5% of each other and RSI 50.8 is mid-range. No directional edge either way."
+          "reason": "SMA20 690.74 and SMA50 687.50 are within 2.5% of each other and RSI 50.7 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
-          "value": 50.8,
+          "value": 50.7,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 50.8 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 50.7 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -2.307,
+          "value": -2.327,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -2.307, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -2.327, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 0.19,
+          "value": 0.16,
           "threshold": "> +1.0",
           "points": 0.0,
           "reason": "Roughly in line with SPY (+0.2 points). No relative edge."
@@ -4488,10 +4488,10 @@
         },
         {
           "name": "Volatility (ATR%)",
-          "value": 2.88,
+          "value": 2.89,
           "threshold": "\u2264 5.0%",
           "points": 0.0,
-          "reason": "ATR 2.88% of price \u2014 normal range, no sizing penalty."
+          "reason": "ATR 2.89% of price \u2014 normal range, no sizing penalty."
         }
       ],
       "score_breakdown": {
@@ -4501,13 +4501,13 @@
         "positive": 0,
         "negative": -0.75
       },
-      "sma_20": 690.76,
-      "sma_50": 687.51,
+      "sma_20": 690.74,
+      "sma_50": 687.5,
       "sma_200": 569.89,
       "bollinger": {
-        "upper": 715.14,
-        "mid": 690.76,
-        "lower": 666.38
+        "upper": 715.17,
+        "mid": 690.74,
+        "lower": 666.31
       },
       "earnings_date": "2027-01-28",
       "news": [
@@ -4590,25 +4590,25 @@
         714.15,
         696.4,
         673.88,
-        671.98
+        671.68
       ]
     },
     {
       "ticker": "DHR",
-      "price": 222.17,
+      "price": 222.09,
       "signal": "TRIM / SELL",
       "score": -0.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 52.2,
-      "macd_histogram": -0.676,
+      "rsi": 52.1,
+      "macd_histogram": -0.681,
       "atr": 5.86,
       "atr_percent": 2.64,
       "rvol": 1.08,
-      "slope_14": -0.0,
-      "performance_1w": -4.48,
-      "performance_1m": -5.58,
-      "performance_3m": 9.5,
-      "relative_strength_1m": 0.97,
+      "slope_14": -0.003,
+      "performance_1w": -4.52,
+      "performance_1m": -5.62,
+      "performance_3m": 9.46,
+      "relative_strength_1m": 0.96,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4616,8 +4616,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 228.18 and SMA50 227.97 are within 2.5% of each other and RSI 52.2 is mid-range. No directional edge either way.",
-        "MACD histogram is -0.676, meaning short-term momentum is decaying relative to the longer average."
+        "SMA20 228.17 and SMA50 227.97 are within 2.5% of each other and RSI 52.1 is mid-range. No directional edge either way.",
+        "MACD histogram is -0.681, meaning short-term momentum is decaying relative to the longer average."
       ],
       "factors": [
         {
@@ -4625,25 +4625,25 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 228.18 and SMA50 227.97 are within 2.5% of each other and RSI 52.2 is mid-range. No directional edge either way."
+          "reason": "SMA20 228.17 and SMA50 227.97 are within 2.5% of each other and RSI 52.1 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
-          "value": 52.2,
+          "value": 52.1,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 52.2 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 52.1 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -0.676,
+          "value": -0.681,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.676, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.681, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 0.97,
+          "value": 0.96,
           "threshold": "> +1.0",
           "points": 0.0,
           "reason": "Roughly in line with SPY (+1.0 points). No relative edge."
@@ -4670,13 +4670,13 @@
         "positive": 0,
         "negative": -0.75
       },
-      "sma_20": 228.18,
+      "sma_20": 228.17,
       "sma_50": 227.97,
       "sma_200": 201.85,
       "bollinger": {
-        "upper": 236.05,
-        "mid": 228.18,
-        "lower": 220.3
+        "upper": 236.06,
+        "mid": 228.17,
+        "lower": 220.28
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -4759,25 +4759,25 @@
         235.62,
         230.65,
         222.15,
-        222.17
+        222.09
       ]
     },
     {
       "ticker": "UNH",
-      "price": 341.2,
+      "price": 341.4,
       "signal": "TRIM / SELL",
       "score": -1.25,
       "trend": "Downtrend (developing)",
-      "rsi": 52.7,
-      "macd_histogram": 0.534,
+      "rsi": 52.9,
+      "macd_histogram": 0.548,
       "atr": 10.47,
       "atr_percent": 3.07,
       "rvol": 0.94,
-      "slope_14": 1.01,
-      "performance_1w": -5.18,
-      "performance_1m": -14.78,
-      "performance_3m": -10.47,
-      "relative_strength_1m": -8.22,
+      "slope_14": 1.015,
+      "performance_1w": -5.12,
+      "performance_1m": -14.73,
+      "performance_3m": -10.41,
+      "relative_strength_1m": -8.15,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4785,9 +4785,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 341.20 is below SMA20 356.38 and SMA50 380.22. Sellers control the intermediate timeframe.",
-        "MACD histogram is +0.534, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
-        "Lagging SPY by 8.2 points over a month. Relative weakness of that size is a distribution tell."
+        "Price 341.40 is below SMA20 356.39 and SMA50 380.23. Sellers control the intermediate timeframe.",
+        "MACD histogram is +0.548, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Lagging SPY by 8.1 points over a month. Relative weakness of that size is a distribution tell."
       ],
       "factors": [
         {
@@ -4795,28 +4795,28 @@
           "value": "Downtrend (developing)",
           "threshold": "ordered SMA stack",
           "points": -1.0,
-          "reason": "Price 341.20 is below SMA20 356.38 and SMA50 380.22. Sellers control the intermediate timeframe."
+          "reason": "Price 341.40 is below SMA20 356.39 and SMA50 380.23. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 52.7,
+          "value": 52.9,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 52.7 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 52.9 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": 0.534,
+          "value": 0.548,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +0.534, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +0.548, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -8.22,
+          "value": -8.15,
           "threshold": "> +1.0",
           "points": -1.0,
-          "reason": "Lagging SPY by 8.2 points over a month. Relative weakness of that size is a distribution tell."
+          "reason": "Lagging SPY by 8.1 points over a month. Relative weakness of that size is a distribution tell."
         },
         {
           "name": "Volume / slope",
@@ -4840,13 +4840,13 @@
         "positive": 0.75,
         "negative": -2.0
       },
-      "sma_20": 356.38,
-      "sma_50": 380.22,
+      "sma_20": 356.39,
+      "sma_50": 380.23,
       "sma_200": 368.74,
       "bollinger": {
-        "upper": 399.41,
-        "mid": 356.38,
-        "lower": 313.35
+        "upper": 399.4,
+        "mid": 356.39,
+        "lower": 313.38
       },
       "earnings_date": "2027-01-12",
       "news": [
@@ -4929,25 +4929,25 @@
         361.58,
         359.68,
         346.02,
-        341.2
+        341.4
       ]
     },
     {
       "ticker": "GOOGL",
-      "price": 268.01,
+      "price": 268.05,
       "signal": "TRIM / SELL",
       "score": -1.75,
       "trend": "Breakdown",
-      "rsi": 51.6,
-      "macd_histogram": 0.092,
+      "rsi": 51.7,
+      "macd_histogram": 0.094,
       "atr": 10.38,
       "atr_percent": 3.87,
       "rvol": 0.94,
-      "slope_14": -0.395,
-      "performance_1w": -6.02,
-      "performance_1m": -8.6,
-      "performance_3m": -23.23,
-      "relative_strength_1m": -2.04,
+      "slope_14": -0.394,
+      "performance_1w": -6.01,
+      "performance_1m": -8.59,
+      "performance_3m": -23.22,
+      "relative_strength_1m": -2.01,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -4955,8 +4955,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 268.01 is below SMA20 282.24, SMA50 304.84 and SMA200 334.55 simultaneously. That is a full structural breakdown, not a dip.",
-        "MACD histogram is +0.092, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Price 268.05 is below SMA20 282.24, SMA50 304.84 and SMA200 334.55 simultaneously. That is a full structural breakdown, not a dip.",
+        "MACD histogram is +0.094, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
         "Trailing SPY by 2.0 points over a month."
       ],
       "factors": [
@@ -4965,25 +4965,25 @@
           "value": "Breakdown",
           "threshold": "ordered SMA stack",
           "points": -2.0,
-          "reason": "Price 268.01 is below SMA20 282.24, SMA50 304.84 and SMA200 334.55 simultaneously. That is a full structural breakdown, not a dip."
+          "reason": "Price 268.05 is below SMA20 282.24, SMA50 304.84 and SMA200 334.55 simultaneously. That is a full structural breakdown, not a dip."
         },
         {
           "name": "RSI-14",
-          "value": 51.6,
+          "value": 51.7,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 51.6 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 51.7 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": 0.092,
+          "value": 0.094,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +0.092, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +0.094, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -2.04,
+          "value": -2.01,
           "threshold": "> +1.0",
           "points": -0.5,
           "reason": "Trailing SPY by 2.0 points over a month."
@@ -5014,7 +5014,7 @@
       "sma_50": 304.84,
       "sma_200": 334.55,
       "bollinger": {
-        "upper": 301.26,
+        "upper": 301.25,
         "mid": 282.24,
         "lower": 263.22
       },
@@ -5099,25 +5099,25 @@
         284.55,
         282.54,
         271.98,
-        268.01
+        268.05
       ]
     },
     {
       "ticker": "TSLA",
-      "price": 351.12,
+      "price": 350.84,
       "signal": "TRIM / SELL",
       "score": -1.75,
       "trend": "Range / Mean-Reverting",
-      "rsi": 51.6,
-      "macd_histogram": -6.605,
+      "rsi": 51.5,
+      "macd_histogram": -6.623,
       "atr": 20.94,
-      "atr_percent": 5.96,
+      "atr_percent": 5.97,
       "rvol": 0.93,
-      "slope_14": -3.621,
-      "performance_1w": -14.5,
-      "performance_1m": -10.16,
-      "performance_3m": -2.19,
-      "relative_strength_1m": -3.6,
+      "slope_14": -3.63,
+      "performance_1w": -14.56,
+      "performance_1m": -10.23,
+      "performance_3m": -2.26,
+      "relative_strength_1m": -3.66,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -5125,10 +5125,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 384.17 and SMA50 382.07 are within 2.5% of each other and RSI 51.6 is mid-range. No directional edge either way.",
-        "MACD histogram is -6.605, meaning short-term momentum is decaying relative to the longer average.",
-        "Trailing SPY by 3.6 points over a month.",
-        "ATR is 5.96% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
+        "SMA20 384.15 and SMA50 382.06 are within 2.5% of each other and RSI 51.5 is mid-range. No directional edge either way.",
+        "MACD histogram is -6.623, meaning short-term momentum is decaying relative to the longer average.",
+        "Trailing SPY by 3.7 points over a month.",
+        "ATR is 5.97% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
       ],
       "factors": [
         {
@@ -5136,28 +5136,28 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 384.17 and SMA50 382.07 are within 2.5% of each other and RSI 51.6 is mid-range. No directional edge either way."
+          "reason": "SMA20 384.15 and SMA50 382.06 are within 2.5% of each other and RSI 51.5 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
-          "value": 51.6,
+          "value": 51.5,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 51.6 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 51.5 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -6.605,
+          "value": -6.623,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -6.605, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -6.623, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -3.6,
+          "value": -3.66,
           "threshold": "> +1.0",
           "points": -0.5,
-          "reason": "Trailing SPY by 3.6 points over a month."
+          "reason": "Trailing SPY by 3.7 points over a month."
         },
         {
           "name": "Volume / slope",
@@ -5168,10 +5168,10 @@
         },
         {
           "name": "Volatility (ATR%)",
-          "value": 5.96,
+          "value": 5.97,
           "threshold": "\u2264 5.0%",
           "points": -0.5,
-          "reason": "ATR is 5.96% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
+          "reason": "ATR is 5.97% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
         }
       ],
       "score_breakdown": {
@@ -5181,13 +5181,13 @@
         "positive": 0,
         "negative": -1.75
       },
-      "sma_20": 384.17,
-      "sma_50": 382.07,
+      "sma_20": 384.15,
+      "sma_50": 382.06,
       "sma_200": 379.82,
       "bollinger": {
-        "upper": 435.81,
-        "mid": 384.17,
-        "lower": 332.52
+        "upper": 435.84,
+        "mid": 384.15,
+        "lower": 332.47
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -5270,25 +5270,25 @@
         364.7,
         349.02,
         347.87,
-        351.12
+        350.84
       ]
     },
     {
       "ticker": "TXN",
-      "price": 279.21,
+      "price": 279.0,
       "signal": "TRIM / SELL",
       "score": -1.75,
       "trend": "Range / Mean-Reverting",
       "rsi": 54.5,
-      "macd_histogram": -0.803,
+      "macd_histogram": -0.816,
       "atr": 15.57,
       "atr_percent": 5.58,
       "rvol": 0.88,
-      "slope_14": -0.046,
-      "performance_1w": -1.06,
-      "performance_1m": -9.88,
-      "performance_3m": 6.51,
-      "relative_strength_1m": -3.32,
+      "slope_14": -0.052,
+      "performance_1w": -1.13,
+      "performance_1m": -9.94,
+      "performance_3m": 6.43,
+      "relative_strength_1m": -3.37,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -5296,9 +5296,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "SMA20 283.12 and SMA50 288.41 are within 2.5% of each other and RSI 54.5 is mid-range. No directional edge either way.",
-        "MACD histogram is -0.803, meaning short-term momentum is decaying relative to the longer average.",
-        "Trailing SPY by 3.3 points over a month.",
+        "SMA20 283.11 and SMA50 288.40 are within 2.5% of each other and RSI 54.5 is mid-range. No directional edge either way.",
+        "MACD histogram is -0.816, meaning short-term momentum is decaying relative to the longer average.",
+        "Trailing SPY by 3.4 points over a month.",
         "ATR is 5.58% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
       ],
       "factors": [
@@ -5307,7 +5307,7 @@
           "value": "Range / Mean-Reverting",
           "threshold": "ordered SMA stack",
           "points": 0.0,
-          "reason": "SMA20 283.12 and SMA50 288.41 are within 2.5% of each other and RSI 54.5 is mid-range. No directional edge either way."
+          "reason": "SMA20 283.11 and SMA50 288.40 are within 2.5% of each other and RSI 54.5 is mid-range. No directional edge either way."
         },
         {
           "name": "RSI-14",
@@ -5318,17 +5318,17 @@
         },
         {
           "name": "MACD histogram",
-          "value": -0.803,
+          "value": -0.816,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.803, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.816, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -3.32,
+          "value": -3.37,
           "threshold": "> +1.0",
           "points": -0.5,
-          "reason": "Trailing SPY by 3.3 points over a month."
+          "reason": "Trailing SPY by 3.4 points over a month."
         },
         {
           "name": "Volume / slope",
@@ -5352,13 +5352,13 @@
         "positive": 0,
         "negative": -1.75
       },
-      "sma_20": 283.12,
-      "sma_50": 288.41,
+      "sma_20": 283.11,
+      "sma_50": 288.4,
       "sma_200": 268.53,
       "bollinger": {
         "upper": 306.59,
-        "mid": 283.12,
-        "lower": 259.65
+        "mid": 283.11,
+        "lower": 259.63
       },
       "earnings_date": "2027-01-26",
       "news": [
@@ -5441,25 +5441,25 @@
         276.17,
         284.52,
         269.79,
-        279.21
+        279.0
       ]
     },
     {
       "ticker": "XOM",
-      "price": 153.6,
+      "price": 153.88,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Downtrend",
-      "rsi": 36.2,
-      "macd_histogram": -0.079,
+      "rsi": 36.7,
+      "macd_histogram": -0.061,
       "atr": 3.33,
       "atr_percent": 2.17,
       "rvol": 0.82,
-      "slope_14": 0.12,
-      "performance_1w": -5.36,
-      "performance_1m": -7.28,
-      "performance_3m": -6.37,
-      "relative_strength_1m": -0.72,
+      "slope_14": 0.128,
+      "performance_1w": -5.19,
+      "performance_1m": -7.11,
+      "performance_3m": -6.2,
+      "relative_strength_1m": -0.54,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -5467,9 +5467,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 153.60 is below SMA20 161.48 and SMA50 168.08. Sellers control the intermediate timeframe.",
-        "RSI 36.2 shows weak momentum. Buyers are absent, not merely quiet.",
-        "MACD histogram is -0.079, meaning short-term momentum is decaying relative to the longer average."
+        "Price 153.88 is below SMA20 161.50 and SMA50 168.08. Sellers control the intermediate timeframe.",
+        "RSI 36.7 shows weak momentum. Buyers are absent, not merely quiet.",
+        "MACD histogram is -0.061, meaning short-term momentum is decaying relative to the longer average."
       ],
       "factors": [
         {
@@ -5477,28 +5477,28 @@
           "value": "Downtrend",
           "threshold": "ordered SMA stack",
           "points": -1.5,
-          "reason": "Price 153.60 is below SMA20 161.48 and SMA50 168.08. Sellers control the intermediate timeframe."
+          "reason": "Price 153.88 is below SMA20 161.50 and SMA50 168.08. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 36.2,
+          "value": 36.7,
           "threshold": "55\u201370 preferred",
           "points": -0.5,
-          "reason": "RSI 36.2 shows weak momentum. Buyers are absent, not merely quiet."
+          "reason": "RSI 36.7 shows weak momentum. Buyers are absent, not merely quiet."
         },
         {
           "name": "MACD histogram",
-          "value": -0.079,
+          "value": -0.061,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.079, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.061, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -0.72,
+          "value": -0.54,
           "threshold": "> +1.0",
           "points": 0.0,
-          "reason": "Roughly in line with SPY (-0.7 points). No relative edge."
+          "reason": "Roughly in line with SPY (-0.5 points). No relative edge."
         },
         {
           "name": "Volume / slope",
@@ -5522,13 +5522,13 @@
         "positive": 0,
         "negative": -2.75
       },
-      "sma_20": 161.48,
+      "sma_20": 161.5,
       "sma_50": 168.08,
       "sma_200": 155.85,
       "bollinger": {
-        "upper": 168.77,
-        "mid": 161.48,
-        "lower": 154.2
+        "upper": 168.72,
+        "mid": 161.5,
+        "lower": 154.27
       },
       "earnings_date": "2027-01-29",
       "news": [
@@ -5611,25 +5611,25 @@
         162.74,
         163.31,
         161.01,
-        153.6
+        153.88
       ]
     },
     {
       "ticker": "JPM",
-      "price": 303.83,
+      "price": 303.65,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Downtrend",
-      "rsi": 41.9,
-      "macd_histogram": -1.459,
+      "rsi": 41.7,
+      "macd_histogram": -1.47,
       "atr": 7.27,
       "atr_percent": 2.39,
       "rvol": 1.27,
-      "slope_14": -1.092,
-      "performance_1w": -4.41,
-      "performance_1m": -11.52,
-      "performance_3m": -12.79,
-      "relative_strength_1m": -4.96,
+      "slope_14": -1.097,
+      "performance_1w": -4.47,
+      "performance_1m": -11.57,
+      "performance_3m": -12.84,
+      "relative_strength_1m": -4.99,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -5637,8 +5637,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 303.83 is below SMA20 319.95 and SMA50 329.93. Sellers control the intermediate timeframe.",
-        "MACD histogram is -1.459, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 303.65 is below SMA20 319.94 and SMA50 329.93. Sellers control the intermediate timeframe.",
+        "MACD histogram is -1.470, meaning short-term momentum is decaying relative to the longer average.",
         "Trailing SPY by 5.0 points over a month."
       ],
       "factors": [
@@ -5647,25 +5647,25 @@
           "value": "Downtrend",
           "threshold": "ordered SMA stack",
           "points": -1.5,
-          "reason": "Price 303.83 is below SMA20 319.95 and SMA50 329.93. Sellers control the intermediate timeframe."
+          "reason": "Price 303.65 is below SMA20 319.94 and SMA50 329.93. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 41.9,
+          "value": 41.7,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 41.9 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 41.7 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -1.459,
+          "value": -1.47,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -1.459, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -1.470, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -4.96,
+          "value": -4.99,
           "threshold": "> +1.0",
           "points": -0.5,
           "reason": "Trailing SPY by 5.0 points over a month."
@@ -5692,13 +5692,13 @@
         "positive": 0,
         "negative": -2.75
       },
-      "sma_20": 319.95,
+      "sma_20": 319.94,
       "sma_50": 329.93,
       "sma_200": 323.75,
       "bollinger": {
-        "upper": 340.53,
-        "mid": 319.95,
-        "lower": 299.36
+        "upper": 340.55,
+        "mid": 319.94,
+        "lower": 299.32
       },
       "earnings_date": "2027-01-14",
       "news": [
@@ -5781,12 +5781,12 @@
         311.53,
         312.69,
         303.18,
-        303.83
+        303.65
       ]
     },
     {
       "ticker": "PEP",
-      "price": 135.05,
+      "price": 135.04,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Breakdown",
@@ -5795,11 +5795,11 @@
       "atr": 2.49,
       "atr_percent": 1.85,
       "rvol": 1.28,
-      "slope_14": -0.531,
+      "slope_14": -0.532,
       "performance_1w": -2.26,
       "performance_1m": -5.17,
-      "performance_3m": 0.12,
-      "relative_strength_1m": 1.39,
+      "performance_3m": 0.11,
+      "relative_strength_1m": 1.4,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -5807,7 +5807,7 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 135.05 is below SMA20 139.43, SMA50 135.39 and SMA200 140.31 simultaneously. That is a full structural breakdown, not a dip.",
+        "Price 135.04 is below SMA20 139.43, SMA50 135.39 and SMA200 140.31 simultaneously. That is a full structural breakdown, not a dip.",
         "RSI 36.6 shows weak momentum. Buyers are absent, not merely quiet.",
         "MACD histogram is -0.952, meaning short-term momentum is decaying relative to the longer average.",
         "Beating SPY by 1.4 points over a month \u2014 mild outperformance."
@@ -5818,7 +5818,7 @@
           "value": "Breakdown",
           "threshold": "ordered SMA stack",
           "points": -2.0,
-          "reason": "Price 135.05 is below SMA20 139.43, SMA50 135.39 and SMA200 140.31 simultaneously. That is a full structural breakdown, not a dip."
+          "reason": "Price 135.04 is below SMA20 139.43, SMA50 135.39 and SMA200 140.31 simultaneously. That is a full structural breakdown, not a dip."
         },
         {
           "name": "RSI-14",
@@ -5836,7 +5836,7 @@
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": 1.39,
+          "value": 1.4,
           "threshold": "> +1.0",
           "points": 0.5,
           "reason": "Beating SPY by 1.4 points over a month \u2014 mild outperformance."
@@ -5952,25 +5952,25 @@
         137.1,
         136.46,
         134.17,
-        135.05
+        135.04
       ]
     },
     {
       "ticker": "WFC",
-      "price": 76.47,
+      "price": 76.43,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Downtrend",
-      "rsi": 40.1,
-      "macd_histogram": -0.468,
+      "rsi": 40.0,
+      "macd_histogram": -0.47,
       "atr": 2.06,
       "atr_percent": 2.7,
       "rvol": 1.35,
-      "slope_14": -0.307,
-      "performance_1w": -5.11,
-      "performance_1m": -10.87,
-      "performance_3m": -13.29,
-      "relative_strength_1m": -4.32,
+      "slope_14": -0.308,
+      "performance_1w": -5.16,
+      "performance_1m": -10.91,
+      "performance_3m": -13.33,
+      "relative_strength_1m": -4.34,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -5978,8 +5978,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 76.47 is below SMA20 80.82 and SMA50 82.09. Sellers control the intermediate timeframe.",
-        "MACD histogram is -0.468, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 76.43 is below SMA20 80.82 and SMA50 82.09. Sellers control the intermediate timeframe.",
+        "MACD histogram is -0.470, meaning short-term momentum is decaying relative to the longer average.",
         "Trailing SPY by 4.3 points over a month."
       ],
       "factors": [
@@ -5988,25 +5988,25 @@
           "value": "Downtrend",
           "threshold": "ordered SMA stack",
           "points": -1.5,
-          "reason": "Price 76.47 is below SMA20 80.82 and SMA50 82.09. Sellers control the intermediate timeframe."
+          "reason": "Price 76.43 is below SMA20 80.82 and SMA50 82.09. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 40.1,
+          "value": 40.0,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 40.1 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 40.0 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -0.468,
+          "value": -0.47,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.468, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.470, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -4.32,
+          "value": -4.34,
           "threshold": "> +1.0",
           "points": -0.5,
           "reason": "Trailing SPY by 4.3 points over a month."
@@ -6039,7 +6039,7 @@
       "bollinger": {
         "upper": 85.34,
         "mid": 80.82,
-        "lower": 76.31
+        "lower": 76.3
       },
       "earnings_date": "2027-01-14",
       "news": [
@@ -6122,25 +6122,25 @@
         79.4,
         79.37,
         76.81,
-        76.47
+        76.43
       ]
     },
     {
       "ticker": "INTC",
-      "price": 55.06,
+      "price": 55.03,
       "signal": "AVOID",
       "score": -2.75,
       "trend": "Breakdown",
-      "rsi": 54.5,
-      "macd_histogram": 0.973,
+      "rsi": 54.4,
+      "macd_histogram": 0.972,
       "atr": 4.22,
-      "atr_percent": 7.66,
+      "atr_percent": 7.67,
       "rvol": 0.83,
-      "slope_14": -0.199,
-      "performance_1w": -5.9,
-      "performance_1m": -11.91,
-      "performance_3m": -43.35,
-      "relative_strength_1m": -5.35,
+      "slope_14": -0.2,
+      "performance_1w": -5.95,
+      "performance_1m": -11.95,
+      "performance_3m": -43.38,
+      "relative_strength_1m": -5.37,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -6148,10 +6148,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 55.06 is below SMA20 56.95, SMA50 74.29 and SMA200 88.33 simultaneously. That is a full structural breakdown, not a dip.",
-        "MACD histogram is +0.973, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
+        "Price 55.03 is below SMA20 56.95, SMA50 74.29 and SMA200 88.33 simultaneously. That is a full structural breakdown, not a dip.",
+        "MACD histogram is +0.972, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building.",
         "Lagging SPY by 5.4 points over a month. Relative weakness of that size is a distribution tell.",
-        "ATR is 7.66% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
+        "ATR is 7.67% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
       ],
       "factors": [
         {
@@ -6159,25 +6159,25 @@
           "value": "Breakdown",
           "threshold": "ordered SMA stack",
           "points": -2.0,
-          "reason": "Price 55.06 is below SMA20 56.95, SMA50 74.29 and SMA200 88.33 simultaneously. That is a full structural breakdown, not a dip."
+          "reason": "Price 55.03 is below SMA20 56.95, SMA50 74.29 and SMA200 88.33 simultaneously. That is a full structural breakdown, not a dip."
         },
         {
           "name": "RSI-14",
-          "value": 54.5,
+          "value": 54.4,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 54.5 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 54.4 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": 0.973,
+          "value": 0.972,
           "threshold": "> 0",
           "points": 0.75,
-          "reason": "MACD histogram is +0.973, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
+          "reason": "MACD histogram is +0.972, meaning the 12-period EMA is accelerating away from the 26-period EMA. Momentum is building."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -5.35,
+          "value": -5.37,
           "threshold": "> +1.0",
           "points": -1.0,
           "reason": "Lagging SPY by 5.4 points over a month. Relative weakness of that size is a distribution tell."
@@ -6191,10 +6191,10 @@
         },
         {
           "name": "Volatility (ATR%)",
-          "value": 7.66,
+          "value": 7.67,
           "threshold": "\u2264 5.0%",
           "points": -0.5,
-          "reason": "ATR is 7.66% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
+          "reason": "ATR is 7.67% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
         }
       ],
       "score_breakdown": {
@@ -6293,25 +6293,25 @@
         55.35,
         57.55,
         53.28,
-        55.06
+        55.03
       ]
     },
     {
       "ticker": "MSFT",
-      "price": 442.27,
+      "price": 441.9,
       "signal": "AVOID",
       "score": -3.75,
       "trend": "Downtrend",
-      "rsi": 33.6,
-      "macd_histogram": -3.629,
+      "rsi": 33.4,
+      "macd_histogram": -3.652,
       "atr": 15.64,
       "atr_percent": 3.54,
       "rvol": 0.95,
-      "slope_14": -4.136,
-      "performance_1w": -1.72,
-      "performance_1m": -14.97,
-      "performance_3m": -12.32,
-      "relative_strength_1m": -8.41,
+      "slope_14": -4.147,
+      "performance_1w": -1.8,
+      "performance_1m": -15.04,
+      "performance_3m": -12.4,
+      "relative_strength_1m": -8.46,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -6319,10 +6319,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 442.27 is below SMA20 482.01 and SMA50 510.39. Sellers control the intermediate timeframe.",
-        "RSI 33.6 shows weak momentum. Buyers are absent, not merely quiet.",
-        "MACD histogram is -3.629, meaning short-term momentum is decaying relative to the longer average.",
-        "Lagging SPY by 8.4 points over a month. Relative weakness of that size is a distribution tell."
+        "Price 441.90 is below SMA20 481.99 and SMA50 510.38. Sellers control the intermediate timeframe.",
+        "RSI 33.4 shows weak momentum. Buyers are absent, not merely quiet.",
+        "MACD histogram is -3.652, meaning short-term momentum is decaying relative to the longer average.",
+        "Lagging SPY by 8.5 points over a month. Relative weakness of that size is a distribution tell."
       ],
       "factors": [
         {
@@ -6330,28 +6330,28 @@
           "value": "Downtrend",
           "threshold": "ordered SMA stack",
           "points": -1.5,
-          "reason": "Price 442.27 is below SMA20 482.01 and SMA50 510.39. Sellers control the intermediate timeframe."
+          "reason": "Price 441.90 is below SMA20 481.99 and SMA50 510.38. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 33.6,
+          "value": 33.4,
           "threshold": "55\u201370 preferred",
           "points": -0.5,
-          "reason": "RSI 33.6 shows weak momentum. Buyers are absent, not merely quiet."
+          "reason": "RSI 33.4 shows weak momentum. Buyers are absent, not merely quiet."
         },
         {
           "name": "MACD histogram",
-          "value": -3.629,
+          "value": -3.652,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -3.629, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -3.652, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -8.41,
+          "value": -8.46,
           "threshold": "> +1.0",
           "points": -1.0,
-          "reason": "Lagging SPY by 8.4 points over a month. Relative weakness of that size is a distribution tell."
+          "reason": "Lagging SPY by 8.5 points over a month. Relative weakness of that size is a distribution tell."
         },
         {
           "name": "Volume / slope",
@@ -6375,13 +6375,13 @@
         "positive": 0,
         "negative": -3.75
       },
-      "sma_20": 482.01,
-      "sma_50": 510.39,
-      "sma_200": 447.14,
+      "sma_20": 481.99,
+      "sma_50": 510.38,
+      "sma_200": 447.13,
       "bollinger": {
-        "upper": 529.14,
-        "mid": 482.01,
-        "lower": 434.88
+        "upper": 529.19,
+        "mid": 481.99,
+        "lower": 434.79
       },
       "earnings_date": "2027-01-27",
       "news": [
@@ -6464,25 +6464,25 @@
         476.88,
         457.89,
         441.6,
-        442.27
+        441.9
       ]
     },
     {
       "ticker": "AMD",
-      "price": 421.68,
+      "price": 420.69,
       "signal": "AVOID",
       "score": -3.75,
       "trend": "Downtrend",
-      "rsi": 49.6,
-      "macd_histogram": -0.756,
+      "rsi": 49.4,
+      "macd_histogram": -0.82,
       "atr": 34.02,
-      "atr_percent": 8.07,
+      "atr_percent": 8.09,
       "rvol": 0.7,
-      "slope_14": -0.506,
-      "performance_1w": -6.53,
-      "performance_1m": -23.73,
-      "performance_3m": -14.54,
-      "relative_strength_1m": -17.17,
+      "slope_14": -0.534,
+      "performance_1w": -6.75,
+      "performance_1m": -23.91,
+      "performance_3m": -14.74,
+      "relative_strength_1m": -17.33,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -6490,10 +6490,10 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 421.68 is below SMA20 454.41 and SMA50 511.72. Sellers control the intermediate timeframe.",
-        "MACD histogram is -0.756, meaning short-term momentum is decaying relative to the longer average.",
-        "Lagging SPY by 17.2 points over a month. Relative weakness of that size is a distribution tell.",
-        "ATR is 8.07% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
+        "Price 420.69 is below SMA20 454.36 and SMA50 511.70. Sellers control the intermediate timeframe.",
+        "MACD histogram is -0.820, meaning short-term momentum is decaying relative to the longer average.",
+        "Lagging SPY by 17.3 points over a month. Relative weakness of that size is a distribution tell.",
+        "ATR is 8.09% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
       ],
       "factors": [
         {
@@ -6501,28 +6501,28 @@
           "value": "Downtrend",
           "threshold": "ordered SMA stack",
           "points": -1.5,
-          "reason": "Price 421.68 is below SMA20 454.41 and SMA50 511.72. Sellers control the intermediate timeframe."
+          "reason": "Price 420.69 is below SMA20 454.36 and SMA50 511.70. Sellers control the intermediate timeframe."
         },
         {
           "name": "RSI-14",
-          "value": 49.6,
+          "value": 49.4,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 49.6 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 49.4 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -0.756,
+          "value": -0.82,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.756, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.820, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -17.17,
+          "value": -17.33,
           "threshold": "> +1.0",
           "points": -1.0,
-          "reason": "Lagging SPY by 17.2 points over a month. Relative weakness of that size is a distribution tell."
+          "reason": "Lagging SPY by 17.3 points over a month. Relative weakness of that size is a distribution tell."
         },
         {
           "name": "Volume / slope",
@@ -6533,10 +6533,10 @@
         },
         {
           "name": "Volatility (ATR%)",
-          "value": 8.07,
+          "value": 8.09,
           "threshold": "\u2264 5.0%",
           "points": -0.5,
-          "reason": "ATR is 8.07% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
+          "reason": "ATR is 8.09% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
         }
       ],
       "score_breakdown": {
@@ -6546,13 +6546,13 @@
         "positive": 0,
         "negative": -3.75
       },
-      "sma_20": 454.41,
-      "sma_50": 511.72,
-      "sma_200": 445.82,
+      "sma_20": 454.36,
+      "sma_50": 511.7,
+      "sma_200": 445.81,
       "bollinger": {
-        "upper": 535.96,
-        "mid": 454.41,
-        "lower": 372.86
+        "upper": 535.99,
+        "mid": 454.36,
+        "lower": 372.73
       },
       "earnings_date": "2027-02-02",
       "news": [
@@ -6635,25 +6635,25 @@
         418.96,
         437.85,
         407.45,
-        421.68
+        420.69
       ]
     },
     {
       "ticker": "QCOM",
-      "price": 156.71,
+      "price": 156.65,
       "signal": "AVOID",
       "score": -3.75,
       "trend": "Breakdown",
-      "rsi": 54.9,
-      "macd_histogram": -0.917,
+      "rsi": 54.8,
+      "macd_histogram": -0.921,
       "atr": 8.13,
       "atr_percent": 5.19,
       "rvol": 0.81,
-      "slope_14": -1.176,
-      "performance_1w": -3.25,
-      "performance_1m": -10.75,
-      "performance_3m": -12.53,
-      "relative_strength_1m": -4.2,
+      "slope_14": -1.177,
+      "performance_1w": -3.28,
+      "performance_1m": -10.79,
+      "performance_3m": -12.56,
+      "relative_strength_1m": -4.21,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -6661,8 +6661,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 156.71 is below SMA20 163.35, SMA50 169.62 and SMA200 170.40 simultaneously. That is a full structural breakdown, not a dip.",
-        "MACD histogram is -0.917, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 156.65 is below SMA20 163.35, SMA50 169.62 and SMA200 170.40 simultaneously. That is a full structural breakdown, not a dip.",
+        "MACD histogram is -0.921, meaning short-term momentum is decaying relative to the longer average.",
         "Trailing SPY by 4.2 points over a month.",
         "ATR is 5.19% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
       ],
@@ -6672,25 +6672,25 @@
           "value": "Breakdown",
           "threshold": "ordered SMA stack",
           "points": -2.0,
-          "reason": "Price 156.71 is below SMA20 163.35, SMA50 169.62 and SMA200 170.40 simultaneously. That is a full structural breakdown, not a dip."
+          "reason": "Price 156.65 is below SMA20 163.35, SMA50 169.62 and SMA200 170.40 simultaneously. That is a full structural breakdown, not a dip."
         },
         {
           "name": "RSI-14",
-          "value": 54.9,
+          "value": 54.8,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 54.9 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 54.8 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -0.917,
+          "value": -0.921,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.917, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.921, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -4.2,
+          "value": -4.21,
           "threshold": "> +1.0",
           "points": -0.5,
           "reason": "Trailing SPY by 4.2 points over a month."
@@ -6723,7 +6723,7 @@
       "bollinger": {
         "upper": 177.58,
         "mid": 163.35,
-        "lower": 149.12
+        "lower": 149.11
       },
       "earnings_date": "2027-02-03",
       "news": [
@@ -6806,12 +6806,12 @@
         156.7,
         160.97,
         151.96,
-        156.71
+        156.65
       ]
     },
     {
       "ticker": "NVDA",
-      "price": 128.25,
+      "price": 128.24,
       "signal": "AVOID",
       "score": -4.25,
       "trend": "Breakdown",
@@ -6822,9 +6822,9 @@
       "rvol": 0.73,
       "slope_14": -2.748,
       "performance_1w": -7.61,
-      "performance_1m": -26.06,
+      "performance_1m": -26.07,
       "performance_3m": -39.11,
-      "relative_strength_1m": -19.5,
+      "relative_strength_1m": -19.49,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -6832,7 +6832,7 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 128.25 is below SMA20 145.60, SMA50 184.59 and SMA200 199.70 simultaneously. That is a full structural breakdown, not a dip.",
+        "Price 128.24 is below SMA20 145.60, SMA50 184.59 and SMA200 199.70 simultaneously. That is a full structural breakdown, not a dip.",
         "MACD histogram is -0.256, meaning short-term momentum is decaying relative to the longer average.",
         "Lagging SPY by 19.5 points over a month. Relative weakness of that size is a distribution tell.",
         "ATR is 8.76% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
@@ -6843,7 +6843,7 @@
           "value": "Breakdown",
           "threshold": "ordered SMA stack",
           "points": -2.0,
-          "reason": "Price 128.25 is below SMA20 145.60, SMA50 184.59 and SMA200 199.70 simultaneously. That is a full structural breakdown, not a dip."
+          "reason": "Price 128.24 is below SMA20 145.60, SMA50 184.59 and SMA200 199.70 simultaneously. That is a full structural breakdown, not a dip."
         },
         {
           "name": "RSI-14",
@@ -6861,7 +6861,7 @@
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -19.5,
+          "value": -19.49,
           "threshold": "> +1.0",
           "points": -1.0,
           "reason": "Lagging SPY by 19.5 points over a month. Relative weakness of that size is a distribution tell."
@@ -6977,25 +6977,25 @@
         129.86,
         132.82,
         125.57,
-        128.25
+        128.24
       ]
     },
     {
       "ticker": "ADBE",
-      "price": 206.65,
+      "price": 206.76,
       "signal": "AVOID",
       "score": -4.25,
       "trend": "Breakdown",
-      "rsi": 41.3,
-      "macd_histogram": -1.581,
+      "rsi": 41.4,
+      "macd_histogram": -1.574,
       "atr": 8.73,
       "atr_percent": 4.22,
       "rvol": 3.16,
-      "slope_14": -2.049,
-      "performance_1w": -5.47,
-      "performance_1m": -13.03,
-      "performance_3m": -22.2,
-      "relative_strength_1m": -6.47,
+      "slope_14": -2.046,
+      "performance_1w": -5.41,
+      "performance_1m": -12.98,
+      "performance_3m": -22.15,
+      "relative_strength_1m": -6.4,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -7003,9 +7003,9 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 206.65 is below SMA20 223.85, SMA50 237.00 and SMA200 243.58 simultaneously. That is a full structural breakdown, not a dip.",
-        "MACD histogram is -1.581, meaning short-term momentum is decaying relative to the longer average.",
-        "Lagging SPY by 6.5 points over a month. Relative weakness of that size is a distribution tell.",
+        "Price 206.76 is below SMA20 223.85, SMA50 237.00 and SMA200 243.58 simultaneously. That is a full structural breakdown, not a dip.",
+        "MACD histogram is -1.574, meaning short-term momentum is decaying relative to the longer average.",
+        "Lagging SPY by 6.4 points over a month. Relative weakness of that size is a distribution tell.",
         "Volume is 3.16x average but the 14-session slope is negative. Heavy volume into falling prices is distribution."
       ],
       "factors": [
@@ -7014,28 +7014,28 @@
           "value": "Breakdown",
           "threshold": "ordered SMA stack",
           "points": -2.0,
-          "reason": "Price 206.65 is below SMA20 223.85, SMA50 237.00 and SMA200 243.58 simultaneously. That is a full structural breakdown, not a dip."
+          "reason": "Price 206.76 is below SMA20 223.85, SMA50 237.00 and SMA200 243.58 simultaneously. That is a full structural breakdown, not a dip."
         },
         {
           "name": "RSI-14",
-          "value": 41.3,
+          "value": 41.4,
           "threshold": "55\u201370 preferred",
           "points": 0.0,
-          "reason": "RSI 41.3 is neutral. Neither momentum nor oversold."
+          "reason": "RSI 41.4 is neutral. Neither momentum nor oversold."
         },
         {
           "name": "MACD histogram",
-          "value": -1.581,
+          "value": -1.574,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -1.581, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -1.574, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -6.47,
+          "value": -6.4,
           "threshold": "> +1.0",
           "points": -1.0,
-          "reason": "Lagging SPY by 6.5 points over a month. Relative weakness of that size is a distribution tell."
+          "reason": "Lagging SPY by 6.4 points over a month. Relative weakness of that size is a distribution tell."
         },
         {
           "name": "Volume / slope",
@@ -7063,9 +7063,9 @@
       "sma_50": 237.0,
       "sma_200": 243.58,
       "bollinger": {
-        "upper": 246.39,
+        "upper": 246.38,
         "mid": 223.85,
-        "lower": 201.31
+        "lower": 201.33
       },
       "earnings_date": "2027-03-11",
       "news": [
@@ -7148,7 +7148,7 @@
         220.58,
         208.1,
         204.02,
-        206.65
+        206.76
       ]
     },
     {
@@ -7166,7 +7166,7 @@
       "performance_1w": -7.8,
       "performance_1m": -23.78,
       "performance_3m": -35.84,
-      "relative_strength_1m": -17.22,
+      "relative_strength_1m": -17.2,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -7204,7 +7204,7 @@
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -17.22,
+          "value": -17.2,
           "threshold": "> +1.0",
           "points": -1.0,
           "reason": "Lagging SPY by 17.2 points over a month. Relative weakness of that size is a distribution tell."
@@ -7325,20 +7325,20 @@
     },
     {
       "ticker": "ORCL",
-      "price": 98.99,
+      "price": 99.0,
       "signal": "AVOID",
       "score": -4.25,
       "trend": "Breakdown",
       "rsi": 48.0,
-      "macd_histogram": -0.254,
+      "macd_histogram": -0.253,
       "atr": 6.55,
       "atr_percent": 6.61,
       "rvol": 1.16,
       "slope_14": -1.218,
-      "performance_1w": 1.51,
+      "performance_1w": 1.52,
       "performance_1m": -22.89,
-      "performance_3m": -31.38,
-      "relative_strength_1m": -16.33,
+      "performance_3m": -31.37,
+      "relative_strength_1m": -16.31,
       "entry_zone": {
         "low": 0.0,
         "high": 0.0
@@ -7346,8 +7346,8 @@
       "stop_loss": 0.0,
       "target": 0.0,
       "why": [
-        "Price 98.99 is below SMA20 106.92, SMA50 121.33 and SMA200 148.91 simultaneously. That is a full structural breakdown, not a dip.",
-        "MACD histogram is -0.254, meaning short-term momentum is decaying relative to the longer average.",
+        "Price 99.00 is below SMA20 106.92, SMA50 121.33 and SMA200 148.91 simultaneously. That is a full structural breakdown, not a dip.",
+        "MACD histogram is -0.253, meaning short-term momentum is decaying relative to the longer average.",
         "Lagging SPY by 16.3 points over a month. Relative weakness of that size is a distribution tell.",
         "ATR is 6.61% of price. Daily swings that wide force smaller position sizes and widen stop distance, so the same thesis carries more risk."
       ],
@@ -7357,7 +7357,7 @@
           "value": "Breakdown",
           "threshold": "ordered SMA stack",
           "points": -2.0,
-          "reason": "Price 98.99 is below SMA20 106.92, SMA50 121.33 and SMA200 148.91 simultaneously. That is a full structural breakdown, not a dip."
+          "reason": "Price 99.00 is below SMA20 106.92, SMA50 121.33 and SMA200 148.91 simultaneously. That is a full structural breakdown, not a dip."
         },
         {
           "name": "RSI-14",
@@ -7368,14 +7368,14 @@
         },
         {
           "name": "MACD histogram",
-          "value": -0.254,
+          "value": -0.253,
           "threshold": "> 0",
           "points": -0.75,
-          "reason": "MACD histogram is -0.254, meaning short-term momentum is decaying relative to the longer average."
+          "reason": "MACD histogram is -0.253, meaning short-term momentum is decaying relative to the longer average."
         },
         {
           "name": "Relative strength vs SPY (1M)",
-          "value": -16.33,
+          "value": -16.31,
           "threshold": "> +1.0",
           "points": -1.0,
           "reason": "Lagging SPY by 16.3 points over a month. Relative weakness of that size is a distribution tell."
@@ -7491,7 +7491,7 @@
         97.18,
         99.35,
         96.76,
-        98.99
+        99.0
       ]
     }
   ]

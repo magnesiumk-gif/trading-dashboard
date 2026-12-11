@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T13:51:07.399472-05:00",
+  "last_updated": "2026-12-11T18:53:28.512125+00:00",
   "items": [
     {
       "ticker": "AAPL",
@@ -255,6 +255,13 @@
     },
     {
       "ticker": "V",
+      "title": "Visa Just Posted Record Revenue. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-just-posted-record-revenue-184742201.html",
+      "published": 1797014862
+    },
+    {
+      "ticker": "V",
       "title": "Liberty All-Star\u00ae Equity Fund November 2026 Monthly Update",
       "publisher": "Business Wire",
       "link": "https://finance.yahoo.com/markets/stocks/articles/liberty-star-equity-fund-november-163500176.html",
@@ -266,13 +273,6 @@
       "publisher": "Investor's Business Daily",
       "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html",
       "published": 1797006766
-    },
-    {
-      "ticker": "V",
-      "title": "Liberty All-Star\u00ae Growth Fund, Inc. November 2026 Monthly Update",
-      "publisher": "Business Wire",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/liberty-star-growth-fund-inc-161800732.html",
-      "published": 1797005880
     },
     {
       "ticker": "PG",
