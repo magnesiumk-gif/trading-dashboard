@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T18:53:28.512125+00:00",
+  "last_updated": "2026-12-11T14:06:06.188066-05:00",
   "items": [
     {
       "ticker": "AAPL",
@@ -45,6 +45,13 @@
     },
     {
       "ticker": "GOOGL",
+      "title": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/stocks/article/move-over-humans-waymo-robotaxis-have-95-fewer-injury-claims-than-human-drivers-swiss-re-finds-185955505.html",
+      "published": 1797015595
+    },
+    {
+      "ticker": "GOOGL",
       "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
       "publisher": "24/7 Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
@@ -56,13 +63,6 @@
       "publisher": "24/7 Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-climbs-8-citi-says-180837542.html",
       "published": 1797012517
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Why Alphabet Stock Dropped on Friday",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-alphabet-stock-dropped-friday-175959910.html",
-      "published": 1797011999
     },
     {
       "ticker": "AMZN",
@@ -87,6 +87,13 @@
     },
     {
       "ticker": "NVDA",
+      "title": "Washington Is Learning From Brussels\u2019 Mistake on Chinese EVs",
+      "publisher": "Moby",
+      "link": "https://finance.yahoo.com/economy/policy/articles/washington-learning-brussels-mistake-chinese-184820269.html",
+      "published": 1797014900
+    },
+    {
+      "ticker": "NVDA",
       "title": "Stock market today: Dow, S&P 500, Nasdaq rise as falling oil prices offset AI jitters",
       "publisher": "Yahoo Finance",
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
@@ -98,13 +105,6 @@
       "publisher": "Yahoo Finance",
       "link": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
       "published": 1797014169
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Sector Update: Tech Stocks Gain Friday Afternoon",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-gain-friday-183526096.html",
-      "published": 1797014126
     },
     {
       "ticker": "META",
@@ -129,6 +129,13 @@
     },
     {
       "ticker": "TSLA",
+      "title": "Move over, humans: Waymo robotaxis have 95% fewer injury claims than human drivers, Swiss Re finds",
+      "publisher": "Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/stocks/article/move-over-humans-waymo-robotaxis-have-95-fewer-injury-claims-than-human-drivers-swiss-re-finds-185955505.html",
+      "published": 1797015595
+    },
+    {
+      "ticker": "TSLA",
       "title": "Tesla Stock Is Having a Terrible Week but Worth Buying at This Level",
       "publisher": "Barrons.com",
       "link": "https://finance.yahoo.com/m/2e852494-2bf5-3a97-b148-5cd8818d400b/tesla-stock-is-having-a.html",
@@ -140,13 +147,6 @@
       "publisher": "Motley Fool",
       "link": "https://finance.yahoo.com/technology/ai/articles/spacex-vs-tesla-could-only-182001214.html",
       "published": 1797013201
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Rivian Rises 6% as Stifel Stands by Its $22 Target, Days After the Stock Fell on Its Robotaxi Reveal With Uber",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rivian-rises-6-stifel-stands-181138646.html",
-      "published": 1797012698
     },
     {
       "ticker": "UNH",
