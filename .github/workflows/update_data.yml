@@ -2,12 +2,17 @@ name: Update Market Data
 
 on:
   schedule:
-    # Every 30 minutes during US market hours
+    # Every 30 minutes during US market hours (13:30-20:30 UTC, Mon-Fri)
     - cron: '*/30 13-20 * * 1-5'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+# Never let two runs race each other's commit
+concurrency:
+  group: update-market-data
+  cancel-in-progress: false
 
 jobs:
   update-data:
@@ -47,9 +52,25 @@ jobs:
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
         git config --local user.name "github-actions[bot]"
         git add data/*.json
+
         if git diff --staged --quiet; then
-          echo "No changes to commit"
-        else
-          git commit -m "Update market data - $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
-          git push
+          echo "No data changes to commit"
+          exit 0
         fi
+
+        git commit -m "Update market data - $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+
+        # Rebase and retry: another push (manual or overlapping run) may win the race
+        for i in 1 2 3 4 5; do
+          if git push; then
+            echo "pushed on attempt $i"
+            exit 0
+          fi
+          echo "push rejected, rebasing onto origin/main (attempt $i)"
+          git fetch origin main
+          git rebase origin/main || { git rebase --abort; exit 1; }
+          sleep 5
+        done
+
+        echo "push failed after 5 attempts"
+        exit 1
