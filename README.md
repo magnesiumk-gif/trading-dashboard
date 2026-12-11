@@ -48,6 +48,8 @@ For each ticker in the universe:
 
 ### 1. Create the repo and push
 
+The repo already exists at `https://github.com/magnesiumk-gif/trading-dashboard` with the dashboard, pipeline, and 44-ticker data published. Steps below are for rebuilding from scratch.
+
 ```bash
 gh repo create trading-dashboard --public --source=. --remote=origin --push
 ```
@@ -59,15 +61,11 @@ Live at `https://<user>.github.io/trading-dashboard/`.
 
 ### 3. Allow the workflow to commit
 
-**Settings → Actions → General → Workflow permissions → Read and write permissions → Save.**
-
-Without this the pipeline runs but cannot push refreshed JSON back to the repo.
+Only relevant once `.github/workflows/update_data.yml` is on the remote. **Settings → Actions → General → Workflow permissions → Read and write permissions → Save.** Without this the pipeline runs but cannot push refreshed JSON back.
 
 ### 4. Run it once by hand
 
-**Actions → Update Market Data → Run workflow.**
-
-Takes ~1 min for 45 tickers. Then reload the Pages URL.
+**Actions → Update Market Data → Run workflow.** Requires the workflow file to be on the remote first.
 
 ---
 
@@ -96,9 +94,28 @@ Extra tickers are appended to the built-in 45-name universe (deduplicated).
 
 ## Schedule
 
-`.github/workflows/update_data.yml` runs `*/30 13-20 * * 1-5` — every 30 minutes, 13:30–20:30 UTC, weekdays. That covers US market hours including both DST offsets.
+**Currently active:** a local automation runs `scripts/refresh_and_push.py` every 30 minutes during US market hours (`35 13-20 * * 1-5`, America/New_York) and pushes only `data/*.json` to `main`. Pages rebuilds on push.
 
-Cron is UTC and does not shift with daylight saving, so in winter the window starts an hour after the open and in summer an hour before. For weekly swing decisions this is irrelevant. For intraday precision you would use an exchange calendar instead.
+**Why not GitHub Actions:** `.github/workflows/update_data.yml` is included in this repo, but committing it requires a token with the `workflow` scope. The OAuth credential in use here has `repo`, `gist`, `read:org` only, so GitHub rejects any push that touches `.github/workflows/`. The Action is therefore **not** in the remote repo and will not run until the file is added by a credential that has that scope.
+
+To switch to CI-based refreshing, either:
+
+- authorize the missing scope — `gh auth refresh -h github.com -s workflow` (interactive), then push the workflow file; or
+- paste the file into the GitHub web editor at `.github/workflows/update_data.yml` (web edits bypass the OAuth scope restriction).
+
+Once it lands there, also set **Settings → Actions → General → Workflow permissions → Read and write** so the job can commit back.
+
+Cron is UTC and does not shift with daylight saving, so a UTC schedule drifts an hour relative to the market twice a year. The local automation avoids this by running on an `America/New_York` cron with a real exchange-hours window.
+
+---
+
+## Manual refresh
+
+```bash
+python scripts/refresh_and_push.py
+```
+
+Runs the pipeline, validates that all four JSON files parse and are non-empty, commits only `data/`, and pushes. Exit `0` = pushed, `2` = nothing changed, `1` = failure. This is exactly what the scheduled automation invokes, so a manual run is a faithful test of the schedule.
 
 ---
 
@@ -133,9 +150,10 @@ Nothing here is financial advice, and the scoring model is a deterministic rules
 ```
 index.html                      dashboard (single file, no build step)
 scripts/fetch_market_data.py    pipeline
+scripts/refresh_and_push.py     pipeline + validate + commit + push
 scripts/requirements.txt        yfinance, pandas, numpy, requests
-.github/workflows/update_data.yml
-data/*.json                     generated; committed by the Action
+.github/workflows/update_data.yml   included, not yet on the remote (see Schedule)
+data/*.json                     generated; committed on each refresh
 watchlist.json                  universe + liquidity config
 active_positions.json           seed template (not live state)
 ```
