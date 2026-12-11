@@ -1,47 +1,47 @@
 {
-  "last_updated": "2026-12-11T13:21:55.064218-05:00",
+  "last_updated": "2026-12-11T13:35:58.887374-05:00",
   "benchmarks": [
     {
       "symbol": "SPY",
-      "price": 709.26,
-      "change_1d": 0.82,
-      "change_1w": -2.58
+      "price": 709.79,
+      "change_1d": 0.89,
+      "change_1w": -2.51
     },
     {
       "symbol": "QQQ",
-      "price": 643.04,
-      "change_1d": 1.65,
-      "change_1w": -1.74
+      "price": 643.86,
+      "change_1d": 1.78,
+      "change_1w": -1.61
     },
     {
       "symbol": "IWM",
-      "price": 265.33,
-      "change_1d": 0.46,
-      "change_1w": -3.79
+      "price": 265.14,
+      "change_1d": 0.38,
+      "change_1w": -3.87
     },
     {
       "symbol": "^VIX",
-      "price": 23.1,
-      "change_1d": -11.93,
-      "change_1w": 6.6
+      "price": 23.05,
+      "change_1d": -12.12,
+      "change_1w": 6.37
     },
     {
       "symbol": "GLD",
-      "price": 340.86,
-      "change_1d": 0.8,
+      "price": 340.89,
+      "change_1d": 0.81,
       "change_1w": -1.74
     }
   ],
   "breadth": {
     "counts": {
-      "STRONG BUY": 6,
-      "ACCUMULATE": 7,
+      "STRONG BUY": 5,
+      "ACCUMULATE": 8,
       "WATCH": 7,
       "NEUTRAL": 7,
       "TRIM / SELL": 5,
       "AVOID": 12
     },
     "pct_above_sma50": 40.9,
-    "avg_score": -0.12
+    "avg_score": -0.17
   }
 }

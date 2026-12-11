@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-11T13:21:55.064218-05:00",
+  "last_updated": "2026-12-11T13:35:58.887374-05:00",
   "items": [
+    {
+      "ticker": "AAPL",
+      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
+      "published": 1797013372
+    },
     {
       "ticker": "AAPL",
       "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
@@ -16,11 +23,18 @@
       "published": 1797010250
     },
     {
-      "ticker": "AAPL",
-      "title": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/31-berkshires-portfolio-invested-apple-172002525.html",
-      "published": 1797009602
+      "ticker": "MSFT",
+      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
+      "published": 1797013372
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Microsoft Takes on OpenAI With AI That Costs 90% Less \u2014 Who Will Win the Coding Race?",
+      "publisher": "Benzinga Prediction Markets",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-takes-openai-ai-costs-181924976.html",
+      "published": 1797013164
     },
     {
       "ticker": "MSFT",
@@ -30,18 +44,11 @@
       "published": 1797012312
     },
     {
-      "ticker": "MSFT",
-      "title": "Goldman Sachs' Latest AI Move Could Reshape Wall Street",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-latest-ai-move-174958746.html",
-      "published": 1797011398
-    },
-    {
-      "ticker": "MSFT",
-      "title": "This Overlooked AI Data Stock Could Have a Much Bigger Future Than Investors Expect",
+      "ticker": "GOOGL",
+      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
       "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/news/overlooked-ai-data-stock-could-174722421.html",
-      "published": 1797011242
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
+      "published": 1797013372
     },
     {
       "ticker": "GOOGL",
@@ -58,11 +65,46 @@
       "published": 1797011999
     },
     {
-      "ticker": "GOOGL",
-      "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+      "ticker": "AMZN",
+      "title": "NYC Mayor Mamdani and council agree on landmark bill that could upend Amazon's delivery model nationwide",
+      "publisher": "Moneywise",
+      "link": "https://finance.yahoo.com/economy/policy/articles/nyc-mayor-mamdani-council-agree-181500705.html",
+      "published": 1797012900
+    },
+    {
+      "ticker": "AMZN",
+      "title": "AWS and Advertising Expansion Drive Amazon\u2019s (AMZN) Long-Term Growth Thesis",
+      "publisher": "Insider Monkey",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/aws-advertising-expansion-drive-amazon-180805328.html",
+      "published": 1797012485
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Clear Ads Releases Guide to Amazon's Unbranded Reserve Share of Voice Option",
+      "publisher": "TMX Newsfile",
+      "link": "https://finance.yahoo.com/media-advertising/articles/clear-ads-releases-guide-amazons-180500387.html",
+      "published": 1797012300
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
       "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-seven-insiders-sold-175739583.html",
-      "published": 1797011859
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
+      "published": 1797013372
+    },
+    {
+      "ticker": "NVDA",
+      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/federal-just-crushed-stock-market-182001424.html",
+      "published": 1797013201
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Broadcom Climbs 8% as Citi Says \u2018Google Demand Is Increasing,\u2019 Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-climbs-8-citi-says-180837542.html",
+      "published": 1797012517
     },
     {
       "ticker": "META",
@@ -87,24 +129,24 @@
     },
     {
       "ticker": "TSLA",
+      "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/technology/ai/articles/spacex-vs-tesla-could-only-182001214.html",
+      "published": 1797013201
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Rivian Rises 6% as Stifel Stands by Its $22 Target, Days After the Stock Fell on Its Robotaxi Reveal With Uber",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rivian-rises-6-stifel-stands-181138646.html",
+      "published": 1797012698
+    },
+    {
+      "ticker": "TSLA",
       "title": "Wells Fargo Says Tesla Could Break Uber and Lyft's Duopoly",
       "publisher": "GuruFocus.com",
       "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-says-tesla-could-174153426.html",
       "published": 1797010913
-    },
-    {
-      "ticker": "TSLA",
-      "title": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-track-worst-week-173849333.html",
-      "published": 1797010729
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Elon Musk Reveals When SpaceX Shares Will Land in Trump Accounts for Kids, How to Access Them",
-      "publisher": "First for Money",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-reveals-spacex-shares-171306472.html",
-      "published": 1797009186
     },
     {
       "ticker": "UNH",
@@ -192,6 +234,13 @@
     },
     {
       "ticker": "JPM",
+      "title": "Preferred Stock ETFs Pay More Than Most Dividend Stocks. What $300,000 in Them Pays a Month, and Why the Price Rarely Grows",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/options/articles/preferred-stock-etfs-pay-more-182148162.html",
+      "published": 1797013308
+    },
+    {
+      "ticker": "JPM",
       "title": "Mandarin Oriental Grand Cayman Lands $335M JPMorgan Loan",
       "publisher": "CRE Daily",
       "link": "https://finance.yahoo.com/real-estate/articles/mandarin-oriental-grand-cayman-lands-174408088.html",
@@ -203,13 +252,6 @@
       "publisher": "Benzinga Prediction Markets",
       "link": "https://finance.yahoo.com/economy/articles/betting-apps-bankruptcy-court-jpmorgan-174252064.html",
       "published": 1797010972
-    },
-    {
-      "ticker": "JPM",
-      "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-jumps-jpmorgan-names-173050467.html",
-      "published": 1797010250
     },
     {
       "ticker": "V",
@@ -318,6 +360,13 @@
     },
     {
       "ticker": "MRK",
+      "title": "Want $5,800 In Passive Income? Invest $100,000 In Each of These 4 Healthcare Stocks",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/healthcare/articles/want-5-800-passive-income-181746922.html",
+      "published": 1797013066
+    },
+    {
+      "ticker": "MRK",
       "title": "Merck (MRK) Surges on Positive Phase III Melanoma Vaccine Data",
       "publisher": "Insider Monkey",
       "link": "https://finance.yahoo.com/healthcare/articles/merck-mrk-surges-positive-phase-173045258.html",
@@ -329,13 +378,6 @@
       "publisher": "24/7 Wall St.",
       "link": "https://finance.yahoo.com/healthcare/articles/blood-thinners-cancer-drugs-vaccines-135508164.html",
       "published": 1796997308
-    },
-    {
-      "ticker": "MRK",
-      "title": "7 Stocks' Profit Growth Expected To Soar 100% \u2014 Or More \u2014 In 2027",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/98a909d4-37ae-3015-ae5f-aa90f62ed47c/7-stocks%27-profit-growth.html",
-      "published": 1796994021
     },
     {
       "ticker": "ABBV",
@@ -360,66 +402,24 @@
     },
     {
       "ticker": "LLY",
+      "title": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
+      "publisher": "CNW Group",
+      "link": "https://finance.yahoo.com/news/shareholder-returns-kept-climbing-week-182900680.html",
+      "published": 1797013740
+    },
+    {
+      "ticker": "LLY",
+      "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+      "publisher": "CNW Group",
+      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
+      "published": 1797012480
+    },
+    {
+      "ticker": "LLY",
       "title": "Hims & Hers Just Hit a New 52-Week Low, Down 13% in a Week. Is the Selling Overdone?",
       "publisher": "TIKR",
       "link": "https://finance.yahoo.com/markets/stocks/articles/hims-hers-just-hit-52-173549785.html",
       "published": 1797010549
-    },
-    {
-      "ticker": "LLY",
-      "title": "Eli Lilly (LLY) Is Facing Fresh FDA Pressure Over Compounded Weight Loss Drugs",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-facing-fresh-171203349.html",
-      "published": 1797009123
-    },
-    {
-      "ticker": "LLY",
-      "title": "Funds Sink Their Teeth Into Apple, But The Big Gusher Is Here",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/0cc7b21a-8a44-3b4c-aaf5-b3f8205b60a7/funds-sink-their-teeth-into.html",
-      "published": 1797006766
-    },
-    {
-      "ticker": "PEP",
-      "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/real-estate/articles/couple-sell-rental-house-66-161112166.html",
-      "published": 1797005472
-    },
-    {
-      "ticker": "PEP",
-      "title": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/retiree-bought-1-000-coca-133222030.html",
-      "published": 1796995942
-    },
-    {
-      "ticker": "PEP",
-      "title": "If I Could Only Buy 1 Value Stock With $250 Before the End of the Year, This Would Be It",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/could-only-buy-1-value-112002038.html",
-      "published": 1796988002
-    },
-    {
-      "ticker": "KO",
-      "title": "Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-costco-colgate-palmolive-175002696.html",
-      "published": 1797011402
-    },
-    {
-      "ticker": "KO",
-      "title": "4 Dividend Stocks Warren Buffett Picked That Profit From Your Everyday Routine",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/4-dividend-stocks-warren-buffett-172536313.html",
-      "published": 1797009936
-    },
-    {
-      "ticker": "KO",
-      "title": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here\u2019s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/real-estate/articles/couple-sell-rental-house-66-161112166.html",
-      "published": 1797005472
     }
   ]
 }
