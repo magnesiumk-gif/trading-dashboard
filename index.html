@@ -23,18 +23,25 @@
   @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
   .tab-active { color: #60a5fa; border-color: #3b82f6; background: rgba(59,130,246,.08); }
   .chip { border: 1px solid transparent; }
+  .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+  body.modal-open { overflow: hidden; }
 </style>
 </head>
 <body class="bg-[#08090b] text-gray-200 min-h-screen antialiased">
 
-<header class="bg-[#0b0d10]/95 backdrop-blur border-b border-[#1f2328] sticky top-0 z-40">
+<header class="bg-[#0b0d10] border-b border-[#1f2328]">
   <div class="max-w-[1400px] mx-auto px-4 lg:px-6">
-    <div class="flex items-center justify-between gap-4 py-3">
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 grid place-items-center font-bold text-white shrink-0">W</div>
+    <div class="flex items-center justify-between gap-2 sm:gap-4 py-2 sm:py-3">
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 grid place-items-center font-bold text-white shrink-0 text-sm">W</div>
         <div class="min-w-0">
-          <h1 class="text-base font-semibold text-white leading-tight truncate">Weekly Swing &amp; Options Desk</h1>
-          <p class="text-[11px] text-gray-500 leading-tight truncate">Equity signals · 7–45 DTE setups · position management</p>
+          <h1 class="text-[13px] sm:text-base font-semibold text-white leading-tight truncate">
+            <span class="hidden sm:inline">Weekly Swing &amp; Options Desk</span>
+            <span class="sm:hidden">Swing &amp; Options</span>
+          </h1>
+          <p class="hidden sm:block text-[11px] text-gray-500 leading-tight truncate">Equity signals · 7–45 DTE setups · position management</p>
+          <p class="sm:hidden text-[10px] text-gray-500 leading-tight">44 tickers · 30m refresh</p>
         </div>
       </div>
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
@@ -43,38 +50,39 @@
           <div class="text-[10px] uppercase tracking-wide text-gray-500">Prices</div>
           <div id="quote-age" class="text-xs mono text-gray-300">—</div>
         </div>
-        <button id="refresh-btn" title="Reload data" class="w-8 h-8 grid place-items-center rounded-lg bg-[#15181d] hover:bg-[#1d222a] border border-[#262b33] text-gray-400 hover:text-white transition">⟳</button>
+        <button id="refresh-btn" title="Reload data" aria-label="Reload data" class="w-10 h-10 sm:w-8 sm:h-8 grid place-items-center rounded-lg bg-[#15181d] hover:bg-[#1d222a] border border-[#262b33] text-gray-400 hover:text-white transition active:scale-95">⟳</button>
       </div>
     </div>
 
-    <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pb-2 text-[11px]">
-      <span class="text-gray-500">Source: Yahoo Finance</span>
-      <span class="text-amber-500/80">~15-min delayed · weekly horizon</span>
+    <div class="flex flex-wrap items-center gap-x-3 gap-y-0.5 pb-1.5 text-[10px] sm:text-[11px] leading-tight">
+      <span class="hidden sm:inline text-gray-500">Source: Yahoo Finance</span>
+      <span class="hidden sm:inline text-amber-500/80">~1-min delayed · weekly horizon</span>
       <span id="breadth-line" class="text-gray-500"></span>
       <span id="coverage-line" class="text-gray-500"></span>
     </div>
 
-    <div id="benchmark-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 pb-3">
-      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
-      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
-      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
-      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
-      <div class="card rounded-lg p-3 animate-pulse h-[74px]"></div>
+    <div id="benchmark-strip" class="flex sm:grid sm:grid-cols-3 lg:grid-cols-5 gap-2 pb-3 overflow-x-auto snap-x snap-mandatory scrollbar-none -mx-4 px-4 sm:mx-0 sm:px-0">
+      <div class="card rounded-lg p-2 animate-pulse h-[52px] sm:h-[74px] shrink-0 w-[100px] sm:w-auto snap-start"></div>
+      <div class="card rounded-lg p-2 animate-pulse h-[52px] sm:h-[74px] shrink-0 w-[100px] sm:w-auto snap-start"></div>
+      <div class="card rounded-lg p-2 animate-pulse h-[52px] sm:h-[74px] shrink-0 w-[100px] sm:w-auto snap-start"></div>
+      <div class="card rounded-lg p-2 animate-pulse h-[52px] sm:h-[74px] shrink-0 w-[100px] sm:w-auto snap-start"></div>
+      <div class="card rounded-lg p-2 animate-pulse h-[52px] sm:h-[74px] shrink-0 w-[100px] sm:w-auto snap-start"></div>
     </div>
   </div>
 
-  <nav class="border-t border-[#1f2328] bg-[#0b0d10]">
-    <div class="max-w-[1400px] mx-auto px-2 lg:px-4 flex gap-1 overflow-x-auto no-scrollbar">
-      <button data-tab="signals" class="tab tab-active shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 transition">Equity Signals</button>
-      <button data-tab="options" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">Options Setups</button>
-      <button data-tab="positions" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">Positions</button>
-      <button data-tab="charts" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">Charts</button>
-      <button data-tab="news" class="tab shrink-0 px-3 sm:px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition">News &amp; Audit</button>
-    </div>
-  </nav>
 </header>
 
-<main class="max-w-[1400px] mx-auto px-4 lg:px-6 py-5 pb-16">
+  <nav class="border-y border-[#1f2328] bg-[#0b0d10] sticky top-0 z-40 shadow-sm shadow-black/40">
+    <div class="max-w-[1400px] mx-auto px-1 sm:px-2 lg:px-4 flex gap-0.5 sm:gap-1">
+      <button data-tab="signals" class="tab tab-active flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 transition whitespace-nowrap"><span class="hidden sm:inline">Equity Signals</span><span class="sm:hidden">Signals</span></button>
+      <button data-tab="options" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Options Setups</span><span class="sm:hidden">Options</span></button>
+      <button data-tab="positions" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Positions</span><span class="sm:hidden">Open</span></button>
+      <button data-tab="charts" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Charts</span><span class="sm:hidden">Charts</span></button>
+      <button data-tab="news" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">News &amp; Audit</span><span class="sm:hidden">News</span></button>
+    </div>
+  </nav>
+
+<main class="max-w-[1400px] mx-auto px-3 sm:px-4 lg:px-6 py-4 sm:py-5 pb-16">
 
   <!-- SIGNALS -->
   <section id="panel-signals" class="panel">
@@ -85,7 +93,7 @@
       </div>
       <div id="signal-filters" class="flex flex-wrap gap-1.5"></div>
     </div>
-    <div id="signal-counts" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 mb-4"></div>
+    <div id="signal-counts" class="grid grid-cols-3 sm:grid-cols-3 lg:grid-cols-6 gap-1.5 sm:gap-2 mb-3 sm:mb-4"></div>
     <div id="signals-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
   </section>
 
@@ -105,7 +113,7 @@
         <h2 class="text-lg font-semibold text-white">Position &amp; Exit Monitor</h2>
         <p class="text-xs text-gray-500">Tracked in this browser (localStorage). Exit rules computed against live DTE.</p>
       </div>
-      <button id="add-pos-btn" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition">+ Add Position</button>
+      <button id="add-pos-btn" class="px-3 py-2.5 min-h-[44px] rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition active:scale-95">+ Add Position</button>
     </div>
     <div id="positions-list" class="space-y-3"></div>
   </section>
@@ -122,7 +130,7 @@
           <div id="chart-title" class="text-sm font-semibold text-white">Select a ticker</div>
           <div id="chart-meta" class="text-xs mono text-gray-400"></div>
         </div>
-        <div id="main-chart" style="height:380px"></div>
+        <div id="main-chart" class="h-[260px] sm:h-[380px]"></div>
       </div>
       <div class="card rounded-xl p-3">
         <div class="text-sm font-semibold text-white mb-2 px-1">Score Ranking</div>
@@ -149,41 +157,41 @@
 
 
 <!-- Ticker detail drawer -->
-<div id="detail" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm overflow-y-auto">
-  <div class="max-w-3xl mx-auto my-6 px-3">
-    <div class="card rounded-xl overflow-hidden">
-      <div id="detail-head" class="p-4 border-b border-[#1f2328]"></div>
-      <div id="detail-body" class="p-4 space-y-4"></div>
+<div id="detail" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm overflow-y-auto overscroll-contain">
+  <div class="max-w-3xl mx-auto my-0 sm:my-6 px-0 sm:px-3">
+    <div class="card rounded-none sm:rounded-xl min-h-full sm:min-h-0">
+      <div id="detail-head" class="p-3 sm:p-4 border-b border-[#1f2328] sticky top-0 bg-[#0f1115] z-20 rounded-t-none sm:rounded-t-xl"></div>
+      <div id="detail-body" class="p-3 sm:p-4 space-y-3 sm:space-y-4"></div>
     </div>
   </div>
 </div>
 
 <!-- Add Position Modal -->
-<div id="pos-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm p-4 overflow-y-auto">
-  <div class="max-w-lg mx-auto mt-10 card rounded-xl p-5">
+<div id="pos-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm p-3 sm:p-4 overflow-y-auto overscroll-contain">
+  <div class="max-w-lg mx-auto mt-4 sm:mt-10 card rounded-xl p-4 sm:p-5">
     <div class="flex items-center justify-between mb-4">
       <h3 class="text-base font-semibold text-white">Add Position</h3>
-      <button id="pos-cancel" class="text-gray-500 hover:text-white text-xl leading-none">×</button>
+      <button id="pos-cancel" aria-label="Close" class="text-gray-400 hover:text-white text-2xl w-10 h-10 grid place-items-center rounded-lg hover:bg-white/5">×</button>
     </div>
     <div class="grid grid-cols-2 gap-3 text-sm">
       <label class="block col-span-2"><span class="text-xs text-gray-400">Ticker</span>
-        <input id="p-ticker" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2 uppercase" placeholder="AAPL"></label>
+        <input id="p-ticker" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm uppercase" placeholder="AAPL"></label>
       <label class="block col-span-2"><span class="text-xs text-gray-400">Strategy</span>
-        <input id="p-strategy" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="Bull Call Debit Spread"></label>
+        <input id="p-strategy" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm" placeholder="Bull Call Debit Spread"></label>
       <label class="block"><span class="text-xs text-gray-400">Expiration</span>
-        <input id="p-exp" type="date" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2"></label>
+        <input id="p-exp" type="date" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm"></label>
       <label class="block"><span class="text-xs text-gray-400">Underlying entry</span>
-        <input id="p-entry" type="number" step="0.01" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="245.50"></label>
+        <input id="p-entry" type="number" step="0.01" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm" placeholder="245.50"></label>
       <label class="block"><span class="text-xs text-gray-400">Net debit ($/sh)</span>
-        <input id="p-debit" type="number" step="0.01" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="3.20"></label>
+        <input id="p-debit" type="number" step="0.01" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm" placeholder="3.20"></label>
       <label class="block"><span class="text-xs text-gray-400">Contracts</span>
-        <input id="p-contracts" type="number" step="1" value="1" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2"></label>
+        <input id="p-contracts" type="number" step="1" value="1" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm"></label>
       <label class="block col-span-2"><span class="text-xs text-gray-400">Notes</span>
-        <input id="p-notes" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2" placeholder="optional"></label>
+        <input id="p-notes" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm" placeholder="optional"></label>
     </div>
     <div class="flex gap-2 mt-5">
-      <button id="pos-save" class="flex-1 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold">Save</button>
-      <button id="pos-clear" class="px-3 py-2 rounded-lg bg-[#15181d] border border-[#262b33] text-gray-300 text-sm">Clear all</button>
+      <button id="pos-save" class="flex-1 px-3 py-3 min-h-[44px] rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold active:scale-95">Save</button>
+      <button id="pos-clear" class="px-3 py-3 min-h-[44px] rounded-lg bg-[#15181d] border border-[#262b33] text-gray-300 text-sm active:scale-95">Clear all</button>
     </div>
   </div>
 </div>
@@ -270,13 +278,13 @@ function renderHeader() {
 
   document.getElementById('benchmark-strip').innerHTML = (ov.benchmarks || []).map(x => {
     const up = x.change_1d >= 0;
-    return `<div class="card rounded-lg p-3 cursor-pointer hover:ring-1 hover:ring-blue-500/40 transition" data-open="${esc(x.symbol)}">
-      <div class="flex items-center justify-between">
-        <span class="text-xs font-medium text-gray-400">${esc(x.symbol)}</span>
-        <span class="text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'}">${pct(x.change_1d)}</span>
+    return `<div class="card rounded-lg px-2 py-1.5 sm:p-3 cursor-pointer hover:ring-1 hover:ring-blue-500/40 transition shrink-0 w-[100px] sm:w-auto snap-start" data-open="${esc(x.symbol)}">
+      <div class="flex items-center justify-between gap-1">
+        <span class="text-[10px] sm:text-xs font-medium text-gray-400 truncate">${esc(x.symbol)}</span>
+        <span class="text-[9px] sm:text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'} shrink-0">${pct(x.change_1d)}</span>
       </div>
-      <div class="text-lg font-bold mono text-white mt-0.5">${fmt(x.price)}</div>
-      <div class="text-[10px] mono text-gray-500">1W ${pct(x.change_1w)}</div>
+      <div class="text-[15px] sm:text-lg font-bold mono text-white leading-tight">${fmt(x.price)}</div>
+      <div class="hidden sm:block text-[10px] mono text-gray-500">1W ${pct(x.change_1w)}</div>
     </div>`;
   }).join('');
 
@@ -339,14 +347,14 @@ function renderSignalSummary() {
 
   document.getElementById('signal-counts').innerHTML = order.map(k => {
     const st = sStyle(k);
-    return `<button data-filter="${k}" class="filter-count text-left rounded-lg p-2.5 ${st.bg} chip transition hover:ring-1 ${st.ring}">
-      <div class="text-[10px] uppercase tracking-wide ${st.fg} font-semibold">${k}</div>
-      <div class="text-xl font-bold mono text-white">${counts[k] || 0}</div>
+    return `<button data-filter="${k}" class="filter-count text-left rounded-lg p-2 sm:p-2.5 min-h-[44px] ${st.bg} chip transition hover:ring-1 ${st.ring} active:scale-95">
+      <div class="text-[9px] sm:text-[10px] uppercase tracking-wide ${st.fg} font-semibold leading-tight">${k}</div>
+      <div class="text-lg sm:text-xl font-bold mono text-white leading-tight">${counts[k] || 0}</div>
     </button>`;
   }).join('');
 
   document.getElementById('signal-filters').innerHTML = ['ALL', ...order].map(f =>
-    `<button data-filter="${f}" class="filter-btn px-2.5 py-1 rounded-md text-[11px] font-medium border transition ${state.filter === f ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${f}</button>`
+    `<button data-filter="${f}" class="filter-btn px-3 min-h-[40px] sm:min-h-0 sm:py-1 flex items-center rounded-md text-[11px] font-medium border transition active:scale-95 ${state.filter === f ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${f}</button>`
   ).join('');
 
   document.querySelectorAll('[data-filter]').forEach(el => {
@@ -393,28 +401,28 @@ function renderSignals() {
         ${sparkline(s.sparkline)}
       </div>
 
-      <div class="grid grid-cols-4 gap-1.5 mt-2 text-center">
+      <div class="grid grid-cols-4 gap-1 sm:gap-1.5 mt-2 text-center">
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500">RSI</div>
-          <div class="text-xs font-semibold mono ${s.rsi > 70 ? 'text-orange-400' : s.rsi < 30 ? 'text-red-400' : 'text-gray-200'}">${fmt(s.rsi, 1)}</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">RSI</div>
+          <div class="text-[13px] sm:text-xs font-semibold mono ${s.rsi > 70 ? 'text-orange-400' : s.rsi < 30 ? 'text-red-400' : 'text-gray-200'}">${fmt(s.rsi, 1)}</div>
         </div>
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500">ATR%</div>
-          <div class="text-xs font-semibold mono text-gray-200">${fmt(s.atr_percent, 1)}</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">ATR%</div>
+          <div class="text-[13px] sm:text-xs font-semibold mono text-gray-200">${fmt(s.atr_percent, 1)}</div>
         </div>
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500">RVOL</div>
-          <div class="text-xs font-semibold mono ${s.rvol >= 1.3 ? 'text-emerald-400' : 'text-gray-200'}">${fmt(s.rvol, 2)}</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">RVOL</div>
+          <div class="text-[13px] sm:text-xs font-semibold mono ${s.rvol >= 1.3 ? 'text-emerald-400' : 'text-gray-200'}">${fmt(s.rvol, 2)}</div>
         </div>
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500">vs SPY</div>
-          <div class="text-xs font-semibold mono ${s.relative_strength_1m >= 0 ? 'text-emerald-400' : 'text-red-400'}">${pct(s.relative_strength_1m, 1)}</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">vs SPY</div>
+          <div class="text-[13px] sm:text-xs font-semibold mono ${s.relative_strength_1m >= 0 ? 'text-emerald-400' : 'text-red-400'}">${pct(s.relative_strength_1m, 1)}</div>
         </div>
       </div>
 
-      <div class="mt-auto pt-2 flex items-center justify-between text-[10px] text-gray-500">
+      <div class="mt-auto pt-2 flex items-center justify-between text-[11px] sm:text-[10px] text-gray-500">
         <span class="mono">Score ${fmt(s.score, 2)}</span>
-        <span class="text-blue-400/70">Why? →</span>
+        <span class="text-blue-400 font-medium">Why? →</span>
       </div>
     </div>`;
   }).join('');
@@ -461,12 +469,12 @@ function openDetail(ticker) {
         </div>
         <div class="text-sm text-gray-400 mt-1">${esc(s.trend)}</div>
       </div>
-      <button id="detail-close" class="text-gray-500 hover:text-white text-2xl leading-none px-2">×</button>
+      <button id="detail-close" aria-label="Close" class="text-gray-400 hover:text-white text-3xl sm:text-2xl leading-none w-10 h-10 grid place-items-center rounded-lg hover:bg-white/5 shrink-0">×</button>
     </div>
 
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 sm:gap-2 mt-3">
       <div class="bg-[#0a0c0f] rounded p-2">
-        <div class="text-[9px] uppercase text-gray-500">Price</div>
+        <div class="text-[10px] sm:text-[9px] uppercase text-gray-500">Price</div>
         <div class="text-lg font-bold mono ${up ? 'text-emerald-400' : 'text-red-400'}">${fmt(price)}</div>
         <div class="text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'}">${pct(chg)} today</div>
       </div>
@@ -568,6 +576,7 @@ function openDetail(ticker) {
 
   document.getElementById('detail-close').onclick = closeDetail;
   document.getElementById('detail').classList.remove('hidden');
+  document.body.classList.add('modal-open');
 }
 
 /* Ticker with a live quote but no scored signal (benchmarks, watchlist
@@ -591,11 +600,11 @@ function openQuoteOnly(ticker) {
         </div>
         <div class="text-sm text-gray-400 mt-1">Not scored — outside the tracked universe</div>
       </div>
-      <button id="detail-close" class="text-gray-500 hover:text-white text-2xl leading-none px-2">×</button>
+      <button id="detail-close" aria-label="Close" class="text-gray-400 hover:text-white text-3xl sm:text-2xl leading-none w-10 h-10 grid place-items-center rounded-lg hover:bg-white/5 shrink-0">×</button>
     </div>
-    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3">
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 sm:gap-2 mt-3">
       <div class="bg-[#0a0c0f] rounded p-2">
-        <div class="text-[9px] uppercase text-gray-500">Price</div>
+        <div class="text-[10px] sm:text-[9px] uppercase text-gray-500">Price</div>
         <div class="text-lg font-bold mono ${up ? 'text-emerald-400' : 'text-red-400'}">${fmt(q.price)}</div>
         <div class="text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'}">${pct(q.change_pct)} today</div>
       </div>
@@ -630,10 +639,12 @@ function openQuoteOnly(ticker) {
 
   document.getElementById('detail-close').onclick = closeDetail;
   document.getElementById('detail').classList.remove('hidden');
+  document.body.classList.add('modal-open');
 }
 
 function closeDetail() {
   document.getElementById('detail').classList.add('hidden');
+  document.body.classList.remove('modal-open');
   state.detail = null;
 }
 
@@ -657,7 +668,7 @@ function renderOptions() {
     const legs = Object.entries(o.legs || {}).map(([k, v]) =>
       `<div class="flex items-center justify-between bg-[#0a0c0f] rounded px-2 py-1.5">
         <span class="text-[11px] text-gray-400">${legLabel(k)}</span>
-        <span class="text-xs font-semibold mono text-gray-100">$${fmt(v)}</span>
+        <span class="text-[13px] sm:text-xs font-semibold mono text-gray-100">$${fmt(v)}</span>
       </div>`).join('');
 
     const ivClass = o.iv_hv_ratio >= 1.10 ? 'text-orange-400' : o.iv_hv_ratio <= 0.95 ? 'text-blue-400' : 'text-gray-300';
@@ -751,15 +762,15 @@ function renderPositions() {
       </div>
 
       <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3 text-center">
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Entry</div><div class="text-xs font-semibold mono text-gray-200">${fmt(p.entry)}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Last</div><div class="text-xs font-semibold mono text-gray-200">${cur ? fmt(cur) : '—'}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Move</div><div class="text-xs font-semibold mono ${movePct >= 0 ? 'text-emerald-400' : 'text-red-400'}">${movePct !== null ? pct(movePct) : '—'}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Max Loss</div><div class="text-xs font-semibold mono text-red-400">${debit ? money(maxLoss) : '—'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Entry</div><div class="text-[13px] sm:text-xs font-semibold mono text-gray-200">${fmt(p.entry)}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Last</div><div class="text-[13px] sm:text-xs font-semibold mono text-gray-200">${cur ? fmt(cur) : '—'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Move</div><div class="text-[13px] sm:text-xs font-semibold mono ${movePct >= 0 ? 'text-emerald-400' : 'text-red-400'}">${movePct !== null ? pct(movePct) : '—'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Max Loss</div><div class="text-[13px] sm:text-xs font-semibold mono text-red-400">${debit ? money(maxLoss) : '—'}</div></div>
       </div>
 
       ${p.notes ? `<div class="mt-2 text-[11px] text-gray-500 italic">${esc(p.notes)}</div>` : ''}
       <div class="mt-2 flex justify-end">
-        <button data-remove="${i}" class="text-[10px] text-gray-500 hover:text-red-400 transition">Remove</button>
+        <button data-remove="${i}" class="text-[11px] px-3 py-2 -my-1 rounded-md text-gray-500 hover:text-red-400 hover:bg-red-500/10 transition">Remove</button>
       </div>
     </div>`;
   }).join('');
@@ -793,9 +804,10 @@ function drawChart() {
 
   const container = document.getElementById('main-chart');
   container.innerHTML = '';
+  const chartH = container.clientHeight || 380;
   chart = LightweightCharts.createChart(container, {
     width: container.clientWidth,
-    height: 380,
+    height: chartH,
     layout: { background: { color: 'transparent' }, textColor: '#9ca3af' },
     grid: { vertLines: { color: '#1a1d22' }, horzLines: { color: '#1a1d22' } },
     rightPriceScale: { borderColor: '#262b33' },
@@ -811,13 +823,21 @@ function drawChart() {
   const pts = (s.sparkline || []).map((v, i) => ({ time: 1700000000 + i * 86400, value: v }));
   series.setData(pts);
   chart.timeScale().fitContent();
+  // The container may not have its final width at construction time
+  // (mobile layout + tab switch). Re-apply once layout settles.
+  requestAnimationFrame(() => {
+    if (!chart) return;
+    chart.applyOptions({ width: container.clientWidth, height: container.clientHeight });
+  });
 
   document.getElementById('chart-title').innerHTML = `<span class="cursor-pointer hover:text-blue-400 transition" data-open="${esc(s.ticker)}">${esc(s.ticker)}</span> <span class="text-xs font-normal text-gray-500 ml-1">${esc(s.trend)}</span>`;
   document.getElementById('chart-meta').textContent = `$${fmt(s.price)} · score ${fmt(s.score, 2)}`;
 
-  new ResizeObserver(() => {
-    if (chart) chart.applyOptions({ width: container.clientWidth });
-  }).observe(container);
+  if (window.__chartRO) window.__chartRO.disconnect();
+  window.__chartRO = new ResizeObserver(() => {
+    if (chart) chart.applyOptions({ width: container.clientWidth, height: container.clientHeight });
+  });
+  window.__chartRO.observe(container);
 
   // Score bars
   const sorted = [...sigs].sort((a, b) => b.score - a.score);
@@ -896,8 +916,8 @@ document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchTab(t.dat
 
 /* ---------- Position modal ---------- */
 const modal = document.getElementById('pos-modal');
-document.getElementById('add-pos-btn').onclick = () => modal.classList.remove('hidden');
-document.getElementById('pos-cancel').onclick = () => modal.classList.add('hidden');
+document.getElementById('add-pos-btn').onclick = () => { modal.classList.remove('hidden'); document.body.classList.add('modal-open'); };
+document.getElementById('pos-cancel').onclick = () => { modal.classList.add('hidden'); document.body.classList.remove('modal-open'); };
 document.getElementById('pos-save').onclick = () => {
   const ticker = document.getElementById('p-ticker').value.trim().toUpperCase();
   if (!ticker) { document.getElementById('p-ticker').focus(); return; }
@@ -914,6 +934,7 @@ document.getElementById('pos-save').onclick = () => {
   ['p-ticker','p-strategy','p-exp','p-entry','p-debit','p-notes'].forEach(id => document.getElementById(id).value = '');
   document.getElementById('p-contracts').value = '1';
   modal.classList.add('hidden');
+  document.body.classList.remove('modal-open');
   renderPositions();
 };
 document.getElementById('pos-clear').onclick = () => {
@@ -930,7 +951,11 @@ async function refreshQuotes() {
     const qa = document.getElementById('quote-age');
     if (qa) qa.textContent = ageLabel();
     renderSignals();
-    if (state.detail) openDetail(state.detail);
+    if (state.detail && !document.getElementById('detail').classList.contains('hidden')) {
+      const sc = document.getElementById('detail').scrollTop;
+      openDetail(state.detail);
+      document.getElementById('detail').scrollTop = sc;
+    }
   } catch (e) {
     console.warn('quote refresh failed:', e.message);
   }
