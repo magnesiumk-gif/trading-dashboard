@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Weekly Swing & Options Dashboard</title>
+<meta name="description" content="Daily buy and sell scores for the 100 largest US stocks, with the exact reasons behind each rating and plain-English options ideas.">
+<title>Stock Signals &amp; Options Ideas</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,11 +44,11 @@
         <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 grid place-items-center font-bold text-white shrink-0 text-sm">W</div>
         <div class="min-w-0">
           <h1 class="text-[13px] sm:text-base font-semibold text-white leading-tight truncate">
-            <span class="hidden sm:inline">Weekly Swing &amp; Options Desk</span>
-            <span class="sm:hidden">Swing &amp; Options</span>
+            <span class="hidden sm:inline">Stock Signals &amp; Options Ideas</span>
+            <span class="sm:hidden">Stock Signals</span>
           </h1>
-          <p class="hidden sm:block text-[11px] text-gray-500 leading-tight truncate">Equity signals · 7–45 DTE setups · position management</p>
-          <p class="sm:hidden text-[10px] text-gray-500 leading-tight">44 tickers · 30m refresh</p>
+          <p class="hidden sm:block text-[11px] text-gray-500 leading-tight truncate">Buy/sell ratings on 100 large US stocks · updated every 30 minutes in market hours</p>
+          <p class="sm:hidden text-[10px] text-gray-500 leading-tight"><span id="hdr-count">100</span> stocks · every 30m</p>
         </div>
       </div>
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
@@ -80,11 +81,11 @@
 
   <nav class="border-y border-[#1f2328] bg-[#0b0d10] sticky top-0 z-40 shadow-sm shadow-black/40">
     <div class="max-w-[1400px] mx-auto px-1 sm:px-2 lg:px-4 flex gap-0.5 sm:gap-1">
-      <button data-tab="signals" class="tab tab-active flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 transition whitespace-nowrap"><span class="hidden sm:inline">Equity Signals</span><span class="sm:hidden">Signals</span></button>
-      <button data-tab="options" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Options Setups</span><span class="sm:hidden">Options</span></button>
-      <button data-tab="positions" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Positions</span><span class="sm:hidden">Open</span></button>
+      <button data-tab="signals" class="tab tab-active flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 transition whitespace-nowrap"><span class="hidden sm:inline">Buy / Sell Ratings</span><span class="sm:hidden">Ratings</span></button>
+      <button data-tab="options" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Options Ideas</span><span class="sm:hidden">Options</span></button>
+      <button data-tab="positions" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">My Positions</span><span class="sm:hidden">Mine</span></button>
       <button data-tab="charts" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Charts</span><span class="sm:hidden">Charts</span></button>
-      <button data-tab="news" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">News &amp; Audit</span><span class="sm:hidden">News</span></button>
+      <button data-tab="news" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">News &amp; Method</span><span class="sm:hidden">News</span></button>
     </div>
   </nav>
 
@@ -94,8 +95,8 @@
   <section id="panel-signals" class="panel">
     <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
       <div>
-        <h2 class="text-lg font-semibold text-white">Equity Signals</h2>
-        <p class="text-xs text-gray-500">Composite score: trend structure + RSI regime + MACD + relative strength + volume</p>
+        <h2 class="text-lg font-semibold text-white">Buy / Sell Ratings</h2>
+        <p class="text-xs text-gray-500">Each stock is scored from &minus;5 (sell) to +5 (buy) using only its own price, volume and volatility history. Tap any stock to see the exact reasons.</p>
       </div>
       <div id="signal-filters" class="flex flex-wrap gap-1.5"></div>
     </div>
@@ -106,8 +107,8 @@
   <!-- OPTIONS -->
   <section id="panel-options" class="panel hidden">
     <div class="mb-4">
-      <h2 class="text-lg font-semibold text-white">Options Setups</h2>
-      <p class="text-xs text-gray-500">Liquidity-gated chains · strikes selected from live bid/ask · IV vs HV regime drives debit vs credit</p>
+      <h2 class="text-lg font-semibold text-white">Options Ideas</h2>
+      <p class="text-xs text-gray-500">Plain-language options trades for stocks with a clear direction. Strikes come from real live bids and asks, not estimates. Each idea states the most you can make and the most you can lose.</p>
     </div>
     <div id="options-list" class="space-y-3"></div>
   </section>
@@ -116,8 +117,8 @@
   <section id="panel-positions" class="panel hidden">
     <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
       <div>
-        <h2 class="text-lg font-semibold text-white">Position &amp; Exit Monitor</h2>
-        <p class="text-xs text-gray-500">Tracked in this browser (localStorage). Exit rules computed against live DTE.</p>
+        <h2 class="text-lg font-semibold text-white">My Positions</h2>
+        <p class="text-xs text-gray-500">Trades you are holding. Saved only in this browser &mdash; never uploaded. Days-to-expiry and exit triggers update on their own.</p>
       </div>
       <button id="add-pos-btn" class="px-3 py-2.5 min-h-[44px] rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition active:scale-95">+ Add Position</button>
     </div>
@@ -127,8 +128,8 @@
   <!-- CHARTS -->
   <section id="panel-charts" class="panel hidden">
     <div class="mb-4">
-      <h2 class="text-lg font-semibold text-white">Trajectory</h2>
-      <p class="text-xs text-gray-500">60-session close, updated with each pipeline run</p>
+      <h2 class="text-lg font-semibold text-white">Price Charts</h2>
+      <p class="text-xs text-gray-500">The last 60 trading days for any stock in the list, plus its overall rating.</p>
     </div>
     <div class="grid grid-cols-1 xl:grid-cols-3 gap-3">
       <div class="xl:col-span-2 card rounded-xl p-3">
@@ -150,11 +151,11 @@
   <section id="panel-news" class="panel hidden">
     <div class="grid grid-cols-1 xl:grid-cols-3 gap-4">
       <div class="xl:col-span-2">
-        <h2 class="text-lg font-semibold text-white mb-3">Headlines</h2>
+        <h2 class="text-lg font-semibold text-white mb-3">Recent Headlines</h2>
         <div id="news-feed" class="space-y-2"></div>
       </div>
       <div>
-        <h2 class="text-lg font-semibold text-white mb-3">Audit Log</h2>
+        <h2 class="text-lg font-semibold text-white mb-3">How the Ratings Work</h2>
         <div id="audit-log" class="space-y-2"></div>
       </div>
     </div>
@@ -210,6 +211,15 @@ const fmt = (n, d = 2) => (n === null || n === undefined || Number.isNaN(n)) ? '
 const pct = (n, d = 2) => (n === null || n === undefined) ? '—' : `${n >= 0 ? '+' : ''}${fmt(n, d)}%`;
 const money = (n) => (n === null || n === undefined) ? '—' : `$${fmt(n, 2)}`;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const SIGNAL_MEANING = {
+  'STRONG BUY':  'Scoring strongly positive on every measure we track.',
+  'ACCUMULATE':  'Leaning positive — a candidate to buy on a pullback.',
+  'WATCH':       'Slightly positive but not convincing yet. Watch, don\'t chase.',
+  'NEUTRAL':     'No clear direction. Neither a buy nor a sell right now.',
+  'TRIM / SELL': 'Weakening. Consider reducing an existing position.',
+  'AVOID':       'Scoring strongly negative. Do not buy.',
+};
 
 const SIGNAL_STYLE = {
   'STRONG BUY':   { bg: 'bg-emerald-500/15', fg: 'text-emerald-400', ring: 'ring-emerald-500/30' },
@@ -279,8 +289,10 @@ function renderHeader() {
   const cov = document.getElementById('coverage-line');
   const sig = state.signals;
   if (cov && sig && !cov.innerHTML.includes('⚠')) {
-    cov.textContent = `Coverage: ${sig.coverage}/${sig.universe_size} tickers`;
+    cov.textContent = `Rated ${sig.coverage} of ${sig.universe_size} stocks`;
   }
+  const hc = document.getElementById('hdr-count');
+  if (hc && sig) hc.textContent = sig.coverage;
 
   document.getElementById('benchmark-strip').innerHTML = (ov.benchmarks || []).map(x => {
     const up = x.change_1d >= 0;
@@ -353,14 +365,15 @@ function renderSignalSummary() {
 
   document.getElementById('signal-counts').innerHTML = order.map(k => {
     const st = sStyle(k);
-    return `<button data-filter="${k}" class="filter-count text-left rounded-lg p-2 sm:p-2.5 min-h-[44px] ${st.bg} chip transition hover:ring-1 ${st.ring} active:scale-95">
+    return `<button data-filter="${k}" title="${esc(SIGNAL_MEANING[k] || '')}" class="filter-count text-left rounded-lg p-2 sm:p-2.5 min-h-[44px] ${st.bg} chip transition hover:ring-1 ${st.ring} active:scale-95">
       <div class="text-[9px] sm:text-[10px] uppercase tracking-wide ${st.fg} font-semibold leading-tight">${k}</div>
       <div class="text-lg sm:text-xl font-bold mono text-white leading-tight">${counts[k] || 0}</div>
     </button>`;
   }).join('');
 
+  const FILTER_LABEL = { 'ALL': 'All stocks' };
   document.getElementById('signal-filters').innerHTML = ['ALL', ...order].map(f =>
-    `<button data-filter="${f}" class="filter-btn px-3 min-h-[40px] sm:min-h-0 sm:py-1 flex items-center rounded-md text-[11px] font-medium border transition active:scale-95 ${state.filter === f ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${f}</button>`
+    `<button data-filter="${f}" class="filter-btn px-3 min-h-[40px] sm:min-h-0 sm:py-1 flex items-center rounded-md text-[11px] font-medium border transition active:scale-95 ${state.filter === f ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${FILTER_LABEL[f] || f}</button>`
   ).join('');
 
   document.querySelectorAll('[data-filter]').forEach(el => {
@@ -389,12 +402,13 @@ function renderSignals() {
     return `<div class="card rounded-xl p-4 fade-in flex flex-col cursor-pointer hover:ring-1 hover:ring-blue-500/40" data-open="${esc(s.ticker)}">
       <div class="flex items-start justify-between gap-2">
         <div>
-          <div class="flex items-center gap-2">
+          <div class="flex items-center gap-2 flex-wrap">
             <span class="text-lg font-bold text-white">${esc(s.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
             ${live ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" title="Live quote"></span>' : ''}
           </div>
-          <div class="text-xs text-gray-500 mt-0.5">${esc(s.trend)}</div>
+          <div class="text-xs text-gray-300 mt-0.5 truncate max-w-[190px] sm:max-w-none">${esc(s.name || s.ticker)}</div>
+          <div class="text-[10px] text-gray-500 mt-0.5">${esc(s.trend)}</div>
         </div>
         <div class="text-right shrink-0">
           <div class="text-base font-bold mono ${up ? 'text-emerald-400' : 'text-red-400'}">${fmt(price)}</div>
@@ -409,19 +423,19 @@ function renderSignals() {
 
       <div class="grid grid-cols-4 gap-1 sm:gap-1.5 mt-2 text-center">
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500 leading-tight">RSI</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">Mom.</div>
           <div class="text-[13px] sm:text-xs font-semibold mono ${s.rsi > 70 ? 'text-orange-400' : s.rsi < 30 ? 'text-red-400' : 'text-gray-200'}">${fmt(s.rsi, 1)}</div>
         </div>
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500 leading-tight">ATR%</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">Swing</div>
           <div class="text-[13px] sm:text-xs font-semibold mono text-gray-200">${fmt(s.atr_percent, 1)}</div>
         </div>
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500 leading-tight">RVOL</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">Vol.</div>
           <div class="text-[13px] sm:text-xs font-semibold mono ${s.rvol >= 1.3 ? 'text-emerald-400' : 'text-gray-200'}">${fmt(s.rvol, 2)}</div>
         </div>
         <div class="bg-[#0a0c0f] rounded p-1.5">
-          <div class="text-[9px] uppercase text-gray-500 leading-tight">vs SPY</div>
+          <div class="text-[9px] uppercase text-gray-500 leading-tight">vs mkt</div>
           <div class="text-[13px] sm:text-xs font-semibold mono ${s.relative_strength_1m >= 0 ? 'text-emerald-400' : 'text-red-400'}">${pct(s.relative_strength_1m, 1)}</div>
         </div>
       </div>
@@ -473,7 +487,8 @@ function openDetail(ticker) {
           <span class="px-2.5 py-1 rounded text-[11px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
           ${q ? '<span class="text-[10px] text-emerald-400 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>live</span>' : ''}
         </div>
-        <div class="text-sm text-gray-400 mt-1">${esc(s.trend)}</div>
+        <div class="text-sm text-white font-medium mt-1">${esc(s.name || s.ticker)}</div>
+        <div class="text-xs text-gray-500 mt-0.5">${esc(s.trend)}</div>
       </div>
       <button id="detail-close" aria-label="Close" class="text-gray-400 hover:text-white text-3xl sm:text-2xl leading-none w-10 h-10 grid place-items-center rounded-lg hover:bg-white/5 shrink-0">×</button>
     </div>
@@ -509,7 +524,8 @@ function openDetail(ticker) {
   const body = document.getElementById('detail-body');
   body.innerHTML = `
     <div>
-      <h4 class="text-sm font-semibold text-white mb-2">Why this is a ${esc(s.signal)}</h4>
+      <h4 class="text-sm font-semibold text-white mb-1">Why this is rated ${esc(s.signal)}</h4>
+      <p class="text-[11px] text-gray-400 mb-2">${esc(SIGNAL_MEANING[s.signal] || '')}</p>
       <div class="card rounded-lg p-3 mb-3">
         <div class="flex items-center justify-between text-xs mb-1.5">
           <span class="text-gray-400">Score composition</span>
@@ -565,18 +581,17 @@ function openDetail(ticker) {
       <h4 class="text-sm font-semibold text-white mb-2">Raw measurements</h4>
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-[10px]">
         ${[
-          ['SMA 20', fmt(s.sma_20)], ['SMA 50', fmt(s.sma_50)], ['SMA 200', fmt(s.sma_200)],
-          ['RSI-14', fmt(s.rsi, 1)], ['MACD hist', fmt(s.macd_histogram, 3)], ['ATR', fmt(s.atr)],
-          ['ATR %', fmt(s.atr_percent, 2) + '%'], ['RVOL', fmt(s.rvol, 2) + 'x'], ['Slope 14d', fmt(s.slope_14, 3)],
-          ['Perf 1W', pct(s.performance_1w)], ['Perf 1M', pct(s.performance_1m)], ['Perf 3M', pct(s.performance_3m)],
+          ['Avg 20d', fmt(s.sma_20)], ['Avg 50d', fmt(s.sma_50)], ['Avg 200d', fmt(s.sma_200)],
+          ['Momentum', fmt(s.rsi, 1)], ['Accel.', fmt(s.macd_histogram, 3)], ['Swing $', fmt(s.atr)],
+          ['Swing %', fmt(s.atr_percent, 2) + '%'], ['Volume x', fmt(s.rvol, 2)], ['Slope', fmt(s.slope_14, 3)],
+          ['1 week', pct(s.performance_1w)], ['1 month', pct(s.performance_1m)], ['3 months', pct(s.performance_3m)],
         ].map(([k, v]) => `<div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">${k}</span><span class="mono text-gray-300">${v}</span></div>`).join('')}
       </div>
     </div>
 
     <div class="text-[10px] text-gray-500 leading-relaxed border-t border-[#1f2328] pt-2">
-      Every point above is computed from this ticker's own price, volume, and volatility
-      series. No analyst ratings, price targets, or third-party opinions are used anywhere
-      in the scoring.
+      Every point above is computed from this stock's own price, volume and volatility
+      history. No analyst ratings, price targets or anyone else's opinion is used.
     </div>
   `;
 
@@ -632,9 +647,9 @@ function openQuoteOnly(ticker) {
     <div class="card rounded-lg p-3">
       <div class="text-sm text-gray-300 mb-2">Why there is no buy/sell verdict</div>
       <div class="text-[11px] text-gray-400 leading-relaxed">
-        ${esc(ticker)} is tracked for pricing but is not in the scoring universe, so the
-        pipeline never computed its trend, RSI, MACD, or relative strength. Rather than
-        invent a verdict from an incomplete series, this panel shows only the live quote.
+        ${esc(ticker)} has a live price here, but it is not one of the 100 stocks we rate.
+        We have not measured its trend, momentum or strength versus the market, and rather
+        than invent a verdict from incomplete data, this panel shows only the live price.
       </div>
       <div class="text-[11px] text-gray-500 leading-relaxed mt-2">
         To score it, add the ticker to <span class="mono text-gray-300">watchlist.json</span>
@@ -836,7 +851,7 @@ function drawChart() {
     chart.applyOptions({ width: container.clientWidth, height: container.clientHeight });
   });
 
-  document.getElementById('chart-title').innerHTML = `<span class="cursor-pointer hover:text-blue-400 transition" data-open="${esc(s.ticker)}">${esc(s.ticker)}</span> <span class="text-xs font-normal text-gray-500 ml-1">${esc(s.trend)}</span>`;
+  document.getElementById('chart-title').innerHTML = `<span class="cursor-pointer hover:text-blue-400 transition" data-open="${esc(s.ticker)}">${esc(s.ticker)}</span> <span class="text-xs font-normal text-gray-400 ml-1">${esc(s.name || '')}</span>`;
   document.getElementById('chart-meta').textContent = `$${fmt(s.price)} · score ${fmt(s.score, 2)}`;
 
   if (window.__chartRO) window.__chartRO.disconnect();
@@ -890,10 +905,24 @@ function renderNews() {
   const now = state.signals?.last_updated ? new Date(state.signals.last_updated).toLocaleString() : '—';
   audit.innerHTML = `
     <div class="card rounded-lg p-3">
-      <div class="text-[11px] text-gray-500 mb-1">Pipeline run</div>
+      <div class="text-[11px] text-gray-500 mb-1">Last updated</div>
       <div class="text-xs mono text-gray-300">${esc(now)}</div>
-      <div class="text-[11px] text-gray-500 mt-2">Signature</div>
-      <div class="text-xs text-gray-400">Weighted composite: trend (max ±2) + RSI (±1) + MACD (±0.75) + relative strength vs SPY (±1) + volume (±0.5) + ATR penalty (−0.5)</div>
+      <div class="text-[11px] text-gray-500 mt-3">How a score is built</div>
+      <div class="text-[11px] text-gray-400 leading-relaxed mt-1">
+        Six checks, each worth points. They add up to a score between &minus;5 and +5.
+      </div>
+      <ul class="text-[11px] text-gray-400 leading-relaxed mt-2 space-y-1">
+        <li><span class="text-gray-200">Trend</span> &mdash; is the stock above its own 20, 50 and 200-day averages? (&plusmn;2)</li>
+        <li><span class="text-gray-200">Momentum</span> &mdash; is it rising steadily, or already overextended? (&plusmn;1)</li>
+        <li><span class="text-gray-200">Trend acceleration</span> &mdash; is the move speeding up or fading? (&plusmn;0.75)</li>
+        <li><span class="text-gray-200">Strength vs the market</span> &mdash; is it beating the S&amp;P 500 over the past month? (&plusmn;1)</li>
+        <li><span class="text-gray-200">Volume</span> &mdash; is the move backed by heavier-than-normal trading? (&plusmn;0.5)</li>
+        <li><span class="text-gray-200">Daily swing size</span> &mdash; big day-to-day swings cost points, because they demand smaller positions. (&minus;0.5)</li>
+      </ul>
+      <div class="text-[11px] text-gray-500 leading-relaxed mt-3">
+        Nothing here uses analyst ratings, price targets or anyone's opinion. Every point comes
+        from the stock's own price, volume and volatility history.
+      </div>
     </div>
     ${sigs.slice(0, 12).map(s => `<div class="card rounded-lg p-2.5 flex items-center justify-between cursor-pointer hover:ring-1 hover:ring-blue-500/40 transition" data-open="${esc(s.ticker)}">
       <div class="flex items-center gap-2">

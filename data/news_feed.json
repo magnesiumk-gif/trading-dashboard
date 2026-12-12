@@ -1,6 +1,20 @@
 {
-  "last_updated": "2026-12-12T10:55:55.469125+00:00",
+  "last_updated": "2026-12-12T09:57:48.808596-05:00",
   "items": [
+    {
+      "ticker": "AAPL",
+      "title": "\u201cYou Have to Be Thinking Two Years Out\u201d on Memory, Says Amazon\u2019s Devices Chief. Micron\u2019s Pricing Power Lasts",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/thinking-two-years-memory-says-125121778.html",
+      "published": 1797079881
+    },
+    {
+      "ticker": "AAPL",
+      "title": "MarketBeat Week in Review - 12/7 - 12/11",
+      "publisher": "MarketBeat",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-7-120000018.html",
+      "published": 1797076800
+    },
     {
       "ticker": "AAPL",
       "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
@@ -9,417 +23,403 @@
       "published": 1797068102
     },
     {
-      "ticker": "AAPL",
-      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html",
-      "published": 1797055077
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Nvidia Got Cut in Half. The S 500 Barely Flinched",
-      "publisher": "etf.com",
-      "link": "https://finance.yahoo.com/news/nvidia-got-cut-half-500-231501550.html",
-      "published": 1797030901
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
-      "publisher": "BeInCrypto",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/ai-agents-ever-pay-bitcoin-081615587.html",
-      "published": 1797063375
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html",
-      "published": 1797055077
-    },
-    {
-      "ticker": "MSFT",
-      "title": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/c3-ai-vs-uipath-artificial-002943348.html",
-      "published": 1797035383
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-best-days-ai-trade-083609367.html",
-      "published": 1797064569
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html",
-      "published": 1797055077
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Alphabet Will \u201cDo Well if AI Decelerates\u201d Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-well-ai-decelerates-too-031514572.html",
-      "published": 1797045314
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-best-days-ai-trade-083609367.html",
-      "published": 1797064569
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html",
-      "published": 1797055077
-    },
-    {
-      "ticker": "AMZN",
-      "title": "MacKenzie Scott Vowed to Give \u2018Until the Safe Is Empty\u2019 as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here\u2019s What Her Pace Would Have Done to a 67-Year-Old\u2019s $1 Million",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html",
-      "published": 1797043620
-    },
-    {
-      "ticker": "NVDA",
-      "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here\u2019s How Much You\u2019d Have Today -- and How Much You Could Have by 2028",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/had-invested-5-000-nvidia-104502879.html",
-      "published": 1797072302
-    },
-    {
-      "ticker": "NVDA",
-      "title": "There\u2019s No Derailing the AI Revolution - Here\u2019s Why",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html",
-      "published": 1797070480
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/articles/heres-much-save-max-ira-093702882.html",
-      "published": 1797068222
-    },
-    {
-      "ticker": "META",
-      "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-best-days-ai-trade-083609367.html",
-      "published": 1797064569
-    },
-    {
-      "ticker": "META",
-      "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html",
-      "published": 1797041949
-    },
-    {
-      "ticker": "META",
+      "ticker": "ABBV",
       "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
       "publisher": "Investor's Business Daily",
       "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html",
-      "published": 1797033152
+      "published": 1797083060
     },
     {
-      "ticker": "TSLA",
-      "title": "Ross Gerber Praises Rivian\u2019s Anthropic Claude Integration, Takes a Swipe at Tesla: \u2018Love the Direction\u2019",
-      "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html",
-      "published": 1797049805
+      "ticker": "ABBV",
+      "title": "Epcoritamab Plus Lenalidomide Significantly Reduced the Risk of Disease Progression or Death Compared to Standard Chemotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
+      "publisher": "GlobeNewswire",
+      "link": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-significantly-reduced-130000252.html",
+      "published": 1797080400
     },
     {
-      "ticker": "TSLA",
-      "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-broke-silence-failed-033502642.html",
-      "published": 1797046502
+      "ticker": "ABBV",
+      "title": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
+      "publisher": "PR Newswire",
+      "link": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-reduced-risk-130000524.html",
+      "published": 1797080400
     },
     {
-      "ticker": "TSLA",
-      "title": "3 Founder Led Stocks With Earnings Growth Up To 38%",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-earnings-011234788.html",
-      "published": 1797037954
-    },
-    {
-      "ticker": "UNH",
-      "title": "Humana Targets $42 in 2028 Earnings as Medicare Advantage Growth Boosts Outlook",
-      "publisher": "MarketBeat",
-      "link": "https://finance.yahoo.com/healthcare/articles/humana-targets-42-2028-earnings-041205214.html",
-      "published": 1797048725
-    },
-    {
-      "ticker": "UNH",
-      "title": "UnitedHealth Group (UNH) Stock Sinks As Market Gains: What You Should Know",
-      "publisher": "Zacks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-stock-sinks-214503557.html",
-      "published": 1797025503
-    },
-    {
-      "ticker": "UNH",
-      "title": "Mark Cuban Warns Bernie Sanders' Medicare for All Could Backfire Without UnitedHealth Breakup: 'Ideology Is Not a Strategy'",
-      "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/healthcare/articles/mark-cuban-warns-bernie-sanders-193004179.html",
-      "published": 1797017404
-    },
-    {
-      "ticker": "XOM",
-      "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market",
-      "publisher": "Barrons.com",
-      "link": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html",
-      "published": 1797027960
-    },
-    {
-      "ticker": "XOM",
-      "title": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-could-trade-201937258.html",
-      "published": 1797020377
-    },
-    {
-      "ticker": "XOM",
-      "title": "Netanyahu\u2019s Ouster Sends Oil Prices Tumbling\u2014and a Warning for Energy Stocks",
-      "publisher": "Barrons.com",
-      "link": "https://finance.yahoo.com/m/fd07bf03-0de9-3b26-a301-6133693e9062/netanyahu%E2%80%99s-ouster-sends-oil.html",
-      "published": 1797012060
-    },
-    {
-      "ticker": "JNJ",
-      "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
-      "publisher": "CNW Group",
-      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
-      "published": 1797012480
-    },
-    {
-      "ticker": "JNJ",
+      "ticker": "ABT",
       "title": "Citi survey shows EP market share expectations for medtech players",
       "publisher": "Investing.com",
       "link": "https://finance.yahoo.com/healthcare/articles/citi-survey-shows-ep-market-180058554.html",
       "published": 1797012058
     },
     {
-      "ticker": "JNJ",
-      "title": "Nanobiotix (ENXTPA:NANO) Stock Leaves Valuation Unclear As Shares Jumped 404%",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nanobiotix-enxtpa-nano-stock-leaves-171536117.html",
-      "published": 1797009336
+      "ticker": "ABT",
+      "title": "Abbott Laboratories Raises Dividend for 55th Consecutive Year",
+      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/healthcare/articles/abbott-laboratories-raises-dividend-55th-175214813.html",
+      "published": 1797011534
     },
     {
-      "ticker": "WMT",
-      "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html",
-      "published": 1797030595
-    },
-    {
-      "ticker": "WMT",
-      "title": "Walmart (WMT) Just Gave Investors Something To Think About",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html",
-      "published": 1797027025
-    },
-    {
-      "ticker": "WMT",
-      "title": "Bank of America Warns That Walmart and Costco May Not Be the Safe Havens Investors Think They Are",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-warns-walmart-costco-191713187.html",
-      "published": 1797016633
-    },
-    {
-      "ticker": "JPM",
-      "title": "Correcties en aanvullingen",
+      "ticker": "ABT",
+      "title": "Health Care Roundup: Market Talk",
       "publisher": "The Wall Street Journal",
-      "link": "https://finance.yahoo.com/m/526aecb2-0c16-3f97-b3dc-e00a1d9c8114/correcties-en-aanvullingen.html",
-      "published": 1797043980
+      "link": "https://finance.yahoo.com/m/f8099466-4f8a-3c1b-8e04-c2fc8c0ee814/health-care-roundup%3A-market.html",
+      "published": 1797010140
     },
     {
-      "ticker": "JPM",
-      "title": "Corrections et amplifications",
-      "publisher": "The Wall Street Journal",
-      "link": "https://finance.yahoo.com/m/7173359a-8231-3d4b-8abe-ebea047e1281/corrections-et-amplifications.html",
-      "published": 1797043920
-    },
-    {
-      "ticker": "JPM",
-      "title": "17% Upside for AppLovin? JPMorgan Thinks So, and Here\u2019s How",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/17-upside-applovin-jpmorgan-thinks-003530630.html",
-      "published": 1797035730
-    },
-    {
-      "ticker": "V",
-      "title": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
+      "ticker": "ACN",
+      "title": "3 US Tech Stocks With Government Cybersecurity Spending Exposure",
       "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-sees-modest-020943987.html",
-      "published": 1797041383
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-us-tech-stocks-government-051455860.html",
+      "published": 1797052495
     },
     {
-      "ticker": "V",
-      "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html",
-      "published": 1797030595
-    },
-    {
-      "ticker": "V",
-      "title": "Bank of America Raises Its Visa Target to $500. Is It Still Too Low?",
+      "ticker": "ACN",
+      "title": "Citi \u201cCut 30% of All of Their Outsourcing Spend\u201d in 2026, Says Cognition\u2019s CEO. So It Begins.",
       "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-raises-visa-target-204534575.html",
-      "published": 1797021934
+      "link": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-30-outsourcing-spend-155538253.html",
+      "published": 1797004538
     },
     {
-      "ticker": "PG",
-      "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/500-000-schd-pays-1-230140903.html",
-      "published": 1797030100
+      "ticker": "ACN",
+      "title": "Morgan Stanley Adjusts Accenture Price Target to $236 From $195",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-accenture-price-132755328.html",
+      "published": 1796995675
     },
     {
-      "ticker": "PG",
-      "title": "Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.",
+      "ticker": "ADBE",
+      "title": "Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise",
+      "publisher": "MarketBeat",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercards-16-billion-buyback-signals-141500544.html",
+      "published": 1797084900
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Investing.com\u2019s stocks of the week",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-week-194120724.html",
+      "published": 1797018080
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Adobe (ADBE) Stock May Be A Bargain After Slower 2027 Growth Outlook",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-may-bargain-191433415.html",
+      "published": 1797016473
+    },
+    {
+      "ticker": "AIG",
+      "title": "Barclays Adjusts Price Target on American International to $84 From $81",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-adjusts-price-target-american-120911183.html",
+      "published": 1796904551
+    },
+    {
+      "ticker": "AIG",
+      "title": "10 Stocks Billionaires Are Dumping",
+      "publisher": "Insider Monkey",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-billionaires-dumping-191427897.html",
+      "published": 1796757267
+    },
+    {
+      "ticker": "AIG",
+      "title": "The Dates That Matter Most For American Airlines Stock",
+      "publisher": "Trefis",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dates-matter-most-american-airlines-140816915.html",
+      "published": 1796738896
+    },
+    {
+      "ticker": "AMD",
+      "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
       "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-costco-colgate-palmolive-175002696.html",
-      "published": 1797011402
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-stock-142601489.html",
+      "published": 1797085561
     },
     {
-      "ticker": "PG",
-      "title": "Vitamin Supplements Market to Hit USD 111.6 Billion by 2034 as GLP-1 Users Fill Nutrient Gaps: Maximize Market Research",
-      "publisher": "PR Newswire",
-      "link": "https://finance.yahoo.com/healthcare/articles/vitamin-supplements-market-hit-usd-154500774.html",
-      "published": 1797003900
-    },
-    {
-      "ticker": "MA",
-      "title": "Anvil enters Mastercard's crypto program alongside Circle and PayPal",
-      "publisher": "TheStreet",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/anvil-enters-mastercards-crypto-program-001000175.html",
-      "published": 1797034200
-    },
-    {
-      "ticker": "MA",
-      "title": "Mastercard Is Up 23% in a Year. Bank of America Sees Another 21%",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-23-bank-america-sees-232314773.html",
-      "published": 1797031394
-    },
-    {
-      "ticker": "MA",
-      "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/us-fintech-weekly-affirm-secures-230955878.html",
-      "published": 1797030595
-    },
-    {
-      "ticker": "HD",
-      "title": "A DIY Boom Ahead?",
-      "publisher": "Barrons.com",
-      "link": "https://finance.yahoo.com/m/3be3384e-65ec-31c8-9b0a-a9a72a080921/a-diy-boom-ahead%3F.html",
-      "published": 1797033000
-    },
-    {
-      "ticker": "HD",
-      "title": "$500,000 in SCHD Pays About $1,230 a Month and Keeps the Shares. An Annuity Pays a 65-Year-Old $3,555 and Leaves Nothing. Here Is What Each Looks Like at 85",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/500-000-schd-pays-1-230140903.html",
-      "published": 1797030100
-    },
-    {
-      "ticker": "HD",
-      "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
+      "ticker": "AMD",
+      "title": "Why AMD Could Be a Top AI Stock for 2027",
       "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-vs-home-depot-163501370.html",
-      "published": 1797006901
+      "link": "https://finance.yahoo.com/technology/ai/articles/why-amd-could-top-ai-125202596.html",
+      "published": 1797079922
     },
     {
-      "ticker": "CVX",
-      "title": "\u201cToday\u2019s Price Has Very Little to Do With Our Capital Plans\u201d, Says Chevron\u2019s CEO. Oil Just Hit Its Lowest Since August",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/energy/articles/today-price-very-little-capital-033333680.html",
-      "published": 1797046413
-    },
-    {
-      "ticker": "CVX",
-      "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today\u2019s Market",
-      "publisher": "Barrons.com",
-      "link": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html",
-      "published": 1797027960
-    },
-    {
-      "ticker": "CVX",
-      "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+      "ticker": "AMD",
+      "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
       "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html",
-      "published": 1797027917
+      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidias-vera-122702514.html",
+      "published": 1797078422
     },
     {
-      "ticker": "MRK",
+      "ticker": "AMGN",
       "title": "Want $5,800 In Passive Income? Invest $100,000 In Each of These 4 Healthcare Stocks",
       "publisher": "24/7 Wall St.",
       "link": "https://finance.yahoo.com/healthcare/articles/want-5-800-passive-income-181746922.html",
       "published": 1797013066
     },
     {
-      "ticker": "MRK",
-      "title": "Merck (MRK) Surges on Positive Phase III Melanoma Vaccine Data",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/healthcare/articles/merck-mrk-surges-positive-phase-173045258.html",
-      "published": 1797010245
-    },
-    {
-      "ticker": "MRK",
-      "title": "The Blood Thinners, Cancer Drugs and Vaccines at Your Pharmacy: $90,000 Across These 3 Drugmakers Pays More Than $3,700 a Year",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/healthcare/articles/blood-thinners-cancer-drugs-vaccines-135508164.html",
-      "published": 1796997308
-    },
-    {
-      "ticker": "ABBV",
-      "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html",
-      "published": 1797033152
-    },
-    {
-      "ticker": "ABBV",
-      "title": "What Is AbbVie (ABBV) Getting From Its New AI Drug Discovery Partnership?",
+      "ticker": "AMGN",
+      "title": "Amgen (AMGN) Stock Still Looks Undervalued As Its 156% Five Year Run Continues",
       "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-getting-ai-drug-202100328.html",
-      "published": 1797020460
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amgen-amgn-stock-still-looks-221120804.html",
+      "published": 1796940680
     },
     {
-      "ticker": "ABBV",
-      "title": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
-      "publisher": "CNW Group",
-      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html",
-      "published": 1797012480
+      "ticker": "AMGN",
+      "title": "Amgen (AMGN) Stock Moves -2.11%: What You Should Know",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amgen-amgn-stock-moves-2-215003707.html",
+      "published": 1796939403
     },
     {
-      "ticker": "LLY",
-      "title": "Missed The Pop But Dodged The Chop On Eli Lilly",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/28bade97-58c0-3cef-b26b-9330d555d0c5/missed-the-pop-but-dodged-the.html",
-      "published": 1797026567
+      "ticker": "AMT",
+      "title": "American Tower (AMT) Stock May Be 38% Undervalued On Chair Change##",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-amt-stock-may-110857528.html",
+      "published": 1797073737
     },
     {
-      "ticker": "LLY",
-      "title": "Eli Lilly and Company Wins FDA Approval for Foundayo Pill to Treat Type 2 Diabetes",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/healthcare/articles/eli-lilly-company-wins-fda-213348707.html",
-      "published": 1797024828
+      "ticker": "AMT",
+      "title": "American Tower (AMT) Could Be 17% Undervalued After Chair Change And Dividend Reaffirmed",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/american-tower-amt-could-17-100910876.html",
+      "published": 1797070150
     },
     {
-      "ticker": "LLY",
-      "title": "Eli Lilly\u2019s GLP-1 Pill Wins Approval for Type 2 Diabetes",
-      "publisher": "The Wall Street Journal",
-      "link": "https://finance.yahoo.com/m/8e50d718-c73b-3e3a-ba74-66af231f8510/eli-lilly%E2%80%99s-glp-1-pill-wins.html",
-      "published": 1797023280
+      "ticker": "AMT",
+      "title": "Does Dividend Affirmation Change The Bull Case For American Tower (AMT)?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/does-dividend-affirmation-change-bull-081214843.html",
+      "published": 1797063134
+    },
+    {
+      "ticker": "AMZN",
+      "title": "\u201c$1.6 Trillion in Hyperscaler Capex\u201d in 2027, Up From About $1 Trillion, per Morgan Stanley\u2019s Mike Gapen",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/technology/ai/articles/1-6-trillion-hyperscaler-capex-142122704.html",
+      "published": 1797085282
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Investors Were Asked to \u201cSuspend Our Collective Disbelief\u201d on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-were-asked-suspend-collective-142020989.html",
+      "published": 1797085220
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sold-shopify-bought-140338899.html",
+      "published": 1797084218
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom\u2019s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ai-chips-beat-600-123836227.html",
+      "published": 1797079116
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/xai-broadcom-mystery-fifth-ai-123224293.html",
+      "published": 1797078744
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent\u2026'",
+      "publisher": "Benzinga",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-propping-two-ai-startups-123005351.html",
+      "published": 1797078605
+    },
+    {
+      "ticker": "AXP",
+      "title": "Berkshire Hathaway Has 13% of Its Portfolio in American Express. Is the Stock a Buy in December?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-13-portfolio-american-130501226.html",
+      "published": 1797080701
+    },
+    {
+      "ticker": "AXP",
+      "title": "American Express (AXP) Says 401(k) Cybersecurity Incident Disrupted Employee Account Access",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-says-401-031417221.html",
+      "published": 1797045257
+    },
+    {
+      "ticker": "AXP",
+      "title": "Mastercard Is Up 23% in a Year. Bank of America Sees Another 21%",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-23-bank-america-sees-232314773.html",
+      "published": 1797031394
+    },
+    {
+      "ticker": "BA",
+      "title": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/southwest-first-737-max-7-092601853.html",
+      "published": 1797067561
+    },
+    {
+      "ticker": "BA",
+      "title": "Boeing begins sweeping layoffs, hundreds to stop working before Christmas",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-begins-sweeping-layoffs-hundreds-233300223.html",
+      "published": 1797031980
+    },
+    {
+      "ticker": "BA",
+      "title": "Boeing (BA) Rises Higher Than Market: Key Facts",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-rises-higher-market-214502285.html",
+      "published": 1797025502
+    },
+    {
+      "ticker": "BAC",
+      "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
+      "publisher": "InvestorsHub",
+      "link": "https://finance.yahoo.com/economy/policy/articles/bank-america-expects-bank-england-110000158.html",
+      "published": 1797073200
+    },
+    {
+      "ticker": "BAC",
+      "title": "Trump: \u201cThe Fed Is Killing the Market.\u201d Eight of America\u2019s Biggest Banks Are Now in a Bear Market. Time to Buy?",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-fed-killing-market-eight-032243922.html",
+      "published": 1797045763
+    },
+    {
+      "ticker": "BAC",
+      "title": "Bank of America, Citi brace for 10% hit to their Q4",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-citi-brace-10-231700806.html",
+      "published": 1797031020
+    },
+    {
+      "ticker": "BKNG",
+      "title": "Booking Holdings vs. Home Depot: Which Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-vs-home-depot-163501370.html",
+      "published": 1797006901
+    },
+    {
+      "ticker": "BKNG",
+      "title": "Is Booking Stock Paying You Enough For The Swings?",
+      "publisher": "Trefis",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/booking-stock-paying-enough-swings-112544846.html",
+      "published": 1796988344
+    },
+    {
+      "ticker": "BKNG",
+      "title": "Agoda Launches Trip Planner Canvas to Help Travelers Plan Their Whole Trip in One Place",
+      "publisher": "PR Newswire",
+      "link": "https://finance.yahoo.com/technology/articles/agoda-launches-trip-planner-canvas-020000507.html",
+      "published": 1796954400
+    },
+    {
+      "ticker": "BLK",
+      "title": "BlackRock (BLK) Stock Sees Modest Fair Value Lift After Split Q3 Analyst Revisions",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-stock-sees-modest-141139220.html",
+      "published": 1797084699
+    },
+    {
+      "ticker": "BLK",
+      "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
+      "publisher": "BeInCrypto",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/investors-poured-769-million-fidelitys-115051769.html",
+      "published": 1797076251
+    },
+    {
+      "ticker": "BLK",
+      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+      "publisher": "Investing.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-risk-lagging-u-113403934.html",
+      "published": 1797075243
+    },
+    {
+      "ticker": "BMY",
+      "title": "ZENBEXUS\u2122 (iberdomide) in Combination with Daratumumab and Dexamethasone (ZDd) More than Doubled Progression-Free Survival in Relapsed and Refractory Multiple Myeloma in Phase 3 EXCALIBER-RRMM Trial",
+      "publisher": "Business Wire",
+      "link": "https://finance.yahoo.com/healthcare/articles/zenbexus-iberdomide-combination-daratumumab-dexamethasone-133000765.html",
+      "published": 1797082200
+    },
+    {
+      "ticker": "BMY",
+      "title": "Bristol Myers Squibb (BMY) Agrees $1.8 Billion Halia Acquisition",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-bmy-agrees-021539811.html",
+      "published": 1797041739
+    },
+    {
+      "ticker": "BMY",
+      "title": "Bristol Myers to Acquire Halia, Strengthen Hematology Pipeline",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/healthcare/articles/bristol-myers-acquire-halia-strengthen-181100967.html",
+      "published": 1797012660
+    },
+    {
+      "ticker": "C",
+      "title": "Citi Says Bitcoin\u2019s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
+      "publisher": "Stocktwits",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/citi-says-bitcoin-latest-crash-115500682.html",
+      "published": 1797076500
+    },
+    {
+      "ticker": "C",
+      "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-lam-research-target-111404621.html",
+      "published": 1797074044
+    },
+    {
+      "ticker": "C",
+      "title": "AMD Has Slid Since October: Why Citi Still Sees 71% Upside After Cutting Its Target",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amd-slid-since-october-why-105111751.html",
+      "published": 1797072671
+    },
+    {
+      "ticker": "CAT",
+      "title": "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today",
+      "publisher": "Kiplinger",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-mixed-despite-crude-oils-211428642.html",
+      "published": 1797023668
+    },
+    {
+      "ticker": "CAT",
+      "title": "JPMorgan Just Slashed Its Price Target on Caterpillar Stock as AI Spending Fears Swirl. Why Investors Should Ignore the Noise.",
+      "publisher": "Barchart",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-just-slashed-price-target-210626590.html",
+      "published": 1797023186
+    },
+    {
+      "ticker": "CAT",
+      "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-lost-half-value-since-205326477.html",
+      "published": 1797022406
+    },
+    {
+      "ticker": "CHTR",
+      "title": "How Cost Cuts At Charter Communications Stock Has Changed Its Investment Story",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cost-cuts-charter-communications-stock-110746047.html",
+      "published": 1797073666
+    },
+    {
+      "ticker": "CHTR",
+      "title": "Can Charter Communications (CHTR) Still Look Undervalued On Its Cost Cut And Capex Plan?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-still-look-101002991.html",
+      "published": 1797070202
+    },
+    {
+      "ticker": "CHTR",
+      "title": "Can Charter's 14% Cash Yield Lift Its Stock 40%?",
+      "publisher": "Trefis",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/charters-14-cash-yield-lift-141805279.html",
+      "published": 1796998685
     }
   ]
 }

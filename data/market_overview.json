@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T10:55:55.469125+00:00",
+  "last_updated": "2026-12-12T09:57:48.808596-05:00",
   "benchmarks": [
     {
       "symbol": "SPY",
@@ -34,14 +34,14 @@
   ],
   "breadth": {
     "counts": {
-      "STRONG BUY": 6,
-      "ACCUMULATE": 7,
-      "WATCH": 6,
-      "NEUTRAL": 8,
-      "TRIM / SELL": 5,
-      "AVOID": 12
+      "STRONG BUY": 15,
+      "ACCUMULATE": 13,
+      "WATCH": 15,
+      "NEUTRAL": 17,
+      "TRIM / SELL": 12,
+      "AVOID": 28
     },
-    "pct_above_sma50": 38.6,
-    "avg_score": -0.18
+    "pct_above_sma50": 41.0,
+    "avg_score": -0.16
   }
 }

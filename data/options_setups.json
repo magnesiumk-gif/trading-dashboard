@@ -1,9 +1,95 @@
 {
-  "last_updated": "2026-12-12T10:55:55.469125+00:00",
-  "count": 4,
+  "last_updated": "2026-12-12T09:57:48.808596-05:00",
+  "count": 7,
   "setups": [
     {
+      "ticker": "SPG",
+      "name": "Simon Property Group, Inc.",
+      "strategy": "Long Call",
+      "trend": "Volatility Squeeze",
+      "underlying_price": 227.78,
+      "expiration": "2027-01-15",
+      "dte": 33,
+      "atm_iv": 57.2,
+      "hv30": 18.2,
+      "iv_hv_ratio": 3.14,
+      "legs": {
+        "long_call": 190.0
+      },
+      "net_debit": 38.95,
+      "net_credit": null,
+      "max_profit": null,
+      "max_loss": 3895.0,
+      "breakeven": 228.95,
+      "profit_target": "50% of max profit",
+      "stop_loss": "-40% of debit",
+      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
+      "rationale": [
+        "IV 57.2% vs HV30 18.2% \u2014 premium is rich (IV/HV 3.14)",
+        "Volatility Squeeze on the daily; underlying $227.78"
+      ]
+    },
+    {
+      "ticker": "TGT",
+      "name": "Target Corporation",
+      "strategy": "Bull Put Credit Spread",
+      "trend": "Pullback in Uptrend",
+      "underlying_price": 164.3,
+      "expiration": "2027-01-15",
+      "dte": 33,
+      "atm_iv": 58.5,
+      "hv30": 37.5,
+      "iv_hv_ratio": 1.56,
+      "legs": {
+        "short_put": 165.0,
+        "long_put": 160.0
+      },
+      "net_debit": null,
+      "net_credit": 2.15,
+      "max_profit": 215.0,
+      "max_loss": 285.0,
+      "breakeven": 162.85,
+      "profit_target": "50% of max profit",
+      "stop_loss": "1.75x credit",
+      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
+      "rationale": [
+        "IV 58.5% vs HV30 37.5% \u2014 premium is rich (IV/HV 1.56)",
+        "Pullback in Uptrend on the daily; underlying $164.30"
+      ]
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer Inc.",
+      "strategy": "Iron Condor",
+      "trend": "Range / Mean-Reverting",
+      "underlying_price": 27.82,
+      "expiration": "2027-01-15",
+      "dte": 33,
+      "atm_iv": 29.2,
+      "hv30": 23.2,
+      "iv_hv_ratio": 1.26,
+      "legs": {
+        "short_call": 28.0,
+        "long_call": 30.0,
+        "short_put": 28.0,
+        "long_put": 27.0
+      },
+      "net_debit": null,
+      "net_credit": 1.07,
+      "max_profit": 107.0,
+      "max_loss": 93.0,
+      "breakeven": "26.93 / 29.07",
+      "profit_target": "50% of max profit",
+      "stop_loss": "1.75x credit",
+      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
+      "rationale": [
+        "IV 29.2% vs HV30 23.2% \u2014 premium is rich (IV/HV 1.26)",
+        "Range / Mean-Reverting on the daily; underlying $27.82"
+      ]
+    },
+    {
       "ticker": "WMT",
+      "name": "Walmart Inc.",
       "strategy": "Bull Put Credit Spread",
       "trend": "Pullback in Uptrend",
       "underlying_price": 124.17,
@@ -31,6 +117,7 @@
     },
     {
       "ticker": "META",
+      "name": "Meta Platforms, Inc.",
       "strategy": "Bull Call Debit Spread",
       "trend": "Uptrend (developing)",
       "underlying_price": 687.34,
@@ -58,6 +145,7 @@
     },
     {
       "ticker": "CSCO",
+      "name": "Cisco Systems, Inc.",
       "strategy": "Bull Call Debit Spread",
       "trend": "Uptrend (developing)",
       "underlying_price": 117.58,
@@ -85,6 +173,7 @@
     },
     {
       "ticker": "INTC",
+      "name": "Intel Corporation",
       "strategy": "Bear Put Debit Spread",
       "trend": "Breakdown",
       "underlying_price": 54.65,

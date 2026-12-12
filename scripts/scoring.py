@@ -63,7 +63,7 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
                   f"SMA200 {sma200:.2f} simultaneously. That is a full structural breakdown, "
                   f"not a dip.")
 
-    factors.append(_factor("Trend structure", trend, "ordered SMA stack", trend_points, reason))
+    factors.append(_factor("Trend", trend, "ordered SMA stack", trend_points, reason))
 
     # --- 2. RSI regime (max ±1.0)
     if 55 <= rsi <= 70:
@@ -83,7 +83,7 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
     else:
         p, reason = -1.0, (f"RSI {rsi:.1f} is deeply oversold. Falling knives keep falling; "
                            f"oversold is a condition, not a buy signal.")
-    factors.append(_factor("RSI-14", round(rsi, 1), "55–70 preferred", p, reason))
+    factors.append(_factor("Momentum", round(rsi, 1), "55–70 preferred", p, reason))
 
     # --- 3. MACD (max ±0.75)
     if macd_hist > 0:
@@ -94,7 +94,7 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
         p = -0.75
         reason = (f"MACD histogram is {macd_hist:.3f}, meaning short-term momentum is "
                   f"decaying relative to the longer average.")
-    factors.append(_factor("MACD histogram", round(macd_hist, 3), "> 0", p, reason))
+    factors.append(_factor("Trend acceleration", round(macd_hist, 3), "> 0", p, reason))
 
     # --- 4. Relative strength vs SPY, 1 month (max ±1.0)
     if rel_1m >= 5:
@@ -110,7 +110,7 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
         p, reason = -0.5, (f"Trailing SPY by {abs(rel_1m):.1f} points over a month.")
     else:
         p, reason = 0.0, (f"Roughly in line with SPY ({rel_1m:+.1f} points). No relative edge.")
-    factors.append(_factor("Relative strength vs SPY (1M)", round(rel_1m, 2), "> +1.0", p, reason))
+    factors.append(_factor("Strength vs market", round(rel_1m, 2), "> +1.0", p, reason))
 
     # --- 5. Volume confirmation (max ±0.5)
     if rvol >= 1.5 and slope14 > 0:
@@ -125,7 +125,7 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
                             f"the current move.")
     else:
         p, reason = 0.0, (f"Volume {rvol:.2f}x average, unremarkable.")
-    factors.append(_factor("Volume / slope", round(rvol, 2), "≥ 1.5x with positive slope", p, reason))
+    factors.append(_factor("Volume", round(rvol, 2), "≥ 1.5x with positive slope", p, reason))
 
     # --- 6. Volatility penalty (max -0.5)
     if atr_pct > 5.0:
@@ -134,7 +134,7 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
                            f"thesis carries more risk.")
     else:
         p, reason = 0.0, (f"ATR {atr_pct:.2f}% of price — normal range, no sizing penalty.")
-    factors.append(_factor("Volatility (ATR%)", round(atr_pct, 2), "≤ 5.0%", p, reason))
+    factors.append(_factor("Daily swing size", round(atr_pct, 2), "≤ 5.0%", p, reason))
 
     total = sum(f["points"] for f in factors)
     return round(total, 2), factors
