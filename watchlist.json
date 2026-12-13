@@ -16,6 +16,10 @@
     "slippage_pct_from_mid": 0.30,
     "min_credit_ror": 0.25,
     "max_setups_per_sector": 2,
-    "block_earnings_inside_dte": true
+    "block_earnings_inside_dte": true,
+    "min_leg_volume": 100,
+    "min_leg_oi": 500,
+    "min_chain_volume": 1000,
+    "max_leg_spread_pct": 8.0
   }
 }

@@ -231,6 +231,41 @@ function accPill(s) {
   return `<span class="text-[9px] px-1.5 py-0.5 rounded mono ${tone}" title="${esc(srcLabel)} track record · ${a.n} resolved · 5-day direction">Acc ${rate.toFixed(0)}% (${a.n})</span>`;
 }
 
+/* Compact thousands: 1200 -> 1.2k */
+function kfmt(n) {
+  if (n === null || n === undefined) return '—';
+  const v = Number(n);
+  if (!isFinite(v)) return '—';
+  if (Math.abs(v) >= 1000) {
+    const k = v / 1000;
+    return (Math.abs(k) >= 10 ? k.toFixed(0) : k.toFixed(1)) + 'k';
+  }
+  return String(v);
+}
+
+/* Liquidity badge for an options setup. Emphasises the WEAKEST leg, because
+   a spread is only as tradeable as its worst leg. */
+function liqBadge(o) {
+  const l = o && o.liquidity;
+  if (!l || !l.grade) {
+    return `<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[#0a0c0f] text-gray-500" title="Liquidity not reported">LIQ —</span>`;
+  }
+  const style = l.grade === 'HIGH'
+    ? { cls: 'bg-emerald-500/15 text-emerald-400', txt: 'LIQ HIGH' }
+    : l.grade === 'MODERATE'
+    ? { cls: 'bg-blue-500/15 text-blue-400', txt: 'LIQ MOD' }
+    : { cls: 'bg-amber-500/15 text-amber-400', txt: 'LIQ THIN' };
+
+  const tip = [
+    `Min leg vol: ${l.min_leg_volume === null || l.min_leg_volume === undefined ? 'unknown' : l.min_leg_volume}`,
+    `Min OI: ${l.min_leg_oi === null || l.min_leg_oi === undefined ? 'not reported' : l.min_leg_oi}`,
+    `Worst spread: ${l.max_leg_spread_pct === null || l.max_leg_spread_pct === undefined ? 'unknown' : l.max_leg_spread_pct + '%'}`,
+    `Chain vol: ${l.chain_volume === null || l.chain_volume === undefined ? 'unknown' : l.chain_volume}`,
+  ].join('\n');
+
+  return `<span class="px-2 py-0.5 rounded text-[10px] font-semibold ${style.cls} cursor-help" title="${esc(tip)}">${style.txt}</span>`;
+}
+
 const SIGNAL_MEANING = {
   'STRONG BUY':  'Scoring strongly positive on every measure we track.',
   'ACCUMULATE':  'Leaning positive — a candidate to buy on a pullback.',
@@ -942,11 +977,23 @@ function renderOptions() {
   }
   el.innerHTML = setups.map(o => {
     const credit = o.net_credit !== null && o.net_credit !== undefined;
-    const legs = Object.entries(o.legs || {}).map(([k, v]) =>
-      `<div class="flex items-center justify-between bg-[#0a0c0f] rounded px-2 py-1.5">
-        <span class="text-[11px] text-gray-400">${legLabel(k)}</span>
-        <span class="text-[13px] sm:text-xs font-semibold mono text-gray-100">$${fmt(v)}</span>
-      </div>`).join('');
+    const details = o.leg_details || {};
+    const legs = Object.entries(o.legs || {}).map(([k, v]) => {
+      const d = details[k] || {};
+      const bits = [];
+      if (d.volume !== null && d.volume !== undefined) bits.push(`Vol ${kfmt(d.volume)}`);
+      if (d.open_interest !== null && d.open_interest !== undefined) bits.push(`OI ${kfmt(d.open_interest)}`);
+      if (d.spread_pct !== null && d.spread_pct !== undefined) bits.push(`Spr ${fmt(d.spread_pct, 1)}%`);
+      const spreadTone = (d.spread_pct !== null && d.spread_pct !== undefined && d.spread_pct > 8)
+        ? 'text-amber-400' : 'text-gray-500';
+      return `<div class="bg-[#0a0c0f] rounded px-2 py-1.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] text-gray-400">${legLabel(k)}</span>
+          <span class="text-[13px] sm:text-xs font-semibold mono text-gray-100 shrink-0">$${fmt(v)}</span>
+        </div>
+        ${bits.length ? `<div class="text-[9px] mono ${spreadTone} mt-0.5 leading-tight">${esc(bits.join(' · '))}</div>` : ''}
+      </div>`;
+    }).join('');
 
     const ivClass = o.iv_hv_ratio >= 1.10 ? 'text-orange-400' : o.iv_hv_ratio <= 0.95 ? 'text-blue-400' : 'text-gray-300';
     return `<div class="card rounded-xl p-4 fade-in cursor-pointer hover:ring-1 hover:ring-blue-500/40 transition" data-open="${esc(o.ticker)}">
@@ -956,6 +1003,7 @@ function renderOptions() {
             <span class="text-lg font-bold text-white underline decoration-dotted decoration-gray-600 underline-offset-4">${esc(o.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-500/15 text-indigo-300">${esc(o.strategy)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${credit ? 'bg-emerald-500/15 text-emerald-400' : 'bg-blue-500/15 text-blue-400'}">${credit ? 'CREDIT' : 'DEBIT'}</span>
+            ${liqBadge(o)}
             ${o.earnings_warning ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-400 ring-1 ring-red-500/40">EARNINGS INSIDE DTE</span>' : ''}
             ${o.ex_div_warning ? `<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-amber-500/15 text-amber-400" title="${esc(o.ex_div_warning)}">EX-DIV RISK</span>` : ''}
             ${o.regime_at_entry === 'RISK_OFF' ? '<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-500/10 text-red-300">RISK-OFF</span>' : ''}

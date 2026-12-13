@@ -25,6 +25,12 @@ import json
 import logging
 import os
 import time
+from datetime import datetime as _dt
+
+try:
+    from zoneinfo import ZoneInfo as _ZoneInfo
+except ImportError:  # pragma: no cover - Python < 3.9
+    _ZoneInfo = None
 from datetime import datetime, timedelta, timezone
 from typing import Dict, List, Optional, Tuple
 
@@ -179,9 +185,14 @@ COMPANY_NAMES = {
 CFG = {
     "min_dte": 7,
     "max_dte": 45,
-    "min_open_interest": 250,
-    "min_volume": 50,
-    "max_bid_ask_spread_pct": 10.0,
+    "min_open_interest": 250,      # legacy chain-level OI floor
+    "min_volume": 50,              # legacy chain-level volume floor
+    "max_bid_ask_spread_pct": 10.0,  # legacy chain-level spread cap
+    # --- per-leg liquidity gate (authoritative) ---
+    "min_leg_volume": 100,         # full-session floor per leg
+    "min_leg_oi": 500,             # when open interest is reported
+    "min_chain_volume": 1000,      # calls + puts volume for the expiration
+    "max_leg_spread_pct": 8.0,     # tighter than the 10% chain cap
     "slippage_pct_from_mid": 0.30,
     "min_credit_ror": 0.25,
     "max_setups_per_sector": 2,
@@ -339,11 +350,13 @@ def load_config() -> List[str]:
                 cfg = json.load(f)
             extra = cfg.get("watchlist", {}).get("tickers", []) or []
             conf = cfg.get("config", {}) or {}
-            for key in ("min_dte", "max_dte", "min_open_interest", "min_volume"):
+            for key in ("min_dte", "max_dte", "min_open_interest", "min_volume",
+                        "min_leg_volume", "min_leg_oi", "min_chain_volume"):
                 if key in conf:
                     CFG[key] = int(conf[key])
-            if "max_bid_ask_spread_pct" in conf:
-                CFG["max_bid_ask_spread_pct"] = float(conf["max_bid_ask_spread_pct"])
+            for key in ("max_bid_ask_spread_pct", "max_leg_spread_pct"):
+                if key in conf:
+                    CFG[key] = float(conf[key])
             if "slippage_pct_from_mid" in conf:
                 CFG["slippage_pct_from_mid"] = float(conf["slippage_pct_from_mid"])
             if "min_credit_ror" in conf:
@@ -544,39 +557,117 @@ def compute_regime(bars: Dict[str, pd.DataFrame]) -> Dict:
 # Options chain
 # ---------------------------------------------------------------------------
 
-def _row_ok(row, min_oi: float, min_vol: float, max_spread_pct: float) -> bool:
-    """Liquidity gate tolerant of missing Yahoo openInterest."""
+def _now_et() -> "_dt":
+    """Current time in US Eastern. Falls back to UTC-offset guess if tz data is absent."""
+    if _ZoneInfo is not None:
+        try:
+            return _dt.now(_ZoneInfo("America/New_York"))
+        except Exception:
+            pass
+    return _dt.utcnow()
+
+
+def effective_min_volume(now_et=None) -> int:
+    """
+    Volume floor scaled to how much of the session has elapsed.
+
+    Full-session Yahoo volume accrues through the day, so a fixed 100-contract
+    floor would reject every strike at 09:45 and wave through genuinely dead
+    strikes at 15:00. The floor tracks market hours instead:
+
+        09:30-10:30 ET  25% of the floor (min 20)
+        10:30-12:00 ET  50% of the floor (min 40)
+        12:00-16:00 ET  the full floor
+        outside 09:30-16:00 ET  the full floor
+
+    Anything outside the session (pre-open, after close, weekends) carries a
+    COMPLETE prior-session volume figure, so it is held to the full floor rather
+    than the early-session discount.
+    """
+    base = int(CFG["min_leg_volume"])
+    et = now_et or _now_et()
+    mins = et.hour * 60 + et.minute
+
+    open_m, t1030, t1200, close_m = 9 * 60 + 30, 10 * 60 + 30, 12 * 60, 16 * 60
+
+    if open_m <= mins < t1030:
+        return max(20, int(base * 0.25))
+    if t1030 <= mins < t1200:
+        return max(40, int(base * 0.50))
+    return base
+
+
+def _row_ok(row, min_oi: float = None, min_leg_volume: float = None,
+            max_spread_pct: float = None, now_et=None) -> bool:
+    """
+    Per-leg liquidity gate.
+
+    A strike must have genuinely traded TODAY. Open interest alone is not
+    evidence of a fill — it can sit untouched for weeks — so a high-OI strike
+    with zero volume is still rejected. The single exception is a strike that
+    has traded at double the full-session floor, which covers freshly listed
+    high-activity strikes whose Yahoo OI has not updated yet.
+    """
+    min_oi = CFG["min_leg_oi"] if min_oi is None else min_oi
+    max_spread_pct = CFG["max_leg_spread_pct"] if max_spread_pct is None else max_spread_pct
+    floor = effective_min_volume(now_et) if min_leg_volume is None else int(min_leg_volume)
+
     bid = row.get("bid")
     ask = row.get("ask")
-    if bid is None or ask is None or pd.isna(bid) or pd.isna(ask) or ask <= 0:
+    if bid is None or ask is None or pd.isna(bid) or pd.isna(ask):
         return False
-    if bid <= 0:
+    if float(bid) <= 0 or float(ask) <= 0:
+        return False
+    if float(ask) < float(bid):
         return False
 
-    oi = row.get("openInterest")
-    vol = row.get("volume")
-    oi_known = oi is not None and not pd.isna(oi)
-    vol_val = float(vol) if (vol is not None and not pd.isna(vol)) else 0.0
-    oi_val = float(oi) if oi_known else None
-
-    spread_pct = (ask - bid) / ((ask + bid) / 2.0) * 100.0
+    # --- spread ---
+    mid = (float(bid) + float(ask)) / 2.0
+    if mid <= 0:
+        return False
+    spread_pct = (float(ask) - float(bid)) / mid * 100.0
     if spread_pct > max_spread_pct:
         return False
 
-    if oi_val is not None and oi_val >= min_oi:
-        return True
-    if oi_val is None and vol_val >= max(25, min_vol // 2):
-        return True
-    if oi_val is not None and oi_val < min_oi and vol_val >= min_vol:
-        return True
-    return False
+    # --- volume: must be a real number and clear the time-scaled floor ---
+    vol = row.get("volume")
+    if vol is None or pd.isna(vol):
+        return False
+    vol_val = float(vol)
+    if vol_val <= 0 or vol_val < floor:
+        return False
+
+    # --- open interest: enforced when Yahoo actually reports it ---
+    oi = row.get("openInterest")
+    if oi is not None and not pd.isna(oi):
+        oi_val = float(oi)
+        if oi_val < min_oi:
+            # allow only genuine fresh activity, not a stale empty strike
+            if vol_val < int(CFG["min_leg_volume"]) * 2:
+                return False
+
+    return True
 
 
-def fetch_options_data(ticker_symbol: str, underlying_price: float) -> Optional[Dict]:
+def fetch_options_data(ticker_symbol: str, underlying_price: float,
+                       stats: Optional[Dict] = None) -> Optional[Dict]:
+    """
+    Fetch a usable expiration.
+
+    `stats`, when supplied, is incremented with a reason key so the caller can
+    distinguish "no chain at all" from "chain exists but is too illiquid to
+    trade". Collapsing those two into one counter would hide the liquidity
+    filter's effect entirely.
+    """
+    def _bump(key: str) -> None:
+        if stats is not None:
+            stats[key] = stats.get(key, 0) + 1
+
     try:
         ticker = yf.Ticker(ticker_symbol)
         expirations = ticker.options
         if not expirations:
+            _bump("no_chain")
             return None
 
         today = datetime.now()
@@ -611,13 +702,30 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float) -> Optional[
             if calls.empty and puts.empty:
                 continue
 
-            crows = [r for _, r in calls.iterrows()
-                     if _row_ok(r, CFG["min_open_interest"], CFG["min_volume"],
-                                CFG["max_bid_ask_spread_pct"])]
-            prows = [r for _, r in puts.iterrows()
-                     if _row_ok(r, CFG["min_open_interest"], CFG["min_volume"],
-                                CFG["max_bid_ask_spread_pct"])]
+            # ---- chain-level volume -------------------------------------
+            # A single liquid strike inside a dead expiration is a trap: the
+            # spread you can show is real, but there is no market around it.
+            # Require the whole expiration to have traded.
+            chain_volume = 0
+            for frame in (calls, puts):
+                if frame is None or frame.empty or "volume" not in frame.columns:
+                    continue
+                vols = pd.to_numeric(frame["volume"], errors="coerce")
+                chain_volume += int(vols.fillna(0).sum())
+
+            if chain_volume < int(CFG["min_chain_volume"]):
+                logger.debug(
+                    f"{ticker_symbol} {exp_str}: chain volume {chain_volume} < "
+                    f"{CFG['min_chain_volume']}, trying next expiry"
+                )
+                _bump("liquidity")
+                continue
+
+            floor = effective_min_volume()
+            crows = [r for _, r in calls.iterrows() if _row_ok(r, now_et=None, min_leg_volume=floor)]
+            prows = [r for _, r in puts.iterrows() if _row_ok(r, now_et=None, min_leg_volume=floor)]
             if not crows and not prows:
+                _bump("liquidity")
                 continue
 
             atm_iv = None
@@ -655,11 +763,15 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float) -> Optional[
                 "calls": pack(crows),
                 "puts": pack(prows),
                 "atm_iv": atm_iv,
+                "chain_volume": chain_volume,
             }
 
+        # Ran out of candidate expiries without finding a tradeable one.
+        _bump("liquidity")
         return None
     except Exception as e:
         logger.warning(f"options {ticker_symbol}: {e}")
+        _bump("no_chain")
         return None
 
 
@@ -936,14 +1048,67 @@ def pick_iron_condor(calls: List[Dict], puts: List[Dict], underlying: float,
 def _leg_detail(row: Dict, side: str) -> Dict:
     """side is 'sell' or 'buy'."""
     fill = fill_sell(row) if side == "sell" else fill_buy(row)
+    bid, ask = float(row["bid"]), float(row["ask"])
+    mid = (bid + ask) / 2.0
+    spread_pct = ((ask - bid) / mid * 100.0) if mid > 0 else None
+
+    vol = row.get("volume")
+    oi = row.get("open_interest", row.get("openInterest"))
+
     return {
         "strike": row["strike"],
         "contract_symbol": row.get("contract_symbol", ""),
-        "bid": row["bid"],
-        "ask": row["ask"],
+        "bid": bid,
+        "ask": ask,
         "mid": mid_price(row),
         "fill": fill,
         "side": side,
+        "volume": int(vol) if vol is not None and not pd.isna(vol) else None,
+        "open_interest": int(oi) if oi is not None and not pd.isna(oi) else None,
+        "spread_pct": round(spread_pct, 1) if spread_pct is not None else None,
+    }
+
+
+def build_liquidity_summary(details: Dict[str, Dict], chain_volume) -> Dict:
+    """
+    Summarise the WEAKEST leg, because a spread is only as fillable as its
+    worst leg. One dead leg makes the whole structure untradeable at a fair
+    price, so we report minima rather than averages.
+    """
+    vols, ois, spreads = [], [], []
+    oi_missing = False
+    for d in details.values():
+        if d.get("volume") is not None:
+            vols.append(d["volume"])
+        if d.get("open_interest") is not None:
+            ois.append(d["open_interest"])
+        else:
+            oi_missing = True
+        if d.get("spread_pct") is not None:
+            spreads.append(d["spread_pct"])
+
+    min_vol = min(vols) if vols else None
+    # Conservative on purpose: a leg with unknown OI might be the real
+    # bottleneck, so report unknown rather than the best of what we can see.
+    min_oi = None if (oi_missing or not ois) else min(ois)
+    max_spread = max(spreads) if spreads else None
+
+    if min_vol is not None and max_spread is not None:
+        if min_vol >= 250 and max_spread <= 5.0:
+            grade = "HIGH"
+        elif min_vol >= 100 and max_spread <= 8.0:
+            grade = "MODERATE"
+        else:
+            grade = "THIN"
+    else:
+        grade = "THIN"
+
+    return {
+        "min_leg_volume": min_vol,
+        "min_leg_oi": min_oi,
+        "max_leg_spread_pct": max_spread,
+        "chain_volume": int(chain_volume) if chain_volume is not None else None,
+        "grade": grade,
     }
 
 
@@ -1223,10 +1388,13 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
             for d in details.values()
         ), 4)
 
+    liquidity = build_liquidity_summary(details, opt.get("chain_volume"))
+
     return {
         "ticker": sig["ticker"],
         "name": sig.get("name", sig["ticker"]),
         "sector": sector,
+        "liquidity": liquidity,
         "strategy": strategy,
         "trend": trend,
         "is_credit": is_credit,
@@ -1416,11 +1584,25 @@ def summarize_breadth(signals: List[Dict]) -> Dict:
 
 
 def apply_sector_cap(setups: List[Dict]) -> Tuple[List[Dict], int]:
-    """Sort by conviction, then keep at most N per sector."""
-    ranked = sorted(
-        setups,
-        key=lambda s: (-abs(s.get("score", 0)), s.get("avg_spread_pct", 999)),
-    )
+    """
+    Sort by conviction, then keep at most N per sector.
+
+    Tie-breakers past |score| are about fillability, so that when two equally
+    strong setups compete for the last slot in a sector we keep the one that can
+    actually be traded: tighter worst-leg spread first, then deeper weakest-leg
+    volume. Missing values sort last rather than winning by accident.
+    """
+    def rank_key(s: Dict):
+        liq = s.get("liquidity") or {}
+        spread = liq.get("max_leg_spread_pct")
+        vol = liq.get("min_leg_volume")
+        return (
+            -abs(s.get("score", 0)),
+            spread if spread is not None else 999.0,   # tighter spread wins
+            -(vol if vol is not None else -1),          # higher volume wins
+        )
+
+    ranked = sorted(setups, key=rank_key)
     per_sector: Dict[str, int] = {}
     kept: List[Dict] = []
     dropped = 0
@@ -1505,14 +1687,22 @@ def main() -> None:
     logger.info(f"options candidates: {len(candidates)}")
 
     setups: List[Dict] = []
-    suppressed = {"regime": 0, "earnings": 0, "ror": 0, "no_chain": 0}
+    suppressed = {"regime": 0, "earnings": 0, "ror": 0,
+                  "no_chain": 0, "liquidity": 0}
+    chain_stats: Dict[str, int] = {}
 
     for i, sig in enumerate(candidates, 1):
         sym = sig["ticker"]
         try:
-            opt = fetch_options_data(sym, sig["price"])
+            before = dict(chain_stats)
+            opt = fetch_options_data(sym, sig["price"], stats=chain_stats)
             if not opt:
-                suppressed["no_chain"] += 1
+                # Attribute the miss to liquidity vs no chain at all.
+                gained_liq = chain_stats.get("liquidity", 0) > before.get("liquidity", 0)
+                if gained_liq:
+                    suppressed["liquidity"] += 1
+                else:
+                    suppressed["no_chain"] += 1
                 time.sleep(0.3)
                 continue
 
@@ -1588,6 +1778,14 @@ def main() -> None:
         "suppressed_by_regime": suppressed.get("regime", 0),
         "suppressed_by_earnings": suppressed.get("earnings", 0),
         "suppressed_by_ror": suppressed.get("ror", 0),
+        "suppressed_by_liquidity": suppressed.get("liquidity", 0),
+        "liquidity_thresholds": {
+            "min_leg_volume": CFG["min_leg_volume"],
+            "min_leg_oi": CFG["min_leg_oi"],
+            "min_chain_volume": CFG["min_chain_volume"],
+            "max_leg_spread_pct": CFG["max_leg_spread_pct"],
+            "effective_min_volume_now": effective_min_volume(),
+        },
         "dropped_by_sector_cap": dropped_sector,
         "regime": regime.get("label"),
         "slippage_pct_from_mid": CFG["slippage_pct_from_mid"],
@@ -1622,7 +1820,8 @@ def main() -> None:
     logger.info(
         f"Done. signals={len(signals)} setups={len(capped)} news={len(news_feed)} "
         f"suppressed regime={suppressed.get('regime',0)} "
-        f"earnings={suppressed.get('earnings',0)} ror={suppressed.get('ror',0)}"
+        f"earnings={suppressed.get('earnings',0)} ror={suppressed.get('ror',0)} "
+        f"liquidity={suppressed.get('liquidity',0)}"
     )
 
 

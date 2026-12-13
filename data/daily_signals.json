@@ -1,6 +1,6 @@
 {
   "coverage": 100,
-  "last_updated": "2026-12-12T22:40:33.861483-05:00",
+  "last_updated": "2026-12-12T22:57:10.224601-05:00",
   "signals": [
     {
       "accuracy": {
@@ -790,6 +790,12 @@
       "name": "Broadcom Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html",
+          "published": 1797129005,
+          "publisher": "Benzinga",
+          "title": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'"
+        },
+        {
           "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
           "published": 1797124211,
           "publisher": "Simply Wall St.",
@@ -800,12 +806,6 @@
           "published": 1797104658,
           "publisher": "TIKR",
           "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade"
-        },
-        {
-          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-193006065.html",
-          "published": 1797103806,
-          "publisher": "Benzinga",
-          "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'"
         }
       ],
       "performance_1m": 1.62,

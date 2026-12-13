@@ -2,12 +2,20 @@
   "candidates_evaluated": 28,
   "count": 0,
   "dropped_by_sector_cap": 0,
-  "last_updated": "2026-12-12T22:40:33.861483-05:00",
+  "last_updated": "2026-12-12T22:57:10.224601-05:00",
+  "liquidity_thresholds": {
+    "effective_min_volume_now": 100,
+    "max_leg_spread_pct": 8.0,
+    "min_chain_volume": 1000,
+    "min_leg_oi": 500,
+    "min_leg_volume": 100
+  },
   "min_credit_ror": 0.25,
   "regime": "RISK_OFF",
   "setups": [],
   "slippage_pct_from_mid": 0.3,
   "suppressed_by_earnings": 1,
-  "suppressed_by_regime": 4,
+  "suppressed_by_liquidity": 12,
+  "suppressed_by_regime": 1,
   "suppressed_by_ror": 0
 }
