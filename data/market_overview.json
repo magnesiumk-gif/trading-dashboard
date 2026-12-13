@@ -43,7 +43,7 @@
     },
     "pct_above_sma50": 40.0
   },
-  "last_updated": "2026-12-12T22:05:30.191911-05:00",
+  "last_updated": "2026-12-13T03:10:02.487313+00:00",
   "regime": {
     "label": "RISK_OFF",
     "rule_effect": "Defensive: bull put credit spreads and long calls suppressed unless score >= 3.5 (high-conviction override).",
