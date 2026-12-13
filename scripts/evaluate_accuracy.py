@@ -389,18 +389,67 @@ def main() -> None:
 
     existing_ids = {e.get("id") for e in ledger["entries"]}
 
+    # An identical position already open means we are not taking a second one.
+    # Without this, a setup re-emitted on consecutive days inflates open_count
+    # and double-counts the same exposure.
+    def _open_position_key(e: Dict) -> Tuple:
+        return (e.get("ticker"), e.get("strategy"), e.get("expiration"))
+
+    open_keys = {
+        _open_position_key(e)
+        for e in ledger["entries"]
+        if e.get("status") == "OPEN"
+    }
+
     # ---- 1. log today's setups (deduped) -------------------------------
     added = 0
+    skipped_already_open = 0
     for setup in setups:
         eid = make_id(setup)
         if eid in existing_ids:
             continue
         if not setup.get("contracts"):
             continue  # cannot track without OCC symbols
+        key = (setup.get("ticker"), setup.get("strategy"), setup.get("expiration"))
+        if key in open_keys:
+            skipped_already_open += 1
+            continue
         ledger["entries"].append(new_ledger_entry(setup))
         existing_ids.add(eid)
+        open_keys.add(key)
         added += 1
-    logger.info(f"new entries logged: {added}")
+
+    logger.info(
+        f"new entries logged: {added}"
+        + (f" (skipped {skipped_already_open} already open)" if skipped_already_open else "")
+    )
+
+    # ---- 1b. one-time migration: collapse duplicate OPEN rows -----------
+    # Keeps the earliest OPEN per (ticker, strategy, expiration) and closes the
+    # rest as DUPLICATE_SUPERSEDED with zero P&L. Nothing is deleted, so the
+    # audit trail stays intact; only the open count becomes truthful.
+    seen_open: Dict[Tuple, str] = {}
+    superseded = 0
+    for entry in ledger["entries"]:
+        if entry.get("status") != "OPEN":
+            continue
+        key = (entry.get("ticker"), entry.get("strategy"), entry.get("expiration"))
+        if key in seen_open:
+            entry["status"] = "CLOSED"
+            entry["exit_reason"] = "DUPLICATE_SUPERSEDED"
+            entry["exit_date"] = datetime.now(timezone.utc).date().isoformat()
+            entry["exit_fill"] = 0.0
+            entry["pnl_dollars"] = 0.0
+            entry["pnl_pct_of_risk"] = 0.0
+            superseded += 1
+        else:
+            seen_open[key] = entry.get("id")
+    if superseded:
+        logger.info(f"collapsed {superseded} duplicate open entries (audit trail kept)")
+
+    # Duplicate-superseded rows carry no economic outcome, so they must not
+    # pollute win rate or P&L totals.
+    NON_PNL_EXIT_REASONS = {"DUPLICATE_SUPERSEDED"}
 
     # ---- 2. mark to market + resolve -----------------------------------
     chain_cache: Dict[Tuple[str, str], Optional[Dict]] = {}
@@ -452,7 +501,11 @@ def main() -> None:
     # ---- 3. aggregate --------------------------------------------------
     entries = ledger["entries"]
     open_entries = [e for e in entries if e.get("status") == "OPEN"]
-    closed_entries = [e for e in entries if e.get("status") == "CLOSED"]
+    closed_entries = [
+        e for e in entries
+        if e.get("status") == "CLOSED"
+        and e.get("exit_reason") not in NON_PNL_EXIT_REASONS
+    ]
 
     wins = [e for e in closed_entries if (e.get("pnl_dollars") or 0) > 0]
     total_pnl = round(sum(e.get("pnl_dollars") or 0 for e in closed_entries), 2)

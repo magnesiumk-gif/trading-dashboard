@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T03:10:24.248104+00:00",
+  "last_updated": "2026-12-12T22:14:05.693146-05:00",
   "options_performance": {
     "avg_pnl_pct_of_risk": null,
     "by_exit_reason": {},
@@ -7,7 +7,7 @@
     "closed_count": 0,
     "closed_entries": [],
     "note": "Simulated fills only \u2014 no real orders. Closes use the same 30% slippage haircut applied at entry.",
-    "open_count": 4,
+    "open_count": 2,
     "open_entries": [
       {
         "expiration": "2026-12-24",
@@ -22,22 +22,6 @@
         "last_mark_date": "2026-12-13",
         "last_mark_pnl_dollars": -16.2,
         "signal_date": "2026-12-12",
-        "strategy": "Bull Call Debit Spread",
-        "ticker": "CSCO"
-      },
-      {
-        "expiration": "2026-12-24",
-        "last_mark_date": "2026-12-13",
-        "last_mark_pnl_dollars": -67.5,
-        "signal_date": "2026-12-13",
-        "strategy": "Bull Call Debit Spread",
-        "ticker": "META"
-      },
-      {
-        "expiration": "2027-01-15",
-        "last_mark_date": "2026-12-13",
-        "last_mark_pnl_dollars": -16.2,
-        "signal_date": "2026-12-13",
         "strategy": "Bull Call Debit Spread",
         "ticker": "CSCO"
       }
