@@ -111,6 +111,7 @@
       <h2 class="text-lg font-semibold text-white">Options Ideas</h2>
       <p class="text-xs text-gray-500">Plain-language options trades for stocks with a clear direction. Strikes come from real live bids and asks, not estimates. Each idea states the most you can make and the most you can lose.</p>
     </div>
+    <div id="options-horizon-filters" class="flex flex-wrap gap-1.5 mb-3"></div>
     <div id="options-track-record" class="mb-4"></div>
     <div id="options-list" class="space-y-3"></div>
   </section>
@@ -200,6 +201,13 @@
       <label class="block col-span-2"><span class="text-xs text-gray-400">Notes</span>
         <input id="p-notes" class="mt-1 w-full bg-[#0a0c0f] border border-[#262b33] rounded-lg px-3 py-2.5 text-base sm:text-sm" placeholder="optional"></label>
     </div>
+    <label class="mt-3 flex items-start gap-2.5 cursor-pointer select-none">
+      <input id="p-longterm" type="checkbox" class="mt-0.5 w-5 h-5 shrink-0 accent-blue-600">
+      <span class="text-xs text-gray-300 leading-snug">
+        Long-term hold (ignore earnings)
+        <span class="block text-[10px] text-gray-500 mt-0.5">Suppresses the pre-earnings close warning for this position.</span>
+      </span>
+    </label>
     <div class="flex gap-2 mt-5">
       <button id="pos-save" class="flex-1 px-3 py-3 min-h-[44px] rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold active:scale-95">Save</button>
       <button id="pos-clear" class="px-3 py-3 min-h-[44px] rounded-lg bg-[#15181d] border border-[#262b33] text-gray-300 text-sm active:scale-95">Clear all</button>
@@ -208,7 +216,7 @@
 </div>
 
 <script>
-const state = { overview: null, signals: null, options: null, news: null, quotes: null, accuracy: null, positions: [], filter: 'ALL', selected: null, detail: null };
+const state = { overview: null, signals: null, options: null, news: null, quotes: null, accuracy: null, positions: [], filter: 'ALL', horizon: 'all', selected: null, detail: null };
 const POS_KEY = 'wsd_positions_v1';
 
 const fmt = (n, d = 2) => (n === null || n === undefined || Number.isNaN(n)) ? '—' : Number(n).toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -264,6 +272,30 @@ function liqBadge(o) {
   ].join('\n');
 
   return `<span class="px-2 py-0.5 rounded text-[10px] font-semibold ${style.cls} cursor-help" title="${esc(tip)}">${style.txt}</span>`;
+}
+
+/* Estimated probability of profit from Black-Scholes on the haircut breakeven. */
+function popPill(o) {
+  const v = o && o.pop_pct;
+  if (v === null || v === undefined) {
+    return `<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[#0a0c0f] text-gray-500 cursor-help" title="Not enough data to estimate probability">Est. PoP —</span>`;
+  }
+  const style = v >= 65 ? { cls: 'bg-emerald-500/15 text-emerald-400', tone: 'good' }
+              : v >= 50 ? { cls: 'bg-blue-500/15 text-blue-400', tone: 'ok' }
+              : { cls: 'bg-amber-500/15 text-amber-400', tone: 'low' };
+  return `<span class="px-2 py-0.5 rounded text-[10px] font-semibold ${style.cls} cursor-help" title="Est. PoP (BS): risk-neutral probability of profit at the haircut breakeven, derived from Yahoo's implied-volatility model. An estimate, not a measured win rate.">Est. PoP ${fmt(v, 1)}%</span>`;
+}
+
+/* Horizon pill: short / medium / long */
+function horizonPill(o) {
+  const hz = (o && o.horizon) || 'medium';
+  const map = {
+    short:  { txt: 'SHORT 7-14d',  cls: 'bg-purple-500/15 text-purple-300' },
+    medium: { txt: 'MED 31-45d',   cls: 'bg-sky-500/15 text-sky-300' },
+    long:   { txt: 'LONG 180-365d', cls: 'bg-teal-500/15 text-teal-300' },
+  };
+  const s = map[hz] || { txt: hz.toUpperCase(), cls: 'bg-gray-700/40 text-gray-300' };
+  return `<span class="px-2 py-0.5 rounded text-[10px] font-semibold ${s.cls}">${s.txt}</span>`;
 }
 
 const SIGNAL_MEANING = {
@@ -967,12 +999,64 @@ function renderTrackRecord() {
   table.innerHTML = out;
 }
 
+const HORIZON_FILTERS = [
+  { key: 'all',           label: 'All' },
+  { key: 'short',         label: 'Short (7-14d)' },
+  { key: 'medium',        label: 'Medium (31-45d)' },
+  { key: 'long',          label: 'Long (180-365d)' },
+  { key: 'covered_calls', label: 'Covered Calls' },
+];
+
+function matchesHorizon(o, key) {
+  if (key === 'all') return true;
+  if (key === 'covered_calls') return o.strategy === 'Covered Call';
+  return (o.horizon || 'medium') === key;
+}
+
+function renderHorizonFilters(setups) {
+  const el = document.getElementById('options-horizon-filters');
+  if (!el) return;
+
+  const counts = { all: setups.length, short: 0, medium: 0, long: 0, covered_calls: 0 };
+  setups.forEach(o => {
+    counts[o.horizon || 'medium'] = (counts[o.horizon || 'medium'] || 0) + 1;
+    if (o.strategy === 'Covered Call') counts.covered_calls += 1;
+  });
+
+  el.innerHTML = HORIZON_FILTERS.map(f => {
+    const active = state.horizon === f.key;
+    const n = counts[f.key] || 0;
+    const base = 'px-2.5 py-2 sm:py-1 rounded-md text-[11px] font-medium border transition active:scale-95 whitespace-nowrap';
+    const cls = active
+      ? 'bg-blue-600 border-blue-500 text-white'
+      : n === 0
+        ? 'bg-[#15181d] border-[#262b33] text-gray-600'
+        : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200';
+    return `<button data-horizon="${f.key}" class="${base} ${cls}">${f.label}<span class="ml-1 opacity-60">${n}</span></button>`;
+  }).join('');
+
+  el.querySelectorAll('[data-horizon]').forEach(btn => {
+    btn.onclick = () => {
+      state.horizon = btn.dataset.horizon;
+      renderOptions();
+    };
+  });
+}
+
 function renderOptions() {
   renderTrackRecord();
-  const setups = state.options?.setups || [];
+  const allSetups = state.options?.setups || [];
+  renderHorizonFilters(allSetups);
+  const setups = allSetups.filter(o => matchesHorizon(o, state.horizon));
   const el = document.getElementById('options-list');
   if (!setups.length) {
-    el.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500">No liquid setups passed the filters this run. Chains refresh every pipeline run.</div>`;
+    const label = (HORIZON_FILTERS.find(f => f.key === state.horizon) || {}).label || 'this filter';
+    const anyOther = allSetups.length > 0;
+    el.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500">${
+      anyOther
+        ? `No setups match <span class="text-gray-300">${esc(label)}</span>. ${allSetups.length} setup(s) exist in other horizons.`
+        : 'No liquid setups passed the filters this run. Chains refresh every pipeline run.'
+    }</div>`;
     return;
   }
   el.innerHTML = setups.map(o => {
@@ -1003,7 +1087,11 @@ function renderOptions() {
             <span class="text-lg font-bold text-white underline decoration-dotted decoration-gray-600 underline-offset-4">${esc(o.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-500/15 text-indigo-300">${esc(o.strategy)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${credit ? 'bg-emerald-500/15 text-emerald-400' : 'bg-blue-500/15 text-blue-400'}">${credit ? 'CREDIT' : 'DEBIT'}</span>
+            ${horizonPill(o)}
+            ${popPill(o)}
             ${liqBadge(o)}
+            ${o.post_earnings_reentry ? `<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-500/40" title="${esc(o.reentry_note || '')}">POST-EARNINGS RE-ENTRY</span>` : ''}
+            ${o.pre_earnings_exit_date ? `<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-500/15 text-red-300" title="Close before the earnings report">CLOSE BY ${esc(o.pre_earnings_exit_date)}</span>` : ''}
             ${o.earnings_warning ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-400 ring-1 ring-red-500/40">EARNINGS INSIDE DTE</span>' : ''}
             ${o.ex_div_warning ? `<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-amber-500/15 text-amber-400" title="${esc(o.ex_div_warning)}">EX-DIV RISK</span>` : ''}
             ${o.regime_at_entry === 'RISK_OFF' ? '<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-500/10 text-red-300">RISK-OFF</span>' : ''}
@@ -1033,13 +1121,19 @@ function renderOptions() {
       <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-2 text-[10px]">
         <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Net</div><div class="mono text-gray-200">${credit ? money(o.net_credit * 100) : money(o.net_debit * 100)}</div></div>
         <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Breakeven</div><div class="mono text-gray-200">${typeof o.breakeven === 'number' ? fmt(o.breakeven) : esc(o.breakeven)}</div></div>
-        <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Target</div><div class="mono text-emerald-400">${esc(o.profit_target)}</div></div>
-        <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Stop</div><div class="mono text-red-400">${esc(o.stop_loss)}</div></div>
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5" title="${esc(o.profit_target || '')}">
+          <div class="text-gray-500">Target fill</div>
+          <div class="mono text-emerald-400">${o.profit_target_price !== null && o.profit_target_price !== undefined ? '$' + fmt(o.profit_target_price) : '—'}</div>
+        </div>
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5" title="${esc(o.stop_loss || '')}">
+          <div class="text-gray-500">Stop fill</div>
+          <div class="mono text-red-400">${o.stop_loss_price !== null && o.stop_loss_price !== undefined ? '$' + fmt(o.stop_loss_price) : '—'}</div>
+        </div>
       </div>
 
       <div class="grid grid-cols-2 md:grid-cols-3 gap-2 mt-1.5 text-[10px]">
         <div class="bg-[#0a0c0f] rounded px-2 py-1.5">
-          <div class="text-gray-500">Fill used</div>
+          <div class="text-gray-500">Entry fill</div>
           <div class="mono text-gray-200">${o.entry_fill !== null ? '$' + fmt(o.entry_fill) : '—'}<span class="text-gray-600"> vs mid ${o.mid_price !== null ? '$' + fmt(o.mid_price) : '—'}</span></div>
         </div>
         <div class="bg-[#0a0c0f] rounded px-2 py-1.5">
@@ -1052,7 +1146,20 @@ function renderOptions() {
         </div>
       </div>
 
+      ${o.covered_call ? `
+      <div class="mt-2 pt-2 border-t border-[#1f2328]">
+        <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">Covered Call economics (per 1 lot = 100 shares)</div>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-1.5 text-[10px]">
+          <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Lot cost</div><div class="mono text-gray-200">${money(o.covered_call.lot_cost)}</div></div>
+          <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Premium</div><div class="mono text-emerald-400">${money(o.covered_call.premium_dollars)}</div></div>
+          <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Ann. yield</div><div class="mono text-emerald-400">${o.covered_call.annualized_yield_pct !== null ? fmt(o.covered_call.annualized_yield_pct, 1) + '%' : '—'}</div></div>
+          <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Upside buffer</div><div class="mono text-gray-200">${o.covered_call.upside_buffer_pct !== null ? fmt(o.covered_call.upside_buffer_pct, 1) + '%' : '—'}</div></div>
+          <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">If called</div><div class="mono text-emerald-400">${o.covered_call.return_if_called_pct !== null ? fmt(o.covered_call.return_if_called_pct, 2) + '%' : '—'}</div></div>
+        </div>
+      </div>` : ''}
+
       <div class="mt-2 space-y-1">
+        ${o.earnings_note ? `<div class="text-[11px] text-sky-300/90 flex gap-1.5"><span>◷</span><span>${esc(o.earnings_note)}</span></div>` : ''}
         ${(o.rationale || []).map(r => `<div class="text-[11px] text-gray-400 flex gap-1.5"><span class="text-gray-600">▸</span><span>${esc(r)}</span></div>`).join('')}
         <div class="text-[11px] text-amber-500/80 flex gap-1.5"><span>⏱</span><span>${esc(o.time_exit)}</span></div>
       </div>
@@ -1066,12 +1173,53 @@ function dte(exp) {
   const ms = new Date(exp + 'T16:00:00') - new Date();
   return Math.ceil(ms / 86400000);
 }
+/* Trading days between today and an ISO date (weekdays only, mirrors pipeline). */
+function tradingDaysUntil(iso) {
+  if (!iso) return null;
+  const target = new Date(iso + 'T00:00:00');
+  if (isNaN(target)) return null;
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  if (target <= today) return 0;
+  let days = 0;
+  const cur = new Date(today);
+  while (cur < target) {
+    cur.setDate(cur.getDate() + 1);
+    const dow = cur.getDay();
+    if (dow !== 0 && dow !== 6) days += 1;
+  }
+  return days;
+}
+
+/* Earnings date for a ticker, from the signal payload the pipeline already ships. */
+function earningsFor(ticker) {
+  const s = (state.signals?.signals || []).find(x => x.ticker === ticker);
+  return s ? (s.earnings_date || null) : null;
+}
+
 function posStatus(p) {
   const d = dte(p.expiration);
+
+  // Earnings take priority over expiry management: a report in the next 5
+  // trading days is the more urgent event, and the position was opened on the
+  // understanding that it would not be held through one.
+  if (!p.longTerm) {
+    const ed = earningsFor(p.ticker);
+    const td = tradingDaysUntil(ed);
+    if (td !== null && td >= 0 && td <= 5) {
+      return {
+        label: 'CLOSE PRE-EARNINGS',
+        cls: 'bg-red-500/20 text-red-400 ring-1 ring-red-500/40',
+        earningsDays: td,
+        earningsDate: ed,
+      };
+    }
+  }
+
   if (d === null) return { label: 'NO EXP', cls: 'bg-gray-500/15 text-gray-400' };
   if (d <= 3) return { label: 'CLOSE / ROLL', cls: 'bg-red-500/15 text-red-400' };
   if (d <= 7) return { label: 'MANAGE', cls: 'bg-amber-500/15 text-amber-400' };
-  return { label: 'HOLD', cls: 'bg-emerald-500/15 text-emerald-400' };
+  return { label: p.longTerm ? 'LT HOLD' : 'HOLD', cls: 'bg-emerald-500/15 text-emerald-400' };
 }
 function renderPositions() {
   const el = document.getElementById('positions-list');
@@ -1367,10 +1515,12 @@ document.getElementById('pos-save').onclick = () => {
     debit: parseFloat(document.getElementById('p-debit').value) || null,
     contracts: parseInt(document.getElementById('p-contracts').value) || 1,
     notes: document.getElementById('p-notes').value.trim(),
+    longTerm: document.getElementById('p-longterm').checked,
   });
   savePositions();
   ['p-ticker','p-strategy','p-exp','p-entry','p-debit','p-notes'].forEach(id => document.getElementById(id).value = '');
   document.getElementById('p-contracts').value = '1';
+  document.getElementById('p-longterm').checked = false;
   modal.classList.add('hidden');
   document.body.classList.remove('modal-open');
   renderPositions();

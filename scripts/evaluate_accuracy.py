@@ -30,6 +30,12 @@ from typing import Dict, List, Optional, Tuple
 import pandas as pd
 import yfinance as yf
 
+try:
+    from fetch_market_data import trading_days_until, _as_date
+except Exception:  # pragma: no cover - keeps this module importable alone
+    trading_days_until = None
+    _as_date = None
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
@@ -76,6 +82,9 @@ TARGET_PCT_OF_MAX_PROFIT = 0.50
 STOP_MULTIPLE_OF_CREDIT = 1.75
 STOP_PCT_OF_DEBIT = 0.60          # close at 40% loss
 TIME_EXIT_DTE = 3
+PRE_EARNINGS_EXIT_TRADING_DAYS = 2
+# Horizons that must not be held through an earnings report.
+EARNINGS_SENSITIVE_HORIZONS = ("short", "medium")
 LONG_TARGET_PCT_OF_DEBIT = 0.50   # long options: +50%
 
 
@@ -315,6 +324,9 @@ def new_ledger_entry(setup: Dict) -> Dict:
         "strategy": setup.get("strategy"),
         "is_credit": bool(setup.get("is_credit")),
         "expiration": setup.get("expiration"),
+        "horizon": setup.get("horizon"),
+        "earnings_date": setup.get("earnings_date"),
+        "pre_earnings_exit_date": setup.get("pre_earnings_exit_date"),
         "contracts": setup.get("contracts") or {},
         "legs": setup.get("legs") or {},
         "entry_fill": setup.get("entry_fill"),
@@ -347,6 +359,7 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
 
     Rules, in priority order:
       EXPIRED   — past expiry; settle at intrinsic
+      (then TARGET_HIT / STOP_HIT / PRE_EARNINGS_EXIT / TIME_EXIT)
       TARGET_HIT— >= 50% of max profit (spreads) or +50% of debit (long options)
       STOP_HIT  — credit: close-out >= 1.75x credit; debit: value <= 60% of debit
       TIME_EXIT — dte <= 3
@@ -419,6 +432,17 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
         current_value = -close_cost
         if debit > 0 and current_value <= STOP_PCT_OF_DEBIT * debit:
             return {**context, "reason": "STOP_HIT"}
+
+    # ---- PRE_EARNINGS_EXIT ---------------------------------------------
+    # Short and medium positions must not be carried through a report. If the
+    # report is within 2 trading days, close now at the live haircut mark.
+    horizon = (entry.get("horizon") or "").lower()
+    if horizon in EARNINGS_SENSITIVE_HORIZONS:
+        ed = _as_date(entry.get("earnings_date")) if _as_date else None
+        if ed is not None and trading_days_until is not None:
+            days = trading_days_until(ed)
+            if days is not None and 0 <= days <= PRE_EARNINGS_EXIT_TRADING_DAYS:
+                return {**context, "reason": "PRE_EARNINGS_EXIT"}
 
     # ---- TIME_EXIT ----------------------------------------------------
     if dte is not None and dte <= TIME_EXIT_DTE:

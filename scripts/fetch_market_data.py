@@ -23,6 +23,7 @@ Flow:
 
 import json
 import logging
+import math
 import os
 import time
 from datetime import datetime as _dt
@@ -199,6 +200,36 @@ CFG = {
     "block_earnings_inside_dte": True,
     "max_options_candidates": 28,
     "max_news_tickers": 22,
+    # --- multi-horizon windows (DTE bands) ---
+    "horizon_short_min_dte": 7,
+    "horizon_short_max_dte": 14,
+    "horizon_medium_min_dte": 31,
+    "horizon_medium_max_dte": 45,
+    "horizon_long_min_dte": 180,
+    "horizon_long_max_dte": 365,
+    # --- delta targets ---
+    "cc_short_delta_lo": 0.15,
+    "cc_short_delta_hi": 0.25,
+    "cc_medium_delta_lo": 0.20,
+    "cc_medium_delta_hi": 0.30,
+    "leaps_delta_lo": 0.75,
+    "leaps_delta_hi": 0.85,
+    # --- horizon-specific liquidity ---
+    "max_leg_spread_pct_long": 10.0,
+    "max_leg_spread_pct_short": 8.0,
+    "max_leg_spread_pct_medium": 8.0,
+    # --- earnings workflow ---
+    "earnings_blackout_days": 7,
+    "pre_earnings_exit_trading_days": 2,
+    "post_earnings_reentry_window_days": 5,
+}
+
+HORIZONS = ("short", "medium", "long")
+
+HORIZON_LABEL = {
+    "short": "Short (7-14d)",
+    "medium": "Medium (31-45d)",
+    "long": "Long (180-365d)",
 }
 
 SECTOR_CACHE_TTL_DAYS = 7
@@ -554,6 +585,104 @@ def compute_regime(bars: Dict[str, pd.DataFrame]) -> Dict:
 
 
 # ---------------------------------------------------------------------------
+# Black-Scholes (pure math; no SciPy)
+# ---------------------------------------------------------------------------
+
+BS_RISK_FREE_RATE = 0.045
+
+
+def _norm_cdf(x: float) -> float:
+    """Standard normal CDF via math.erf — accurate to ~1e-15."""
+    return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+
+def _bs_d1_d2(spot: float, strike: float, t_years: float, iv: float, r: float):
+    """
+    Returns (d1, d2), or None when the inputs make the model meaningless.
+
+    Guards zero/negative spot or strike, non-positive time, and non-positive
+    vol. A degenerate input must return None rather than emit a confident
+    number that the UI would then present as fact.
+    """
+    if spot <= 0 or strike <= 0 or t_years <= 0 or iv <= 0:
+        return None
+    try:
+        vol_t = iv * math.sqrt(t_years)
+        if vol_t <= 0:
+            return None
+        d1 = (math.log(spot / strike) + (r + 0.5 * iv * iv) * t_years) / vol_t
+        d2 = d1 - vol_t
+        return d1, d2
+    except (ValueError, ZeroDivisionError):
+        return None
+
+
+def bs_delta(spot: float, strike: float, t_years: float, iv: float,
+             is_call: bool, r: float = BS_RISK_FREE_RATE):
+    """Black-Scholes delta. Call: N(d1). Put: N(d1) - 1."""
+    pair = _bs_d1_d2(spot, strike, t_years, iv, r)
+    if pair is None:
+        return None
+    d1, _ = pair
+    nd1 = _norm_cdf(d1)
+    return nd1 if is_call else nd1 - 1.0
+
+
+def bs_prob_above(spot: float, target_price: float, t_years: float,
+                  iv: float, r: float = BS_RISK_FREE_RATE):
+    """
+    Risk-neutral probability the underlying finishes ABOVE target_price — N(d2).
+
+    Returns a float in [0, 1], or None only when the inputs are degenerate.
+    """
+    if target_price is None:
+        return None
+    if target_price <= 0:
+        return 1.0        # price cannot finish below zero
+    if spot <= 0 or t_years <= 0 or iv <= 0:
+        return None
+    try:
+        vol_t = iv * math.sqrt(t_years)
+        if vol_t <= 0:
+            return None
+        d2 = (math.log(spot / target_price) + (r - 0.5 * iv * iv) * t_years) / vol_t
+        return _norm_cdf(d2)
+    except (ValueError, ZeroDivisionError):
+        return None
+
+
+def pick_by_delta(rows: List[Dict], spot: float, t_years: float, iv_pct: float,
+                  is_call: bool, lo: float, hi: float):
+    """
+    Pick the listed strike whose |delta| falls inside [lo, hi] and sits closest
+    to the middle of that band.
+
+    Returns None when no strike qualifies. The caller must NOT fall back to an
+    arbitrary strike: the delta band is the entire reason for the strategy, so
+    silently substituting a wrong-delta strike would misrepresent the trade.
+    """
+    if not rows or spot <= 0 or t_years <= 0 or iv_pct <= 0:
+        return None
+    target = (lo + hi) / 2.0
+    best, best_gap = None, None
+    for r in rows:
+        try:
+            k = float(r["strike"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        d = bs_delta(spot, k, t_years, iv_pct / 100.0, is_call)
+        if d is None:
+            continue
+        mag = abs(d)
+        if not (lo <= mag <= hi):
+            continue
+        gap = abs(mag - target)
+        if best_gap is None or gap < best_gap:
+            best, best_gap = r, gap
+    return best
+
+
+# ---------------------------------------------------------------------------
 # Options chain
 # ---------------------------------------------------------------------------
 
@@ -565,6 +694,24 @@ def _now_et() -> "_dt":
         except Exception:
             pass
     return _dt.utcnow()
+
+
+def horizon_dte_band(horizon: str):
+    """(min_dte, max_dte) for a horizon name."""
+    if horizon == "short":
+        return CFG["horizon_short_min_dte"], CFG["horizon_short_max_dte"]
+    if horizon == "long":
+        return CFG["horizon_long_min_dte"], CFG["horizon_long_max_dte"]
+    return CFG["horizon_medium_min_dte"], CFG["horizon_medium_max_dte"]
+
+
+def horizon_spread_cap(horizon: str) -> float:
+    """Long LEAPS are naturally wider; short/medium are held to 8%."""
+    if horizon == "long":
+        return float(CFG["max_leg_spread_pct_long"])
+    if horizon == "short":
+        return float(CFG["max_leg_spread_pct_short"])
+    return float(CFG["max_leg_spread_pct_medium"])
 
 
 def effective_min_volume(now_et=None) -> int:
@@ -649,19 +796,22 @@ def _row_ok(row, min_oi: float = None, min_leg_volume: float = None,
     return True
 
 
-def fetch_options_data(ticker_symbol: str, underlying_price: float,
-                       stats: Optional[Dict] = None) -> Optional[Dict]:
+def fetch_horizon_chain(ticker_symbol: str, underlying_price: float,
+                        horizon: str = "medium",
+                        stats: Optional[Dict] = None) -> Optional[Dict]:
     """
-    Fetch a usable expiration.
+    Fetch ONE usable expiration inside `horizon`'s DTE band.
 
     `stats`, when supplied, is incremented with a reason key so the caller can
-    distinguish "no chain at all" from "chain exists but is too illiquid to
-    trade". Collapsing those two into one counter would hide the liquidity
-    filter's effect entirely.
+    distinguish "no chain at all" from "chain exists but is too illiquid".
+    Collapsing those would hide what the liquidity filter is actually doing.
     """
     def _bump(key: str) -> None:
         if stats is not None:
             stats[key] = stats.get(key, 0) + 1
+
+    lo_dte, hi_dte = horizon_dte_band(horizon)
+    spread_cap = horizon_spread_cap(horizon)
 
     try:
         ticker = yf.Ticker(ticker_symbol)
@@ -677,20 +827,14 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float,
                 dte = (datetime.strptime(exp_str, "%Y-%m-%d") - today).days
             except ValueError:
                 continue
-            if CFG["min_dte"] <= dte <= CFG["max_dte"]:
+            if lo_dte <= dte <= hi_dte:
                 candidates.append((exp_str, dte))
 
         if not candidates:
-            for exp_str in expirations:
-                try:
-                    dte = (datetime.strptime(exp_str, "%Y-%m-%d") - today).days
-                except ValueError:
-                    continue
-                if 3 <= dte <= 60:
-                    candidates.append((exp_str, dte))
-            if not candidates:
-                return None
+            _bump("no_expiry_in_band")
+            return None
 
+        # Nearest expiry in the band first: fewer days of decay to fight.
         candidates.sort(key=lambda x: x[1])
 
         for exp_str, dte in candidates[:4]:
@@ -703,9 +847,6 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float,
                 continue
 
             # ---- chain-level volume -------------------------------------
-            # A single liquid strike inside a dead expiration is a trap: the
-            # spread you can show is real, but there is no market around it.
-            # Require the whole expiration to have traded.
             chain_volume = 0
             for frame in (calls, puts):
                 if frame is None or frame.empty or "volume" not in frame.columns:
@@ -715,15 +856,17 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float,
 
             if chain_volume < int(CFG["min_chain_volume"]):
                 logger.debug(
-                    f"{ticker_symbol} {exp_str}: chain volume {chain_volume} < "
-                    f"{CFG['min_chain_volume']}, trying next expiry"
+                    f"{ticker_symbol} {horizon} {exp_str}: chain volume "
+                    f"{chain_volume} < {CFG['min_chain_volume']}"
                 )
                 _bump("liquidity")
                 continue
 
             floor = effective_min_volume()
-            crows = [r for _, r in calls.iterrows() if _row_ok(r, now_et=None, min_leg_volume=floor)]
-            prows = [r for _, r in puts.iterrows() if _row_ok(r, now_et=None, min_leg_volume=floor)]
+            crows = [r for _, r in calls.iterrows()
+                     if _row_ok(r, max_spread_pct=spread_cap, min_leg_volume=floor)]
+            prows = [r for _, r in puts.iterrows()
+                     if _row_ok(r, max_spread_pct=spread_cap, min_leg_volume=floor)]
             if not crows and not prows:
                 _bump("liquidity")
                 continue
@@ -737,6 +880,7 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float,
                         atm_iv = float(iv) * 100.0
                         break
             if atm_iv is None:
+                _bump("no_iv")
                 continue
 
             def pack(rows):
@@ -758,6 +902,7 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float,
                 return sorted(out, key=lambda x: x["strike"])
 
             return {
+                "horizon": horizon,
                 "expiration": exp_str,
                 "dte": dte,
                 "calls": pack(crows),
@@ -766,13 +911,18 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float,
                 "chain_volume": chain_volume,
             }
 
-        # Ran out of candidate expiries without finding a tradeable one.
         _bump("liquidity")
         return None
     except Exception as e:
-        logger.warning(f"options {ticker_symbol}: {e}")
+        logger.warning(f"options {ticker_symbol} [{horizon}]: {e}")
         _bump("no_chain")
         return None
+
+
+def fetch_options_data(ticker_symbol: str, underlying_price: float,
+                       stats: Optional[Dict] = None) -> Optional[Dict]:
+    """Backwards-compatible wrapper: the medium-horizon chain."""
+    return fetch_horizon_chain(ticker_symbol, underlying_price, "medium", stats)
 
 
 # ---------------------------------------------------------------------------
@@ -897,10 +1047,28 @@ def fetch_earnings_info(ticker_symbol: str, cached_exdiv: Optional[str] = None) 
                     source = "nasdaq"
                     break
 
+    # ---- most recent PAST earnings date -------------------------------
+    # Needed for the post-earnings re-entry window. get_earnings_dates returns
+    # history, which `calendar` does not.
+    last_earnings = None
+    try:
+        hist = yf.Ticker(ticker_symbol).get_earnings_dates(limit=12)
+        if hist is not None and not hist.empty:
+            today = datetime.now().date()
+            past = sorted(
+                d.date() for d in hist.index
+                if hasattr(d, "date") and d.date() < today
+            )
+            if past:
+                last_earnings = past[-1].isoformat()
+    except Exception as e:
+        logger.debug(f"past earnings {ticker_symbol}: {type(e).__name__}")
+
     info = {
         "next_earnings_date": earnings_date,
         "earnings_source": source,
         "ex_dividend_date": exdiv,
+        "last_earnings_date": last_earnings,
     }
     _EARNINGS_CACHE[ticker_symbol] = info
     return info
@@ -1069,6 +1237,179 @@ def _leg_detail(row: Dict, side: str) -> Dict:
     }
 
 
+def _is_weekday(d) -> bool:
+    return d.weekday() < 5
+
+
+def _as_date(value):
+    """Coerce a date/datetime/ISO string to a date, or None."""
+    if value is None:
+        return None
+    if hasattr(value, "date") and not isinstance(value, datetime):
+        try:
+            return value.date()
+        except Exception:
+            pass
+    if isinstance(value, datetime):
+        return value.date()
+    try:
+        return datetime.strptime(str(value)[:10], "%Y-%m-%d").date()
+    except (ValueError, TypeError):
+        return None
+
+
+def trading_days_until(target_date, from_date=None) -> Optional[int]:
+    """
+    Whole weekdays from `from_date` to `target_date` (0 if target <= start).
+
+    Weekdays only — US market holidays are NOT modelled. That can overstate the
+    count by one around a holiday, so the earnings rules keep a calendar-day
+    backstop rather than relying on this alone.
+    """
+    target = _as_date(target_date)
+    start = _as_date(from_date) or datetime.now().date()
+    if target is None:
+        return None
+    if target <= start:
+        return 0
+    days = 0
+    cur = start
+    while cur < target:
+        cur = cur + timedelta(days=1)
+        if _is_weekday(cur):
+            days += 1
+    return days
+
+
+def subtract_trading_days(target_date, n: int):
+    """Go back `n` weekdays from target_date."""
+    cur = _as_date(target_date)
+    if cur is None:
+        return None
+    moved = 0
+    while moved < n:
+        cur = cur - timedelta(days=1)
+        if _is_weekday(cur):
+            moved += 1
+    return cur
+
+
+def compute_pop_pct(strategy: str, spot: float, dte: int, iv_pct: float,
+                    breakeven, short_call_strike: Optional[float] = None,
+                    leg_iv_pct: Optional[float] = None) -> Optional[float]:
+    """
+    Black-Scholes probability of profit, rounded to 1 decimal.
+
+    Derived from the HAIRCUT breakeven (not mid), so the number reflects the
+    price you would actually need to beat after crossing the spread.
+
+    The value is an estimate from Yahoo's implied-volatility model, not a
+    measured frequency. The UI labels it "Est. PoP (BS)" for that reason.
+    """
+    if dte is None or dte <= 0 or iv_pct is None or iv_pct <= 0:
+        return None
+    t = dte / 365.0
+    iv = iv_pct / 100.0
+
+    bullish = {"Bull Put Credit Spread", "Bull Call Debit Spread", "Long Call"}
+    bearish = {"Bear Call Credit Spread", "Bear Put Debit Spread", "Long Put"}
+
+    if strategy in bullish:
+        if not isinstance(breakeven, (int, float)):
+            return None
+        p = bs_prob_above(spot, float(breakeven), t, iv)
+        return None if p is None else round(p * 100.0, 1)
+
+    if strategy in bearish:
+        if not isinstance(breakeven, (int, float)):
+            return None
+        p = bs_prob_above(spot, float(breakeven), t, iv)
+        return None if p is None else round((1.0 - p) * 100.0, 1)
+
+    if strategy == "Iron Condor":
+        # breakeven is stored as "lower / upper"
+        if not isinstance(breakeven, str) or "/" not in breakeven:
+            return None
+        try:
+            lower_s, upper_s = breakeven.split("/")
+            lower_be, upper_be = float(lower_s.strip()), float(upper_s.strip())
+        except ValueError:
+            return None
+        p_low = bs_prob_above(spot, lower_be, t, iv)
+        p_high = bs_prob_above(spot, upper_be, t, iv)
+        if p_low is None or p_high is None:
+            return None
+        return round((p_low - p_high) * 100.0, 1)
+
+    if strategy == "Covered Call":
+        # Probability the call expires OTM: keep the shares AND the premium.
+        if short_call_strike is None:
+            return None
+        use_iv = (leg_iv_pct if leg_iv_pct else iv_pct) / 100.0
+        p = bs_prob_above(spot, float(short_call_strike), t, use_iv)
+        return None if p is None else round((1.0 - p) * 100.0, 1)
+
+    return None
+
+
+def target_price_fields(strategy: str, is_credit: bool, entry: float,
+                        max_profit: Optional[float], max_loss: float) -> Tuple[Optional[float], Optional[float]]:
+    """
+    Exact per-share PER-OPTION price at which to close for target / stop.
+
+    Credit trades: you paid out nothing to open; you buy back to close.
+        target = entry - 50% of the credit   (keep half the premium)
+        stop   = entry * 1.75                (lose 1.75x the credit)
+    Debit trades: you paid `entry`; you sell to close.
+        target = entry * 1.50                (+50% of the debit)
+        stop   = entry * 0.60                (-40% of the debit)
+
+    Returned as the per-contract price you would trade at, so the UI can show
+    an exact number rather than a percentage.
+    """
+    if entry is None or entry <= 0:
+        return None, None
+
+    if is_credit:
+        target = round(entry * 0.50, 4)   # buy back for half the credit
+        stop = round(entry * 1.75, 4)     # buy back at 1.75x the credit
+    else:
+        target = round(entry * 1.50, 4)
+        stop = round(entry * 0.60, 4)
+    return target, stop
+
+
+def covered_call_metrics(spot: float, premium_fill: float, short_strike: float,
+                         dte: int) -> Dict:
+    """
+    Covered-call economics per 100-share lot.
+
+    upside_buffer_pct: how far the stock can rise before you stop participating.
+    return_if_called_pct: total return (premium + strike appreciation) if called.
+    annualized_yield_pct: premium yield scaled to a year, NOT counting upside.
+    """
+    lot_cost = round(spot * 100.0, 2)
+    premium_dollars = round(premium_fill * 100.0, 2)
+
+    buffer_pct = ((short_strike - spot) / spot * 100.0) if spot > 0 else None
+    premium_yield = (premium_fill / spot * 100.0) if spot > 0 else None
+
+    if_called_gain = (short_strike - spot + premium_fill)
+    return_if_called_pct = (if_called_gain / spot * 100.0) if spot > 0 else None
+
+    annualized = None
+    if premium_yield is not None and dte and dte > 0:
+        annualized = premium_yield * (365.0 / dte)
+
+    return {
+        "lot_cost": lot_cost,
+        "premium_dollars": premium_dollars,
+        "annualized_yield_pct": round(annualized, 1) if annualized is not None else None,
+        "upside_buffer_pct": round(buffer_pct, 2) if buffer_pct is not None else None,
+        "return_if_called_pct": round(return_if_called_pct, 2) if return_if_called_pct is not None else None,
+    }
+
+
 def build_liquidity_summary(details: Dict[str, Dict], chain_volume) -> Dict:
     """
     Summarise the WEAKEST leg, because a spread is only as fillable as its
@@ -1113,7 +1454,9 @@ def build_liquidity_summary(details: Dict[str, Dict], chain_volume) -> Dict:
 
 
 def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
-                earnings_info: Dict, sector: str) -> Optional[Dict]:
+                earnings_info: Dict, sector: str,
+                horizon: str = "medium",
+                force_strategy: Optional[str] = None) -> Optional[Dict]:
     trend = sig["trend"]
     price = sig["price"]
     score = sig["score"]
@@ -1126,7 +1469,17 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
     width = max(round(atr * 1.5), round(price * 0.01)) or 5.0
 
     strategy = None
-    if trend in ("Strong Uptrend", "Uptrend (developing)"):
+
+    if force_strategy:
+        strategy = force_strategy
+    elif horizon == "long":
+        # LEAPS. Only high-conviction bullish names get a long-dated position:
+        # a 6-12 month bet on a mediocre signal is just a slow way to be wrong.
+        # When IV is rich, a debit spread beats a naked long call because it
+        # sells back some of that expensive long-dated premium.
+        if score >= 1.75:
+            strategy = "Bull Call Debit Spread" if high_iv else "Long Call"
+    elif trend in ("Strong Uptrend", "Uptrend (developing)"):
         strategy = "Bull Put Credit Spread" if high_iv else "Bull Call Debit Spread"
     elif trend == "Pullback in Uptrend":
         strategy = "Bull Put Credit Spread" if high_iv else "Long Call"
@@ -1162,7 +1515,8 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
     max_profit = max_loss = None
     breakeven = None
     is_credit = strategy in (
-        "Bull Put Credit Spread", "Bear Call Credit Spread", "Iron Condor"
+        "Bull Put Credit Spread", "Bear Call Credit Spread",
+        "Iron Condor", "Covered Call",
     )
 
     if strategy == "Bull Call Debit Spread":
@@ -1248,7 +1602,16 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         breakeven = short_row["strike"] + credit
 
     elif strategy == "Long Call":
-        row = min(calls, key=lambda r: abs(r["strike"] - price)) if calls else None
+        t_years = (opt["dte"] / 365.0) if opt.get("dte") else 0.0
+        row = None
+        if horizon == "long":
+            # LEAPS: deep ITM, targeting 0.75-0.85 delta. If no listed strike
+            # lands in the band, refuse rather than substitute a wrong delta.
+            row = pick_by_delta(
+                calls, price, t_years, atm_iv, True,
+                CFG["leaps_delta_lo"], CFG["leaps_delta_hi"])
+        if row is None and horizon != "long":
+            row = min(calls, key=lambda r: abs(r["strike"] - price)) if calls else None
         if not row:
             return None
         d_long = _leg_detail(row, "buy")
@@ -1258,6 +1621,8 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         legs = {"long_call": row["strike"]}
         contracts = {"long_call": row.get("contract_symbol", "")}
         details = {"long_call": d_long}
+        # Long options have no defined max profit; report None rather than a lie.
+        max_profit = None
         max_loss = debit * 100
         breakeven = row["strike"] + debit
 
@@ -1274,6 +1639,29 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         details = {"long_put": d_long}
         max_loss = debit * 100
         breakeven = row["strike"] - debit
+
+    elif strategy == "Covered Call":
+        # One short OTM call against 100 owned shares. Credit strategy.
+        t_years = (opt["dte"] / 365.0) if opt.get("dte") else 0.0
+        lo = CFG["cc_short_delta_lo"] if horizon == "short" else CFG["cc_medium_delta_lo"]
+        hi = CFG["cc_short_delta_hi"] if horizon == "short" else CFG["cc_medium_delta_hi"]
+        row = pick_by_delta(calls, price, t_years, atm_iv, True, lo, hi)
+        if row is None:
+            return None
+        # Must be genuinely OTM, otherwise this is not a covered call.
+        if float(row["strike"]) <= price:
+            return None
+        d_short = _leg_detail(row, "sell")
+        credit = d_short["fill"]
+        if credit <= 0:
+            return None
+        legs = {"short_call": row["strike"]}
+        contracts = {"short_call": row.get("contract_symbol", "")}
+        details = {"short_call": d_short}
+        max_profit = credit * 100
+        # Downside is the full share value less the premium collected.
+        max_loss = (price - credit) * 100
+        breakeven = price - credit
 
     else:  # Iron Condor
         ic = pick_iron_condor(calls, puts, price, atr, width)
@@ -1317,11 +1705,15 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
     if max_profit is not None and max_loss > 0:
         ror = round(max_profit / max_loss, 4)
 
-    if is_credit:
+    # Covered Calls are exempt: their max_loss is the whole share position, so
+    # a premium-selling RoR floor would reject every one of them. The relevant
+    # economics (annualized yield, upside buffer, return if called) are reported
+    # separately instead of being judged by a spread-shaped rule.
+    if is_credit and strategy != "Covered Call":
         if ror is None or ror < CFG["min_credit_ror"]:
             return {"__suppressed__": "ror", "ticker": sig["ticker"], "strategy": strategy}
 
-    # ---- Part 3: earnings & ex-dividend guards -------------------------
+    # ---- Part 3: earnings workflow (pre-earnings close / re-entry) ------
     today = datetime.now().date()
     try:
         exp_date = datetime.strptime(opt["expiration"], "%Y-%m-%d").date()
@@ -1329,17 +1721,56 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         exp_date = today
 
     earnings_warning = False
+    pre_earnings_exit_date = None
+    earnings_note = None
+    post_earnings_reentry = False
+    reentry_note = None
+
     next_earnings = earnings_info.get("next_earnings_date")
-    if next_earnings:
-        try:
-            ed = datetime.strptime(next_earnings, "%Y-%m-%d").date()
-            if today <= ed <= exp_date:
-                if CFG["block_earnings_inside_dte"]:
-                    return {"__suppressed__": "earnings", "ticker": sig["ticker"],
-                            "strategy": strategy}
+    ed = _as_date(next_earnings)
+
+    if horizon in ("short", "medium") and ed is not None:
+        days_to_earnings = (ed - today).days
+
+        # 1) Hard blackout: earnings inside 7 calendar days means the event risk
+        #    dominates the premium, so no new short/medium position.
+        if 0 <= days_to_earnings <= int(CFG["earnings_blackout_days"]):
+            return {"__suppressed__": "earnings", "ticker": sig["ticker"],
+                    "strategy": strategy}
+
+        # 2) Earnings before expiry (and outside the blackout): schedule an exit
+        #    two trading days before the report, so the position is never held
+        #    through the gap.
+        if today < ed <= exp_date:
+            if CFG.get("block_earnings_inside_dte"):
+                return {"__suppressed__": "earnings", "ticker": sig["ticker"],
+                        "strategy": strategy}
+            try:
+                exit_day = subtract_trading_days(
+                    ed, int(CFG["pre_earnings_exit_trading_days"]))
+                pre_earnings_exit_date = exit_day.isoformat()
                 earnings_warning = True
-        except ValueError:
-            pass
+            except Exception:
+                earnings_warning = True
+
+    elif horizon == "long" and ed is not None:
+        # Long-dated positions are held through earnings on purpose: the thesis
+        # is 6-12 months, and a single quarter should not force an exit.
+        earnings_note = (
+            f"Long-term hold — earnings on {ed.isoformat()} (hold through or hedge)"
+        )
+
+    # 3) Post-earnings re-entry: the most recent report was 1-5 trading days
+    #    ago, so IV has reset and the event risk is behind us.
+    last_ed = _as_date(earnings_info.get("last_earnings_date"))
+    if last_ed is not None and last_ed < today:
+        elapsed = trading_days_until(today, last_ed)
+        window = int(CFG["post_earnings_reentry_window_days"])
+        if elapsed is not None and 1 <= elapsed <= window:
+            post_earnings_reentry = True
+            reentry_note = (
+                f"Post-earnings window open (reported {last_ed.isoformat()}) — IV reset"
+            )
 
     ex_div_warning = None
     ex_div = earnings_info.get("ex_dividend_date")
@@ -1390,12 +1821,58 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
 
     liquidity = build_liquidity_summary(details, opt.get("chain_volume"))
 
+    # ---- Part 1: probability of profit from the HAIRCUT breakeven --------
+    short_call_strike = legs.get("short_call")
+    short_call_iv = None
+    if short_call_strike is not None:
+        # Use the short call leg's own IV when we have it.
+        sc = details.get("short_call") or {}
+        if sc:
+            for r in opt.get("calls", []):
+                if r.get("contract_symbol") == sc.get("contract_symbol") and r.get("iv"):
+                    short_call_iv = r["iv"]
+                    break
+
+    pop_pct = compute_pop_pct(
+        strategy=strategy,
+        spot=price,
+        dte=opt.get("dte"),
+        iv_pct=atm_iv,
+        breakeven=breakeven,
+        short_call_strike=short_call_strike,
+        leg_iv_pct=short_call_iv,
+    )
+
+    # ---- Part 2: exact exit fills --------------------------------------
+    entry_price = credit if is_credit else debit
+    target_px, stop_px = target_price_fields(
+        strategy, is_credit, entry_price, max_profit, max_loss)
+
+    # ---- Part 2: Covered Call economics --------------------------------
+    cc_metrics = None
+    if strategy == "Covered Call" and short_call_strike is not None:
+        cc_metrics = covered_call_metrics(
+            price, float(credit or 0.0), float(short_call_strike), opt.get("dte"))
+
+    # ---- Part 3: horizon-aware time exit -------------------------------
+    if pre_earnings_exit_date:
+        time_exit = (
+            f"CLOSE BEFORE EARNINGS by {pre_earnings_exit_date} "
+            f"(or 3 DTE, exp {opt['expiration']})"
+        )
+    elif horizon == "long":
+        time_exit = f"Hold to expiry {opt['expiration']} or roll"
+    else:
+        time_exit = f"Close/roll at 3 DTE (exp {opt['expiration']})"
+
     return {
         "ticker": sig["ticker"],
         "name": sig.get("name", sig["ticker"]),
         "sector": sector,
         "liquidity": liquidity,
         "strategy": strategy,
+        "horizon": horizon,
+        "horizon_label": HORIZON_LABEL.get(horizon, horizon),
         "trend": trend,
         "is_credit": is_credit,
         "signal_date": today.isoformat(),
@@ -1409,11 +1886,17 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         "contracts": contracts,
         "leg_details": details,
         "entry_fill": credit if is_credit else debit,
+        "entry_price": round(float(entry_price), 4) if entry_price else None,
         "net_credit": credit,
         "net_debit": debit,
         "mid_price": mid_net,
+        "pop_pct": pop_pct,
+        "profit_target_price": target_px,
+        "stop_loss_price": stop_px,
         "max_profit": round(max_profit, 2) if max_profit is not None else None,
         "max_loss": round(max_loss, 2),
+        "est_max_profit": round(max_profit, 2) if max_profit is not None else None,
+        "est_max_loss": round(max_loss, 2),
         "breakeven": round(breakeven, 2) if isinstance(breakeven, (int, float)) else breakeven,
         "ror": ror,
         "avg_spread_pct": avg_spread,
@@ -1421,11 +1904,16 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         "earnings_date": next_earnings,
         "earnings_source": earnings_info.get("earnings_source", "unverified"),
         "earnings_warning": earnings_warning,
+        "pre_earnings_exit_date": pre_earnings_exit_date,
+        "earnings_note": earnings_note,
+        "post_earnings_reentry": post_earnings_reentry,
+        "reentry_note": reentry_note,
         "ex_div_warning": ex_div_warning,
         "regime_at_entry": label,
         "profit_target": "50% of max profit" if is_credit else "+50% of debit",
         "stop_loss": "1.75x credit" if is_credit else "-40% of debit",
-        "time_exit": f"Close/roll at 3 DTE (exp {opt['expiration']})",
+        "time_exit": time_exit,
+        "covered_call": cc_metrics,
         "rationale": rationale,
     }
 
@@ -1585,12 +2073,19 @@ def summarize_breadth(signals: List[Dict]) -> Dict:
 
 def apply_sector_cap(setups: List[Dict]) -> Tuple[List[Dict], int]:
     """
-    Sort by conviction, then keep at most N per sector.
+    Dedupe per (ticker, horizon), then keep at most N distinct underlyings per
+    sector.
 
-    Tie-breakers past |score| are about fillability, so that when two equally
-    strong setups compete for the last slot in a sector we keep the one that can
-    actually be traded: tighter worst-leg spread first, then deeper weakest-leg
-    volume. Missing values sort last rather than winning by accident.
+    Why dedupe first: multi-horizon lets one ticker emit several setups (e.g. a
+    medium spread plus a medium covered call). Counting each as a separate
+    sector exposure would let a single liquid name consume the whole sector
+    budget and crowd every other name out of the published list.
+
+    Why a distinct-ticker cap: the cap exists for diversification. Holding a
+    spread and a covered call on the same stock is one stock position, not two.
+
+    Tie-breakers past |score| are about fillability: tighter worst-leg spread
+    first, then deeper weakest-leg volume.
     """
     def rank_key(s: Dict):
         liq = s.get("liquidity") or {}
@@ -1602,18 +2097,56 @@ def apply_sector_cap(setups: List[Dict]) -> Tuple[List[Dict], int]:
             -(vol if vol is not None else -1),          # higher volume wins
         )
 
-    ranked = sorted(setups, key=rank_key)
-    per_sector: Dict[str, int] = {}
-    kept: List[Dict] = []
-    dropped = 0
+    # --- 1. best setup per (ticker, horizon) ---
+    def dedupe_key(s_: Dict) -> Tuple:
+        """
+        Covered calls are a separate instrument from spreads, so they must not
+        be collapsed into the same slot — otherwise the dedicated Covered Calls
+        filter would lose every entry to a co-existing spread.
+        """
+        return (
+            s_.get("ticker"),
+            s_.get("horizon") or "medium",
+            s_.get("strategy") == "Covered Call",
+        )
+
+    best_by_key: Dict[Tuple, Dict] = {}
+    dropped_dupes = 0
+    for s_ in sorted(setups, key=rank_key):
+        key = dedupe_key(s_)
+        if key in best_by_key:
+            dropped_dupes += 1
+            continue
+        best_by_key[key] = s_
+
+    deduped = sorted(best_by_key.values(), key=rank_key)
+
+    # --- 2. admit distinct tickers per sector, keep ALL their horizons ---
     cap = CFG["max_setups_per_sector"]
-    for s in ranked:
-        sector = s.get("sector") or "Unknown"
-        if per_sector.get(sector, 0) >= cap:
+    admitted_tickers: Dict[str, set] = {}
+    kept: List[Dict] = []
+    dropped = dropped_dupes
+
+    for s_ in deduped:
+        sector = s_.get("sector") or "Unknown"
+        ticker = s_.get("ticker")
+        bucket = admitted_tickers.setdefault(sector, set())
+
+        if ticker in bucket:
+            # Ticker already admitted for this sector: every horizon is fine.
+            kept.append(s_)
+            continue
+
+        if len(bucket) >= cap:
             dropped += 1
             continue
-        per_sector[sector] = per_sector.get(sector, 0) + 1
-        kept.append(s)
+
+        bucket.add(ticker)
+        kept.append(s_)
+
+    if dropped_dupes:
+        logger.info(f"sector cap: dropped {dropped_dupes} duplicate ticker+horizon setups")
+
     return kept, dropped
 
 
@@ -1694,34 +2227,48 @@ def main() -> None:
     for i, sig in enumerate(candidates, 1):
         sym = sig["ticker"]
         try:
-            before = dict(chain_stats)
-            opt = fetch_options_data(sym, sig["price"], stats=chain_stats)
-            if not opt:
-                # Attribute the miss to liquidity vs no chain at all.
-                gained_liq = chain_stats.get("liquidity", 0) > before.get("liquidity", 0)
-                if gained_liq:
-                    suppressed["liquidity"] += 1
-                else:
-                    suppressed["no_chain"] += 1
-                time.sleep(0.3)
-                continue
-
             earnings_info = fetch_earnings_info(
                 sym, sectors.get("ex_div", {}).get(sym)
             )
             hv30 = calculate_hv30(bars[sym]["Close"].dropna())
             sector = sectors["sectors"].get(sym, "Unknown")
 
-            setup = build_setup(sig, opt, hv30, regime, earnings_info, sector)
-            if setup is None:
-                suppressed["no_chain"] += 1
-            elif "__suppressed__" in setup:
-                suppressed[setup["__suppressed__"]] = suppressed.get(
-                    setup["__suppressed__"], 0) + 1
-            else:
-                setups.append(setup)
+            # One chain per horizon: the DTE bands do not overlap.
+            for horizon in HORIZONS:
+                before = dict(chain_stats)
+                opt = fetch_horizon_chain(sym, sig["price"], horizon, stats=chain_stats)
+                if not opt:
+                    gained_liq = (chain_stats.get("liquidity", 0)
+                                  > before.get("liquidity", 0))
+                    if gained_liq:
+                        suppressed["liquidity"] += 1
+                    else:
+                        suppressed["no_chain"] += 1
+                    continue
 
-            time.sleep(0.35)
+                # Cover the horizon's primary strategy.
+                setup = build_setup(sig, opt, hv30, regime, earnings_info,
+                                    sector, horizon=horizon)
+                if setup is None:
+                    suppressed["no_chain"] += 1
+                elif "__suppressed__" in setup:
+                    key = setup["__suppressed__"]
+                    suppressed[key] = suppressed.get(key, 0) + 1
+                else:
+                    setups.append(setup)
+
+                # Covered Calls only exist for short and medium horizons, and
+                # only where the stock is a plausible hold (bullish or neutral,
+                # never on a breakdown where you would be catching a falling knife).
+                if horizon in ("short", "medium") and sig["score"] > -0.75:
+                    cc = build_setup(sig, opt, hv30, regime, earnings_info,
+                                     sector, horizon=horizon,
+                                     force_strategy="Covered Call")
+                    if cc is not None and "__suppressed__" not in cc:
+                        setups.append(cc)
+
+                time.sleep(0.2)
+            time.sleep(0.25)
         except Exception as e:
             logger.warning(f"options {sym}: {e}")
         if i % 10 == 0:
