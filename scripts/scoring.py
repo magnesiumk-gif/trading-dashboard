@@ -40,100 +40,109 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
     }.get(trend, 0.0)
 
     if trend == "Strong Uptrend":
-        reason = (f"Price {price:.2f} sits above SMA20 {sma20:.2f}, which sits above "
-                  f"SMA50 {sma50:.2f} and SMA200 {sma200:.2f}. All three averages are "
-                  f"stacked in ascending order, so every timeframe is trending the same way.")
+        reason = (f"The price ({price:.2f}) is above its 20-day average ({sma20:.2f}), which "
+                  f"is above its 50-day ({sma50:.2f}) and 200-day ({sma200:.2f}) averages. All "
+                  f"three are stacked in order, so short, medium and long term agree.")
     elif trend == "Uptrend (developing)":
-        reason = (f"Price {price:.2f} is above SMA50 {sma50:.2f} but the averages are not "
-                  f"yet fully stacked. Trend is constructive, not confirmed.")
+        reason = (f"The price ({price:.2f}) is above its 50-day average ({sma50:.2f}), but "
+                  f"the averages are not yet in order. Constructive, not confirmed.")
     elif trend == "Pullback in Uptrend":
-        reason = (f"Price {price:.2f} pulled below SMA20 {sma20:.2f} while holding above "
-                  f"SMA200 {sma200:.2f}. Long-term structure intact, short-term cooling.")
+        reason = (f"The price ({price:.2f}) has dipped below its 20-day average ({sma20:.2f}) "
+                  f"while staying above its 200-day ({sma200:.2f}). Long-term structure intact, "
+                  f"short-term cooling off.")
     elif trend == "Range / Mean-Reverting":
-        reason = (f"SMA20 {sma20:.2f} and SMA50 {sma50:.2f} are within 2.5% of each other "
-                  f"and RSI {rsi:.1f} is mid-range. No directional edge either way.")
+        reason = (f"The 20-day average ({sma20:.2f}) and 50-day average ({sma50:.2f}) are "
+                  f"within 2.5% of each other and momentum is mid-range at {rsi:.1f}. No clear "
+                  f"directional edge either way.")
     elif trend == "Volatility Squeeze":
-        reason = (f"ATR {atr_pct:.2f}% is compressed and the 14-session slope is flat. "
-                  f"Energy is coiling; direction unresolved.")
+        reason = (f"Daily movement is compressed at {atr_pct:.2f}% and the two-week trend "
+                  f"line is flat. Energy is building, but direction is unresolved.")
     elif trend in ("Downtrend", "Downtrend (developing)"):
-        reason = (f"Price {price:.2f} is below SMA20 {sma20:.2f} and SMA50 {sma50:.2f}. "
-                  f"Sellers control the intermediate timeframe.")
+        reason = (f"The price ({price:.2f}) is below both its 20-day ({sma20:.2f}) and 50-day "
+                  f"({sma50:.2f}) averages. Sellers control the medium term.")
     else:  # Breakdown
-        reason = (f"Price {price:.2f} is below SMA20 {sma20:.2f}, SMA50 {sma50:.2f} and "
-                  f"SMA200 {sma200:.2f} simultaneously. That is a full structural breakdown, "
-                  f"not a dip.")
+        reason = (f"The price ({price:.2f}) is below its 20-day ({sma20:.2f}), 50-day "
+                  f"({sma50:.2f}) and 200-day ({sma200:.2f}) averages all at once. That is a "
+                  f"full breakdown, not a dip.")
 
     factors.append(_factor("Trend", trend, "ordered SMA stack", trend_points, reason))
 
     # --- 2. RSI regime (max ±1.0)
     if 55 <= rsi <= 70:
-        p, reason = 1.0, (f"RSI {rsi:.1f} is in the 55–70 momentum band: buyers in control "
-                          f"without the exhaustion that comes above 70.")
+        p, reason = 1.0, (f"A momentum reading of {rsi:.1f} (0–100) sits in the healthy "
+                          f"55–70 zone: buyers are in control without the exhaustion that "
+                          f"sets in above 70.")
     elif 70 < rsi <= 80:
-        p, reason = 0.25, (f"RSI {rsi:.1f} is strong but stretched. Momentum is real, "
-                           f"though entries here carry reversal risk.")
+        p, reason = 0.25, (f"A momentum reading of {rsi:.1f} is strong but stretched. "
+                           f"The move is real, though buying here carries reversal risk.")
     elif rsi > 80:
-        p, reason = -0.75, (f"RSI {rsi:.1f} is above 80 — statistically overbought. "
-                            f"Chasing here means buying someone else's exit.")
+        p, reason = -0.75, (f"A momentum reading of {rsi:.1f} is above 80 — historically "
+                            f"overbought. Buying here usually means buying someone else's exit.")
     elif 40 <= rsi < 55:
-        p, reason = 0.0, (f"RSI {rsi:.1f} is neutral. Neither momentum nor oversold.")
+        p, reason = 0.0, (f"A momentum reading of {rsi:.1f} is neutral — neither pushing "
+                          f"higher nor washed out.")
     elif 30 <= rsi < 40:
-        p, reason = -0.5, (f"RSI {rsi:.1f} shows weak momentum. Buyers are absent, "
+        p, reason = -0.5, (f"A momentum reading of {rsi:.1f} is weak. Buyers are absent, "
                            f"not merely quiet.")
     else:
-        p, reason = -1.0, (f"RSI {rsi:.1f} is deeply oversold. Falling knives keep falling; "
-                           f"oversold is a condition, not a buy signal.")
+        p, reason = -1.0, (f"A momentum reading of {rsi:.1f} is deeply oversold. Falling "
+                           f"prices often keep falling; oversold is a condition, not a "
+                           f"buy signal.")
     factors.append(_factor("Momentum", round(rsi, 1), "55–70 preferred", p, reason))
 
     # --- 3. MACD (max ±0.75)
     if macd_hist > 0:
         p = 0.75
-        reason = (f"MACD histogram is +{macd_hist:.3f}, meaning the 12-period EMA is "
-                  f"accelerating away from the 26-period EMA. Momentum is building.")
+        reason = (f"The short-term trend is pulling away from the longer-term trend by "
+                  f"+{macd_hist:.3f}. In plain terms, the move is speeding up.")
     else:
         p = -0.75
-        reason = (f"MACD histogram is {macd_hist:.3f}, meaning short-term momentum is "
-                  f"decaying relative to the longer average.")
+        reason = (f"The short-term trend is falling behind the longer-term trend "
+                  f"({macd_hist:.3f}). The move is losing steam.")
     factors.append(_factor("Trend acceleration", round(macd_hist, 3), "> 0", p, reason))
 
     # --- 4. Relative strength vs SPY, 1 month (max ±1.0)
     if rel_1m >= 5:
-        p, reason = 1.0, (f"Up {rel_1m:.1f} percentage points versus SPY over 21 sessions. "
-                          f"Capital is actively rotating into this name.")
+        p, reason = 1.0, (f"Beating the S&P 500 by {rel_1m:.1f} percentage points over the "
+                          f"past month. Money is actively rotating into this stock.")
     elif rel_1m >= 1:
-        p, reason = 0.5, (f"Beating SPY by {rel_1m:.1f} points over a month — mild "
-                          f"outperformance.")
+        p, reason = 0.5, (f"Beating the S&P 500 by {rel_1m:.1f} points over the past month — "
+                          f"mild but real outperformance.")
     elif rel_1m <= -5:
-        p, reason = -1.0, (f"Lagging SPY by {abs(rel_1m):.1f} points over a month. "
-                           f"Relative weakness of that size is a distribution tell.")
+        p, reason = -1.0, (f"Lagging the S&P 500 by {abs(rel_1m):.1f} points over the past "
+                           f"month. Weakness that large usually means holders are selling.")
     elif rel_1m <= -1:
-        p, reason = -0.5, (f"Trailing SPY by {abs(rel_1m):.1f} points over a month.")
+        p, reason = -0.5, (f"Trailing the S&P 500 by {abs(rel_1m):.1f} points over the past "
+                           f"month.")
     else:
-        p, reason = 0.0, (f"Roughly in line with SPY ({rel_1m:+.1f} points). No relative edge.")
+        p, reason = 0.0, (f"Roughly in line with the S&P 500 ({rel_1m:+.1f} points). No "
+                          f"relative edge.")
     factors.append(_factor("Strength vs market", round(rel_1m, 2), "> +1.0", p, reason))
 
     # --- 5. Volume confirmation (max ±0.5)
     if rvol >= 1.5 and slope14 > 0:
-        p, reason = 0.5, (f"Volume is {rvol:.2f}x its 20-session average while the 14-session "
-                          f"regression slope is positive. Rising price on expanding volume is "
-                          f"participatory, not drift.")
+        p, reason = 0.5, (f"Trading volume is {rvol:.2f} times its normal level while the "
+                     f"two-week trend is up. Rising price on heavy volume means real buyers "
+                     f"are showing up, not just drift.")
     elif rvol >= 1.5 and slope14 < 0:
-        p, reason = -0.5, (f"Volume is {rvol:.2f}x average but the 14-session slope is negative. "
-                           f"Heavy volume into falling prices is distribution.")
+        p, reason = -0.5, (f"Trading volume is {rvol:.2f} times normal, but the two-week trend is "
+                     f"down. Heavy volume into falling prices usually means large holders "
+                     f"are selling out.")
     elif rvol <= 0.6:
-        p, reason = -0.25, (f"Volume is only {rvol:.2f}x average — no conviction behind "
-                            f"the current move.")
+        p, reason = -0.25, (f"Trading volume is only {rvol:.2f} times normal. Very little "
+                     f"conviction behind the current move.")
     else:
-        p, reason = 0.0, (f"Volume {rvol:.2f}x average, unremarkable.")
+        p, reason = 0.0, (f"Trading volume is {rvol:.2f} times normal — unremarkable.")
     factors.append(_factor("Volume", round(rvol, 2), "≥ 1.5x with positive slope", p, reason))
 
     # --- 6. Volatility penalty (max -0.5)
     if atr_pct > 5.0:
-        p, reason = -0.5, (f"ATR is {atr_pct:.2f}% of price. Daily swings that wide force "
-                           f"smaller position sizes and widen stop distance, so the same "
-                           f"thesis carries more risk.")
+        p, reason = -0.5, (f"This stock typically moves {atr_pct:.2f}% a day. Swings that "
+                           f"wide force smaller position sizes and wider stop distances, so "
+                           f"the same idea carries more risk.")
     else:
-        p, reason = 0.0, (f"ATR {atr_pct:.2f}% of price — normal range, no sizing penalty.")
+        p, reason = 0.0, (f"This stock typically moves {atr_pct:.2f}% a day — a normal "
+                          f"range, so no size reduction is needed.")
     factors.append(_factor("Daily swing size", round(atr_pct, 2), "≤ 5.0%", p, reason))
 
     total = sum(f["points"] for f in factors)

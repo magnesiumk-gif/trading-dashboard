@@ -574,7 +574,10 @@ function openDetail(ticker) {
         <div class="bg-[#0a0c0f] rounded p-2"><div class="text-[9px] uppercase text-gray-500">Stop</div><div class="text-xs mono text-red-400">${fmt(s.stop_loss)}</div></div>
         <div class="bg-[#0a0c0f] rounded p-2"><div class="text-[9px] uppercase text-gray-500">Target</div><div class="text-xs mono text-emerald-400">${fmt(s.target)}</div></div>
       </div>
-      <div class="text-[10px] text-gray-500 mt-1">Derived from ATR: entry ±0.5/0.2 ATR, stop 2 ATR, target 3 ATR.</div>
+      <div class="text-[10px] text-gray-500 mt-1">
+        Built from how much this stock typically moves in a day: entry near the current
+        price, stop two daily ranges below, target three daily ranges above.
+      </div>
     </div>` : ''}
 
     <div>

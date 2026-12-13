@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T09:57:48.808596-05:00",
+  "last_updated": "2026-12-12T21:39:32.082508-05:00",
   "count": 7,
   "setups": [
     {
@@ -10,9 +10,9 @@
       "underlying_price": 227.78,
       "expiration": "2027-01-15",
       "dte": 33,
-      "atm_iv": 57.2,
+      "atm_iv": 58.0,
       "hv30": 18.2,
-      "iv_hv_ratio": 3.14,
+      "iv_hv_ratio": 3.19,
       "legs": {
         "long_call": 190.0
       },
@@ -25,7 +25,7 @@
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 57.2% vs HV30 18.2% \u2014 premium is rich (IV/HV 3.14)",
+        "IV 58.0% vs HV30 18.2% \u2014 premium is rich (IV/HV 3.19)",
         "Volatility Squeeze on the daily; underlying $227.78"
       ]
     },
@@ -37,9 +37,9 @@
       "underlying_price": 164.3,
       "expiration": "2027-01-15",
       "dte": 33,
-      "atm_iv": 58.5,
+      "atm_iv": 59.4,
       "hv30": 37.5,
-      "iv_hv_ratio": 1.56,
+      "iv_hv_ratio": 1.59,
       "legs": {
         "short_put": 165.0,
         "long_put": 160.0
@@ -53,7 +53,7 @@
       "stop_loss": "1.75x credit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 58.5% vs HV30 37.5% \u2014 premium is rich (IV/HV 1.56)",
+        "IV 59.4% vs HV30 37.5% \u2014 premium is rich (IV/HV 1.59)",
         "Pullback in Uptrend on the daily; underlying $164.30"
       ]
     },
@@ -65,9 +65,9 @@
       "underlying_price": 27.82,
       "expiration": "2027-01-15",
       "dte": 33,
-      "atm_iv": 29.2,
+      "atm_iv": 29.6,
       "hv30": 23.2,
-      "iv_hv_ratio": 1.26,
+      "iv_hv_ratio": 1.28,
       "legs": {
         "short_call": 28.0,
         "long_call": 30.0,
@@ -83,7 +83,7 @@
       "stop_loss": "1.75x credit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 29.2% vs HV30 23.2% \u2014 premium is rich (IV/HV 1.26)",
+        "IV 29.6% vs HV30 23.2% \u2014 premium is rich (IV/HV 1.28)",
         "Range / Mean-Reverting on the daily; underlying $27.82"
       ]
     },
@@ -95,9 +95,9 @@
       "underlying_price": 124.17,
       "expiration": "2027-01-15",
       "dte": 33,
-      "atm_iv": 26.6,
+      "atm_iv": 27.0,
       "hv30": 23.1,
-      "iv_hv_ratio": 1.15,
+      "iv_hv_ratio": 1.17,
       "legs": {
         "short_put": 125.0,
         "long_put": 120.0
@@ -111,7 +111,7 @@
       "stop_loss": "1.75x credit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 26.6% vs HV30 23.1% \u2014 premium is rich (IV/HV 1.15)",
+        "IV 27.0% vs HV30 23.1% \u2014 premium is rich (IV/HV 1.17)",
         "Pullback in Uptrend on the daily; underlying $124.17"
       ]
     },
@@ -123,9 +123,9 @@
       "underlying_price": 687.34,
       "expiration": "2026-12-24",
       "dte": 11,
-      "atm_iv": 44.4,
+      "atm_iv": 46.2,
       "hv30": 46.5,
-      "iv_hv_ratio": 0.95,
+      "iv_hv_ratio": 0.99,
       "legs": {
         "long_call": 685.0,
         "short_call": 710.0
@@ -139,7 +139,7 @@
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
       "rationale": [
-        "IV 44.4% roughly in line with HV30 46.5%",
+        "IV 46.2% roughly in line with HV30 46.5%",
         "Uptrend (developing) on the daily; underlying $687.34"
       ]
     },
@@ -151,9 +151,9 @@
       "underlying_price": 117.58,
       "expiration": "2027-01-15",
       "dte": 33,
-      "atm_iv": 40.4,
+      "atm_iv": 41.0,
       "hv30": 57.6,
-      "iv_hv_ratio": 0.7,
+      "iv_hv_ratio": 0.71,
       "legs": {
         "long_call": 120.0,
         "short_call": 130.0
@@ -167,7 +167,7 @@
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
       "rationale": [
-        "IV 40.4% vs HV30 57.6% \u2014 premium is cheap (IV/HV 0.70)",
+        "IV 41.0% vs HV30 57.6% \u2014 premium is cheap (IV/HV 0.71)",
         "Uptrend (developing) on the daily; underlying $117.58"
       ]
     },
@@ -179,9 +179,9 @@
       "underlying_price": 54.65,
       "expiration": "2026-12-24",
       "dte": 11,
-      "atm_iv": 78.1,
+      "atm_iv": 81.3,
       "hv30": 135.1,
-      "iv_hv_ratio": 0.58,
+      "iv_hv_ratio": 0.6,
       "legs": {
         "long_put": 55.0,
         "short_put": 51.0
@@ -195,7 +195,7 @@
       "stop_loss": "-40% of debit",
       "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
       "rationale": [
-        "IV 78.1% vs HV30 135.1% \u2014 premium is cheap (IV/HV 0.58)",
+        "IV 81.3% vs HV30 135.1% \u2014 premium is cheap (IV/HV 0.60)",
         "Breakdown on the daily; underlying $54.65"
       ]
     }

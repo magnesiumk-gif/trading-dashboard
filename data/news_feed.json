@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-12-12T09:57:48.808596-05:00",
+  "last_updated": "2026-12-12T21:39:32.082508-05:00",
   "items": [
     {
       "ticker": "AAPL",
-      "title": "\u201cYou Have to Be Thinking Two Years Out\u201d on Memory, Says Amazon\u2019s Devices Chief. Micron\u2019s Pricing Power Lasts",
+      "title": "Billionaire Abigail Johnson\u2019s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-abigail-johnson-fidelity-reported-213311449.html",
+      "published": 1797111191
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Apple (AAPL) Deepens Its Ireland Footprint",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html",
+      "published": 1797095822
+    },
+    {
+      "ticker": "AAPL",
+      "title": "Gemini \u201cHas Reached More Retail Consumers\u201d Than Any Other Model, per Sebastian Mallaby. OpenAI Can\u2019t Match Alphabet\u2019s Reach",
       "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/thinking-two-years-memory-says-125121778.html",
-      "published": 1797079881
-    },
-    {
-      "ticker": "AAPL",
-      "title": "MarketBeat Week in Review - 12/7 - 12/11",
-      "publisher": "MarketBeat",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-7-120000018.html",
-      "published": 1797076800
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-29-far-buy-heading-093502249.html",
-      "published": 1797068102
+      "link": "https://finance.yahoo.com/technology/ai/articles/gemini-reached-more-retail-consumers-170621146.html",
+      "published": 1797095181
     },
     {
       "ticker": "ABBV",
-      "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+      "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
       "publisher": "Investor's Business Daily",
       "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html",
-      "published": 1797083060
+      "published": 1797100461
     },
     {
       "ticker": "ABBV",
@@ -87,24 +87,24 @@
     },
     {
       "ticker": "ADBE",
-      "title": "Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise",
-      "publisher": "MarketBeat",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercards-16-billion-buyback-signals-141500544.html",
-      "published": 1797084900
+      "title": "Adobe's New CEO Just Forecast the Company's Slowest Growth in Years. Here's What I Think of the Stock Now.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/adobes-ceo-just-forecast-companys-214302092.html",
+      "published": 1797111782
     },
     {
       "ticker": "ADBE",
-      "title": "Investing.com\u2019s stocks of the week",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-week-194120724.html",
-      "published": 1797018080
-    },
-    {
-      "ticker": "ADBE",
-      "title": "Adobe (ADBE) Stock May Be A Bargain After Slower 2027 Growth Outlook",
+      "title": "Adobe Stock And 2 AI Software Leaders Helping Drive Productivity Growth",
       "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-may-bargain-191433415.html",
-      "published": 1797016473
+      "link": "https://finance.yahoo.com/technology/ai/articles/adobe-stock-2-ai-software-211344973.html",
+      "published": 1797110024
+    },
+    {
+      "ticker": "ADBE",
+      "title": "Adobe vs. ServiceNow: Which Software Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/technology/articles/adobe-vs-servicenow-software-stock-202631092.html",
+      "published": 1797107191
     },
     {
       "ticker": "AIG",
@@ -129,24 +129,24 @@
     },
     {
       "ticker": "AMD",
-      "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-stock-142601489.html",
-      "published": 1797085561
+      "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
+      "published": 1797104658
     },
     {
       "ticker": "AMD",
-      "title": "Why AMD Could Be a Top AI Stock for 2027",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/why-amd-could-top-ai-125202596.html",
-      "published": 1797079922
+      "title": "Musk Touts \u201cGrok Build\u201d as AMD Cuts a Month of Work to a Week. That\u2019s Good News for SpaceX",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/technology/ai/articles/musk-touts-grok-build-amd-192053466.html",
+      "published": 1797103253
     },
     {
       "ticker": "AMD",
-      "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidias-vera-122702514.html",
-      "published": 1797078422
+      "title": "Forget Microsoft: AMD Has More to Lose if OpenAI Is \u201cthe WeWork of AI\u201d",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/forget-microsoft-amd-more-lose-152654825.html",
+      "published": 1797089214
     },
     {
       "ticker": "AMGN",
@@ -192,45 +192,45 @@
     },
     {
       "ticker": "AMZN",
-      "title": "\u201c$1.6 Trillion in Hyperscaler Capex\u201d in 2027, Up From About $1 Trillion, per Morgan Stanley\u2019s Mike Gapen",
+      "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
       "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/ai/articles/1-6-trillion-hyperscaler-capex-142122704.html",
-      "published": 1797085282
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-went-9-75-billion-225120674.html",
+      "published": 1797115880
     },
     {
       "ticker": "AMZN",
-      "title": "Investors Were Asked to \u201cSuspend Our Collective Disbelief\u201d on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-were-asked-suspend-collective-142020989.html",
-      "published": 1797085220
+      "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-manufacturing-213546398.html",
+      "published": 1797111346
     },
     {
       "ticker": "AMZN",
-      "title": "Cathie Wood Sold Shopify and Bought This Beaten-Down Nuclear Stock",
+      "title": "Netflix Just Won the World Cup Rights for 2030 and 2034",
       "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sold-shopify-bought-140338899.html",
-      "published": 1797084218
+      "link": "https://finance.yahoo.com/media-advertising/articles/netflix-just-won-world-cup-171321607.html",
+      "published": 1797095601
     },
     {
       "ticker": "AVGO",
-      "title": "Broadcom\u2019s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
+      "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
+      "published": 1797124211
+    },
+    {
+      "ticker": "AVGO",
+      "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
       "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ai-chips-beat-600-123836227.html",
-      "published": 1797079116
+      "link": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
+      "published": 1797104658
     },
     {
       "ticker": "AVGO",
-      "title": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/xai-broadcom-mystery-fifth-ai-123224293.html",
-      "published": 1797078744
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent\u2026'",
+      "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
       "publisher": "Benzinga",
-      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-propping-two-ai-startups-123005351.html",
-      "published": 1797078605
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-193006065.html",
+      "published": 1797103806
     },
     {
       "ticker": "AXP",
@@ -276,24 +276,24 @@
     },
     {
       "ticker": "BAC",
-      "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
-      "publisher": "InvestorsHub",
-      "link": "https://finance.yahoo.com/economy/policy/articles/bank-america-expects-bank-england-110000158.html",
-      "published": 1797073200
-    },
-    {
-      "ticker": "BAC",
-      "title": "Trump: \u201cThe Fed Is Killing the Market.\u201d Eight of America\u2019s Biggest Banks Are Now in a Bear Market. Time to Buy?",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-fed-killing-market-eight-032243922.html",
-      "published": 1797045763
-    },
-    {
-      "ticker": "BAC",
-      "title": "Bank of America, Citi brace for 10% hit to their Q4",
+      "title": "Bank of America's CEO faces a reckoning on Wall Street",
       "publisher": "TheStreet",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-citi-brace-10-231700806.html",
-      "published": 1797031020
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-americas-ceo-faces-reckoning-224700223.html",
+      "published": 1797115620
+    },
+    {
+      "ticker": "BAC",
+      "title": "Is Procter & Gamble (PG) Overvalued Following Its Cloud 9 Haven Label?",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-overvalued-following-181019982.html",
+      "published": 1797099019
+    },
+    {
+      "ticker": "BAC",
+      "title": "Goldman Executive Says the AI Selloff Is \u201cAn Opportunity,\u201d Not a Reason to Sell",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/goldman-executive-says-ai-selloff-164845600.html",
+      "published": 1797094125
     },
     {
       "ticker": "BKNG",
@@ -318,6 +318,13 @@
     },
     {
       "ticker": "BLK",
+      "title": "AI Fears Push Bitcoin\u2019s Rebels Into an Unlikely Alliance With Wall Street",
+      "publisher": "The Wall Street Journal",
+      "link": "https://finance.yahoo.com/m/4c1df80f-82c2-30ee-8c18-980375986c67/ai-fears-push-bitcoin%E2%80%99s.html",
+      "published": 1797123600
+    },
+    {
+      "ticker": "BLK",
       "title": "BlackRock (BLK) Stock Sees Modest Fair Value Lift After Split Q3 Analyst Revisions",
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-stock-sees-modest-141139220.html",
@@ -329,13 +336,6 @@
       "publisher": "BeInCrypto",
       "link": "https://finance.yahoo.com/markets/crypto/articles/investors-poured-769-million-fidelitys-115051769.html",
       "published": 1797076251
-    },
-    {
-      "ticker": "BLK",
-      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-risk-lagging-u-113403934.html",
-      "published": 1797075243
     },
     {
       "ticker": "BMY",
@@ -360,6 +360,13 @@
     },
     {
       "ticker": "C",
+      "title": "20% Upside for AT&T? Citi Thinks So, and Here\u2019s How",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/20-upside-t-citi-thinks-200621900.html",
+      "published": 1797105981
+    },
+    {
+      "ticker": "C",
       "title": "Citi Says Bitcoin\u2019s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
       "publisher": "Stocktwits",
       "link": "https://finance.yahoo.com/markets/crypto/articles/citi-says-bitcoin-latest-crash-115500682.html",
@@ -371,13 +378,6 @@
       "publisher": "TIKR",
       "link": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-lam-research-target-111404621.html",
       "published": 1797074044
-    },
-    {
-      "ticker": "C",
-      "title": "AMD Has Slid Since October: Why Citi Still Sees 71% Upside After Cutting Its Target",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amd-slid-since-october-why-105111751.html",
-      "published": 1797072671
     },
     {
       "ticker": "CAT",
@@ -402,6 +402,13 @@
     },
     {
       "ticker": "CHTR",
+      "title": "Spectrum is paying customers to help fix its struggling business",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/technology/articles/spectrum-paying-customers-help-fix-151700863.html",
+      "published": 1797088620
+    },
+    {
+      "ticker": "CHTR",
       "title": "How Cost Cuts At Charter Communications Stock Has Changed Its Investment Story",
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/cost-cuts-charter-communications-stock-110746047.html",
@@ -413,13 +420,6 @@
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-still-look-101002991.html",
       "published": 1797070202
-    },
-    {
-      "ticker": "CHTR",
-      "title": "Can Charter's 14% Cash Yield Lift Its Stock 40%?",
-      "publisher": "Trefis",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/charters-14-cash-yield-lift-141805279.html",
-      "published": 1796998685
     }
   ]
 }
