@@ -117,7 +117,9 @@ def main():
     out = os.path.join(DATA_DIR, "quotes.json")
     tmp = out + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2)
+        # Deterministic output: sorted keys + fixed indent keeps git diffs
+        # minimal and avoids rebase conflicts between concurrent CI runs.
+        json.dump(payload, f, indent=2, sort_keys=True)
         f.write("\n")
     os.replace(tmp, out)
 

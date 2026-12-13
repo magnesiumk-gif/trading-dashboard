@@ -52,7 +52,8 @@
         </div>
       </div>
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-        <span id="mkt-status" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gray-700/40 text-gray-300">—</span>
+        <span id="regime-pill" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gray-700/40 text-gray-300 cursor-help" title="Market regime loading…">—</span>
+        <span id="mkt-status" class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gray-700/40 text-gray-300 hidden sm:inline">—</span>
         <div class="text-right hidden sm:block">
           <div class="text-[10px] uppercase tracking-wide text-gray-500">Prices</div>
           <div id="quote-age" class="text-xs mono text-gray-300">—</div>
@@ -110,6 +111,7 @@
       <h2 class="text-lg font-semibold text-white">Options Ideas</h2>
       <p class="text-xs text-gray-500">Plain-language options trades for stocks with a clear direction. Strikes come from real live bids and asks, not estimates. Each idea states the most you can make and the most you can lose.</p>
     </div>
+    <div id="options-track-record" class="mb-4"></div>
     <div id="options-list" class="space-y-3"></div>
   </section>
 
@@ -157,6 +159,8 @@
       <div>
         <h2 class="text-lg font-semibold text-white mb-3">How the Ratings Work</h2>
         <div id="audit-log" class="space-y-2"></div>
+        <h2 class="text-lg font-semibold text-white mb-3 mt-6">Options Track Record</h2>
+        <div id="options-track-table" class="space-y-2"></div>
       </div>
     </div>
   </section>
@@ -204,7 +208,7 @@
 </div>
 
 <script>
-const state = { overview: null, signals: null, options: null, news: null, quotes: null, positions: [], filter: 'ALL', selected: null, detail: null };
+const state = { overview: null, signals: null, options: null, news: null, quotes: null, accuracy: null, positions: [], filter: 'ALL', selected: null, detail: null };
 const POS_KEY = 'wsd_positions_v1';
 
 const fmt = (n, d = 2) => (n === null || n === undefined || Number.isNaN(n)) ? '—' : Number(n).toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -244,13 +248,15 @@ async function loadAll() {
     getJSON('data/options_setups.json'),
     getJSON('data/news_feed.json'),
     getJSON('data/quotes.json'),
+    getJSON('data/accuracy.json'),
   ]);
-  const [ov, sg, op, nw, qt] = results;
+  const [ov, sg, op, nw, qt, ac] = results;
   if (ov.status === 'fulfilled') state.overview = ov.value;
   if (sg.status === 'fulfilled') state.signals = sg.value;
   if (op.status === 'fulfilled') state.options = op.value;
   if (nw.status === 'fulfilled') state.news = nw.value;
   if (qt.status === 'fulfilled') state.quotes = qt.value;
+  if (ac.status === 'fulfilled') state.accuracy = ac.value;
 
   const failed = results.filter(r => r.status === 'rejected');
   if (failed.length) {
@@ -306,7 +312,39 @@ function renderHeader() {
     </div>`;
   }).join('');
 
+  renderRegime();
   renderMarketStatus();
+}
+
+/* Market regime pill: RISK_ON / CAUTION / RISK_OFF from the pipeline. */
+function renderRegime() {
+  const el = document.getElementById('regime-pill');
+  if (!el) return;
+  const r = (state.overview && state.overview.regime) || null;
+  if (!r || !r.label) {
+    el.textContent = 'REGIME ?';
+    el.className = 'px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gray-700/40 text-gray-400';
+    el.title = 'No market regime in the current data file.';
+    return;
+  }
+
+  const map = {
+    RISK_ON:  { txt: 'RISK-ON',  cls: 'bg-emerald-500/15 text-emerald-400' },
+    CAUTION:  { txt: 'CAUTION',  cls: 'bg-amber-500/15 text-amber-400' },
+    RISK_OFF: { txt: 'RISK-OFF', cls: 'bg-red-500/15 text-red-400' },
+  };
+  const style = map[r.label] || { txt: r.label, cls: 'bg-gray-700/40 text-gray-300' };
+  el.textContent = style.txt;
+  el.className = `px-2.5 py-1 rounded-full text-[11px] font-semibold cursor-help ${style.cls}`;
+
+  const bits = [];
+  if (r.spy_price && r.spy_sma50) {
+    const above = r.spy_price >= r.spy_sma50;
+    bits.push(`SPY $${fmt(r.spy_price)} vs 50-day $${fmt(r.spy_sma50)} (${above ? 'above' : 'below'})`);
+  }
+  if (r.vix !== null && r.vix !== undefined) bits.push(`VIX ${fmt(r.vix)}`);
+  if (r.rule_effect) bits.push(r.rule_effect);
+  el.title = bits.join('\n');
 }
 
 function renderMarketStatus() {
@@ -682,7 +720,143 @@ document.addEventListener('keydown', e => {
 function legLabel(k) {
   return k.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 }
+/* ---------- Options track record ---------- */
+function renderTrackRecord() {
+  const perf = (state.accuracy && state.accuracy.options_performance) || null;
+  const strip = document.getElementById('options-track-record');
+  const table = document.getElementById('options-track-table');
+
+  const honestEmpty = (msg) =>
+    `<div class="card rounded-lg p-3 text-[11px] text-gray-500 leading-relaxed">${msg}</div>`;
+
+  if (!perf) {
+    if (strip) strip.innerHTML = honestEmpty(
+      'No track record yet. The ledger starts recording the first time a setup is published.');
+    if (table) table.innerHTML = honestEmpty('No ledger data in this run.');
+    return;
+  }
+
+  const openN = perf.open_count || 0;
+  const closedN = perf.closed_count || 0;
+  const winRate = perf.win_rate_pct;
+  const totalPnl = perf.total_pnl_dollars || 0;
+  const avgPct = perf.avg_pnl_pct_of_risk;
+
+  // ---- summary strip (Options tab) ----
+  if (strip) {
+    if (closedN === 0) {
+      strip.innerHTML = `
+        <div class="card rounded-xl p-3 border-l-2 border-l-blue-500/60">
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px]">
+            <span class="text-gray-300 font-medium">Options Track Record</span>
+            <span class="text-gray-500">Tracking <span class="mono text-gray-300">${openN}</span> open ${openN === 1 ? 'setup' : 'setups'} — awaiting first exit trigger</span>
+            <span class="text-gray-600">Simulated fills only</span>
+          </div>
+        </div>`;
+    } else {
+      const pnlTone = totalPnl >= 0 ? 'text-emerald-400' : 'text-red-400';
+      strip.innerHTML = `
+        <div class="card rounded-xl p-3 border-l-2 border-l-blue-500/60">
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <span class="text-[11px] text-gray-300 font-medium">Options Track Record</span>
+            <div class="text-center">
+              <div class="text-[9px] uppercase text-gray-500">Open</div>
+              <div class="text-sm font-bold mono text-gray-200">${openN}</div>
+            </div>
+            <div class="text-center">
+              <div class="text-[9px] uppercase text-gray-500">Closed</div>
+              <div class="text-sm font-bold mono text-gray-200">${closedN}</div>
+            </div>
+            <div class="text-center">
+              <div class="text-[9px] uppercase text-gray-500">Win rate</div>
+              <div class="text-sm font-bold mono ${winRate >= 50 ? 'text-emerald-400' : 'text-amber-400'}">${winRate !== null ? winRate + '%' : '—'}</div>
+            </div>
+            <div class="text-center">
+              <div class="text-[9px] uppercase text-gray-500">Simulated P&amp;L</div>
+              <div class="text-sm font-bold mono ${pnlTone}">${totalPnl >= 0 ? '+' : ''}${money(totalPnl)}</div>
+            </div>
+            ${avgPct !== null ? `<div class="text-center">
+              <div class="text-[9px] uppercase text-gray-500">Avg % of risk</div>
+              <div class="text-sm font-bold mono ${avgPct >= 0 ? 'text-emerald-400' : 'text-red-400'}">${avgPct >= 0 ? '+' : ''}${fmt(avgPct, 1)}%</div>
+            </div>` : ''}
+            <span class="text-[10px] text-gray-600 ml-auto">Simulated — no real orders</span>
+          </div>
+        </div>`;
+    }
+  }
+
+  // ---- compact table (News & Method tab) ----
+  if (!table) return;
+  const closed = perf.closed_entries || [];
+  const open = perf.open_entries || [];
+
+  if (!closed.length && !open.length) {
+    table.innerHTML = honestEmpty('No entries logged yet.');
+    return;
+  }
+
+  let out = '';
+
+  if (closed.length) {
+    out += `<div class="card rounded-lg overflow-hidden">
+      <div class="px-3 py-2 border-b border-[#1f2328] text-[11px] font-semibold text-gray-300">
+        Closed trades <span class="text-gray-600 font-normal">(${closed.length})</span>
+      </div>
+      <div class="divide-y divide-[#1f2328]">
+        ${closed.map(e => {
+          const pnl = e.pnl_dollars || 0;
+          const tone = pnl >= 0 ? 'text-emerald-400' : 'text-red-400';
+          return `<div class="px-3 py-1.5 flex items-center justify-between gap-2 text-[11px]">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="font-semibold text-gray-200 w-12 shrink-0">${esc(e.ticker || '')}</span>
+              <span class="text-gray-500 truncate">${esc(e.strategy || '')}</span>
+            </div>
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#15181d] text-gray-400">${esc(e.exit_reason || '')}</span>
+              <span class="mono ${tone} w-20 text-right">${pnl >= 0 ? '+' : ''}${money(pnl)}</span>
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+    </div>`;
+  }
+
+  if (open.length) {
+    out += `<div class="card rounded-lg overflow-hidden">
+      <div class="px-3 py-2 border-b border-[#1f2328] text-[11px] font-semibold text-gray-300">
+        Open positions <span class="text-gray-600 font-normal">(${open.length})</span>
+      </div>
+      <div class="divide-y divide-[#1f2328]">
+        ${open.map(e => {
+          const mark = e.last_mark_pnl_dollars;
+          const tone = mark === null || mark === undefined ? 'text-gray-500'
+                     : mark >= 0 ? 'text-emerald-400' : 'text-red-400';
+          return `<div class="px-3 py-1.5 flex items-center justify-between gap-2 text-[11px]">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="font-semibold text-gray-200 w-12 shrink-0">${esc(e.ticker || '')}</span>
+              <span class="text-gray-500 truncate">${esc(e.strategy || '')}</span>
+            </div>
+            <div class="flex items-center gap-3 shrink-0">
+              <span class="text-[10px] text-gray-500 mono">exp ${esc(e.expiration || '')}</span>
+              <span class="mono ${tone} w-20 text-right">${mark === null || mark === undefined ? 'unmarked' : (mark >= 0 ? '+' : '') + money(mark)}</span>
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+    </div>`;
+  }
+
+  out += `<div class="text-[10px] text-gray-600 leading-relaxed">
+    Marks use the same 30% slippage haircut applied when the trade was priced,
+    so unrealised P&amp;L is not flattered by mid-market values. These are
+    simulated positions — no orders were ever placed.
+  </div>`;
+
+  table.innerHTML = out;
+}
+
 function renderOptions() {
+  renderTrackRecord();
   const setups = state.options?.setups || [];
   const el = document.getElementById('options-list');
   if (!setups.length) {
@@ -705,8 +879,12 @@ function renderOptions() {
             <span class="text-lg font-bold text-white underline decoration-dotted decoration-gray-600 underline-offset-4">${esc(o.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-500/15 text-indigo-300">${esc(o.strategy)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-semibold ${credit ? 'bg-emerald-500/15 text-emerald-400' : 'bg-blue-500/15 text-blue-400'}">${credit ? 'CREDIT' : 'DEBIT'}</span>
+            ${o.earnings_warning ? '<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-500/20 text-red-400 ring-1 ring-red-500/40">EARNINGS INSIDE DTE</span>' : ''}
+            ${o.ex_div_warning ? `<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-amber-500/15 text-amber-400" title="${esc(o.ex_div_warning)}">EX-DIV RISK</span>` : ''}
+            ${o.regime_at_entry === 'RISK_OFF' ? '<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-red-500/10 text-red-300">RISK-OFF</span>' : ''}
+            ${o.regime_at_entry === 'CAUTION' ? '<span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-amber-500/10 text-amber-300">CAUTION</span>' : ''}
           </div>
-          <div class="text-xs text-gray-500 mt-0.5">${esc(o.trend)} · underlying <span class="mono text-gray-300">$${fmt(o.underlying_price)}</span></div>
+          <div class="text-xs text-gray-500 mt-0.5">${esc(o.trend)} · <span class="text-gray-400">${esc(o.sector || 'Unknown')}</span> · underlying <span class="mono text-gray-300">$${fmt(o.underlying_price)}</span></div>
         </div>
         <div class="text-right">
           <div class="text-xs text-gray-400">Exp ${esc(o.expiration)}</div>
@@ -718,7 +896,10 @@ function renderOptions() {
         <div class="space-y-1">${legs}</div>
         <div class="grid grid-cols-2 gap-1.5 text-center">
           <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">ATM IV</div><div class="text-sm font-bold mono ${ivClass}">${fmt(o.atm_iv, 1)}%</div></div>
-          <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">HV30</div><div class="text-sm font-bold mono text-gray-300">${fmt(o.hv30, 1)}%</div></div>
+          <div class="bg-[#0a0c0f] rounded p-1.5" title="Max profit divided by max loss">
+            <div class="text-[9px] uppercase text-gray-500">Risk/Reward</div>
+            <div class="text-sm font-bold mono ${(o.ror || 0) >= 0.5 ? 'text-emerald-400' : (o.ror || 0) >= 0.25 ? 'text-gray-200' : 'text-amber-400'}">${o.ror !== null && o.ror !== undefined ? fmt(o.ror, 2) : '—'}</div>
+          </div>
           <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Max Profit</div><div class="text-sm font-bold mono text-emerald-400">${money(o.max_profit)}</div></div>
           <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Max Loss</div><div class="text-sm font-bold mono text-red-400">${money(o.max_loss)}</div></div>
         </div>
@@ -729,6 +910,21 @@ function renderOptions() {
         <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Breakeven</div><div class="mono text-gray-200">${typeof o.breakeven === 'number' ? fmt(o.breakeven) : esc(o.breakeven)}</div></div>
         <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Target</div><div class="mono text-emerald-400">${esc(o.profit_target)}</div></div>
         <div class="bg-[#0a0c0f] rounded px-2 py-1.5"><div class="text-gray-500">Stop</div><div class="mono text-red-400">${esc(o.stop_loss)}</div></div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-2 mt-1.5 text-[10px]">
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5">
+          <div class="text-gray-500">Fill used</div>
+          <div class="mono text-gray-200">${o.entry_fill !== null ? '$' + fmt(o.entry_fill) : '—'}<span class="text-gray-600"> vs mid ${o.mid_price !== null ? '$' + fmt(o.mid_price) : '—'}</span></div>
+        </div>
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5">
+          <div class="text-gray-500">Avg spread</div>
+          <div class="mono ${(o.avg_spread_pct || 0) <= 5 ? 'text-gray-200' : 'text-amber-400'}">${o.avg_spread_pct !== null ? fmt(o.avg_spread_pct, 1) + '%' : '—'}</div>
+        </div>
+        <div class="bg-[#0a0c0f] rounded px-2 py-1.5">
+          <div class="text-gray-500">Earnings</div>
+          <div class="mono text-gray-200">${o.earnings_date ? esc(o.earnings_date) : 'none known'}<span class="text-gray-600"> ${esc(o.earnings_source || '')}</span></div>
+        </div>
       </div>
 
       <div class="mt-2 space-y-1">
@@ -1015,6 +1211,7 @@ async function boot() {
     renderHeader();
     renderSignals();
     renderOptions();
+    renderTrackRecord();
     renderPositions();
     renderNews();
     if (state.selected) { renderChartPicker(); }

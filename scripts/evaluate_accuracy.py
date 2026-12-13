@@ -1,0 +1,526 @@
+#!/usr/bin/env python3
+"""
+Options outcome ledger.
+
+Purpose: hold the system accountable. Every setup we publish gets logged once,
+then marked to market on subsequent runs until an exit rule fires. Nothing here
+is optimised for a flattering win rate — losses are recorded the same way.
+
+Design:
+  * data/options_ledger.json is append-only. Existing entries are never deleted
+    or rebuilt; only status/exit fields are filled in when a trade closes.
+  * mark-to-market uses the SAME 30% slippage haircut as entry pricing, so
+    unrealised P&L is not flattered by mid-price marks.
+  * closes are simulated: no real orders exist. That is stated in the output.
+  * if Yahoo has no chain for a name on a given run, the entry is skipped and
+    left OPEN rather than guessed at.
+
+Writes:
+  data/options_ledger.json   the ledger
+  data/accuracy.json         aggregate track record (options_performance)
+"""
+
+import json
+import logging
+import os
+import time
+from datetime import datetime, timezone
+from typing import Dict, List, Optional, Tuple
+
+import pandas as pd
+import yfinance as yf
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+)
+logger = logging.getLogger(__name__)
+
+DATA_DIR = os.path.normpath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+)
+
+LEDGER_PATH = os.path.join(DATA_DIR, "options_ledger.json")
+ACCURACY_PATH = os.path.join(DATA_DIR, "accuracy.json")
+SETUPS_PATH = os.path.join(DATA_DIR, "options_setups.json")
+
+SLIPPAGE_PCT_FROM_MID = 0.30
+TARGET_PCT_OF_MAX_PROFIT = 0.50
+STOP_MULTIPLE_OF_CREDIT = 1.75
+STOP_PCT_OF_DEBIT = 0.60          # close at 40% loss
+TIME_EXIT_DTE = 3
+LONG_TARGET_PCT_OF_DEBIT = 0.50   # long options: +50%
+
+
+# ---------------------------------------------------------------------------
+# JSON helpers (deterministic)
+# ---------------------------------------------------------------------------
+
+def read_json(path: str, default):
+    if not os.path.exists(path):
+        return default
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception as e:
+        logger.warning(f"could not read {os.path.basename(path)}: {e}")
+        return default
+
+
+def write_json(path: str, payload) -> None:
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, sort_keys=True)
+        f.write("\n")
+    os.replace(tmp, path)
+    logger.info(f"wrote {os.path.basename(path)} ({os.path.getsize(path)} bytes)")
+
+
+# ---------------------------------------------------------------------------
+# Pricing helpers — mirror the pipeline's haircut so marks are honest
+# ---------------------------------------------------------------------------
+
+def fill_sell(bid: float, ask: float) -> float:
+    mid = (bid + ask) / 2.0
+    return mid - SLIPPAGE_PCT_FROM_MID * (mid - bid)
+
+
+def fill_buy(bid: float, ask: float) -> float:
+    mid = (bid + ask) / 2.0
+    return mid + SLIPPAGE_PCT_FROM_MID * (ask - mid)
+
+
+def leg_is_long(leg_name: str) -> bool:
+    """'long_put' / 'long_call' are longs; everything else is short."""
+    return leg_name.startswith("long")
+
+
+def leg_is_call(leg_name: str) -> bool:
+    return leg_name.endswith("_call") or leg_name == "call"
+
+
+def strike_of_instrument(leg_name: str, legs: Dict) -> Optional[float]:
+    v = legs.get(leg_name)
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+# ---------------------------------------------------------------------------
+# Chain lookup
+# ---------------------------------------------------------------------------
+
+def load_chain(ticker: str, expiration: str) -> Optional[Dict[str, Dict]]:
+    """{contractSymbol: {bid, ask, strike}} for one expiration."""
+    try:
+        t = yf.Ticker(ticker)
+        chain = t.option_chain(expiration)
+    except Exception as e:
+        logger.debug(f"chain {ticker} {expiration}: {type(e).__name__}")
+        return None
+
+    out: Dict[str, Dict] = {}
+    for frame in (chain.calls, chain.puts):
+        if frame is None or frame.empty:
+            continue
+        for _, r in frame.iterrows():
+            sym = str(r.get("contractSymbol") or "")
+            if not sym:
+                continue
+            bid = r.get("bid")
+            ask = r.get("ask")
+            if bid is None or ask is None or pd.isna(bid) or pd.isna(ask):
+                continue
+            out[sym] = {
+                "bid": float(bid),
+                "ask": float(ask),
+                "strike": float(r["strike"]),
+            }
+    return out or None
+
+
+def underlying_close(ticker: str, on_or_before: str) -> Optional[float]:
+    """Last close at or before a date. Used only for expired settlements."""
+    try:
+        h = yf.Ticker(ticker).history(
+            start="2024-01-01", end=on_or_before, interval="1d"
+        )
+        if h is None or h.empty:
+            return None
+        return float(h["Close"].dropna().iloc[-1])
+    except Exception:
+        return None
+
+
+def days_to_expiry(expiration: str) -> Optional[int]:
+    try:
+        exp = datetime.strptime(expiration, "%Y-%m-%d").date()
+    except ValueError:
+        return None
+    return (exp - datetime.now().date()).days
+
+
+# ---------------------------------------------------------------------------
+# Close-out valuation
+# ---------------------------------------------------------------------------
+
+def close_cost_from_chain(entry: Dict, chain: Dict[str, Dict]) -> Optional[float]:
+    """
+    Per-share cost to close the position right now, using haircut fills.
+
+    For each leg: closing a short means paying (buy), closing a long means
+    receiving (sell). Returns None if any contract is missing from the chain.
+    """
+    contracts = entry.get("contracts") or {}
+    net = 0.0
+    for leg_name, occ in contracts.items():
+        quote = chain.get(occ)
+        if quote is None:
+            return None
+        if leg_is_long(leg_name):
+            # closing a long: we sell -> receive a bid-side fill
+            net -= fill_sell(quote["bid"], quote["ask"])
+        else:
+            # closing a short: we buy back -> pay an ask-side fill
+            net += fill_buy(quote["bid"], quote["ask"])
+    return round(net, 4)
+
+
+def intrinsic_value_at_expiry(entry: Dict, spot: float) -> float:
+    """Net per-share value of the position if it settles at `spot`."""
+    legs = entry.get("legs") or {}
+    total = 0.0
+    for leg_name, strike in legs.items():
+        try:
+            k = float(strike)
+        except (TypeError, ValueError):
+            continue
+        if leg_is_call(leg_name):
+            intr = max(0.0, spot - k)
+        else:
+            intr = max(0.0, k - spot)
+        total += intr if leg_is_long(leg_name) else -intr
+    return round(total, 4)
+
+
+def entry_cash_flow(entry: Dict) -> float:
+    """
+    Positive for credit strategies (we received premium), negative for debits.
+    """
+    fill = entry.get("entry_fill")
+    try:
+        fill = float(fill)
+    except (TypeError, ValueError):
+        return 0.0
+    return fill if entry.get("is_credit") else -fill
+
+
+def pnl_from_close(entry: Dict, close_cost: float) -> Tuple[float, float]:
+    """
+    Returns (pnl_dollars, pnl_pct_of_risk).
+
+    Credit: PnL = (entry_credit - cost_to_close) * 100
+    Debit : PnL = (current_value - entry_debit) * 100
+            where current_value = -close_cost (we receive when closing)
+    """
+    max_loss = abs(float(entry.get("max_loss") or 0.0)) or 1.0
+
+    if entry.get("is_credit"):
+        per_share = float(entry.get("entry_fill") or 0.0) - close_cost
+    else:
+        current_value = -close_cost
+        per_share = current_value - float(entry.get("entry_fill") or 0.0)
+
+    dollars = round(per_share * 100.0, 2)
+    pct_of_risk = round(dollars / max_loss * 100.0, 2)
+    return dollars, pct_of_risk
+
+
+# ---------------------------------------------------------------------------
+# Entry creation
+# ---------------------------------------------------------------------------
+
+def make_id(setup: Dict) -> str:
+    return "|".join([
+        str(setup.get("signal_date", "")),
+        str(setup.get("ticker", "")),
+        str(setup.get("strategy", "")),
+        str(setup.get("expiration", "")),
+    ])
+
+
+def new_ledger_entry(setup: Dict) -> Dict:
+    return {
+        "id": make_id(setup),
+        "signal_date": setup.get("signal_date"),
+        "ticker": setup.get("ticker"),
+        "name": setup.get("name"),
+        "sector": setup.get("sector"),
+        "strategy": setup.get("strategy"),
+        "is_credit": bool(setup.get("is_credit")),
+        "expiration": setup.get("expiration"),
+        "contracts": setup.get("contracts") or {},
+        "legs": setup.get("legs") or {},
+        "entry_fill": setup.get("entry_fill"),
+        "mid_price": setup.get("mid_price"),
+        "max_profit": setup.get("max_profit"),
+        "max_loss": setup.get("max_loss"),
+        "ror": setup.get("ror"),
+        "regime_at_entry": setup.get("regime_at_entry"),
+        "score_at_entry": setup.get("score"),
+        "status": "OPEN",
+        "exit_reason": None,
+        "exit_date": None,
+        "exit_fill": None,
+        "pnl_dollars": None,
+        "pnl_pct_of_risk": None,
+        "last_mark_date": None,
+        "last_mark_pnl_dollars": None,
+        "last_underlying": None,
+    }
+
+
+# ---------------------------------------------------------------------------
+# Resolution rules
+# ---------------------------------------------------------------------------
+
+def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
+                  dte: Optional[int]) -> Optional[Dict]:
+    """
+    Returns a dict describing the exit if a rule fired, else None.
+
+    Rules, in priority order:
+      EXPIRED   — past expiry; settle at intrinsic
+      TARGET_HIT— >= 50% of max profit (spreads) or +50% of debit (long options)
+      STOP_HIT  — credit: close-out >= 1.75x credit; debit: value <= 60% of debit
+      TIME_EXIT — dte <= 3
+    """
+    today = datetime.now().date()
+    exp_str = entry.get("expiration") or ""
+    try:
+        exp_date = datetime.strptime(exp_str, "%Y-%m-%d").date()
+    except ValueError:
+        exp_date = None
+
+    # ---- EXPIRED ------------------------------------------------------
+    if exp_date is not None and today > exp_date:
+        spot = underlying_close(entry["ticker"], exp_str)
+        if spot is None:
+            return None  # cannot settle honestly; try again next run
+        net_value = intrinsic_value_at_expiry(entry, spot)
+        per_share = (
+            float(entry.get("entry_fill") or 0.0) + net_value
+            if entry.get("is_credit")
+            else float(entry.get("entry_fill") or 0.0) * -1 + net_value
+        )
+        max_loss = abs(float(entry.get("max_loss") or 0.0)) or 1.0
+        dollars = round(per_share * 100.0, 2)
+        return {
+            "reason": "EXPIRED",
+            "exit_fill": round(-net_value if entry.get("is_credit") else -net_value, 4),
+            "pnl_dollars": dollars,
+            "pnl_pct_of_risk": round(dollars / max_loss * 100.0, 2),
+            "underlying": spot,
+        }
+
+    if chain is None:
+        return None
+    close_cost = close_cost_from_chain(entry, chain)
+    if close_cost is None:
+        return None
+
+    pnl_dollars, pnl_pct = pnl_from_close(entry, close_cost)
+    max_profit = entry.get("max_profit")
+    max_loss = abs(float(entry.get("max_loss") or 0.0)) or 1.0
+
+    context = {
+        "exit_fill": round(close_cost, 4),
+        "pnl_dollars": pnl_dollars,
+        "pnl_pct_of_risk": pnl_pct,
+        "underlying": None,
+    }
+
+    # ---- TARGET_HIT ---------------------------------------------------
+    if max_profit is not None:
+        try:
+            if pnl_dollars >= TARGET_PCT_OF_MAX_PROFIT * float(max_profit):
+                return {**context, "reason": "TARGET_HIT"}
+        except (TypeError, ValueError):
+            pass
+    else:
+        # long options: +50% of the debit paid
+        debit = abs(float(entry.get("entry_fill") or 0.0))
+        if debit > 0 and pnl_dollars >= LONG_TARGET_PCT_OF_DEBIT * debit * 100.0:
+            return {**context, "reason": "TARGET_HIT"}
+
+    # ---- STOP_HIT -----------------------------------------------------
+    if entry.get("is_credit"):
+        credit = float(entry.get("entry_fill") or 0.0)
+        if credit > 0 and close_cost >= STOP_MULTIPLE_OF_CREDIT * credit:
+            return {**context, "reason": "STOP_HIT"}
+    else:
+        debit = abs(float(entry.get("entry_fill") or 0.0))
+        current_value = -close_cost
+        if debit > 0 and current_value <= STOP_PCT_OF_DEBIT * debit:
+            return {**context, "reason": "STOP_HIT"}
+
+    # ---- TIME_EXIT ----------------------------------------------------
+    if dte is not None and dte <= TIME_EXIT_DTE:
+        return {**context, "reason": "TIME_EXIT"}
+
+    return None
+
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
+
+def main() -> None:
+    logger.info("evaluating options ledger")
+
+    setups_doc = read_json(SETUPS_PATH, {})
+    setups = setups_doc.get("setups", []) or []
+    ledger = read_json(LEDGER_PATH, {"entries": [], "first_run": None, "last_run": None})
+    ledger.setdefault("entries", [])
+    if ledger.get("first_run") is None:
+        ledger["first_run"] = datetime.now(timezone.utc).isoformat()
+
+    existing_ids = {e.get("id") for e in ledger["entries"]}
+
+    # ---- 1. log today's setups (deduped) -------------------------------
+    added = 0
+    for setup in setups:
+        eid = make_id(setup)
+        if eid in existing_ids:
+            continue
+        if not setup.get("contracts"):
+            continue  # cannot track without OCC symbols
+        ledger["entries"].append(new_ledger_entry(setup))
+        existing_ids.add(eid)
+        added += 1
+    logger.info(f"new entries logged: {added}")
+
+    # ---- 2. mark to market + resolve -----------------------------------
+    chain_cache: Dict[Tuple[str, str], Optional[Dict]] = {}
+    marked = 0
+    closed = 0
+
+    for entry in ledger["entries"]:
+        if entry.get("status") != "OPEN":
+            continue
+
+        key = (entry.get("ticker"), entry.get("expiration"))
+        if key not in chain_cache:
+            chain_cache[key] = load_chain(entry["ticker"], entry["expiration"])
+        chain = chain_cache[key]
+
+        dte = days_to_expiry(entry.get("expiration"))
+
+        # record a live mark even if no exit fires
+        if chain is not None:
+            cc = close_cost_from_chain(entry, chain)
+            if cc is not None:
+                pnl_dollars, pct = pnl_from_close(entry, cc)
+                entry["last_mark_date"] = datetime.now(timezone.utc).date().isoformat()
+                entry["last_mark_pnl_dollars"] = pnl_dollars
+                entry["last_mark_pct_of_risk"] = pct
+                marked += 1
+
+        exit_info = evaluate_exit(entry, chain, dte)
+        if exit_info:
+            entry["status"] = "CLOSED"
+            entry["exit_reason"] = exit_info["reason"]
+            entry["exit_date"] = datetime.now(timezone.utc).date().isoformat()
+            entry["exit_fill"] = exit_info["exit_fill"]
+            entry["pnl_dollars"] = exit_info["pnl_dollars"]
+            entry["pnl_pct_of_risk"] = exit_info["pnl_pct_of_risk"]
+            if exit_info.get("underlying") is not None:
+                entry["last_underlying"] = exit_info["underlying"]
+            closed += 1
+            logger.info(
+                f"  CLOSED {entry['ticker']} {entry['strategy']} "
+                f"{exit_info['reason']} pnl=${exit_info['pnl_dollars']}"
+            )
+
+        time.sleep(0.25)
+
+    ledger["last_run"] = datetime.now(timezone.utc).isoformat()
+    write_json(LEDGER_PATH, ledger)
+
+    # ---- 3. aggregate --------------------------------------------------
+    entries = ledger["entries"]
+    open_entries = [e for e in entries if e.get("status") == "OPEN"]
+    closed_entries = [e for e in entries if e.get("status") == "CLOSED"]
+
+    wins = [e for e in closed_entries if (e.get("pnl_dollars") or 0) > 0]
+    total_pnl = round(sum(e.get("pnl_dollars") or 0 for e in closed_entries), 2)
+    pcts = [e.get("pnl_pct_of_risk") for e in closed_entries
+            if e.get("pnl_pct_of_risk") is not None]
+    avg_pct = round(sum(pcts) / len(pcts), 2) if pcts else None
+
+    by_strategy: Dict[str, Dict] = {}
+    for e in closed_entries:
+        k = e.get("strategy") or "Unknown"
+        d = by_strategy.setdefault(k, {"count": 0, "wins": 0, "pnl_dollars": 0.0})
+        d["count"] += 1
+        d["pnl_dollars"] = round(d["pnl_dollars"] + (e.get("pnl_dollars") or 0), 2)
+        if (e.get("pnl_dollars") or 0) > 0:
+            d["wins"] += 1
+
+    by_exit: Dict[str, int] = {}
+    for e in closed_entries:
+        k = e.get("exit_reason") or "UNKNOWN"
+        by_exit[k] = by_exit.get(k, 0) + 1
+
+    performance = {
+        "open_count": len(open_entries),
+        "closed_count": len(closed_entries),
+        "win_rate_pct": round(len(wins) / len(closed_entries) * 100.0, 1) if closed_entries else None,
+        "total_pnl_dollars": total_pnl,
+        "avg_pnl_pct_of_risk": avg_pct,
+        "by_strategy": by_strategy,
+        "by_exit_reason": by_exit,
+        "simulated": True,
+        "note": (
+            "Simulated fills only — no real orders. Closes use the same 30% "
+            "slippage haircut applied at entry."
+        ),
+        "open_entries": [
+            {
+                "ticker": e.get("ticker"),
+                "strategy": e.get("strategy"),
+                "expiration": e.get("expiration"),
+                "signal_date": e.get("signal_date"),
+                "last_mark_pnl_dollars": e.get("last_mark_pnl_dollars"),
+                "last_mark_date": e.get("last_mark_date"),
+            }
+            for e in open_entries
+        ],
+        "closed_entries": [
+            {
+                "ticker": e.get("ticker"),
+                "strategy": e.get("strategy"),
+                "exit_reason": e.get("exit_reason"),
+                "exit_date": e.get("exit_date"),
+                "pnl_dollars": e.get("pnl_dollars"),
+                "pnl_pct_of_risk": e.get("pnl_pct_of_risk"),
+            }
+            for e in closed_entries
+        ],
+    }
+
+    accuracy = read_json(ACCURACY_PATH, {})
+    accuracy["options_performance"] = performance
+    accuracy["last_updated"] = datetime.now(timezone.utc).astimezone().isoformat()
+    write_json(ACCURACY_PATH, accuracy)
+
+    logger.info(
+        f"ledger: open={len(open_entries)} closed={len(closed_entries)} "
+        f"marked={marked} newly_closed={closed} total_pnl=${total_pnl}"
+    )
+
+
+if __name__ == "__main__":
+    main()

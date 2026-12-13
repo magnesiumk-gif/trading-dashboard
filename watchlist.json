@@ -1,10 +1,10 @@
 {
   "watchlist": {
-    "description": "Add your custom tickers here. They will be merged with the default universe.",
+    "description": "Add extra tickers here. They merge with the built-in S&P 100 universe.",
     "tickers": []
   },
   "active_positions": {
-    "description": "Track your active positions for exit monitoring. Add positions manually or via the UI.",
+    "description": "Seed template only. Live position tracking happens in the browser.",
     "positions": []
   },
   "config": {
@@ -13,6 +13,9 @@
     "min_open_interest": 250,
     "min_volume": 50,
     "max_bid_ask_spread_pct": 10,
-    "default_universe_size": 45
+    "slippage_pct_from_mid": 0.30,
+    "min_credit_ror": 0.25,
+    "max_setups_per_sector": 2,
+    "block_earnings_inside_dte": true
   }
 }

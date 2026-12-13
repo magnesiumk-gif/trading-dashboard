@@ -1,22 +1,37 @@
 #!/usr/bin/env python3
 """
-Stock & Options Trading Dashboard - Data Pipeline
-Fetches equity data, options chains, computes technicals, generates signals.
+Market data pipeline for the Stock Signals dashboard.
+
+Design constraints:
+  * zero API keys, no database, static JSON consumed by GitHub Pages
+  * deterministic math, deterministic JSON output
+  * honest reporting: never fabricate a value we did not measure
+
+Flow:
+  1. one batched yf.download for every OHLCV series we need
+  2. weekly-cached sector map (data/sectors.json)
+  3. market regime from SPY vs SMA50 and ^VIX
+  4. per-ticker scoring from the cached bars (no extra network)
+  5. options chains only for high-conviction candidates, with:
+       - 30% slippage haircut from mid
+       - return-on-risk floor
+       - earnings / ex-dividend guards
+       - regime gate
+       - per-sector concentration cap
+  6. deterministic JSON writes
 """
 
 import json
+import logging
 import os
-import sys
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 import pandas as pd
 import requests
 import yfinance as yf
-
-import logging
 
 from scoring import score_with_audit
 
@@ -26,8 +41,9 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
-DATA_DIR = os.path.normpath(DATA_DIR)
+DATA_DIR = os.path.normpath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+)
 os.makedirs(DATA_DIR, exist_ok=True)
 
 BENCHMARK_SYMBOLS = ["SPY", "QQQ", "IWM", "^VIX", "GLD"]
@@ -155,16 +171,47 @@ COMPANY_NAMES = {
     "XOM": "ExxonMobil Holdings Corporation",
 }
 
-# Liquidity defaults (configurable via watchlist.json)
-MIN_DTE = 7
-MAX_DTE = 45
-MIN_OI = 250
-MIN_VOL = 50
-MAX_SPREAD_PCT = 10.0
+# ---------------------------------------------------------------------------
+# Runtime configuration (overridable from watchlist.json -> config)
+# ---------------------------------------------------------------------------
+
+CFG = {
+    "min_dte": 7,
+    "max_dte": 45,
+    "min_open_interest": 250,
+    "min_volume": 50,
+    "max_bid_ask_spread_pct": 10.0,
+    "slippage_pct_from_mid": 0.30,
+    "min_credit_ror": 0.25,
+    "max_setups_per_sector": 2,
+    "block_earnings_inside_dte": True,
+    "max_options_candidates": 28,
+    "max_news_tickers": 22,
+}
+
+SECTOR_CACHE_TTL_DAYS = 7
+HTTP_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+)
+NASDAQ_HEADERS = {
+    "User-Agent": HTTP_UA,
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://www.nasdaq.com",
+    "Referer": "https://www.nasdaq.com/",
+}
+
+# Nasdaq's calendar endpoint is slow to first byte (sometimes >15s). Per the
+# spec the request must be bounded, and the fallback scan must be bounded too:
+# scanning dozens of dates at seconds each would stall the whole pipeline.
+NASDAQ_TIMEOUT_S = 8
+NASDAQ_MAX_FALLBACK_DATES = 3
+NASDAQ_DISABLED = False   # flipped off for the rest of the run after 2 failures
 
 
 # ---------------------------------------------------------------------------
-# Technical indicators
+# Indicators (unchanged math)
 # ---------------------------------------------------------------------------
 
 def calculate_rsi(prices: pd.Series, period: int = 14) -> float:
@@ -183,11 +230,7 @@ def calculate_macd(prices: pd.Series, fast: int = 12, slow: int = 26, signal: in
     macd_line = ema_fast - ema_slow
     signal_line = macd_line.ewm(span=signal, adjust=False).mean()
     histogram = macd_line - signal_line
-    return (
-        float(macd_line.iloc[-1]),
-        float(signal_line.iloc[-1]),
-        float(histogram.iloc[-1]),
-    )
+    return float(macd_line.iloc[-1]), float(signal_line.iloc[-1]), float(histogram.iloc[-1])
 
 
 def calculate_atr(high, low, close, period: int = 14) -> float:
@@ -203,9 +246,7 @@ def calculate_atr(high, low, close, period: int = 14) -> float:
 def calculate_bollinger(prices: pd.Series, period: int = 20, nstd: float = 2.0):
     sma = prices.rolling(window=period).mean()
     sd = prices.rolling(window=period).std()
-    upper = (sma + sd * nstd).iloc[-1]
-    mid = sma.iloc[-1]
-    lower = (sma - sd * nstd).iloc[-1]
+    upper, mid, lower = (sma + sd * nstd).iloc[-1], sma.iloc[-1], (sma - sd * nstd).iloc[-1]
     return (
         float(upper) if pd.notna(upper) else 0.0,
         float(mid) if pd.notna(mid) else 0.0,
@@ -237,10 +278,6 @@ def pct_return(prices: pd.Series, days: int) -> float:
     return float(((prices.iloc[-1] / base) - 1.0) * 100)
 
 
-# ---------------------------------------------------------------------------
-# Trend classification (ordered, no catch-all fallback)
-# ---------------------------------------------------------------------------
-
 def classify_trend(price, sma20, sma50, sma200, rsi, macd_hist, atr_pct, slope14) -> str:
     stacked_up = sma200 <= sma50 <= sma20 <= price
     stacked_down = price <= sma20 <= sma50 <= sma200
@@ -253,7 +290,6 @@ def classify_trend(price, sma20, sma50, sma200, rsi, macd_hist, atr_pct, slope14
         return "Breakdown"
     if price < sma200 and rsi < 50:
         return "Downtrend"
-    # Range when MAs are compressed and momentum is flat
     ma_spread = abs(sma20 - sma50) / sma50 if sma50 else 1.0
     if ma_spread < 0.025 and 42 <= rsi <= 60:
         return "Range / Mean-Reverting"
@@ -265,10 +301,249 @@ def classify_trend(price, sma20, sma50, sma200, rsi, macd_hist, atr_pct, slope14
 
 
 # ---------------------------------------------------------------------------
+# Deterministic JSON
+# ---------------------------------------------------------------------------
+
+def write_json(path: str, payload) -> None:
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, sort_keys=True)
+        f.write("\n")
+    os.replace(tmp, path)
+    logger.info(f"wrote {os.path.basename(path)} ({os.path.getsize(path)} bytes)")
+
+
+def read_json(path: str, default):
+    if not os.path.exists(path):
+        return default
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception as e:
+        logger.warning(f"could not read {os.path.basename(path)}: {e}")
+        return default
+
+
+# ---------------------------------------------------------------------------
+# Config
+# ---------------------------------------------------------------------------
+
+def load_config() -> List[str]:
+    path = os.path.normpath(os.path.join(DATA_DIR, "..", "watchlist.json"))
+    tickers = list(DEFAULT_UNIVERSE)
+    extra: List[str] = []
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                cfg = json.load(f)
+            extra = cfg.get("watchlist", {}).get("tickers", []) or []
+            conf = cfg.get("config", {}) or {}
+            for key in ("min_dte", "max_dte", "min_open_interest", "min_volume"):
+                if key in conf:
+                    CFG[key] = int(conf[key])
+            if "max_bid_ask_spread_pct" in conf:
+                CFG["max_bid_ask_spread_pct"] = float(conf["max_bid_ask_spread_pct"])
+            if "slippage_pct_from_mid" in conf:
+                CFG["slippage_pct_from_mid"] = float(conf["slippage_pct_from_mid"])
+            if "min_credit_ror" in conf:
+                CFG["min_credit_ror"] = float(conf["min_credit_ror"])
+            if "max_setups_per_sector" in conf:
+                CFG["max_setups_per_sector"] = int(conf["max_setups_per_sector"])
+            if "block_earnings_inside_dte" in conf:
+                CFG["block_earnings_inside_dte"] = bool(conf["block_earnings_inside_dte"])
+        except Exception as e:
+            logger.warning(f"config read failed: {e}")
+    for t in extra:
+        t = str(t).upper().strip()
+        if t and t not in tickers:
+            tickers.append(t)
+    return tickers
+
+
+# ---------------------------------------------------------------------------
+# Part 1: batched OHLCV download
+# ---------------------------------------------------------------------------
+
+def batch_download(tickers: List[str]) -> Dict[str, pd.DataFrame]:
+    """One request for every OHLCV series. Returns {symbol: daily DataFrame}."""
+    syms = list(dict.fromkeys(list(tickers) + list(BENCHMARK_SYMBOLS)))
+    logger.info(f"batch download: {len(syms)} symbols")
+    try:
+        raw = yf.download(
+            syms,
+            period="2y",
+            group_by="ticker",
+            auto_adjust=False,
+            threads=True,
+            progress=False,
+        )
+    except Exception as e:
+        logger.error(f"batch download failed: {e}")
+        return {}
+
+    if raw is None or raw.empty:
+        logger.error("batch download returned nothing")
+        return {}
+
+    out: Dict[str, pd.DataFrame] = {}
+
+    if isinstance(raw.columns, pd.MultiIndex):
+        available = set(raw.columns.get_level_values(0))
+        for sym in syms:
+            if sym not in available:
+                continue
+            try:
+                sub = raw[sym].copy()
+            except Exception:
+                continue
+            if sub is None or sub.empty:
+                continue
+            sub = sub.dropna(subset=["Close"]) if "Close" in sub.columns else sub
+            if len(sub) >= 210:
+                out[sym] = sub
+            else:
+                logger.debug(f"{sym}: only {len(sub)} bars, dropped")
+    else:
+        # single-symbol frame
+        sub = raw.copy()
+        if "Close" in sub.columns:
+            sub = sub.dropna(subset=["Close"])
+            if len(sub) >= 210 and syms:
+                out[syms[0]] = sub
+
+    logger.info(f"batch download: {len(out)}/{len(syms)} symbols usable (>=210 bars)")
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Part 1b: weekly sector / ex-dividend cache
+# ---------------------------------------------------------------------------
+
+def _cache_is_stale(updated_iso: Optional[str], days: int = SECTOR_CACHE_TTL_DAYS) -> bool:
+    if not updated_iso:
+        return True
+    try:
+        u = datetime.fromisoformat(updated_iso)
+        if u.tzinfo is None:
+            u = u.replace(tzinfo=timezone.utc)
+        return (datetime.now(timezone.utc) - u).days >= days
+    except Exception:
+        return True
+
+
+def refresh_sectors(tickers: List[str]) -> Dict:
+    """Load data/sectors.json; refresh only missing/stale entries."""
+    path = os.path.join(DATA_DIR, "sectors.json")
+    cache = read_json(path, {"updated": None, "sectors": {}, "ex_div": {}})
+    cache.setdefault("sectors", {})
+    cache.setdefault("ex_div", {})
+
+    stale = _cache_is_stale(cache.get("updated"))
+    missing = [t for t in tickers if t not in cache["sectors"]]
+    need = list(missing)
+    if stale:
+        need = [t for t in tickers if t not in need] + need
+
+    if need:
+        logger.info(
+            f"sector cache: refreshing {len(need)} tickers "
+            f"(stale={stale}, missing={len(missing)})"
+        )
+        from concurrent.futures import ThreadPoolExecutor, as_completed
+
+        def _one(t: str):
+            try:
+                info = yf.Ticker(t).info
+                sector = info.get("sector") or "Unknown"
+                exd = info.get("exDividendDate")
+                exd_str = None
+                if exd:
+                    try:
+                        exd_str = datetime.fromtimestamp(
+                            int(exd), tz=timezone.utc
+                        ).strftime("%Y-%m-%d")
+                    except Exception:
+                        exd_str = None
+                return t, sector, exd_str
+            except Exception:
+                return t, "Unknown", None
+
+        done = 0
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            futures = [pool.submit(_one, t) for t in need]
+            for fut in as_completed(futures):
+                t, sector, exd_str = fut.result()
+                cache["sectors"][t] = sector
+                if exd_str:
+                    cache["ex_div"][t] = exd_str
+                done += 1
+                if done % 25 == 0:
+                    logger.info(f"  sectors ...{done}/{len(need)}")
+
+        cache["updated"] = datetime.now(timezone.utc).isoformat()
+        write_json(path, cache)
+    else:
+        logger.info("sector cache: fresh, no refresh needed")
+
+    for t in tickers:
+        cache["sectors"].setdefault(t, "Unknown")
+    return cache
+
+
+# ---------------------------------------------------------------------------
+# Part 2: market regime
+# ---------------------------------------------------------------------------
+
+def compute_regime(bars: Dict[str, pd.DataFrame]) -> Dict:
+    spy = bars.get("SPY")
+    vix_bars = bars.get("^VIX")
+    if spy is None or vix_bars is None or len(spy) < 50:
+        return {
+            "label": "CAUTION",
+            "spy_price": None,
+            "spy_sma50": None,
+            "vix": None,
+            "rule_effect": "Regime unavailable (insufficient benchmark data) — standard rules apply.",
+            "verified": False,
+        }
+
+    spy_close = spy["Close"].dropna()
+    spy_price = float(spy_close.iloc[-1])
+    spy_sma50 = float(spy_close.rolling(50).mean().iloc[-1])
+    vix_close = vix_bars["Close"].dropna()
+    vix = float(vix_close.iloc[-1])
+
+    if spy_price > spy_sma50 and vix < 20:
+        label = "RISK_ON"
+        effect = "Standard rules. Full options set available."
+    elif spy_price > spy_sma50 and 20 <= vix <= 28:
+        label = "CAUTION"
+        effect = (
+            f"Tighter gate: bullish credit spreads require score >= 2.25 "
+            f"(standard is 1.75)."
+        )
+    else:
+        label = "RISK_OFF"
+        effect = (
+            "Defensive: bull put credit spreads and long calls suppressed "
+            "unless score >= 3.5 (high-conviction override)."
+        )
+
+    return {
+        "label": label,
+        "spy_price": round(spy_price, 2),
+        "spy_sma50": round(spy_sma50, 2),
+        "vix": round(vix, 2),
+        "rule_effect": effect,
+        "verified": True,
+    }
+
+
+# ---------------------------------------------------------------------------
 # Options chain
 # ---------------------------------------------------------------------------
 
-def _row_ok(row, min_oi, min_vol, max_spread_pct) -> bool:
+def _row_ok(row, min_oi: float, min_vol: float, max_spread_pct: float) -> bool:
     """Liquidity gate tolerant of missing Yahoo openInterest."""
     bid = row.get("bid")
     ask = row.get("ask")
@@ -280,18 +555,15 @@ def _row_ok(row, min_oi, min_vol, max_spread_pct) -> bool:
     oi = row.get("openInterest")
     vol = row.get("volume")
     oi_known = oi is not None and not pd.isna(oi)
-    vol_known = vol is not None and not pd.isna(vol)
+    vol_val = float(vol) if (vol is not None and not pd.isna(vol)) else 0.0
     oi_val = float(oi) if oi_known else None
-    vol_val = float(vol) if vol_known else 0.0
 
     spread_pct = (ask - bid) / ((ask + bid) / 2.0) * 100.0
     if spread_pct > max_spread_pct:
         return False
 
-    # Pass if OI is known and sufficient
     if oi_val is not None and oi_val >= min_oi:
         return True
-    # Yahoo frequently omits OI; fall back to traded volume
     if oi_val is None and vol_val >= max(25, min_vol // 2):
         return True
     if oi_val is not None and oi_val < min_oi and vol_val >= min_vol:
@@ -299,7 +571,7 @@ def _row_ok(row, min_oi, min_vol, max_spread_pct) -> bool:
     return False
 
 
-def fetch_options_data(ticker_symbol: str, underlying_price: float):
+def fetch_options_data(ticker_symbol: str, underlying_price: float) -> Optional[Dict]:
     try:
         ticker = yf.Ticker(ticker_symbol)
         expirations = ticker.options
@@ -307,17 +579,16 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float):
             return None
 
         today = datetime.now()
-        candidates = []
+        candidates: List[Tuple[str, int]] = []
         for exp_str in expirations:
             try:
                 dte = (datetime.strptime(exp_str, "%Y-%m-%d") - today).days
             except ValueError:
                 continue
-            if MIN_DTE <= dte <= MAX_DTE:
+            if CFG["min_dte"] <= dte <= CFG["max_dte"]:
                 candidates.append((exp_str, dte))
 
         if not candidates:
-            # Relax to nearest future expiry inside 5..60 DTE
             for exp_str in expirations:
                 try:
                     dte = (datetime.strptime(exp_str, "%Y-%m-%d") - today).days
@@ -330,46 +601,50 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float):
 
         candidates.sort(key=lambda x: x[1])
 
-        # Try expirations in order of closeness until one yields liquid strikes
         for exp_str, dte in candidates[:4]:
-            chain = ticker.option_chain(exp_str)
-            calls = chain.calls.copy()
-            puts = chain.puts.copy()
+            try:
+                chain = ticker.option_chain(exp_str)
+            except Exception:
+                continue
+            calls, puts = chain.calls.copy(), chain.puts.copy()
             if calls.empty and puts.empty:
                 continue
 
             crows = [r for _, r in calls.iterrows()
-                     if _row_ok(r, MIN_OI, MIN_VOL, MAX_SPREAD_PCT)]
+                     if _row_ok(r, CFG["min_open_interest"], CFG["min_volume"],
+                                CFG["max_bid_ask_spread_pct"])]
             prows = [r for _, r in puts.iterrows()
-                     if _row_ok(r, MIN_OI, MIN_VOL, MAX_SPREAD_PCT)]
-
+                     if _row_ok(r, CFG["min_open_interest"], CFG["min_volume"],
+                                CFG["max_bid_ask_spread_pct"])]
             if not crows and not prows:
                 continue
 
-            # ATM IV from nearest liquid call, else liquid put
             atm_iv = None
-            for rows, side in ((crows, "c"), (prows, "p")):
+            for rows in (crows, prows):
                 if rows:
                     best = min(rows, key=lambda r: abs(float(r["strike"]) - underlying_price))
                     iv = best.get("impliedVolatility")
                     if iv is not None and not pd.isna(iv):
                         atm_iv = float(iv) * 100.0
                         break
-
             if atm_iv is None:
                 continue
 
             def pack(rows):
                 out = []
                 for r in rows:
+                    iv = r.get("impliedVolatility")
+                    oi = r.get("openInterest")
+                    vol = r.get("volume")
                     out.append({
                         "strike": float(r["strike"]),
                         "bid": float(r["bid"]),
                         "ask": float(r["ask"]),
                         "mid": float((r["bid"] + r["ask"]) / 2.0),
-                        "volume": None if pd.isna(r.get("volume")) else float(r["volume"]),
-                        "open_interest": None if pd.isna(r.get("openInterest")) else float(r["openInterest"]),
-                        "iv": float(r["impliedVolatility"]) * 100.0 if not pd.isna(r.get("impliedVolatility")) else None,
+                        "volume": None if pd.isna(vol) else float(vol),
+                        "open_interest": None if pd.isna(oi) else float(oi),
+                        "iv": float(iv) * 100.0 if iv is not None and not pd.isna(iv) else None,
+                        "contract_symbol": str(r.get("contractSymbol") or ""),
                     })
                 return sorted(out, key=lambda x: x["strike"])
 
@@ -387,73 +662,504 @@ def fetch_options_data(ticker_symbol: str, underlying_price: float):
         return None
 
 
-def fetch_earnings_date(ticker_symbol: str):
+# ---------------------------------------------------------------------------
+# Part 3: dual-source earnings + ex-dividend
+# ---------------------------------------------------------------------------
+
+_NASDAQ_CAL_CACHE: Dict[str, Dict[str, str]] = {}
+_EARNINGS_CACHE: Dict[str, Dict] = {}
+_NASDAQ_FAILURES = 0
+_NASDAQ_TRIPPED = False
+
+
+def _nasdaq_unavailable() -> bool:
+    """True once Nasdaq has failed enough times to stop retrying this run."""
+    return _NASDAQ_TRIPPED
+
+
+def _record_nasdaq_failure() -> None:
+    global _NASDAQ_FAILURES, _NASDAQ_TRIPPED
+    _NASDAQ_FAILURES += 1
+    if _NASDAQ_FAILURES >= 2 and not _NASDAQ_TRIPPED:
+        _NASDAQ_TRIPPED = True
+        logger.info(
+            "nasdaq calendar unreachable — earnings verified against Yahoo only "
+            "for the rest of this run"
+        )
+
+
+def _nasdaq_calendar(date_str: str) -> Dict[str, str]:
+    """{SYMBOL: date} for one calendar date. Cached; failures return {}."""
+    if date_str in _NASDAQ_CAL_CACHE:
+        return _NASDAQ_CAL_CACHE[date_str]
+    result: Dict[str, str] = {}
+    try:
+        r = requests.get(
+            f"https://api.nasdaq.com/api/calendar/earnings?date={date_str}",
+            headers=NASDAQ_HEADERS,
+            timeout=NASDAQ_TIMEOUT_S,
+        )
+        if r.ok:
+            rows = (r.json().get("data") or {}).get("rows") or []
+            for row in rows:
+                sym = str(row.get("symbol") or "").upper()
+                if sym:
+                    result[sym] = date_str
+    except Exception as e:
+        logger.debug(f"nasdaq calendar {date_str}: {type(e).__name__}")
+        _record_nasdaq_failure()
+    _NASDAQ_CAL_CACHE[date_str] = result
+    return result
+
+
+def _yahoo_calendar(ticker_symbol: str) -> Tuple[Optional[str], Optional[str]]:
+    """Return (next_earnings_date, ex_dividend_date) as YYYY-MM-DD strings."""
     try:
         cal = yf.Ticker(ticker_symbol).calendar
         if not cal:
-            return None
-        ed = None
+            return None, None
+
+        earnings = None
+        exdiv = None
         if isinstance(cal, dict):
             ed = cal.get("Earnings Date")
+            xd = cal.get("Ex-Dividend Date")
         else:
             try:
                 ed = cal.loc["Earnings Date"].iloc[0]
             except Exception:
                 ed = None
-        if ed is None:
-            return None
+            try:
+                xd = cal.loc["Ex-Dividend Date"].iloc[0]
+            except Exception:
+                xd = None
+
         if isinstance(ed, (list, tuple)):
             ed = ed[0] if ed else None
-        if ed is None:
-            return None
-        if hasattr(ed, "strftime"):
-            return ed.strftime("%Y-%m-%d")
-        return str(ed)[:10]
+        if ed is not None:
+            if hasattr(ed, "strftime"):
+                earnings = ed.strftime("%Y-%m-%d")
+            else:
+                earnings = str(ed)[:10]
+
+        if xd is not None:
+            if hasattr(xd, "strftime"):
+                exdiv = xd.strftime("%Y-%m-%d")
+            else:
+                exdiv = str(xd)[:10]
+        return earnings, exdiv
     except Exception:
+        return None, None
+
+
+def fetch_earnings_info(ticker_symbol: str, cached_exdiv: Optional[str] = None) -> Dict:
+    """Dual-source earnings date with an explicit provenance label."""
+    if ticker_symbol in _EARNINGS_CACHE:
+        return _EARNINGS_CACHE[ticker_symbol]
+
+    yahoo_date, yahoo_exdiv = _yahoo_calendar(ticker_symbol)
+    exdiv = yahoo_exdiv or cached_exdiv
+
+    source = "unverified"
+    earnings_date = None
+
+    if yahoo_date:
+        earnings_date = yahoo_date
+        source = "yahoo"
+        # cross-check the same date against Nasdaq's public calendar
+        nasdaq = _nasdaq_calendar(yahoo_date)
+        if ticker_symbol.upper() in nasdaq:
+            source = "yahoo+nasdaq"
+    else:
+        # Only fall back to Nasdaq when Yahoo has nothing, and only for a
+        # handful of upcoming sessions. Yahoo's calendar already covers the
+        # overwhelming majority of names; this is a cross-check, not a crawler.
+        today = datetime.now().date()
+        if not _nasdaq_unavailable():
+            for offset in range(1, NASDAQ_MAX_FALLBACK_DATES + 1):
+                d = (today + timedelta(days=offset)).isoformat()
+                nasdaq = _nasdaq_calendar(d)
+                if ticker_symbol.upper() in nasdaq:
+                    earnings_date = d
+                    source = "nasdaq"
+                    break
+
+    info = {
+        "next_earnings_date": earnings_date,
+        "earnings_source": source,
+        "ex_dividend_date": exdiv,
+    }
+    _EARNINGS_CACHE[ticker_symbol] = info
+    return info
+
+
+# ---------------------------------------------------------------------------
+# Part 4: slippage haircut helpers
+# ---------------------------------------------------------------------------
+
+def fill_sell(row: Dict) -> float:
+    """Realistic fill when writing (selling) a leg: 30% from mid toward the bid."""
+    mid = (row["bid"] + row["ask"]) / 2.0
+    return round(mid - CFG["slippage_pct_from_mid"] * (mid - row["bid"]), 4)
+
+
+def fill_buy(row: Dict) -> float:
+    """Realistic fill when buying a leg: 30% from mid toward the ask."""
+    mid = (row["bid"] + row["ask"]) / 2.0
+    return round(mid + CFG["slippage_pct_from_mid"] * (row["ask"] - mid), 4)
+
+
+def mid_price(row: Dict) -> float:
+    return round((row["bid"] + row["ask"]) / 2.0, 4)
+
+
+def _spread_pct(row: Dict) -> float:
+    mid = (row["bid"] + row["ask"]) / 2.0
+    if mid <= 0:
+        return 999.0
+    return (row["ask"] - row["bid"]) / mid * 100.0
+
+
+# ---------------------------------------------------------------------------
+# Options strategy construction
+# ---------------------------------------------------------------------------
+
+def pick_strikes(rows: List[Dict], underlying: float, side: str, width: float):
+    if not rows:
+        return None
+    atm_row = min(rows, key=lambda r: abs(r["strike"] - underlying))
+    if side == "call":
+        long_row = atm_row
+        candidates = [r for r in rows if r["strike"] >= long_row["strike"] + width * 0.6]
+        short_row = min(candidates, key=lambda r: r["strike"]) if candidates else None
+    else:
+        long_row = atm_row
+        candidates = [r for r in rows if r["strike"] <= long_row["strike"] - width * 0.6]
+        short_row = max(candidates, key=lambda r: r["strike"]) if candidates else None
+    if short_row is None:
+        return None
+    return long_row, short_row
+
+
+def _leg_detail(row: Dict, side: str) -> Dict:
+    """side is 'sell' or 'buy'."""
+    fill = fill_sell(row) if side == "sell" else fill_buy(row)
+    return {
+        "strike": row["strike"],
+        "contract_symbol": row.get("contract_symbol", ""),
+        "bid": row["bid"],
+        "ask": row["ask"],
+        "mid": mid_price(row),
+        "fill": fill,
+        "side": side,
+    }
+
+
+def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
+                earnings_info: Dict, sector: str) -> Optional[Dict]:
+    trend = sig["trend"]
+    price = sig["price"]
+    score = sig["score"]
+    atm_iv = opt["atm_iv"]
+    calls, puts = opt["calls"], opt["puts"]
+    iv_hv = (atm_iv / hv30) if hv30 else 1.0
+    high_iv = iv_hv >= 1.10
+    low_iv = iv_hv <= 0.95
+    atr = sig["atr"] or price * 0.02
+    width = max(round(atr * 1.5), round(price * 0.01)) or 5.0
+
+    strategy = None
+    if trend in ("Strong Uptrend", "Uptrend (developing)"):
+        strategy = "Bull Put Credit Spread" if high_iv else "Bull Call Debit Spread"
+    elif trend == "Pullback in Uptrend":
+        strategy = "Bull Put Credit Spread" if high_iv else "Long Call"
+    elif trend in ("Breakdown", "Downtrend"):
+        strategy = "Bear Call Credit Spread" if high_iv else "Bear Put Debit Spread"
+    elif trend == "Range / Mean-Reverting":
+        strategy = "Iron Condor" if high_iv else "Bull Call Debit Spread"
+    elif trend == "Volatility Squeeze":
+        strategy = "Long Call" if score > 0 else "Long Put"
+    if not strategy:
         return None
 
+    # ---- Part 2: regime gate -------------------------------------------
+    label = regime.get("label", "RISK_ON")
+    suppressed_regime = False
+    if label == "RISK_OFF":
+        if strategy in ("Bull Put Credit Spread", "Long Call") and score < 3.5:
+            suppressed_regime = True
+    elif label == "CAUTION":
+        if strategy == "Bull Put Credit Spread" and score < 2.25:
+            suppressed_regime = True
+    if suppressed_regime:
+        return {"__suppressed__": "regime", "ticker": sig["ticker"], "strategy": strategy}
 
-def fetch_news(ticker_symbol: str, limit: int = 4) -> List[Dict]:
-    """Fetch headlines from Yahoo's search endpoint (yfinance .news is unreliable)."""
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
-    for host in ("query1", "query2"):
-        url = (f"https://{host}.finance.yahoo.com/v1/finance/search"
-               f"?q={ticker_symbol}&newsCount={limit + 2}&quotesCount=0")
+    # ---- build legs with haircut fills ---------------------------------
+    legs: Dict[str, float] = {}
+    contracts: Dict[str, str] = {}
+    details: Dict[str, Dict] = {}
+    credit = debit = None
+    max_profit = max_loss = None
+    breakeven = None
+    is_credit = strategy in (
+        "Bull Put Credit Spread", "Bear Call Credit Spread", "Iron Condor"
+    )
+
+    if strategy == "Bull Call Debit Spread":
+        pick = pick_strikes(calls, price, "call", width)
+        if not pick:
+            return None
+        lo, hi = pick
+        d_long = _leg_detail(lo, "buy")
+        d_short = _leg_detail(hi, "sell")
+        debit = round(d_long["fill"] - d_short["fill"], 4)
+        if debit <= 0:
+            return None
+        legs = {"long_call": lo["strike"], "short_call": hi["strike"]}
+        contracts = {"long_call": lo.get("contract_symbol", ""),
+                     "short_call": hi.get("contract_symbol", "")}
+        details = {"long_call": d_long, "short_call": d_short}
+        max_loss = debit * 100
+        max_profit = ((hi["strike"] - lo["strike"]) - debit) * 100
+        breakeven = lo["strike"] + debit
+
+    elif strategy == "Bull Put Credit Spread":
+        pick = pick_strikes(puts, price, "put", width)
+        if not pick:
+            return None
+        lo, hi = pick  # lo = higher (ATM) put, hi = lower put
+        d_short = _leg_detail(lo, "sell")
+        d_long = _leg_detail(hi, "buy")
+        credit = round(d_short["fill"] - d_long["fill"], 4)
+        if credit <= 0:
+            return None
+        legs = {"short_put": lo["strike"], "long_put": hi["strike"]}
+        contracts = {"short_put": lo.get("contract_symbol", ""),
+                     "long_put": hi.get("contract_symbol", "")}
+        details = {"short_put": d_short, "long_put": d_long}
+        max_profit = credit * 100
+        max_loss = ((lo["strike"] - hi["strike"]) - credit) * 100
+        breakeven = lo["strike"] - credit
+
+    elif strategy == "Bear Put Debit Spread":
+        pick = pick_strikes(puts, price, "put", width)
+        if not pick:
+            return None
+        lo, hi = pick
+        d_long = _leg_detail(lo, "buy")
+        d_short = _leg_detail(hi, "sell")
+        debit = round(d_long["fill"] - d_short["fill"], 4)
+        if debit <= 0:
+            return None
+        legs = {"long_put": lo["strike"], "short_put": hi["strike"]}
+        contracts = {"long_put": lo.get("contract_symbol", ""),
+                     "short_put": hi.get("contract_symbol", "")}
+        details = {"long_put": d_long, "short_put": d_short}
+        max_loss = debit * 100
+        max_profit = ((lo["strike"] - hi["strike"]) - debit) * 100
+        breakeven = lo["strike"] - debit
+
+    elif strategy == "Bear Call Credit Spread":
+        pick = pick_strikes(calls, price, "call", width)
+        if not pick:
+            return None
+        lo, hi = pick
+        d_short = _leg_detail(lo, "sell")
+        d_long = _leg_detail(hi, "buy")
+        credit = round(d_short["fill"] - d_long["fill"], 4)
+        if credit <= 0:
+            return None
+        legs = {"short_call": lo["strike"], "long_call": hi["strike"]}
+        contracts = {"short_call": lo.get("contract_symbol", ""),
+                     "long_call": hi.get("contract_symbol", "")}
+        details = {"short_call": d_short, "long_call": d_long}
+        max_profit = credit * 100
+        max_loss = ((hi["strike"] - lo["strike"]) - credit) * 100
+        breakeven = lo["strike"] + credit
+
+    elif strategy == "Long Call":
+        row = min(calls, key=lambda r: abs(r["strike"] - price)) if calls else None
+        if not row:
+            return None
+        d_long = _leg_detail(row, "buy")
+        debit = d_long["fill"]
+        if debit <= 0:
+            return None
+        legs = {"long_call": row["strike"]}
+        contracts = {"long_call": row.get("contract_symbol", "")}
+        details = {"long_call": d_long}
+        max_loss = debit * 100
+        breakeven = row["strike"] + debit
+
+    elif strategy == "Long Put":
+        row = min(puts, key=lambda r: abs(r["strike"] - price)) if puts else None
+        if not row:
+            return None
+        d_long = _leg_detail(row, "buy")
+        debit = d_long["fill"]
+        if debit <= 0:
+            return None
+        legs = {"long_put": row["strike"]}
+        contracts = {"long_put": row.get("contract_symbol", "")}
+        details = {"long_put": d_long}
+        max_loss = debit * 100
+        breakeven = row["strike"] - debit
+
+    else:  # Iron Condor
+        cp = pick_strikes(calls, price, "call", width)
+        pp = pick_strikes(puts, price, "put", width)
+        if not cp or not pp:
+            return None
+        cs, cl = cp
+        ps, pl = pp
+        d_sc = _leg_detail(cs, "sell")
+        d_lc = _leg_detail(cl, "buy")
+        d_sp = _leg_detail(ps, "sell")
+        d_lp = _leg_detail(pl, "buy")
+        credit = round((d_sc["fill"] - d_lc["fill"]) + (d_sp["fill"] - d_lp["fill"]), 4)
+        if credit <= 0:
+            return None
+        legs = {
+            "short_call": cs["strike"], "long_call": cl["strike"],
+            "short_put": ps["strike"], "long_put": pl["strike"],
+        }
+        contracts = {
+            "short_call": cs.get("contract_symbol", ""),
+            "long_call": cl.get("contract_symbol", ""),
+            "short_put": ps.get("contract_symbol", ""),
+            "long_put": pl.get("contract_symbol", ""),
+        }
+        details = {"short_call": d_sc, "long_call": d_lc,
+                   "short_put": d_sp, "long_put": d_lp}
+        call_width = cl["strike"] - cs["strike"]
+        put_width = ps["strike"] - pl["strike"]
+        max_profit = credit * 100
+        max_loss = (max(call_width, put_width) - credit) * 100
+        breakeven = f"{ps['strike'] - credit:.2f} / {cs['strike'] + credit:.2f}"
+
+    # ---- Part 4: sanity + return-on-risk floor -------------------------
+    if max_loss is None or max_loss <= 0:
+        return None
+    if is_credit and (credit is None or credit <= 0):
+        return None
+
+    ror = None
+    if max_profit is not None and max_loss > 0:
+        ror = round(max_profit / max_loss, 4)
+
+    if is_credit:
+        if ror is None or ror < CFG["min_credit_ror"]:
+            return {"__suppressed__": "ror", "ticker": sig["ticker"], "strategy": strategy}
+
+    # ---- Part 3: earnings & ex-dividend guards -------------------------
+    today = datetime.now().date()
+    try:
+        exp_date = datetime.strptime(opt["expiration"], "%Y-%m-%d").date()
+    except ValueError:
+        exp_date = today
+
+    earnings_warning = False
+    next_earnings = earnings_info.get("next_earnings_date")
+    if next_earnings:
         try:
-            r = requests.get(url, headers=headers, timeout=15)
-            if not r.ok:
-                continue
-            items = r.json().get("news", []) or []
-            out = []
-            for it in items[:limit]:
-                title = it.get("title") or ""
-                if not title:
-                    continue
-                out.append({
-                    "title": title,
-                    "publisher": it.get("publisher", ""),
-                    "link": it.get("link", ""),
-                    "published": it.get("providerPublishTime", 0),
-                })
-            if out:
-                return out
-        except Exception as e:
-            logger.debug(f"news {ticker_symbol} via {host}: {e}")
-    return []
+            ed = datetime.strptime(next_earnings, "%Y-%m-%d").date()
+            if today <= ed <= exp_date:
+                if CFG["block_earnings_inside_dte"]:
+                    return {"__suppressed__": "earnings", "ticker": sig["ticker"],
+                            "strategy": strategy}
+                earnings_warning = True
+        except ValueError:
+            pass
+
+    ex_div_warning = None
+    ex_div = earnings_info.get("ex_dividend_date")
+    has_short_call = strategy in ("Bear Call Credit Spread", "Iron Condor")
+    if has_short_call and ex_div:
+        try:
+            xd = datetime.strptime(ex_div, "%Y-%m-%d").date()
+            if today <= xd < exp_date:
+                ex_div_warning = f"Ex-div {ex_div} before expiry — early assignment risk"
+        except ValueError:
+            pass
+
+    # ---- transparency metrics ------------------------------------------
+    spreads = [_spread_pct({"bid": d["bid"], "ask": d["ask"]}) for d in details.values()]
+    avg_spread = round(float(np.mean(spreads)), 2) if spreads else 999.0
+
+    rationale: List[str] = []
+    if high_iv:
+        rationale.append(
+            f"Implied volatility {atm_iv:.1f}% vs recent actual {hv30:.1f}% — "
+            f"options are priced richly (ratio {iv_hv:.2f})"
+        )
+    elif low_iv:
+        rationale.append(
+            f"Implied volatility {atm_iv:.1f}% vs recent actual {hv30:.1f}% — "
+            f"options are cheap (ratio {iv_hv:.2f})"
+        )
+    else:
+        rationale.append(
+            f"Implied volatility {atm_iv:.1f}% roughly matches recent actual {hv30:.1f}%"
+        )
+    rationale.append(f"{trend} on the daily chart; underlying ${price:.2f}")
+    rationale.append(
+        f"Fills assume a 30% slippage haircut from mid — not optimistic pricing."
+    )
+
+    mid_net = None
+    if strategy in ("Bull Put Credit Spread", "Bear Call Credit Spread", "Iron Condor"):
+        mid_net = round(sum(
+            mid_price({"bid": d["bid"], "ask": d["ask"]}) * (1 if d["side"] == "sell" else -1)
+            for d in details.values()
+        ), 4)
+    else:
+        mid_net = round(sum(
+            mid_price({"bid": d["bid"], "ask": d["ask"]}) * (1 if d["side"] == "buy" else -1)
+            for d in details.values()
+        ), 4)
+
+    return {
+        "ticker": sig["ticker"],
+        "name": sig.get("name", sig["ticker"]),
+        "sector": sector,
+        "strategy": strategy,
+        "trend": trend,
+        "is_credit": is_credit,
+        "signal_date": today.isoformat(),
+        "underlying_price": price,
+        "expiration": opt["expiration"],
+        "dte": opt["dte"],
+        "atm_iv": round(atm_iv, 1),
+        "hv30": round(hv30, 1),
+        "iv_hv_ratio": round(iv_hv, 2),
+        "legs": legs,
+        "contracts": contracts,
+        "leg_details": details,
+        "entry_fill": credit if is_credit else debit,
+        "net_credit": credit,
+        "net_debit": debit,
+        "mid_price": mid_net,
+        "max_profit": round(max_profit, 2) if max_profit is not None else None,
+        "max_loss": round(max_loss, 2),
+        "breakeven": round(breakeven, 2) if isinstance(breakeven, (int, float)) else breakeven,
+        "ror": ror,
+        "avg_spread_pct": avg_spread,
+        "score": score,
+        "earnings_date": next_earnings,
+        "earnings_source": earnings_info.get("earnings_source", "unverified"),
+        "earnings_warning": earnings_warning,
+        "ex_div_warning": ex_div_warning,
+        "regime_at_entry": label,
+        "profit_target": "50% of max profit" if is_credit else "+50% of debit",
+        "stop_loss": "1.75x credit" if is_credit else "-40% of debit",
+        "time_exit": f"Close/roll at 3 DTE (exp {opt['expiration']})",
+        "rationale": rationale,
+    }
 
 
 # ---------------------------------------------------------------------------
-# Signal generation
+# Equity signal
 # ---------------------------------------------------------------------------
-
-def score_equity(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
-                 atr_pct, slope14, rel_1m, trend) -> Tuple[float, List[str]]:
-    """Backwards-compatible wrapper: returns (score, human-readable reasons)."""
-    total, factors = score_with_audit(
-        price, sma20, sma50, sma200, rsi, macd_hist, rvol,
-        atr_pct, slope14, rel_1m, trend)
-    return total, [f"{f['name']}: {f['points']:+.2f}" for f in factors]
-
 
 def signal_from_score(score: float) -> str:
     if score >= 3.0:
@@ -486,7 +1192,6 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
     bb_u, bb_m, bb_l = calculate_bollinger(close)
 
     vol = hist["Volume"].dropna()
-    # Drop the last bar if today's session is still open (partial volume)
     vol_cmp = vol.iloc[:-1] if len(vol) > 21 else vol
     vol_avg20 = float(vol_cmp.tail(20).mean()) if len(vol_cmp) >= 20 else float(vol_cmp.mean() or 1)
     rvol = float(vol_cmp.iloc[-1] / vol_avg20) if vol_avg20 else 1.0
@@ -503,7 +1208,7 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
         price, sma20, sma50, sma200, rsi, macd_hist, rvol,
         atr_pct, slope14, rel_1m, trend)
     signal = signal_from_score(score)
-    why = [f["reason"] for f in factors if f["points"] != 0 or f["name"] == "Trend structure"]
+    why = [f["reason"] for f in factors if f["points"] != 0 or f["name"] == "Trend"]
 
     if signal in ("STRONG BUY", "ACCUMULATE"):
         entry_low = round(price - atr * 0.5, 2)
@@ -553,309 +1258,45 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
 
 
 # ---------------------------------------------------------------------------
-# Options strategy selection with explicit strikes
+# News
 # ---------------------------------------------------------------------------
 
-def pick_strikes(rows: List[Dict], underlying: float, side: str, width: float):
-    """Return (near_strike, far_strike) rows anchored near ATM."""
-    if not rows:
-        return None
-    atm_row = min(rows, key=lambda r: abs(r["strike"] - underlying))
-
-    if side == "call":
-        long_row = atm_row
-        short_candidates = [r for r in rows if r["strike"] >= long_row["strike"] + width * 0.6]
-        short_row = min(short_candidates, key=lambda r: r["strike"]) if short_candidates else None
-    else:
-        long_row = atm_row
-        short_candidates = [r for r in rows if r["strike"] <= long_row["strike"] - width * 0.6]
-        short_row = max(short_candidates, key=lambda r: r["strike"]) if short_candidates else None
-
-    if short_row is None:
-        return None
-    return long_row, short_row
-
-
-def generate_options_setup(sig: Dict, opt: Dict, hv30: float) -> Optional[Dict]:
-    trend = sig["trend"]
-    price = sig["price"]
-    atm_iv = opt["atm_iv"]
-    calls, puts = opt["calls"], opt["puts"]
-    iv_hv = (atm_iv / hv30) if hv30 else 1.0
-    high_iv = iv_hv >= 1.10
-    low_iv = iv_hv <= 0.95
-    atr = sig["atr"] or price * 0.02
-    width = max(round(atr * 1.5), round(price * 0.01)) or 5.0
-
-    strategy = None
-    if trend in ("Strong Uptrend", "Uptrend (developing)"):
-        strategy = "Bull Put Credit Spread" if high_iv else "Bull Call Debit Spread"
-    elif trend == "Pullback in Uptrend":
-        strategy = "Bull Put Credit Spread" if high_iv else "Long Call"
-    elif trend == "Breakdown" or trend == "Downtrend":
-        strategy = "Bear Call Credit Spread" if high_iv else "Bear Put Debit Spread"
-    elif trend == "Range / Mean-Reverting":
-        strategy = "Iron Condor" if high_iv else "Bull Call Debit Spread"
-    elif trend == "Volatility Squeeze":
-        strategy = "Long Call" if sig["score"] > 0 else "Long Put"
-    if not strategy:
-        return None
-
-    legs = {}
-    debit = credit = None
-    if strategy == "Bull Call Debit Spread":
-        pick = pick_strikes(calls, price, "call", width)
-        if not pick:
-            return None
-        lo, hi = pick
-        debit = round(lo["mid"] - hi["mid"], 2)
-        if debit <= 0:
-            return None
-        legs = {"long_call": lo["strike"], "short_call": hi["strike"]}
-        max_loss = debit * 100
-        max_profit = ((hi["strike"] - lo["strike"]) - debit) * 100
-        breakeven = lo["strike"] + debit
-    elif strategy == "Bull Put Credit Spread":
-        pick = pick_strikes(puts, price, "put", width)
-        if not pick:
-            return None
-        lo, hi = pick  # lo = at-the-money put, hi = lower strike put
-        credit = round(lo["mid"] - hi["mid"], 2)
-        if credit <= 0:
-            return None
-        legs = {"short_put": lo["strike"], "long_put": hi["strike"]}
-        max_profit = credit * 100
-        max_loss = ((lo["strike"] - hi["strike"]) - credit) * 100
-        breakeven = lo["strike"] - credit
-    elif strategy == "Bear Put Debit Spread":
-        pick = pick_strikes(puts, price, "put", width)
-        if not pick:
-            return None
-        lo, hi = pick
-        debit = round(lo["mid"] - hi["mid"], 2)
-        if debit <= 0:
-            return None
-        legs = {"long_put": lo["strike"], "short_put": hi["strike"]}
-        max_loss = debit * 100
-        max_profit = ((lo["strike"] - hi["strike"]) - debit) * 100
-        breakeven = lo["strike"] - debit
-    elif strategy == "Bear Call Credit Spread":
-        pick = pick_strikes(calls, price, "call", width)
-        if not pick:
-            return None
-        lo, hi = pick
-        credit = round(hi["mid"] - lo["mid"], 2)
-        if credit <= 0:
-            return None
-        legs = {"short_call": lo["strike"], "long_call": hi["strike"]}
-        max_profit = credit * 100
-        max_loss = ((hi["strike"] - lo["strike"]) - credit) * 100
-        breakeven = lo["strike"] + credit
-    elif strategy == "Long Call":
-        row = min(calls, key=lambda r: abs(r["strike"] - price)) if calls else None
-        if not row:
-            return None
-        debit = row["mid"]
-        legs = {"long_call": row["strike"]}
-        max_loss = debit * 100
-        max_profit = None
-        breakeven = row["strike"] + debit
-    elif strategy == "Long Put":
-        row = min(puts, key=lambda r: abs(r["strike"] - price)) if puts else None
-        if not row:
-            return None
-        debit = row["mid"]
-        legs = {"long_put": row["strike"]}
-        max_loss = debit * 100
-        max_profit = None
-        breakeven = row["strike"] - debit
-    else:  # Iron Condor
-        cp = pick_strikes(calls, price, "call", width)
-        pp = pick_strikes(puts, price, "put", width)
-        if not cp or not pp:
-            return None
-        cs, cl = cp
-        ps, pl = pp
-        credit = round((cs["mid"] - cl["mid"]) + (ps["mid"] - pl["mid"]), 2)
-        if credit <= 0:
-            return None
-        legs = {
-            "short_call": cs["strike"], "long_call": cl["strike"],
-            "short_put": ps["strike"], "long_put": pl["strike"],
-        }
-        max_profit = credit * 100
-        max_loss = ((cl["strike"] - cs["strike"]) - credit) * 100
-        breakeven = f"{ps['strike'] - credit:.2f} / {cs['strike'] + credit:.2f}"
-
-    rationale = []
-    if high_iv:
-        rationale.append(f"IV {atm_iv:.1f}% vs HV30 {hv30:.1f}% — premium is rich (IV/HV {iv_hv:.2f})")
-    elif low_iv:
-        rationale.append(f"IV {atm_iv:.1f}% vs HV30 {hv30:.1f}% — premium is cheap (IV/HV {iv_hv:.2f})")
-    else:
-        rationale.append(f"IV {atm_iv:.1f}% roughly in line with HV30 {hv30:.1f}%")
-    rationale.append(f"{trend} on the daily; underlying ${price:.2f}")
-
-    return {
-        "ticker": sig["ticker"],
-        "name": sig.get("name", sig["ticker"]),
-        "strategy": strategy,
-        "trend": trend,
-        "underlying_price": price,
-        "expiration": opt["expiration"],
-        "dte": opt["dte"],
-        "atm_iv": round(atm_iv, 1),
-        "hv30": round(hv30, 1),
-        "iv_hv_ratio": round(iv_hv, 2),
-        "legs": legs,
-        "net_debit": debit,
-        "net_credit": credit,
-        "max_profit": round(max_profit, 2) if max_profit is not None else None,
-        "max_loss": round(max_loss, 2) if max_loss is not None else None,
-        "breakeven": round(breakeven, 2) if isinstance(breakeven, (int, float)) else breakeven,
-        "profit_target": "50% of max profit",
-        "stop_loss": ("1.75x credit" if credit else "-40% of debit"),
-        "time_exit": f"Close/roll at 3 DTE (exp {opt['expiration']})",
-        "rationale": rationale,
-    }
+def fetch_news(ticker_symbol: str, limit: int = 4) -> List[Dict]:
+    headers = {"User-Agent": HTTP_UA}
+    for host in ("query1", "query2"):
+        url = (f"https://{host}.finance.yahoo.com/v1/finance/search"
+               f"?q={ticker_symbol}&newsCount={limit + 2}&quotesCount=0")
+        try:
+            r = requests.get(url, headers=headers, timeout=15)
+            if not r.ok:
+                continue
+            items = r.json().get("news", []) or []
+            out = []
+            for it in items[:limit]:
+                title = it.get("title") or ""
+                if not title:
+                    continue
+                out.append({
+                    "title": title,
+                    "publisher": it.get("publisher", ""),
+                    "link": it.get("link", ""),
+                    "published": it.get("providerPublishTime", 0),
+                })
+            if out:
+                return out
+        except Exception as e:
+            logger.debug(f"news {ticker_symbol} via {host}: {e}")
+    return []
 
 
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
 
-def load_config():
-    global MIN_DTE, MAX_DTE, MIN_OI, MIN_VOL, MAX_SPREAD_PCT
-    path = os.path.join(DATA_DIR, "..", "watchlist.json")
-    path = os.path.normpath(path)
-    tickers = list(DEFAULT_UNIVERSE)
-    extra = []
-    if os.path.exists(path):
-        try:
-            with open(path, "r", encoding="utf-8") as f:
-                cfg = json.load(f)
-            extra = cfg.get("watchlist", {}).get("tickers", []) or []
-            conf = cfg.get("config", {}) or {}
-            MIN_DTE = int(conf.get("min_dte", MIN_DTE))
-            MAX_DTE = int(conf.get("max_dte", MAX_DTE))
-            MIN_OI = int(conf.get("min_open_interest", MIN_OI))
-            MIN_VOL = int(conf.get("min_volume", MIN_VOL))
-            MAX_SPREAD_PCT = float(conf.get("max_bid_ask_spread_pct", MAX_SPREAD_PCT))
-        except Exception as e:
-            logger.warning(f"config read failed: {e}")
-    for t in extra:
-        t = str(t).upper().strip()
-        if t and t not in tickers:
-            tickers.append(t)
-    return tickers
-
-
-def fetch_history(symbol: str) -> Optional[pd.DataFrame]:
-    for attempt in range(3):
-        try:
-            h = yf.Ticker(symbol).history(period="1y", interval="1d")
-            if not h.empty:
-                return h
-            return None
-        except Exception as e:
-            if attempt == 2:
-                logger.warning(f"history {symbol}: {e}")
-                return None
-            time.sleep(1.5 * (2 ** attempt))
-    return None
-
-
-def main():
-    logger.info("Starting market data pipeline")
-    universe = load_config()
-    logger.info(f"Universe: {len(universe)} tickers")
-
-    # Benchmarks
-    benchmarks = []
-    spy_close = None
-    for sym in BENCHMARK_SYMBOLS:
-        h = fetch_history(sym)
-        if h is None or h.empty:
-            continue
-        close = h["Close"].dropna()
-        if len(close) < 2:
-            continue
-        if sym == "SPY":
-            spy_close = close
-        change_1d = float(((close.iloc[-1] / close.iloc[-2]) - 1) * 100)
-        change_1w = pct_return(close, 5)
-        benchmarks.append({
-            "symbol": sym,
-            "price": round(float(close.iloc[-1]), 2),
-            "change_1d": round(change_1d, 2),
-            "change_1w": round(change_1w, 2),
-        })
-        time.sleep(0.3)
-
-    signals = []
-    setups = []
-    news_feed = []
-
-    for i, sym in enumerate(universe, 1):
-        logger.info(f"[{i}/{len(universe)}] {sym}")
-        hist = fetch_history(sym)
-        if hist is None or len(hist) < 60:
-            continue
-        try:
-            news = fetch_news(sym, limit=3)
-            earnings = fetch_earnings_date(sym)
-            sig = build_equity_signal(sym, hist, spy_close, news, earnings)
-            if not sig:
-                continue
-            signals.append(sig)
-
-            for n in news:
-                news_feed.append({"ticker": sym, **n})
-
-            hv30 = calculate_hv30(hist["Close"].dropna())
-            opt = fetch_options_data(sym, sig["price"])
-            if opt:
-                setup = generate_options_setup(sig, opt, hv30)
-                if setup:
-                    setups.append(setup)
-            time.sleep(0.4)
-        except Exception as e:
-            logger.warning(f"process {sym}: {e}")
-            continue
-
-    signals.sort(key=lambda x: x["score"], reverse=True)
-    setups.sort(key=lambda x: x.get("iv_hv_ratio", 0), reverse=True)
-
-    now = datetime.now().astimezone().isoformat()
-
-    write_json(os.path.join(DATA_DIR, "daily_signals.json"), {
-        "last_updated": now,
-        "universe_size": len(universe),
-        "coverage": len(signals),
-        "signals": signals,
-    })
-    write_json(os.path.join(DATA_DIR, "options_setups.json"), {
-        "last_updated": now,
-        "count": len(setups),
-        "setups": setups,
-    })
-    write_json(os.path.join(DATA_DIR, "market_overview.json"), {
-        "last_updated": now,
-        "benchmarks": benchmarks,
-        "breadth": summarize_breadth(signals),
-    })
-    write_json(os.path.join(DATA_DIR, "news_feed.json"), {
-        "last_updated": now,
-        "items": news_feed[:60],
-    })
-
-    logger.info(f"Done. signals={len(signals)} setups={len(setups)} news={len(news_feed)}")
-
-
 def summarize_breadth(signals: List[Dict]) -> Dict:
     if not signals:
         return {}
-    counts = {}
+    counts: Dict[str, int] = {}
     for s in signals:
         counts[s["signal"]] = counts.get(s["signal"], 0) + 1
     above_50 = sum(1 for s in signals if s["price"] > s["sma_50"])
@@ -866,13 +1307,167 @@ def summarize_breadth(signals: List[Dict]) -> Dict:
     }
 
 
-def write_json(path: str, payload) -> None:
-    tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2)
-        f.write("\n")
-    os.replace(tmp, path)
-    logger.info(f"wrote {os.path.basename(path)} ({os.path.getsize(path)} bytes)")
+def apply_sector_cap(setups: List[Dict]) -> Tuple[List[Dict], int]:
+    """Sort by conviction, then keep at most N per sector."""
+    ranked = sorted(
+        setups,
+        key=lambda s: (-abs(s.get("score", 0)), s.get("avg_spread_pct", 999)),
+    )
+    per_sector: Dict[str, int] = {}
+    kept: List[Dict] = []
+    dropped = 0
+    cap = CFG["max_setups_per_sector"]
+    for s in ranked:
+        sector = s.get("sector") or "Unknown"
+        if per_sector.get(sector, 0) >= cap:
+            dropped += 1
+            continue
+        per_sector[sector] = per_sector.get(sector, 0) + 1
+        kept.append(s)
+    return kept, dropped
+
+
+def main() -> None:
+    logger.info("Starting market data pipeline")
+    universe = load_config()
+    logger.info(f"Universe: {len(universe)} tickers")
+
+    bars = batch_download(universe)
+    if not bars:
+        logger.error("no bars downloaded; aborting without writing stale data")
+        return
+
+    # benchmarks from the same batch
+    benchmarks = []
+    spy_close = None
+    for sym in BENCHMARK_SYMBOLS:
+        b = bars.get(sym)
+        if b is None:
+            continue
+        close = b["Close"].dropna()
+        if len(close) < 2:
+            continue
+        if sym == "SPY":
+            spy_close = close
+        benchmarks.append({
+            "symbol": sym,
+            "price": round(float(close.iloc[-1]), 2),
+            "change_1d": round(float(((close.iloc[-1] / close.iloc[-2]) - 1) * 100), 2),
+            "change_1w": round(pct_return(close, 5), 2),
+        })
+
+    regime = compute_regime(bars)
+    logger.info(f"regime: {regime['label']} (SPY {regime['spy_price']} vs "
+                f"SMA50 {regime['spy_sma50']}, VIX {regime['vix']})")
+
+    sectors = refresh_sectors(universe)
+
+    # ---- equity signals from cached bars (no network) -------------------
+    signals: List[Dict] = []
+    usable = [t for t in universe if t in bars]
+    for i, sym in enumerate(usable, 1):
+        try:
+            sig = build_equity_signal(sym, bars[sym], spy_close, [], None)
+            if sig:
+                signals.append(sig)
+        except Exception as e:
+            logger.warning(f"signal {sym}: {e}")
+        if i % 25 == 0:
+            logger.info(f"scored ...{i}/{len(usable)}")
+
+    signals.sort(key=lambda x: x["score"], reverse=True)
+    logger.info(f"signals built: {len(signals)}")
+
+    # ---- news only for the most interesting names ----------------------
+    news_feed: List[Dict] = []
+    for sig in signals[:CFG["max_news_tickers"]]:
+        news = fetch_news(sig["ticker"], limit=3)
+        sig["news"] = news
+        for n in news:
+            news_feed.append({"ticker": sig["ticker"], **n})
+        time.sleep(0.12)
+
+    # ---- options candidates -------------------------------------------
+    candidates = [s for s in signals if abs(s["score"]) >= 1.75]
+    candidates = candidates[:CFG["max_options_candidates"]]
+    logger.info(f"options candidates: {len(candidates)}")
+
+    setups: List[Dict] = []
+    suppressed = {"regime": 0, "earnings": 0, "ror": 0, "no_chain": 0}
+
+    for i, sig in enumerate(candidates, 1):
+        sym = sig["ticker"]
+        try:
+            opt = fetch_options_data(sym, sig["price"])
+            if not opt:
+                suppressed["no_chain"] += 1
+                time.sleep(0.3)
+                continue
+
+            earnings_info = fetch_earnings_info(
+                sym, sectors.get("ex_div", {}).get(sym)
+            )
+            hv30 = calculate_hv30(bars[sym]["Close"].dropna())
+            sector = sectors["sectors"].get(sym, "Unknown")
+
+            setup = build_setup(sig, opt, hv30, regime, earnings_info, sector)
+            if setup is None:
+                suppressed["no_chain"] += 1
+            elif "__suppressed__" in setup:
+                suppressed[setup["__suppressed__"]] = suppressed.get(
+                    setup["__suppressed__"], 0) + 1
+            else:
+                setups.append(setup)
+
+            time.sleep(0.35)
+        except Exception as e:
+            logger.warning(f"options {sym}: {e}")
+        if i % 10 == 0:
+            logger.info(f"options ...{i}/{len(candidates)}")
+
+    capped, dropped_sector = apply_sector_cap(setups)
+    logger.info(
+        f"setups: {len(setups)} built -> {len(capped)} after sector cap "
+        f"(dropped {dropped_sector})"
+    )
+
+    now = datetime.now(timezone.utc).astimezone().isoformat()
+
+    write_json(os.path.join(DATA_DIR, "daily_signals.json"), {
+        "last_updated": now,
+        "universe_size": len(universe),
+        "coverage": len(signals),
+        "signals": signals,
+    })
+    write_json(os.path.join(DATA_DIR, "options_setups.json"), {
+        "last_updated": now,
+        "count": len(capped),
+        "candidates_evaluated": len(candidates),
+        "suppressed_by_regime": suppressed.get("regime", 0),
+        "suppressed_by_earnings": suppressed.get("earnings", 0),
+        "suppressed_by_ror": suppressed.get("ror", 0),
+        "dropped_by_sector_cap": dropped_sector,
+        "regime": regime.get("label"),
+        "slippage_pct_from_mid": CFG["slippage_pct_from_mid"],
+        "min_credit_ror": CFG["min_credit_ror"],
+        "setups": capped,
+    })
+    write_json(os.path.join(DATA_DIR, "market_overview.json"), {
+        "last_updated": now,
+        "benchmarks": benchmarks,
+        "breadth": summarize_breadth(signals),
+        "regime": regime,
+    })
+    write_json(os.path.join(DATA_DIR, "news_feed.json"), {
+        "last_updated": now,
+        "items": news_feed[:60],
+    })
+
+    logger.info(
+        f"Done. signals={len(signals)} setups={len(capped)} news={len(news_feed)} "
+        f"suppressed regime={suppressed.get('regime',0)} "
+        f"earnings={suppressed.get('earnings',0)} ror={suppressed.get('ror',0)}"
+    )
 
 
 if __name__ == "__main__":

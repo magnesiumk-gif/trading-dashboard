@@ -1,146 +1,169 @@
-# Weekly Swing &amp; Options Desk
+# Stock Signals & Options Ideas
 
-A static trading dashboard: an automated Python pipeline pulls equity + options data from Yahoo Finance, scores each ticker, and publishes JSON. A single-page dashboard (GitHub Pages) renders it — equity signals, 7–45 DTE options setups, position exit monitoring, trajectories, and headlines.
+A static dashboard that scores the 100 largest US stocks from −5 (sell) to +5 (buy), explains every point it awards, and publishes plain-English options ideas with realistic fills. No API keys, no database, no server.
 
-No API keys. No server. No database.
-
----
-
-## What it actually does
-
-**Pipeline** (`scripts/fetch_market_data.py`, `scripts/scoring.py`)
-
-For each ticker in the universe:
-
-1. Pulls 1 year of daily OHLCV.
-2. Computes SMA 20/50/200, RSI-14, MACD (12/26/9), ATR-14, Bollinger(20,2), HV30, 14-day regression slope, RVOL vs trailing 20-session average (excluding the partial current session).
-3. Classifies the trend into an ordered ruleset: `Strong Uptrend`, `Uptrend (developing)`, `Pullback in Uptrend`, `Range / Mean-Reverting`, `Volatility Squeeze`, `Downtrend (developing)`, `Downtrend`, `Breakdown`.
-4. Scores it on a **−5 … +5** composite:
-   - trend structure ±2.0
-   - RSI regime between −1.0 and +1.0
-   - MACD histogram ±0.75
-   - 1-month relative strength vs SPY ±1.0
-   - volume/slope confirmation ±0.5
-   - ATR chase penalty −0.5 when ATR% > 5
-5. Maps score to a signal: `STRONG BUY` ≥ 3.0, `ACCUMULATE` ≥ 1.75, `WATCH` ≥ 0.75, `NEUTRAL` > −0.75, `TRIM / SELL` > −2.0, else `AVOID`.
-6. Fetches the options chain for the nearest expiry within 7–45 DTE and selects **actual strikes from live bid/ask**.
-7. Picks the strategy from trend + IV/HV regime:
-
-| Trend | IV/HV ≥ 1.10 (rich) | IV/HV ≤ 0.95 (cheap) |
-|---|---|---|
-| Strong Uptrend / developing | Bull Put Credit Spread | Bull Call Debit Spread |
-| Pullback in Uptrend | Bull Put Credit Spread | Long Call |
-| Range / Mean-Reverting | Iron Condor | Bull Call Debit Spread |
-| Downtrend / Breakdown | Bear Call Credit Spread | Bear Put Debit Spread |
-| Volatility Squeeze | — | Long Call / Long Put by score sign |
-
-8. Writes `daily_signals.json`, `options_setups.json`, `market_overview.json`, `news_feed.json`.
-
-**Quote refresher** (`scripts/fetch_quotes.py`) writes `data/quotes.json`: one small request per ticker against Yahoo's `v8/finance/chart` endpoint, which returns a much fresher last price than the daily bars. 49 symbols, ~12 KB.
-
-### Why live prices come from a file and not the browser
-
-A browser `fetch` from `github.io` to any Yahoo finance endpoint is **blocked by CORS** — the endpoints send no `Access-Control-Allow-Origin`. This was verified empirically against query1 and query2, chart and quote paths; all four returned `Failed to fetch`. So the page cannot call Yahoo itself. The quote file is the bridge: the pipeline writes it, the browser polls it every 60 s.
-
-**Honest limitation:** this is a *near-live* price, not a streaming tick. Yahoo's free chart endpoint is typically ~1 minute delayed. The dashboard shows the real age ("3m ago") rather than claiming real-time. Anything faster needs a paid feed with an API key.
-
-### Why each stock is a buy or sell
-
-Every ticker carries a `factors` array. Each factor records the measured value, the threshold it crossed, the points awarded, and a sentence explaining the mechanism in plain English. Example, IBM at score +4.50:
-
-| Factor | Measured | Points |
-|---|---|---|
-| Trend structure | Strong Uptrend | +2.00 |
-| RSI-14 | 77.9 | +0.25 |
-| MACD histogram | +3.483 | +0.75 |
-| Relative strength vs SPY (1M) | +17.56 pts | +1.00 |
-| Volume / slope | 1.55x | +0.50 |
-| Volatility (ATR%) | 4.00% | 0.00 |
-
-Clicking any card opens the full breakdown, including a composition bar splitting positive from negative contributions and the raw indicator values.
-
-**No analyst ratings, price targets, or third-party opinions are consumed anywhere.** Every number is computed from that ticker's own price, volume, and volatility series in this pipeline. There is no external sentiment source and no consensus estimate in the scoring path.
-
-### Two data-quality fixes worth knowing
-
-**Yahoo omits `openInterest` on most strikes.** A naive `OI >= 250` filter rejects every chain and you get zero setups. The liquidity gate here accepts a row when *either* known OI clears the threshold *or* OI is missing and traded volume does. Spread must always be ≤ 10%.
-
-**`yfinance.Ticker(...).news` was throwing `YFDataException` on this version.** Headlines come from the `v1/finance/search` endpoint instead, with a query2 fallback.
+**Live:** https://magnesiumk-gif.github.io/trading-dashboard/
 
 ---
 
-## Deploy
+## What it does
 
-### 1. Create the repo and push
+**For each of the S&P 100** it computes trend, momentum, trend acceleration, relative strength versus the S&P 500, volume confirmation, and daily swing size — then explains each score in plain English with the exact number behind it.
 
-The repo already exists at `https://github.com/magnesiumk-gif/trading-dashboard` with the dashboard, pipeline, and 44-ticker data published. Steps below are for rebuilding from scratch.
+**For options** it selects strikes from real live bids and asks, prices them at a realistic fill (not mid), and gates every idea through a market-regime filter, an earnings calendar, an ex-dividend check, a return-on-risk floor, and a per-sector concentration cap.
 
-```bash
-gh repo create trading-dashboard --public --source=. --remote=origin --push
+**Nothing here uses analyst ratings, price targets, or anyone's opinion.** Every number derives from the stock's own price, volume and volatility series.
+
+---
+
+## Architecture
+
+```
+index.html                      dashboard (single file, no build step)
+scripts/fetch_market_data.py    pipeline: OHLCV -> scores -> regime -> setups
+scripts/scoring.py              scoring rules + per-factor audit trail
+scripts/fetch_quotes.py         near-live price file for the cards
+scripts/evaluate_accuracy.py    options ledger: mark-to-market + track record
+scripts/refresh_and_push.py     orchestrates all three, validates, commits, pushes
+.github/workflows/update_data.yml
+data/*.json                     generated output
+watchlist.json                  extra tickers + every tunable threshold
 ```
 
-### 2. Enable Pages
+### Data flow
 
-Repo **Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`**.
-Live at `https://<user>.github.io/trading-dashboard/`.
+1. **One batched download** (`yf.download`, `period="2y"`, `group_by="ticker"`, threaded) fetches every OHLCV series in a single request. Per-ticker `.history()` calls are gone. Names with fewer than 210 valid daily bars are dropped rather than scored on thin data.
+2. **Sector and ex-dividend map** (`data/sectors.json`) is cached for 7 days. Only missing or stale tickers are refreshed, fetched 8-at-a-time in a thread pool — never re-queried on every 30-minute run.
+3. **Market regime** is computed from SPY vs its 50-day average and the VIX level.
+4. **Equity scores** come from the cached bars — zero extra network.
+5. **Options chains** are fetched only for high-conviction candidates (|score| ≥ 1.75, capped at 28 names), because chains still require individual requests.
+6. **The ledger** (`scripts/evaluate_accuracy.py`) logs every published setup once, marks open positions to market, and closes them when an exit rule fires.
 
-### 3. Allow the workflow to commit
+---
 
-Only relevant once `.github/workflows/update_data.yml` is on the remote. **Settings → Actions → General → Workflow permissions → Read and write permissions → Save.** Without this the pipeline runs but cannot push refreshed JSON back.
+## Market regime filter
 
-### 4. Run it once by hand
+| Condition | Regime | Effect on options |
+|---|---|---|
+| SPY > SMA50 **and** VIX < 20 | `RISK_ON` | Standard rules |
+| SPY > SMA50 **and** 20 ≤ VIX ≤ 28 | `CAUTION` | Bull put credit spreads need score ≥ 2.25 (standard is 1.75) |
+| SPY < SMA50 **or** VIX > 28 | `RISK_OFF` | Bull put credit spreads and long calls suppressed unless score ≥ 3.5 |
 
-**Actions → Update Market Data → Run workflow.** Requires the workflow file to be on the remote first.
+The regime and its exact inputs are written to `data/market_overview.json` and shown as a coloured pill in the header. Hovering it shows SPY, its 50-day average, the VIX level, and the active gate.
+
+Because this is a top-down filter, a bad tape legitimately produces *fewer* ideas. That is the point — the counts of everything suppressed are recorded in `options_setups.json` (`suppressed_by_regime`) rather than silently dropped.
+
+---
+
+## Earnings and ex-dividend guards
+
+For every candidate, the next earnings date is taken from Yahoo's calendar and cross-checked against Nasdaq's public earnings calendar. The result is labelled with its provenance:
+
+- `yahoo+nasdaq` — both sources agree
+- `yahoo` — Nasdaq unreachable or did not list the name
+- `nasdaq` — Yahoo had nothing, Nasdaq did
+- `unverified` — neither source produced a date
+
+If Nasdaq's endpoint is slow or blocking, a circuit breaker disables it after two failures for the rest of the run. A network problem degrades the *cross-check*, never the pipeline.
+
+**Earnings inside DTE.** If the next earnings date falls between today and expiration:
+
+- `block_earnings_inside_dte: true` (default) — the setup is skipped and counted in `suppressed_by_earnings`
+- `false` — the setup is published with `earnings_warning: true` and a red **EARNINGS INSIDE DTE** badge on the card
+
+**Ex-dividend risk.** Any strategy holding a short call (`Bear Call Credit Spread`, `Iron Condor`) where the ex-dividend date falls before expiry gets `ex_div_warning` and an amber **EX-DIV RISK** badge — early assignment risk is real on short calls before ex-div.
+
+---
+
+## Realistic fills: the 30% slippage haircut
+
+Mid-price is a fantasy. Every leg is priced at a fill shifted 30% of the way from mid toward the natural side:
+
+```
+selling a leg:  fill = mid − 0.30 × (mid − bid)
+buying  a leg:  fill = mid + 0.30 × (ask − mid)
+```
+
+`net_credit`, `net_debit`, `max_profit`, `max_loss` and `breakeven` are all computed from those haircut fills. The optimistic mid value is kept alongside as `mid_price` so the difference is visible — on the card you will see something like `Fill used $11.06 vs mid $10.73`.
+
+**Return-on-risk floor.** Every credit strategy reports `ror = max_profit / max_loss`. Anything below `min_credit_ror` (default 0.25), or with a non-positive credit or max loss, is rejected and counted in `suppressed_by_ror`.
+
+**Sector concentration cap.** Passing setups are ranked by absolute conviction score (ties broken by tighter bid-ask spread), and at most `max_setups_per_sector` (default 2) survive per sector. The number dropped is recorded as `dropped_by_sector_cap`.
+
+---
+
+## Options outcome ledger
+
+`data/options_ledger.json` is append-only. Entries are never deleted or rebuilt — only their exit fields are filled in.
+
+**Logging.** Once per trading day, every published setup is recorded with its exact OCC contract symbols (`TGT270115P00165000`), entry fill, max profit/loss, and the regime at entry. Deduplicated by `signal_date + ticker + strategy + expiration`, so back-to-back runs cannot double-log.
+
+**Marking.** On every run, each open entry is priced against the live chain using the same 30% haircut, producing `last_mark_pnl_dollars`. Marks use the haircut rather than mid so unrealised P&L is not flattered — the practical consequence is that a position typically shows a small loss immediately after entry, which is honest about the spread you actually cross.
+
+**Exit rules**, in priority order:
+
+| Rule | Trigger |
+|---|---|
+| `TARGET_HIT` | P&L ≥ 50% of max profit (spreads) or ≥ +50% of debit (long options) |
+| `STOP_HIT` | Credit: close-out debit ≥ 1.75× credit. Debit: current value ≤ 60% of debit (−40%) |
+| `TIME_EXIT` | DTE ≤ 3 |
+| `EXPIRED` | Past expiry — settled at intrinsic value against the underlying's close |
+
+If Yahoo has no chain for a name on a given run, the entry is left `OPEN` and unmarked rather than guessed at.
+
+**Aggregates** land in `data/accuracy.json` under `options_performance`: open count, closed count, win rate, total P&L, average P&L as a percentage of risk, and breakdowns by strategy and exit reason. These render as a summary strip on the Options tab and a table on the News & Method tab.
+
+**These are simulated positions.** No orders are ever placed. That is stated in the UI and in the JSON (`"simulated": true`), and the track record shows an honest *"Tracking X open setups — awaiting first exit trigger"* state until trades actually close.
 
 ---
 
 ## Configuration
 
-`watchlist.json` — extra tickers plus the liquidity thresholds:
+`watchlist.json` — extra tickers plus every tunable:
 
 ```json
 {
-  "watchlist": { "tickers": ["PLTR", "SOFI", "COIN"] },
+  "watchlist": { "tickers": ["PLTR", "SOFI"] },
   "config": {
     "min_dte": 7,
     "max_dte": 45,
     "min_open_interest": 250,
     "min_volume": 50,
-    "max_bid_ask_spread_pct": 10
+    "max_bid_ask_spread_pct": 10,
+    "slippage_pct_from_mid": 0.30,
+    "min_credit_ror": 0.25,
+    "max_setups_per_sector": 2,
+    "block_earnings_inside_dte": true
   }
 }
 ```
 
-Extra tickers are appended to the built-in 45-name universe (deduplicated).
+Extra tickers merge into the built-in S&P 100 universe (deduplicated).
 
-`active_positions.json` is a seed template only. **Live position tracking happens in the browser** (localStorage, key `wsd_positions_v1`) — the Positions tab stores whatever you add locally and never writes back to the repo. That keeps the repo read-only for positions and avoids putting your book in a public repo.
+Position tracking is **browser-only** (`localStorage`) so your book never enters a public repo.
 
 ---
 
 ## Schedule
 
-**One lane only: GitHub Actions.** Nothing runs on the local machine.
+One lane only: **GitHub Actions**. Nothing runs on any local machine.
 
-`.github/workflows/update_data.yml` runs `*/30 13-21 * * 1-5` (UTC) and executes the pipeline, the quote refresher, and a commit. Uses a `concurrency` group plus a rebase-retry loop so overlapping pushes cannot fail the job. Verified green end-to-end, including the `Refresh live quotes` step.
+`.github/workflows/update_data.yml` runs `*/30 13-21 * * 1-5` (UTC) — every 30 minutes across a window that covers 09:30–16:00 Eastern under both daylight-saving offsets. Off-hours runs produce no data change and exit without committing.
 
-### Why the window is 13:00–21:30 UTC and not "exactly market hours"
+- `fetch-depth: 1` shallow clone (data files are rewritten wholesale; deep history buys nothing)
+- `concurrency` group so two runs never race each other's commit
+- Rebase-retry loop that deepens the shallow clone on demand before rebasing
+- Ledger step is `continue-on-error` — a ledger hiccup must never stop the dashboard updating
 
-GitHub cron is UTC-only and does not shift with daylight saving. The window has to cover 09:30–16:00 Eastern under both offsets:
+**Honest limitation:** GitHub cron is best-effort and routinely fires 5–15 minutes late, so treat data as 30–45 minutes old in practice. The dashboard shows the actual quote age rather than assuming the schedule held.
 
-| Offset | 13:00–21:30 UTC becomes | Market covered? |
-|---|---|---|
-| EST (UTC−5, winter) | 08:00–16:30 ET | yes, 1h before open to 30m after close |
-| EDT (UTC−4, summer) | 09:00–17:30 ET | yes, 30m before open to 1.5h after close |
+---
 
-A narrower window — the earlier `13-20` — ended at 15:30 Eastern in winter, **missing the last 30 minutes of every trading day**. Widening it means a few runs land outside market hours, which is harmless: no data changes, so the job exits without committing.
+## Deterministic JSON
 
-Effective update cadence: every 30 minutes, roughly 08:00–16:30 ET (winter) / 09:00–17:30 ET (summer), weekdays. Outside those hours the site is static until the next window.
+Every file in `data/` is written with `sort_keys=True` and `indent=2` so diffs stay minimal and concurrent runs do not produce spurious conflicts. `scripts/refresh_and_push.py` additionally strips volatile timestamp keys when comparing against `HEAD`, so a run that changes nothing but `last_updated` does not create a commit.
 
-Write permission is required for the Action to commit: **Settings → Actions → General → Workflow permissions → Read and write**. This is configured.
-
-### Expected latency
-
-GitHub scheduled crons are best-effort and routinely fire 5–15 minutes late under load. So a given data file may be 30–45 minutes old in practice. Pages then takes ~35–60 s to rebuild. The dashboard shows the real quote age rather than assuming the schedule held.
+`data/sectors.json`, `data/options_ledger.json` and `data/accuracy.json` are load-merge-save and are validated for structural integrity (must be objects; ledger must have `entries`, sectors must have `sectors`) before any commit.
 
 ---
 
@@ -150,47 +173,44 @@ GitHub scheduled crons are best-effort and routinely fire 5–15 minutes late un
 python scripts/refresh_and_push.py
 ```
 
-Runs the pipeline, validates that all JSON files parse and are non-empty, commits only `data/`, and pushes. Exit `0` = pushed, `2` = nothing changed, `1` = failure. Entirely optional — it exists so a refresh can be forced by hand without waiting for the schedule. Nothing invokes it automatically.
+Runs all three steps, validates, commits, pushes. Exit `0` = pushed, `2` = nothing meaningfully changed, `1` = failure. Entirely optional — nothing invokes it automatically.
+
+Full pipeline timing is roughly **3 minutes** for 100 names: batched download a few seconds, scoring under a second, sector cache only when stale, and the balance spent on options chains and ledger marks.
 
 ---
 
-## Local run
+## Repository growth
+
+Every run commits fresh `data/` snapshots, so `.git` grows over months. Two options if it becomes unwieldy:
+
+**Squash old history.** Collapse periodic data-refresh commits into a single baseline:
 
 ```bash
-pip install -r scripts/requirements.txt
-python scripts/fetch_market_data.py
-python -m http.server 8000   # then open http://localhost:8000
+git checkout --orphan clean-main
+git add -A && git commit -m "Squashed baseline"
+git branch -M clean-main main && git push -f origin main
 ```
 
-The pipeline writes into `data/`; the page fetches `data/*.json` with `cache: no-store`.
+Force-pushing rewrites history; if anyone else has cloned the repo, coordinate first.
 
-**First run is ~45 tickers × (history + chain + news + calendar) ≈ 60–90 s** plus `time.sleep(0.4)` throttling per ticker.
+**Move `data/` to a dedicated branch.** Serve the site from `main` (the GitHub Pages source is unchanged) but publish JSON to a `data` branch, then point the workflow's commit step at that branch. This keeps the Pages branch small.
+
+Neither is required today. The live site is served from `main` and that should not be changed casually.
 
 ---
 
-## Reality check on the data
+## Reality check
 
-- **Near-live, not streaming.** ~1 minute delayed on Yahoo's free chart endpoint; the UI displays actual quote age instead of claiming real-time.
-- **IV is Yahoo's own model**, not a broker's. IV/HV ratio is meaningful as a relative regime signal; the absolute number is not a quote you could trade.
-- **No Greeks, no IV rank history.** The pipeline has no historical IV series, so "IV rank" is genuinely absent rather than faked. IV vs HV30 is the honest substitute.
-- **Max profit/loss assumes the spread fills at mid.** Real fills are worse. The numbers are sizing hints, not promises.
-- **Earnings dates come from Yahoo's calendar** and are frequently wrong or missing for smaller names.
+- **Near-live, not streaming.** ~1 minute delayed via Yahoo's free chart endpoint. Anything faster needs a paid feed.
+- **No CORS.** Yahoo sends no `Access-Control-Allow-Origin` on any finance endpoint (verified across query1/query2 × chart/quote), so the browser cannot call it directly. Hence the quote file.
+- **IV is Yahoo's model**, not a broker quote. The IV/HV ratio is meaningful as a relative regime signal; the absolute number is not tradeable.
+- **No IV rank.** There is no historical IV series, so IV rank is genuinely absent rather than faked. IV vs HV30 is the honest substitute.
+- **Max profit/loss assumes full fills at the haircut price.** Real execution can be worse.
+- **Earnings dates are cross-checked but not authoritative.** Yahoo's calendar is frequently wrong for smaller names; Nasdaq's endpoint is slow and sometimes blocks.
+- **The scoring model is a deterministic ruleset, not a backtested edge.** The ledger exists precisely so you can find out whether it works instead of taking it on faith.
 
-Nothing here is financial advice, and the scoring model is a deterministic ruleset — not a backtested edge. Treat the rankings as a triage order for your own research.
+Nothing here is financial advice.
 
----
+## License
 
-## Layout
-
-```
-index.html                      dashboard (single file, no build step)
-scripts/fetch_market_data.py    pipeline
-scripts/fetch_quotes.py         near-live quote file
-scripts/scoring.py              scoring + audit trail
-scripts/refresh_and_push.py     pipeline + quotes + validate + commit + push
-scripts/requirements.txt        yfinance, pandas, numpy, requests
-.github/workflows/update_data.yml
-data/*.json                     generated (includes quotes.json)
-watchlist.json                  universe + liquidity config
-active_positions.json           seed template (not live state)
-```
+MIT.
