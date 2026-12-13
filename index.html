@@ -505,7 +505,7 @@ function openDetail(ticker) {
         <div class="text-[10px] text-gray-500">of ±5.00</div>
       </div>
       <div class="bg-[#0a0c0f] rounded p-2">
-        <div class="text-[9px] uppercase text-gray-500">1M vs SPY</div>
+        <div class="text-[9px] uppercase text-gray-500">1M vs mkt</div>
         <div class="text-lg font-bold mono ${s.relative_strength_1m >= 0 ? 'text-emerald-400' : 'text-red-400'}">${pct(s.relative_strength_1m, 1)}</div>
       </div>
       <div class="bg-[#0a0c0f] rounded p-2">
@@ -559,7 +559,9 @@ function openDetail(ticker) {
               </div>
               <span class="text-sm font-bold mono ${tone} shrink-0">${sign}${fmt(f.points, 2)}</span>
             </div>
-            <div class="text-[10px] text-gray-500 mono mb-1">measured: ${typeof f.value === 'number' ? fmt(f.value, 2) : esc(String(f.value))}</div>
+            ${typeof f.value === 'number'
+              ? `<div class="text-[10px] text-gray-500 mono mb-1">measured: ${fmt(f.value, 2)}</div>`
+              : ''}
             <div class="text-[11px] text-gray-400 leading-relaxed">${esc(f.reason)}</div>
           </div>`;
         }).join('')}
