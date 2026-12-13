@@ -1,6 +1,6 @@
 {
   "coverage": 100,
-  "last_updated": "2026-12-12T22:57:10.224601-05:00",
+  "last_updated": "2026-12-13T12:38:03.100449-05:00",
   "signals": [
     {
       "accuracy": {
@@ -550,6 +550,12 @@
       "name": "Lockheed Martin Corporation",
       "news": [
         {
+          "link": "https://finance.yahoo.com/technology/articles/lockheed-martin-lmt-testing-missile-070638268.html",
+          "published": 1797145598,
+          "publisher": "Simply Wall St.",
+          "title": "What Is Lockheed Martin (LMT) Testing In Missile Defense And Space Welding?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/bet-lockheed-martin-holders-made-211235852.html",
           "published": 1797109955,
           "publisher": "Simply Wall St.",
@@ -560,12 +566,6 @@
           "published": 1797091911,
           "publisher": "Simply Wall St.",
           "title": "Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/l3harris-general-dynamics-lockheed-martin-120000208.html",
-          "published": 1797076800,
-          "publisher": "Stocktwits",
-          "title": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat \u2013 A Look At This Week\u2019s Defense Contracts"
         }
       ],
       "performance_1m": 0.05,
@@ -790,22 +790,22 @@
       "name": "Broadcom Inc.",
       "news": [
         {
-          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html",
-          "published": 1797129005,
-          "publisher": "Benzinga",
-          "title": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'"
+          "link": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
+          "published": 1797181200,
+          "publisher": "Yahoo Finance",
+          "title": "Nvidia investors may be walking into a dangerous trap"
         },
         {
-          "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
-          "published": 1797124211,
-          "publisher": "Simply Wall St.",
-          "title": "What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership?"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-buy-now-165202097.html",
+          "published": 1797180722,
+          "publisher": "Motley Fool",
+          "title": "Is Broadcom Stock a Buy Right Now?"
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
-          "published": 1797104658,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/no-nvidia-chip-renter-trade-154923448.html",
+          "published": 1797176963,
           "publisher": "TIKR",
-          "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade"
+          "title": "No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A Warning for AMD and Broadcom"
         }
       ],
       "performance_1m": 1.62,
@@ -1032,22 +1032,22 @@
       "name": "Comcast Corporation",
       "news": [
         {
+          "link": "https://finance.yahoo.com/media-advertising/articles/netflix-nearly-4-billion-world-145137248.html",
+          "published": 1797173497,
+          "publisher": "TIKR",
+          "title": "Netflix\u2019s Nearly $4 Billion World Cup Win Is Bad News for Fox. Here\u2019s the Number That Matters"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-stock-trading-discount-080828497.html",
+          "published": 1797149308,
+          "publisher": "Simply Wall St.",
+          "title": "Is Comcast (CMCSA) Stock Trading At A Discount After The Spinoff Plan?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-corporate-breakup-plays-031803738.html",
           "published": 1797131883,
           "publisher": "Insider Monkey",
           "title": "5 Best Corporate Breakup Plays: Upcoming Stock Spinoffs in 2027"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/20-upside-t-citi-thinks-200621900.html",
-          "published": 1797105981,
-          "publisher": "TIKR",
-          "title": "20% Upside for AT&T? Citi Thinks So, and Here\u2019s How"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-21-morgan-stanley-sees-173629498.html",
-          "published": 1797096989,
-          "publisher": "TIKR",
-          "title": "Disney Is Up 21% in a Year. Morgan Stanley Sees More Upside"
         }
       ],
       "performance_1m": 5.44,
@@ -1272,22 +1272,22 @@
       "name": "Verizon Communications Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/technology/articles/verizon-digs-8-billion-strategy-163500255.html",
+          "published": 1797179700,
+          "publisher": "MarketBeat",
+          "title": "Verizon Digs In: An $8 Billion Strategy to Fend Off Satellite Competition"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/4-high-yield-dividend-stocks-143749505.html",
+          "published": 1797172669,
+          "publisher": "24/7 Wall St.",
+          "title": "4 High-Yield Dividend Stocks Roth IRA Investors Should Own for Tax-Free Income"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/65-old-350-000-hormel-142218479.html",
           "published": 1797085338,
           "publisher": "TIKR",
           "title": "A 65-Year-Old With $350,000 in Hormel, Pfizer and Verizon Collects $1,791 a Month in Dividends. How Safe Is Each Check?"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/verizon-stock-price-trading-where-134908386.html",
-          "published": 1797083348,
-          "publisher": "TIKR",
-          "title": "\u201cVerizon Stock Price Is Trading Where It Was 35 Years Ago.\u201d Starlink Won\u2019t Make It Easier"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-high-yield-dogs-p-112602553.html",
-          "published": 1797074762,
-          "publisher": "Motley Fool",
-          "title": "3 High-Yield 'Dogs of the S&P 500' Paying Over 5% Entering 2027: Which Dividends Are Actually Safe?"
         }
       ],
       "performance_1m": 2.85,
@@ -1512,22 +1512,22 @@
       "name": "AbbVie Inc.",
       "news": [
         {
-          "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html",
-          "published": 1797100461,
+          "link": "https://finance.yahoo.com/healthcare/articles/im-putting-next-1-000-162801485.html",
+          "published": 1797179281,
+          "publisher": "Motley Fool",
+          "title": "I'm Putting My Next $1,000 Into This Pharma ETF"
+        },
+        {
+          "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-due-for.html",
+          "published": 1797168724,
           "publisher": "Investor's Business Daily",
-          "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks"
+          "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead"
         },
         {
           "link": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-significantly-reduced-130000252.html",
           "published": 1797080400,
           "publisher": "GlobeNewswire",
           "title": "Epcoritamab Plus Lenalidomide Significantly Reduced the Risk of Disease Progression or Death Compared to Standard Chemotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial"
-        },
-        {
-          "link": "https://finance.yahoo.com/healthcare/articles/epcoritamab-plus-lenalidomide-reduced-risk-130000524.html",
-          "published": 1797080400,
-          "publisher": "PR Newswire",
-          "title": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial"
         }
       ],
       "performance_1m": -1.42,
@@ -2232,22 +2232,22 @@
       "name": "The Procter & Gamble Company",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-hit-52-week-172001017.html",
+          "published": 1797182401,
+          "publisher": "Motley Fool",
+          "title": "Procter & Gamble Hit a 52-Week High in December. Is It Still a Buy?"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/want-growing-dividend-income-invest-144904605.html",
+          "published": 1797173344,
+          "publisher": "24/7 Wall St.",
+          "title": "Want Growing Dividend Income? Invest in These 4 Stocks That Raise Payouts Year After Year"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-overvalued-following-181019982.html",
           "published": 1797099019,
           "publisher": "Simply Wall St.",
           "title": "Is Procter & Gamble (PG) Overvalued Following Its Cloud 9 Haven Label?"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/couple-wants-6-000-month-171237269.html",
-          "published": 1797095557,
-          "publisher": "24/7 Wall St.",
-          "title": "A Couple Wants $6,000 a Month From $1.2 Million. Here\u2019s the Yield It Takes, and the Portfolio That Gets There Without Reaching for Junk"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/67-old-wait-until-70-162025877.html",
-          "published": 1797092425,
-          "publisher": "24/7 Wall St.",
-          "title": "A 67-Year-Old Will Wait Until 70 to Claim Social Security. Here\u2019s the $450,000 Dividend Portfolio That Pays the Bills for the Three Years in Between"
         }
       ],
       "performance_1m": 3.21,
@@ -2712,6 +2712,12 @@
       "name": "General Dynamics Corporation",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/4-industrial-dividend-stocks-week-170051869.html",
+          "published": 1797181251,
+          "publisher": "24/7 Wall St.",
+          "title": "4 Industrial Dividend Stocks for the Week Ahead"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/l3harris-general-dynamics-lockheed-martin-120000208.html",
           "published": 1797076800,
           "publisher": "Stocktwits",
@@ -2722,12 +2728,6 @@
           "published": 1797063158,
           "publisher": "Simply Wall St.",
           "title": "How Investors May Respond To General Dynamics Stock $5.354 Billion Abrams Contract"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/does-general-dynamics-gd-5-071215056.html",
-          "published": 1797059535,
-          "publisher": "Simply Wall St.",
-          "title": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors?"
         }
       ],
       "performance_1m": 1.37,
@@ -2952,10 +2952,10 @@
       "name": "GE Aerospace",
       "news": [
         {
-          "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html",
-          "published": 1797100461,
+          "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-due-for.html",
+          "published": 1797168724,
           "publisher": "Investor's Business Daily",
-          "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks"
+          "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead"
         },
         {
           "link": "https://finance.yahoo.com/energy/articles/us-data-centers-108-gigawatts-153611923.html",
@@ -3432,6 +3432,12 @@
       "name": "Accenture plc",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
+          "published": 1797159600,
+          "publisher": "Yahoo Finance",
+          "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week"
+        },
+        {
           "link": "https://finance.yahoo.com/technology/ai/articles/3-us-tech-stocks-government-051455860.html",
           "published": 1797052495,
           "publisher": "Simply Wall St.",
@@ -3442,12 +3448,6 @@
           "published": 1797004538,
           "publisher": "TIKR",
           "title": "Citi \u201cCut 30% of All of Their Outsourcing Spend\u201d in 2026, Says Cognition\u2019s CEO. So It Begins."
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-accenture-price-132755328.html",
-          "published": 1796995675,
-          "publisher": "MT Newswires",
-          "title": "Morgan Stanley Adjusts Accenture Price Target to $236 From $195"
         }
       ],
       "performance_1m": -5.81,
@@ -3913,6 +3913,12 @@
       "name": "Visa Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-im-never-selling-114302713.html",
+          "published": 1797162182,
+          "publisher": "Motley Fool",
+          "title": "3 Stocks I'm Never Selling"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html",
           "published": 1797091200,
           "publisher": "Moneywise",
@@ -3923,12 +3929,6 @@
           "published": 1797084900,
           "publisher": "MarketBeat",
           "title": "Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/crypto/articles/stablecoin-payments-could-match-visa-130217651.html",
-          "published": 1797080537,
-          "publisher": "CCN",
-          "title": "Stablecoin Payments Could Match Visa and Mastercard\u2019s Transaction Count by 2033"
         }
       ],
       "performance_1m": 0.9,
@@ -4153,22 +4153,22 @@
       "name": "The Home Depot, Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/lowe-ai-shoppers-convert-three-150647903.html",
+          "published": 1797174407,
+          "publisher": "TIKR",
+          "title": "Lowe\u2019s AI Shoppers \u201cConvert Three Times More,\u201d Says Its CEO. Home Depot Has Catching Up to Do"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-buy-december-122501251.html",
+          "published": 1797164701,
+          "publisher": "Motley Fool",
+          "title": "3 Dividend Stocks to Buy in December and Hold Forever"
+        },
+        {
           "link": "https://finance.yahoo.com/technology/ai/articles/lowes-shares-plan-solve-customer-171700656.html",
           "published": 1797095820,
           "publisher": "TheStreet",
           "title": "Lowe's shares plan to solve customer pain point"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-just-sold-home-143729189.html",
-          "published": 1797086249,
-          "publisher": "24/7 Wall St.",
-          "title": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss"
-        },
-        {
-          "link": "https://finance.yahoo.com/real-estate/articles/opinion-home-prices-could-fall-093456105.html",
-          "published": 1797068096,
-          "publisher": "TIKR",
-          "title": "Opinion: Home Prices Could Fall \u201c30 to 50%\u201d in Places, per a Housing Analyst. Bad News for Home Depot"
         }
       ],
       "performance_1m": -1.51,
@@ -4633,22 +4633,22 @@
       "name": "Lowe's Companies, Inc.",
       "news": [
         {
-          "link": "https://finance.yahoo.com/technology/ai/articles/lowes-shares-plan-solve-customer-171700656.html",
-          "published": 1797095820,
+          "link": "https://finance.yahoo.com/real-estate/articles/lowes-walmart-just-fixed-one-171700781.html",
+          "published": 1797182220,
           "publisher": "TheStreet",
-          "title": "Lowe's shares plan to solve customer pain point"
+          "title": "Lowe's and Walmart just fixed one of the worst parts of appliance shopping for consumers"
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-just-sold-home-143729189.html",
-          "published": 1797086249,
-          "publisher": "24/7 Wall St.",
-          "title": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss"
-        },
-        {
-          "link": "https://finance.yahoo.com/real-estate/articles/opinion-home-prices-could-fall-093456105.html",
-          "published": 1797068096,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/lowe-ai-shoppers-convert-three-150647903.html",
+          "published": 1797174407,
           "publisher": "TIKR",
-          "title": "Opinion: Home Prices Could Fall \u201c30 to 50%\u201d in Places, per a Housing Analyst. Bad News for Home Depot"
+          "title": "Lowe\u2019s AI Shoppers \u201cConvert Three Times More,\u201d Says Its CEO. Home Depot Has Catching Up to Do"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/want-growing-dividend-income-invest-144904605.html",
+          "published": 1797173344,
+          "publisher": "24/7 Wall St.",
+          "title": "Want Growing Dividend Income? Invest in These 4 Stocks That Raise Payouts Year After Year"
         }
       ],
       "performance_1m": -1.28,
