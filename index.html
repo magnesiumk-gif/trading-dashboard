@@ -284,7 +284,7 @@ function renderHeader() {
   const b = ov.breadth || {};
   const breadthEl = document.getElementById('breadth-line');
   if (breadthEl && b.pct_above_sma50 !== undefined) {
-    breadthEl.innerHTML = `Breadth: <span class="mono text-gray-300">${b.pct_above_sma50}%</span> above SMA50 · avg score <span class="mono ${b.avg_score >= 0 ? 'text-emerald-400' : 'text-red-400'}">${b.avg_score}</span>`;
+    breadthEl.innerHTML = `Breadth: <span class="mono text-gray-300">${b.pct_above_sma50}%</span> above their 50-day average · avg score <span class="mono ${b.avg_score >= 0 ? 'text-emerald-400' : 'text-red-400'}">${b.avg_score}</span>`;
   }
   const cov = document.getElementById('coverage-line');
   const sig = state.signals;

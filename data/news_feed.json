@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:39:32.082508-05:00",
+  "last_updated": "2026-12-12T21:44:29.356899-05:00",
   "items": [
     {
       "ticker": "AAPL",
@@ -10,17 +10,17 @@
     },
     {
       "ticker": "AAPL",
+      "title": "Warren Buffett Called Apple \u2018a Better Business Than Any We Own,\u2019 Then Sold 75% of It. Here\u2019s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
+      "publisher": "Barchart",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-apple-better-203003503.html",
+      "published": 1797107403
+    },
+    {
+      "ticker": "AAPL",
       "title": "Apple (AAPL) Deepens Its Ireland Footprint",
       "publisher": "Simply Wall St.",
       "link": "https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html",
       "published": 1797095822
-    },
-    {
-      "ticker": "AAPL",
-      "title": "Gemini \u201cHas Reached More Retail Consumers\u201d Than Any Other Model, per Sebastian Mallaby. OpenAI Can\u2019t Match Alphabet\u2019s Reach",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/ai/articles/gemini-reached-more-retail-consumers-170621146.html",
-      "published": 1797095181
     },
     {
       "ticker": "ABBV",

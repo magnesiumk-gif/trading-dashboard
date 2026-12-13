@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:39:32.082508-05:00",
+  "last_updated": "2026-12-12T21:44:29.356899-05:00",
   "universe_size": 100,
   "coverage": 100,
   "signals": [
@@ -36,7 +36,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (189.20) is above its 20-day average (185.50), which is above its 50-day (183.59) and 200-day (175.98) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -209,7 +209,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (275.30) is above its 20-day average (251.95), which is above its 50-day (244.54) and 200-day (242.05) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -381,7 +381,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (372.24) is above its 20-day average (363.60), which is above its 50-day (355.04) and 200-day (353.98) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -553,7 +553,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (610.34) is above its 20-day average (598.31), which is above its 50-day (579.28) and 200-day (558.65) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -727,7 +727,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (350.80) is above its 50-day average (334.60), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -899,7 +899,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (26.38) is above its 50-day average (23.75), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -1071,7 +1071,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (47.93) is above its 50-day average (45.75), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -1243,7 +1243,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (290.78) is above its 20-day average (290.31), which is above its 50-day (286.25) and 200-day (244.79) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -1415,7 +1415,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (472.32) is above its 20-day average (466.21), which is above its 50-day (449.34) and 200-day (386.29) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -1587,7 +1587,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (155.47) is above its 50-day average (155.26), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -1759,7 +1759,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (661.33) is above its 20-day average (657.98), which is above its 50-day (634.95) and 200-day (553.06) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -1931,7 +1931,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (173.06) is above its 20-day average (172.89), which is above its 50-day (164.18) and 200-day (149.63) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -2103,7 +2103,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (131.70) is above its 20-day average (126.25), which is above its 50-day (117.37) and 200-day (105.36) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -2275,7 +2275,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (346.19) is above its 50-day average (318.57), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -2447,7 +2447,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (206.04) is above its 20-day average (199.57), which is above its 50-day (194.84) and 200-day (194.01) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -2619,7 +2619,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (238.93) is above its 20-day average (238.60), which is above its 50-day (236.75) and 200-day (189.09) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -2792,7 +2792,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (175.76) is above its 50-day average (127.61), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -2964,7 +2964,7 @@
         {
           "name": "Trend",
           "value": "Strong Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 2.0,
           "reason": "The price (429.40) is above its 20-day average (424.36), which is above its 50-day (411.38) and 200-day (355.70) averages. All three are stacked in order, so short, medium and long term agree."
         },
@@ -3136,7 +3136,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (346.02) is above its 50-day average (328.98), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -3308,7 +3308,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (227.76) is above its 50-day average (220.38), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -3480,7 +3480,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (228.63) is above its 50-day average (213.80), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -3652,7 +3652,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (283.78) is above its 50-day average (261.54), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -3824,7 +3824,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (186.55) is above its 50-day average (178.21), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -3996,7 +3996,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (109.63) is above its 50-day average (105.41), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -4168,7 +4168,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (117.58) is above its 50-day average (105.61), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -4340,7 +4340,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (687.34) is above its 50-day average (654.50), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -4512,7 +4512,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (84.13) is above its 50-day average (83.22), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -4684,7 +4684,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (1374.86) is above its 50-day average (1332.25), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -4855,7 +4855,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (96.65) has dipped below its 20-day average (98.76) while staying above its 200-day (89.92). Long-term structure intact, short-term cooling off."
         },
@@ -5026,7 +5026,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (1048.88) has dipped below its 20-day average (1080.62) while staying above its 200-day (958.18). Long-term structure intact, short-term cooling off."
         },
@@ -5197,7 +5197,7 @@
         {
           "name": "Trend",
           "value": "Uptrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (166.23) is above its 50-day average (163.83), but the averages are not yet in order. Constructive, not confirmed."
         },
@@ -5368,7 +5368,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (24.57) has dipped below its 20-day average (25.05) while staying above its 200-day (23.28). Long-term structure intact, short-term cooling off."
         },
@@ -5540,7 +5540,7 @@
         {
           "name": "Trend",
           "value": "Downtrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.0,
           "reason": "The price (139.17) is below both its 20-day (140.97) and 50-day (143.67) averages. Sellers control the medium term."
         },
@@ -5711,7 +5711,7 @@
         {
           "name": "Trend",
           "value": "Volatility Squeeze",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "Daily movement is compressed at 1.62% and the two-week trend line is flat. Energy is building, but direction is unresolved."
         },
@@ -5882,7 +5882,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (164.30) has dipped below its 20-day average (169.69) while staying above its 200-day (140.36). Long-term structure intact, short-term cooling off."
         },
@@ -6054,7 +6054,7 @@
         {
           "name": "Trend",
           "value": "Downtrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.0,
           "reason": "The price (179.83) is below both its 20-day (169.93) and 50-day (181.10) averages. Sellers control the medium term."
         },
@@ -6226,7 +6226,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (92.47) has dipped below its 20-day average (94.36) while staying above its 200-day (91.54). Long-term structure intact, short-term cooling off."
         },
@@ -6397,7 +6397,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (338.65) has dipped below its 20-day average (350.36) while staying above its 200-day (308.55). Long-term structure intact, short-term cooling off."
         },
@@ -6461,16 +6461,16 @@
           "published": 1797111191
         },
         {
+          "title": "Warren Buffett Called Apple \u2018a Better Business Than Any We Own,\u2019 Then Sold 75% of It. Here\u2019s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-apple-better-203003503.html",
+          "published": 1797107403
+        },
+        {
           "title": "Apple (AAPL) Deepens Its Ireland Footprint",
           "publisher": "Simply Wall St.",
           "link": "https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html",
           "published": 1797095822
-        },
-        {
-          "title": "Gemini \u201cHas Reached More Retail Consumers\u201d Than Any Other Model, per Sebastian Mallaby. OpenAI Can\u2019t Match Alphabet\u2019s Reach",
-          "publisher": "TIKR",
-          "link": "https://finance.yahoo.com/technology/ai/articles/gemini-reached-more-retail-consumers-170621146.html",
-          "published": 1797095181
         }
       ],
       "sparkline": [
@@ -6568,7 +6568,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (560.72) has dipped below its 20-day average (576.43) while staying above its 200-day (507.83). Long-term structure intact, short-term cooling off."
         },
@@ -6721,7 +6721,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (126.85) has dipped below its 20-day average (130.36) while staying above its 200-day (123.47). Long-term structure intact, short-term cooling off."
         },
@@ -6892,7 +6892,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (94.18) has dipped below its 20-day average (96.26) while staying above its 200-day (84.06). Long-term structure intact, short-term cooling off."
         },
@@ -7063,7 +7063,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (28.33) and 50-day average (28.70) are within 2.5% of each other and momentum is mid-range at 55.5. No clear directional edge either way."
         },
@@ -7235,7 +7235,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (124.17) has dipped below its 20-day average (127.57) while staying above its 200-day (118.51). Long-term structure intact, short-term cooling off."
         },
@@ -7407,7 +7407,7 @@
         {
           "name": "Trend",
           "value": "Downtrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.0,
           "reason": "The price (61.89) is below both its 20-day (59.79) and 50-day (63.80) averages. Sellers control the medium term."
         },
@@ -7579,7 +7579,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (198.47) has dipped below its 20-day average (210.91) while staying above its 200-day (195.59). Long-term structure intact, short-term cooling off."
         },
@@ -7751,7 +7751,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (64.59) has dipped below its 20-day average (66.62) while staying above its 200-day (60.78). Long-term structure intact, short-term cooling off."
         },
@@ -7921,7 +7921,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (57.27) and 50-day average (56.99) are within 2.5% of each other and momentum is mid-range at 59.1. No clear directional edge either way."
         },
@@ -8091,7 +8091,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (22.61) and 50-day average (22.48) are within 2.5% of each other and momentum is mid-range at 54.0. No clear directional edge either way."
         },
@@ -8261,7 +8261,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (105.32) and 50-day average (104.82) are within 2.5% of each other and momentum is mid-range at 52.2. No clear directional edge either way."
         },
@@ -8431,7 +8431,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (256.60) and 50-day average (256.49) are within 2.5% of each other and momentum is mid-range at 54.5. No clear directional edge either way."
         },
@@ -8602,7 +8602,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (1087.12) has dipped below its 20-day average (1145.08) while staying above its 200-day (1062.37). Long-term structure intact, short-term cooling off."
         },
@@ -8772,7 +8772,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (61.69) and 50-day average (61.28) are within 2.5% of each other and momentum is mid-range at 53.8. No clear directional edge either way."
         },
@@ -8943,7 +8943,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (128.37) has dipped below its 20-day average (136.60) while staying above its 200-day (124.54). Long-term structure intact, short-term cooling off."
         },
@@ -9114,7 +9114,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (646.64) and 50-day average (653.55) are within 2.5% of each other and momentum is mid-range at 55.3. No clear directional edge either way."
         },
@@ -9284,7 +9284,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (228.19) and 50-day average (227.98) are within 2.5% of each other and momentum is mid-range at 52.4. No clear directional edge either way."
         },
@@ -9455,7 +9455,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (258.48) has dipped below its 20-day average (269.93) while staying above its 200-day (250.26). Long-term structure intact, short-term cooling off."
         },
@@ -9625,7 +9625,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (518.33) and 50-day average (508.72) are within 2.5% of each other and momentum is mid-range at 52.1. No clear directional edge either way."
         },
@@ -9795,7 +9795,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (76.89) and 50-day average (75.21) are within 2.5% of each other and momentum is mid-range at 52.0. No clear directional edge either way."
         },
@@ -9965,7 +9965,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (92.40) and 50-day average (92.40) are within 2.5% of each other and momentum is mid-range at 50.6. No clear directional edge either way."
         },
@@ -10135,7 +10135,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (295.27) and 50-day average (292.41) are within 2.5% of each other and momentum is mid-range at 50.8. No clear directional edge either way."
         },
@@ -10307,7 +10307,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (530.00) is below its 20-day (561.72), 50-day (645.26) and 200-day (787.86) averages all at once. That is a full breakdown, not a dip."
         },
@@ -10476,7 +10476,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (161.12) and 50-day average (162.34) are within 2.5% of each other and momentum is mid-range at 53.9. No clear directional edge either way."
         },
@@ -10645,7 +10645,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (690.73) and 50-day average (687.50) are within 2.5% of each other and momentum is mid-range at 50.6. No clear directional edge either way."
         },
@@ -10817,7 +10817,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (11.67) is below its 20-day (11.73), 50-day (11.91) and 200-day (12.81) averages all at once. That is a full breakdown, not a dip."
         },
@@ -10989,7 +10989,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (91.30) has dipped below its 20-day average (96.45) while staying above its 200-day (87.02). Long-term structure intact, short-term cooling off."
         },
@@ -11160,7 +11160,7 @@
         {
           "name": "Trend",
           "value": "Downtrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.0,
           "reason": "The price (102.76) is below both its 20-day (107.45) and 50-day (103.00) averages. Sellers control the medium term."
         },
@@ -11331,7 +11331,7 @@
         {
           "name": "Trend",
           "value": "Downtrend (developing)",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.0,
           "reason": "The price (341.69) is below both its 20-day (356.40) and 50-day (380.23) averages. Sellers control the medium term."
         },
@@ -11502,7 +11502,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (80.16) is below its 20-day (83.11), 50-day (86.55) and 200-day (88.83) averages all at once. That is a full breakdown, not a dip."
         },
@@ -11673,7 +11673,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (268.85) is below its 20-day (282.28), 50-day (304.86) and 200-day (334.56) averages all at once. That is a full breakdown, not a dip."
         },
@@ -11846,7 +11846,7 @@
         {
           "name": "Trend",
           "value": "Pullback in Uptrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 1.0,
           "reason": "The price (88.72) has dipped below its 20-day average (98.85) while staying above its 200-day (88.09). Long-term structure intact, short-term cooling off."
         },
@@ -12017,7 +12017,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (384.07) and 50-day average (382.03) are within 2.5% of each other and momentum is mid-range at 51.0. No clear directional edge either way."
         },
@@ -12188,7 +12188,7 @@
         {
           "name": "Trend",
           "value": "Range / Mean-Reverting",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": 0.0,
           "reason": "The 20-day average (282.95) and 50-day average (288.34) are within 2.5% of each other and momentum is mid-range at 53.6. No clear directional edge either way."
         },
@@ -12360,7 +12360,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (159.87) is below its 20-day (165.37), 50-day (175.42) and 200-day (206.54) averages all at once. That is a full breakdown, not a dip."
         },
@@ -12532,7 +12532,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (34.16) is below its 20-day (35.23), 50-day (36.15) and 200-day (41.23) averages all at once. That is a full breakdown, not a dip."
         },
@@ -12702,7 +12702,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (300.52) is below its 20-day (311.68), 50-day (314.46) and 200-day (319.77) averages all at once. That is a full breakdown, not a dip."
         },
@@ -12874,7 +12874,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (43.60) is below its 20-day (45.49), 50-day (44.31) and 200-day (44.79) averages all at once. That is a full breakdown, not a dip."
         },
@@ -13045,7 +13045,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (297.66) is below both its 20-day (314.10) and 50-day (307.67) averages. Sellers control the medium term."
         },
@@ -13217,7 +13217,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (54.65) is below its 20-day (56.93), 50-day (74.28) and 200-day (88.33) averages all at once. That is a full breakdown, not a dip."
         },
@@ -13388,7 +13388,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (302.90) is below both its 20-day (319.90) and 50-day (329.91) averages. Sellers control the medium term."
         },
@@ -13560,7 +13560,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (133.97) is below its 20-day (139.37), 50-day (135.37) and 200-day (140.30) averages all at once. That is a full breakdown, not a dip."
         },
@@ -13731,7 +13731,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (179.46) is below both its 20-day (187.23) and 50-day (194.99) averages. Sellers control the medium term."
         },
@@ -13902,7 +13902,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (152.54) is below both its 20-day (161.43) and 50-day (168.05) averages. Sellers control the medium term."
         },
@@ -14074,7 +14074,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (74.50) is below both its 20-day (80.23) and 50-day (79.91) averages. Sellers control the medium term."
         },
@@ -14245,7 +14245,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (80.04) is below its 20-day (84.66), 50-day (82.40) and 200-day (85.53) averages all at once. That is a full breakdown, not a dip."
         },
@@ -14416,7 +14416,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (158.27) is below its 20-day (166.39), 50-day (161.03) and 200-day (179.64) averages all at once. That is a full breakdown, not a dip."
         },
@@ -14588,7 +14588,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (75.61) is below both its 20-day (80.78) and 50-day (82.07) averages. Sellers control the medium term."
         },
@@ -14760,7 +14760,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (420.28) is below both its 20-day (454.34) and 50-day (511.69) averages. Sellers control the medium term."
         },
@@ -14932,7 +14932,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (45.33) is below its 20-day (47.75), 50-day (49.80) and 200-day (53.68) averages all at once. That is a full breakdown, not a dip."
         },
@@ -15103,7 +15103,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (107.68) is below its 20-day (115.65), 50-day (120.47) and 200-day (125.80) averages all at once. That is a full breakdown, not a dip."
         },
@@ -15274,7 +15274,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (792.53) is below its 20-day (828.83), 50-day (866.26) and 200-day (937.04) averages all at once. That is a full breakdown, not a dip."
         },
@@ -15445,7 +15445,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (162.16) is below its 20-day (172.78), 50-day (180.42) and 200-day (192.34) averages all at once. That is a full breakdown, not a dip."
         },
@@ -15617,7 +15617,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (439.91) is below both its 20-day (481.89) and 50-day (510.34) averages. Sellers control the medium term."
         },
@@ -15789,7 +15789,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (155.65) is below its 20-day (163.30), 50-day (169.60) and 200-day (170.39) averages all at once. That is a full breakdown, not a dip."
         },
@@ -15961,7 +15961,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (207.89) is below its 20-day (223.91), 50-day (237.02) and 200-day (243.58) averages all at once. That is a full breakdown, not a dip."
         },
@@ -16134,7 +16134,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (164.55) is below both its 20-day (188.58) and 50-day (214.59) averages. Sellers control the medium term."
         },
@@ -16306,7 +16306,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (127.53) is below its 20-day (145.56), 50-day (184.58) and 200-day (199.70) averages all at once. That is a full breakdown, not a dip."
         },
@@ -16478,7 +16478,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (97.18) is below its 20-day (106.83), 50-day (121.29) and 200-day (148.90) averages all at once. That is a full breakdown, not a dip."
         },
@@ -16651,7 +16651,7 @@
         {
           "name": "Trend",
           "value": "Downtrend",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -1.5,
           "reason": "The price (52.49) is below both its 20-day (57.40) and 50-day (58.30) averages. Sellers control the medium term."
         },
@@ -16824,7 +16824,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (169.67) is below its 20-day (181.04), 50-day (192.49) and 200-day (195.56) averages all at once. That is a full breakdown, not a dip."
         },
@@ -16996,7 +16996,7 @@
         {
           "name": "Trend",
           "value": "Breakdown",
-          "threshold": "ordered SMA stack",
+          "threshold": "20 > 50 > 200 day averages",
           "points": -2.0,
           "reason": "The price (25.61) is below its 20-day (29.27), 50-day (30.15) and 200-day (31.95) averages all at once. That is a full breakdown, not a dip."
         },

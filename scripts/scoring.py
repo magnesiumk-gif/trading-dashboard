@@ -65,7 +65,7 @@ def score_with_audit(price, sma20, sma50, sma200, rsi, macd_hist, rvol,
                   f"({sma50:.2f}) and 200-day ({sma200:.2f}) averages all at once. That is a "
                   f"full breakdown, not a dip.")
 
-    factors.append(_factor("Trend", trend, "ordered SMA stack", trend_points, reason))
+    factors.append(_factor("Trend", trend, "20 > 50 > 200 day averages", trend_points, reason))
 
     # --- 2. RSI regime (max ±1.0)
     if 55 <= rsi <= 70:
