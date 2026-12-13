@@ -24,7 +24,7 @@ import json
 import logging
 import os
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Dict, List, Optional, Tuple
 
 import pandas as pd
@@ -43,8 +43,35 @@ DATA_DIR = os.path.normpath(
 LEDGER_PATH = os.path.join(DATA_DIR, "options_ledger.json")
 ACCURACY_PATH = os.path.join(DATA_DIR, "accuracy.json")
 SETUPS_PATH = os.path.join(DATA_DIR, "options_setups.json")
+WATCHLIST_PATH = os.path.normpath(os.path.join(DATA_DIR, "..", "watchlist.json"))
 
-SLIPPAGE_PCT_FROM_MID = 0.30
+DEFAULT_SLIPPAGE_PCT_FROM_MID = 0.30
+
+
+def load_slippage() -> float:
+    """
+    Read slippage_pct_from_mid from watchlist.json.
+
+    Entry pricing in fetch_market_data.py uses the same key. Deriving both from
+    one source means marks cannot silently diverge from the haircut the trade
+    was priced at — which would make the track record quietly wrong.
+    """
+    try:
+        with open(WATCHLIST_PATH, "r", encoding="utf-8") as f:
+            cfg = json.load(f)
+        val = (cfg.get("config") or {}).get("slippage_pct_from_mid")
+        if val is not None:
+            v = float(val)
+            if 0.0 <= v <= 1.0:
+                return v
+            logger.warning(f"slippage out of range ({v}); using default")
+    except Exception as e:
+        logger.warning(f"could not read slippage from watchlist.json: {e}")
+    return DEFAULT_SLIPPAGE_PCT_FROM_MID
+
+
+SLIPPAGE_PCT_FROM_MID = DEFAULT_SLIPPAGE_PCT_FROM_MID
+
 TARGET_PCT_OF_MAX_PROFIT = 0.50
 STOP_MULTIPLE_OF_CREDIT = 1.75
 STOP_PCT_OF_DEBIT = 0.60          # close at 40% loss
@@ -122,6 +149,7 @@ def load_chain(ticker: str, expiration: str) -> Optional[Dict[str, Dict]]:
         return None
 
     out: Dict[str, Dict] = {}
+    skipped_invalid = 0
     for frame in (chain.calls, chain.puts):
         if frame is None or frame.empty:
             continue
@@ -133,23 +161,49 @@ def load_chain(ticker: str, expiration: str) -> Optional[Dict[str, Dict]]:
             ask = r.get("ask")
             if bid is None or ask is None or pd.isna(bid) or pd.isna(ask):
                 continue
+            bid_f, ask_f = float(bid), float(ask)
+            # Outside market hours Yahoo returns 0.00 bids on many strikes, and
+            # occasionally crossed books. Pricing an exit off those quotes would
+            # manufacture phantom STOP_HIT / TARGET_HIT closes, so skip the row.
+            if bid_f <= 0 or ask_f <= 0 or ask_f < bid_f:
+                skipped_invalid += 1
+                continue
             out[sym] = {
-                "bid": float(bid),
-                "ask": float(ask),
+                "bid": bid_f,
+                "ask": ask_f,
                 "strike": float(r["strike"]),
             }
+    if skipped_invalid:
+        logger.debug(
+            f"chain {ticker} {expiration}: skipped {skipped_invalid} "
+            f"zeroed/crossed quotes"
+        )
     return out or None
 
 
 def underlying_close(ticker: str, on_or_before: str) -> Optional[float]:
-    """Last close at or before a date. Used only for expired settlements."""
+    """
+    Last close at or before a date. Used only for expired settlements.
+
+    yfinance's `end` is EXCLUSIVE, so passing the expiration date directly drops
+    the expiration session's own bar. Add one day to make it inclusive.
+    """
     try:
+        try:
+            base = datetime.strptime(str(on_or_before)[:10], "%Y-%m-%d").date()
+        except ValueError:
+            base = datetime.now().date()
+        inclusive_end = (base + timedelta(days=1)).isoformat()
+
         h = yf.Ticker(ticker).history(
-            start="2024-01-01", end=on_or_before, interval="1d"
+            start="2024-01-01", end=inclusive_end, interval="1d"
         )
         if h is None or h.empty:
             return None
-        return float(h["Close"].dropna().iloc[-1])
+        close = h["Close"].dropna()
+        if close.empty:
+            return None
+        return float(close.iloc[-1])
     except Exception:
         return None
 
@@ -378,7 +432,9 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
 # ---------------------------------------------------------------------------
 
 def main() -> None:
-    logger.info("evaluating options ledger")
+    global SLIPPAGE_PCT_FROM_MID
+    SLIPPAGE_PCT_FROM_MID = load_slippage()
+    logger.info(f"evaluating options ledger (slippage {SLIPPAGE_PCT_FROM_MID:.2%} from mid)")
 
     setups_doc = read_json(SETUPS_PATH, {})
     setups = setups_doc.get("setups", []) or []

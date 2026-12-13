@@ -216,6 +216,21 @@ const pct = (n, d = 2) => (n === null || n === undefined) ? '—' : `${n >= 0 ? 
 const money = (n) => (n === null || n === undefined) ? '—' : `$${fmt(n, 2)}`;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+/* Per-ticker accuracy comes pre-joined on each signal as `accuracy`,
+   computed from data/accuracy.json by the pipeline. */
+function accPill(s) {
+  const a = s && s.accuracy;
+  if (!a || !a.label || a.source === 'UNVERIFIED' || a.hit_rate_pct === null || a.hit_rate_pct === undefined) {
+    return `<span class="text-[9px] px-1.5 py-0.5 rounded bg-[#0a0c0f] text-gray-500" title="Not enough resolved history to score this model yet">Acc —</span>`;
+  }
+  const rate = a.hit_rate_pct;
+  const tone = rate >= 60 ? 'text-emerald-400 bg-emerald-500/10'
+             : rate >= 50 ? 'text-gray-300 bg-[#0a0c0f]'
+             : 'text-amber-400 bg-amber-500/10';
+  const srcLabel = a.source === 'live' ? 'live' : 'historical';
+  return `<span class="text-[9px] px-1.5 py-0.5 rounded mono ${tone}" title="${esc(srcLabel)} track record · ${a.n} resolved · 5-day direction">Acc ${rate.toFixed(0)}% (${a.n})</span>`;
+}
+
 const SIGNAL_MEANING = {
   'STRONG BUY':  'Scoring strongly positive on every measure we track.',
   'ACCUMULATE':  'Leaning positive — a candidate to buy on a pullback.',
@@ -444,6 +459,7 @@ function renderSignals() {
             <span class="text-lg font-bold text-white">${esc(s.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
             ${live ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" title="Live quote"></span>' : ''}
+            ${accPill(s)}
           </div>
           <div class="text-xs text-gray-300 mt-0.5 truncate max-w-[190px] sm:max-w-none">${esc(s.name || s.ticker)}</div>
           <div class="text-[10px] text-gray-500 mt-0.5">${esc(s.trend)}</div>
@@ -498,6 +514,65 @@ document.addEventListener('click', (e) => {
   e.stopPropagation();
   openDetail(el.dataset.open);
 });
+
+/* ---------- Per-ticker model track record ---------- */
+function accBlockHtml(title, b, horizonLabel) {
+  if (!b) return '';
+  const s5 = (b['5d']) || {};
+  const s21 = (b['21d']) || {};
+  const cell = (st) => {
+    if (!st.n) return `<span class="text-gray-600">no data</span>`;
+    const tone = st.hit_rate_pct >= 60 ? 'text-emerald-400'
+               : st.hit_rate_pct >= 50 ? 'text-gray-200' : 'text-amber-400';
+    return `<span class="mono ${tone}">${fmt(st.hit_rate_pct, 1)}%</span>
+            <span class="text-gray-600">(${st.hits}/${st.n})</span>`;
+  };
+  return `<div class="bg-[#0a0c0f] rounded-lg p-2.5">
+    <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">${esc(title)}</div>
+    <div class="space-y-1 text-[11px]">
+      <div class="flex items-center justify-between">
+        <span class="text-gray-400">1 week direction</span>${cell(s5)}
+      </div>
+      <div class="flex items-center justify-between">
+        <span class="text-gray-400">1 month direction</span>${cell(s21)}
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderTickerTrackRecord(s) {
+  const acc = state.accuracy && state.accuracy.equity;
+  if (!acc) return '';
+
+  const bt = (acc.by_ticker || {})[s.ticker];
+  if (!bt) return '';
+
+  const live = bt.live || {};
+  const hist = bt.historical || {};
+  const disp = bt.display || {};
+
+  const headline = disp.source === 'UNVERIFIED'
+    ? '<span class="text-gray-500">Not enough resolved history yet</span>'
+    : `<span class="${disp.hit_rate_pct >= 60 ? 'text-emerald-400' : disp.hit_rate_pct >= 50 ? 'text-gray-200' : 'text-amber-400'} mono">${fmt(disp.hit_rate_pct, 1)}%</span>
+       <span class="text-gray-500">of ${disp.n} calls were directionally right at 1 week
+       <span class="text-gray-600">(${disp.source === 'live' ? 'live tracked' : 'historical replay'})</span></span>`;
+
+  return `
+    <div>
+      <h4 class="text-sm font-semibold text-white mb-1">Model Track Record on ${esc(s.ticker)}</h4>
+      <p class="text-[11px] text-gray-400 mb-2 leading-relaxed">${headline}</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        ${accBlockHtml('Live tracked', live)}
+        ${accBlockHtml('Historical walk-forward', hist)}
+      </div>
+      <div class="text-[10px] text-gray-500 leading-relaxed mt-2">
+        Live entries are logged once per trading day and resolved against actual
+        closes. The historical side replays every 5th bar using only data available
+        at that moment — no lookahead. "1 week direction" asks whether the call's
+        direction was right, not whether it beat the market.
+      </div>
+    </div>`;
+}
 
 /* ---------- Detail drawer with full justification ---------- */
 function openDetail(ticker) {
@@ -619,6 +694,8 @@ function openDetail(ticker) {
         price, stop two daily ranges below, target three daily ranges above.
       </div>
     </div>` : ''}
+
+    ${renderTickerTrackRecord(s)}
 
     <div>
       <h4 class="text-sm font-semibold text-white mb-2">Raw measurements</h4>
@@ -1042,8 +1119,16 @@ function drawChart() {
     bottomColor: 'rgba(0,0,0,0)',
     lineWidth: 2,
   });
-  const pts = (s.sparkline || []).map((v, i) => ({ time: 1700000000 + i * 86400, value: v }));
-  series.setData(pts);
+  // Real trading dates. Lightweight Charts accepts 'YYYY-MM-DD' business-day
+  // strings, which also skips weekends correctly instead of inventing days.
+  const dates = s.sparkline_dates || [];
+  const vals = s.sparkline || [];
+  const pts = vals.map((v, i) => ({
+    time: dates[i] || null,
+    value: v,
+  })).filter(pt => pt.time !== null && pt.value !== null && pt.value !== undefined);
+  pts.sort((a, b) => (a.time < b.time ? -1 : a.time > b.time ? 1 : 0));
+  if (pts.length) series.setData(pts);
   chart.timeScale().fitContent();
   // The container may not have its final width at construction time
   // (mobile layout + tab switch). Re-apply once layout settles.
@@ -1081,6 +1166,74 @@ function drawChart() {
 }
 
 /* ---------- News / Audit ---------- */
+/* ---------- System accuracy by rating ---------- */
+function renderAccuracyTable() {
+  const acc = state.accuracy && state.accuracy.equity;
+  if (!acc || !acc.overall) {
+    return `<div class="card rounded-lg p-3 text-[11px] text-gray-500">
+      No accuracy data yet. It appears once the ledger has resolved predictions.</div>`;
+  }
+
+  const order = ['STRONG BUY', 'ACCUMULATE', 'TRIM / SELL', 'AVOID'];
+  const rows = order
+    .map(k => ({ k, b: acc.overall[k] }))
+    .filter(r => r.b);
+
+  if (!rows.length) {
+    return `<div class="card rounded-lg p-3 text-[11px] text-gray-500">
+      No directional ratings recorded yet.</div>`;
+  }
+
+  const cellFor = (b, horizon) => {
+    const st = b && b[horizon];
+    if (!st || !st.n) return `<span class="text-gray-600">—</span>`;
+    const tone = st.hit_rate_pct >= 60 ? 'text-emerald-400'
+               : st.hit_rate_pct >= 50 ? 'text-gray-200' : 'text-amber-400';
+    return `<span class="mono ${tone}">${fmt(st.hit_rate_pct, 1)}%</span>
+            <span class="text-gray-600 text-[10px]">(${st.hits}/${st.n})</span>`;
+  };
+
+  const body = rows.map(({ k, b }) => {
+    const st = sStyle(k);
+    const disp = b.display || {};
+    const srcTag = disp.source === 'UNVERIFIED'
+      ? '<span class="text-gray-600">unverified</span>'
+      : `<span class="text-[9px] px-1 py-0.5 rounded bg-[#0a0c0f] text-gray-500">${disp.source === 'live' ? 'live' : 'hist'}</span>`;
+    return `<tr class="border-t border-[#1f2328]">
+      <td class="py-1.5 pr-2">
+        <span class="text-[10px] px-1.5 py-0.5 rounded ${st.bg} ${st.fg}">${esc(k)}</span>
+        <div class="mt-0.5">${srcTag}</div>
+      </td>
+      <td class="py-1.5 px-1 text-right">${cellFor(b.live, '5d')}</td>
+      <td class="py-1.5 px-1 text-right">${cellFor(b.historical, '5d')}</td>
+      <td class="py-1.5 px-1 text-right">${cellFor(b.historical, '21d')}</td>
+    </tr>`;
+  }).join('');
+
+  return `<div class="card rounded-lg overflow-hidden mt-3">
+    <div class="px-3 py-2 border-b border-[#1f2328]">
+      <div class="text-[11px] font-semibold text-gray-300">System Accuracy by Rating</div>
+      <div class="text-[10px] text-gray-500 mt-0.5">Directional hit rate — did the call's direction prove right?</div>
+    </div>
+    <table class="w-full text-[11px]">
+      <thead>
+        <tr class="text-[9px] uppercase tracking-wide text-gray-500">
+          <th class="text-left px-3 py-1.5 font-medium">Rating</th>
+          <th class="text-right px-1 py-1.5 font-medium">Live 1W</th>
+          <th class="text-right px-1 py-1.5 font-medium">Hist 1W</th>
+          <th class="text-right px-3 py-1.5 font-medium">Hist 1M</th>
+        </tr>
+      </thead>
+      <tbody>${body}</tbody>
+    </table>
+    <div class="px-3 py-2 border-t border-[#1f2328] text-[10px] text-gray-500 leading-relaxed">
+      Live = predictions logged once per trading day, resolved against real closes.
+      Hist = walk-forward replay every 5th bar, indicators from bars 0..t only (no
+      lookahead). Accuracy is direction at 5 (1W) and 21 (1M) trading days.
+    </div>
+  </div>`;
+}
+
 function renderNews() {
   const items = state.news?.items || [];
   const feed = document.getElementById('news-feed');
@@ -1132,6 +1285,7 @@ function renderNews() {
       </div>
       <span class="text-[10px] mono text-gray-400">${fmt(s.score, 2)}</span>
     </div>`).join('')}
+    ${renderAccuracyTable()}
   `;
 }
 

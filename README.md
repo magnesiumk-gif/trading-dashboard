@@ -117,6 +117,62 @@ If Yahoo has no chain for a name on a given run, the entry is left `OPEN` and un
 
 ---
 
+## Per-stock equity accuracy
+
+Two independent measurements, deliberately never blended. Code lives in
+`scripts/equity_accuracy.py`; output lands in `data/accuracy.json` under `equity`.
+
+### Live tracking (`data/prediction_ledger.json`)
+
+Once per trading day, every **directional** rating — `STRONG BUY`, `ACCUMULATE`,
+`TRIM / SELL`, `AVOID` — is logged with its entry price and SPY's price on the same
+date. `WATCH` and `NEUTRAL` are excluded: they make no directional claim, so scoring
+them would be measuring nothing.
+
+Deduplicated by `ticker + signal_date`, so running the pipeline twice in one day
+logs nothing twice.
+
+Each entry resolves against actual closes 5 and 21 **trading** days later. Two
+distinct questions are recorded, because they are not the same thing:
+
+| Field | Question |
+|---|---|
+| `hit_5d` | Did the call's *direction* prove right? (headline accuracy) |
+| `relative_hit_5d` | Did it beat SPY if bullish, lag SPY if bearish? |
+| `beat_spy_5d` | Literal: did the ticker out-return SPY, regardless of call direction |
+
+A bearish call can be directionally right while the stock still beats SPY (a down
+week in a worse market). Keeping both prevents that from being hidden.
+
+### Historical walk-forward replay
+
+Every 5th bar from index 200 to `len(df) - 22`, per ticker. Indicators at bar `t`
+are computed from bars `0..t` only — **zero lookahead** — and the outcome is read
+at `t+5` and `t+21`. This is what the model would have said with only the data
+available at that moment.
+
+The trailing series (RSI, ATR, MACD, moving averages) are precomputed once and
+indexed at `t`. Every value at `t` depends only on bars `<= t`, so this is
+mathematically identical to recomputing on the truncated window, but runs in
+~0.4s for 100 tickers instead of minutes.
+
+### Display rule
+
+`live` once it has **≥ 10** resolved 5-day samples; otherwise `historical` if it has
+**≥ 5**; otherwise `UNVERIFIED` (rendered as `Acc —`, never as a fake 0%). Live can
+also be a lower bound (≥5) — anything below that is noise, not evidence.
+
+### Where it appears
+
+- **Accuracy pill on every signal card** — `Acc 41% (42)`, or `Acc —` when unverified
+- **Model Track Record on [TICKER]** in the detail drawer — live and historical
+  shown as separate blocks, never combined
+- **System Accuracy by Rating** table in *News & Method* — live 1W vs historical
+  1W and 1M, per rating bucket
+
+`accuracy.json` is co-owned: `evaluate_accuracy.py` writes `options_performance`,
+`fetch_market_data.py` writes `equity`. Both load-merge, so neither stomps the other.
+
 ## Configuration
 
 `watchlist.json` — extra tickers plus every tunable:

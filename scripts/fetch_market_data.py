@@ -34,6 +34,7 @@ import requests
 import yfinance as yf
 
 from scoring import score_with_audit
+import equity_accuracy as eqacc
 
 logging.basicConfig(
     level=logging.INFO,
@@ -841,6 +842,97 @@ def pick_strikes(rows: List[Dict], underlying: float, side: str, width: float):
     return long_row, short_row
 
 
+def pick_credit_short(rows: List[Dict], underlying: float, side: str,
+                      pct_min: float = 0.02, pct_max: float = 0.05):
+    """
+    Pick a short strike that is genuinely OTM.
+
+    side="put"  -> short put must sit BELOW the underlying (2%-5% OTM).
+    side="call" -> short call must sit ABOVE the underlying (2%-5% OTM).
+
+    Returns None when no listed strike falls in the OTM band. A short strike
+    at or through the money is not a credit spread worth publishing.
+    """
+    if not rows:
+        return None
+
+    if side == "put":
+        lower = underlying * (1.0 - pct_max)
+        upper = underlying * (1.0 - pct_min)
+        band = [r for r in rows if lower <= r["strike"] <= upper and r["strike"] < underlying]
+        if band:
+            return max(band, key=lambda r: r["strike"])   # nearest to the top of the band
+        below = [r for r in rows if r["strike"] < underlying]
+        return max(below, key=lambda r: r["strike"]) if below else None
+
+    upper = underlying * (1.0 + pct_max)
+    lower = underlying * (1.0 + pct_min)
+    band = [r for r in rows if lower <= r["strike"] <= upper and r["strike"] > underlying]
+    if band:
+        return min(band, key=lambda r: r["strike"])
+    above = [r for r in rows if r["strike"] > underlying]
+    return min(above, key=lambda r: r["strike"]) if above else None
+
+
+def pick_credit_long(rows: List[Dict], short_row: Dict, side: str, width: float):
+    """Wing strike further OTM than the short, at least `width` away."""
+    if side == "put":
+        cands = [r for r in rows if r["strike"] <= short_row["strike"] - width]
+        return max(cands, key=lambda r: r["strike"]) if cands else None
+    cands = [r for r in rows if r["strike"] >= short_row["strike"] + width]
+    return min(cands, key=lambda r: r["strike"]) if cands else None
+
+
+def pick_iron_condor(calls: List[Dict], puts: List[Dict], underlying: float,
+                     atr: float, width: float):
+    """
+    Symmetric-ish condor with strictly ordered strikes and equal wings.
+
+      long_put < short_put < underlying < short_call < long_call
+      both shorts >= max(atr, 3% of price) away
+      (short_put - long_put) == (long_call - short_call)
+
+    Returns (sp, lp, sc, lc) rows or None.
+    """
+    if not calls or not puts:
+        return None
+
+    min_dist = max(atr, underlying * 0.03)
+
+    put_band = [r for r in puts if r["strike"] <= underlying - min_dist]
+    call_band = [r for r in calls if r["strike"] >= underlying + min_dist]
+    if not put_band or not call_band:
+        return None
+
+    short_put = max(put_band, key=lambda r: r["strike"])
+    short_call = min(call_band, key=lambda r: r["strike"])
+
+    # Equal wings: use the tighter of the two natural widths so both exist.
+    put_wing = short_put["strike"] - min(r["strike"] for r in puts)
+    call_wing = max(r["strike"] for r in calls) - short_call["strike"]
+    wing = min(put_wing, call_wing, width)
+    if wing <= 0:
+        return None
+
+    long_put_cands = [r for r in puts if abs((short_put["strike"] - r["strike"]) - wing) < 1e-9]
+    long_call_cands = [r for r in calls if abs((r["strike"] - short_call["strike"]) - wing) < 1e-9]
+    if not long_put_cands or not long_call_cands:
+        return None
+
+    long_put = long_put_cands[0]
+    long_call = long_call_cands[0]
+
+    # Final ordering assertion — never publish a malformed condor.
+    if not (long_put["strike"] < short_put["strike"] < underlying
+            < short_call["strike"] < long_call["strike"]):
+        return None
+    if abs((short_put["strike"] - long_put["strike"])
+           - (long_call["strike"] - short_call["strike"])) > 1e-9:
+        return None
+
+    return short_put, long_put, short_call, long_call
+
+
 def _leg_detail(row: Dict, side: str) -> Dict:
     """side is 'sell' or 'buy'."""
     fill = fill_sell(row) if side == "sell" else fill_buy(row)
@@ -878,7 +970,10 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
     elif trend == "Range / Mean-Reverting":
         strategy = "Iron Condor" if high_iv else "Bull Call Debit Spread"
     elif trend == "Volatility Squeeze":
-        strategy = "Long Call" if score > 0 else "Long Put"
+        # A squeeze only pays off when premium is cheap AND the score is
+        # directional enough to bet on. Otherwise skip entirely.
+        if iv_hv <= 0.95 and abs(score) >= 0.75:
+            strategy = "Long Call" if score > 0 else "Long Put"
     if not strategy:
         return None
 
@@ -924,22 +1019,27 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         breakeven = lo["strike"] + debit
 
     elif strategy == "Bull Put Credit Spread":
-        pick = pick_strikes(puts, price, "put", width)
-        if not pick:
+        short_row = pick_credit_short(puts, price, "put")
+        if not short_row:
             return None
-        lo, hi = pick  # lo = higher (ATM) put, hi = lower put
-        d_short = _leg_detail(lo, "sell")
-        d_long = _leg_detail(hi, "buy")
+        long_row = pick_credit_long(puts, short_row, "put", width)
+        if not long_row:
+            return None
+        # Enforce long_put < short_put < underlying_price
+        if not (long_row["strike"] < short_row["strike"] < price):
+            return None
+        d_short = _leg_detail(short_row, "sell")
+        d_long = _leg_detail(long_row, "buy")
         credit = round(d_short["fill"] - d_long["fill"], 4)
         if credit <= 0:
             return None
-        legs = {"short_put": lo["strike"], "long_put": hi["strike"]}
-        contracts = {"short_put": lo.get("contract_symbol", ""),
-                     "long_put": hi.get("contract_symbol", "")}
+        legs = {"short_put": short_row["strike"], "long_put": long_row["strike"]}
+        contracts = {"short_put": short_row.get("contract_symbol", ""),
+                     "long_put": long_row.get("contract_symbol", "")}
         details = {"short_put": d_short, "long_put": d_long}
         max_profit = credit * 100
-        max_loss = ((lo["strike"] - hi["strike"]) - credit) * 100
-        breakeven = lo["strike"] - credit
+        max_loss = ((short_row["strike"] - long_row["strike"]) - credit) * 100
+        breakeven = short_row["strike"] - credit
 
     elif strategy == "Bear Put Debit Spread":
         pick = pick_strikes(puts, price, "put", width)
@@ -960,22 +1060,27 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         breakeven = lo["strike"] - debit
 
     elif strategy == "Bear Call Credit Spread":
-        pick = pick_strikes(calls, price, "call", width)
-        if not pick:
+        short_row = pick_credit_short(calls, price, "call")
+        if not short_row:
             return None
-        lo, hi = pick
-        d_short = _leg_detail(lo, "sell")
-        d_long = _leg_detail(hi, "buy")
+        long_row = pick_credit_long(calls, short_row, "call", width)
+        if not long_row:
+            return None
+        # Enforce underlying_price < short_call < long_call
+        if not (price < short_row["strike"] < long_row["strike"]):
+            return None
+        d_short = _leg_detail(short_row, "sell")
+        d_long = _leg_detail(long_row, "buy")
         credit = round(d_short["fill"] - d_long["fill"], 4)
         if credit <= 0:
             return None
-        legs = {"short_call": lo["strike"], "long_call": hi["strike"]}
-        contracts = {"short_call": lo.get("contract_symbol", ""),
-                     "long_call": hi.get("contract_symbol", "")}
+        legs = {"short_call": short_row["strike"], "long_call": long_row["strike"]}
+        contracts = {"short_call": short_row.get("contract_symbol", ""),
+                     "long_call": long_row.get("contract_symbol", "")}
         details = {"short_call": d_short, "long_call": d_long}
         max_profit = credit * 100
-        max_loss = ((hi["strike"] - lo["strike"]) - credit) * 100
-        breakeven = lo["strike"] + credit
+        max_loss = ((long_row["strike"] - short_row["strike"]) - credit) * 100
+        breakeven = short_row["strike"] + credit
 
     elif strategy == "Long Call":
         row = min(calls, key=lambda r: abs(r["strike"] - price)) if calls else None
@@ -1006,12 +1111,10 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         breakeven = row["strike"] - debit
 
     else:  # Iron Condor
-        cp = pick_strikes(calls, price, "call", width)
-        pp = pick_strikes(puts, price, "put", width)
-        if not cp or not pp:
+        ic = pick_iron_condor(calls, puts, price, atr, width)
+        if not ic:
             return None
-        cs, cl = cp
-        ps, pl = pp
+        ps, pl, cs, cl = ic
         d_sc = _leg_detail(cs, "sell")
         d_lc = _leg_detail(cl, "buy")
         d_sp = _leg_detail(ps, "sell")
@@ -1033,6 +1136,8 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
                    "short_put": d_sp, "long_put": d_lp}
         call_width = cl["strike"] - cs["strike"]
         put_width = ps["strike"] - pl["strike"]
+        if abs(call_width - put_width) > 1e-9:
+            return None
         max_profit = credit * 100
         max_loss = (max(call_width, put_width) - credit) * 100
         breakeven = f"{ps['strike'] - credit:.2f} / {cs['strike'] + credit:.2f}"
@@ -1254,6 +1359,9 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
         "earnings_date": earnings,
         "news": news,
         "sparkline": [round(float(x), 2) for x in close.tail(60).tolist()],
+        "sparkline_dates": [
+            d.strftime("%Y-%m-%d") for d in close.tail(60).index
+        ],
     }
 
 
@@ -1389,6 +1497,10 @@ def main() -> None:
 
     # ---- options candidates -------------------------------------------
     candidates = [s for s in signals if abs(s["score"]) >= 1.75]
+    # Sort by conviction BEFORE slicing. `signals` is sorted descending by raw
+    # score, so without this the slice is all bullish and high-conviction
+    # bearish setups never reach the options stage.
+    candidates.sort(key=lambda s: abs(s["score"]), reverse=True)
     candidates = candidates[:CFG["max_options_candidates"]]
     logger.info(f"options candidates: {len(candidates)}")
 
@@ -1431,6 +1543,36 @@ def main() -> None:
         f"(dropped {dropped_sector})"
     )
 
+    # ---- equity accuracy: live ledger + causal walk-forward ------------
+    equity_block = None
+    try:
+        ledger_path = os.path.join(DATA_DIR, "prediction_ledger.json")
+        pred_ledger = read_json(ledger_path, {"entries": [], "first_run": None})
+        pred_ledger = eqacc.update_live_ledger(bars, spy_close, signals, pred_ledger)
+        write_json(ledger_path, pred_ledger)
+
+        logger.info("running walk-forward replay")
+        walk = eqacc.compute_walk_forward(bars, spy_close, usable)
+        equity_block = eqacc.summarize(walk, pred_ledger)
+
+        # Join a compact per-ticker summary onto each signal for the UI.
+        by_ticker = equity_block.get("by_ticker", {})
+        for sig in signals:
+            d = by_ticker.get(sig["ticker"], {}).get("display")
+            if d:
+                sig["accuracy"] = {
+                    "label": d.get("label"),
+                    "hit_rate_pct": d.get("hit_rate_pct"),
+                    "n": d.get("n"),
+                    "source": d.get("source"),
+                }
+        logger.info(
+            f"equity accuracy: {len(equity_block.get('by_ticker', {}))} tickers, "
+            f"{len(equity_block.get('overall', {}))} rating buckets"
+        )
+    except Exception as e:
+        logger.exception(f"equity accuracy failed (non-fatal): {e}")
+
     now = datetime.now(timezone.utc).astimezone().isoformat()
 
     write_json(os.path.join(DATA_DIR, "daily_signals.json"), {
@@ -1462,6 +1604,20 @@ def main() -> None:
         "last_updated": now,
         "items": news_feed[:60],
     })
+
+    # accuracy.json is co-owned: evaluate_accuracy.py writes options_performance,
+    # this script writes the equity blocks. Load-merge so neither stomps the other.
+    if equity_block is not None:
+        accuracy_path = os.path.join(DATA_DIR, "accuracy.json")
+        accuracy = read_json(accuracy_path, {})
+        accuracy["equity"] = {
+            "overall": equity_block["overall"],
+            "by_ticker": equity_block["by_ticker"],
+            "method": equity_block["method"],
+            "updated": equity_block["updated"],
+        }
+        accuracy["last_updated"] = now
+        write_json(accuracy_path, accuracy)
 
     logger.info(
         f"Done. signals={len(signals)} setups={len(capped)} news={len(news_feed)} "

@@ -33,11 +33,17 @@ REQUIRED = [
     "quotes.json",
     "sectors.json",
     "options_ledger.json",
+    "prediction_ledger.json",
     "accuracy.json",
 ]
 
 # Ledgers and caches: never deleted, only merged.
-PRESERVED = ["sectors.json", "options_ledger.json", "accuracy.json"]
+PRESERVED = [
+    "sectors.json",
+    "options_ledger.json",
+    "prediction_ledger.json",
+    "accuracy.json",
+]
 
 # Volatile keys that change on every run without carrying information.
 VOLATILE_KEYS = {"last_updated", "updated", "last_run", "last_mark_date"}
@@ -111,6 +117,25 @@ def validate():
     ledger = load_json("options_ledger.json")
     if "entries" not in ledger:
         sys.stderr.write("options_ledger.json missing 'entries'\n")
+        sys.exit(1)
+
+    # The equity prediction ledger is append-only history. If it ever comes back
+    # empty after previously holding rows, that is data loss, not a quiet day.
+    pred = load_json("prediction_ledger.json")
+    if "entries" not in pred:
+        sys.stderr.write("prediction_ledger.json missing 'entries'\n")
+        sys.exit(1)
+    for e in pred["entries"]:
+        for key in ("ticker", "signal", "signal_date", "entry_price"):
+            if key not in e:
+                sys.stderr.write(
+                    f"prediction_ledger entry missing '{key}': {e}\n")
+                sys.exit(1)
+
+    # accuracy.json must keep both halves co-owned by different scripts.
+    acc = load_json("accuracy.json")
+    if not isinstance(acc, dict):
+        sys.stderr.write("accuracy.json is not an object\n")
         sys.exit(1)
 
     sectors = load_json("sectors.json")
