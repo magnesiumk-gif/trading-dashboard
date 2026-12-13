@@ -22,6 +22,13 @@
       "title": "Does Dividend Affirmation Change The Bull Case For American Tower (AMT)?"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-risen-since-sell-031202417.html",
+      "published": 1797131522,
+      "publisher": "Motley Fool",
+      "ticker": "IBM",
+      "title": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common."
+    },
+    {
       "link": "https://finance.yahoo.com/technology/ai/articles/openai-anthropic-ibm-oracle-per-002034389.html",
       "published": 1797121234,
       "publisher": "TIKR",
@@ -34,13 +41,6 @@
       "publisher": "TIKR",
       "ticker": "IBM",
       "title": "Opinion: Demand Goes to Oversupply \u201cWhen One More GPU Is Built Than We Need,\u201d per IBM\u2019s Gary Cohn"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-just-put-30-billion-192202222.html",
-      "published": 1797103322,
-      "publisher": "Motley Fool",
-      "ticker": "IBM",
-      "title": "IBM Just Put a $30 Billion Number on Quantum Computing. Here\u2019s What It Means for Investors."
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/bet-lockheed-martin-holders-made-211235852.html",
@@ -85,6 +85,13 @@
       "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-corporate-breakup-plays-031803738.html",
+      "published": 1797131883,
+      "publisher": "Insider Monkey",
+      "ticker": "CMCSA",
+      "title": "5 Best Corporate Breakup Plays: Upcoming Stock Spinoffs in 2027"
+    },
+    {
       "link": "https://finance.yahoo.com/markets/stocks/articles/20-upside-t-citi-thinks-200621900.html",
       "published": 1797105981,
       "publisher": "TIKR",
@@ -97,13 +104,6 @@
       "publisher": "TIKR",
       "ticker": "CMCSA",
       "title": "Disney Is Up 21% in a Year. Morgan Stanley Sees More Upside"
-    },
-    {
-      "link": "https://finance.yahoo.com/media-advertising/articles/comcast-cuts-2-low-cost-153700375.html",
-      "published": 1797089820,
-      "publisher": "TheStreet",
-      "ticker": "CMCSA",
-      "title": "Comcast cuts 2 low-cost TV and internet plans as prices rise"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/65-old-350-000-hormel-142218479.html",
@@ -421,5 +421,5 @@
       "title": "Opinion: Home Prices Could Fall \u201c30 to 50%\u201d in Places, per a Housing Analyst. Bad News for Home Depot"
     }
   ],
-  "last_updated": "2026-12-13T03:10:02.487313+00:00"
+  "last_updated": "2026-12-12T22:40:33.861483-05:00"
 }
