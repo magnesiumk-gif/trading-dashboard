@@ -1,203 +1,146 @@
 {
-  "last_updated": "2026-12-12T21:44:29.356899-05:00",
-  "count": 7,
+  "candidates_evaluated": 28,
+  "count": 2,
+  "dropped_by_sector_cap": 0,
+  "last_updated": "2026-12-12T22:05:30.191911-05:00",
+  "min_credit_ror": 0.25,
+  "regime": "RISK_OFF",
   "setups": [
     {
-      "ticker": "SPG",
-      "name": "Simon Property Group, Inc.",
-      "strategy": "Long Call",
-      "trend": "Volatility Squeeze",
-      "underlying_price": 227.78,
-      "expiration": "2027-01-15",
-      "dte": 33,
-      "atm_iv": 58.0,
-      "hv30": 18.2,
-      "iv_hv_ratio": 3.19,
-      "legs": {
-        "long_call": 190.0
-      },
-      "net_debit": 38.95,
-      "net_credit": null,
-      "max_profit": null,
-      "max_loss": 3895.0,
-      "breakeven": 228.95,
-      "profit_target": "50% of max profit",
-      "stop_loss": "-40% of debit",
-      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
-      "rationale": [
-        "IV 58.0% vs HV30 18.2% \u2014 premium is rich (IV/HV 3.19)",
-        "Volatility Squeeze on the daily; underlying $227.78"
-      ]
-    },
-    {
-      "ticker": "TGT",
-      "name": "Target Corporation",
-      "strategy": "Bull Put Credit Spread",
-      "trend": "Pullback in Uptrend",
-      "underlying_price": 164.3,
-      "expiration": "2027-01-15",
-      "dte": 33,
-      "atm_iv": 59.4,
-      "hv30": 37.5,
-      "iv_hv_ratio": 1.59,
-      "legs": {
-        "short_put": 165.0,
-        "long_put": 160.0
-      },
-      "net_debit": null,
-      "net_credit": 2.15,
-      "max_profit": 215.0,
-      "max_loss": 285.0,
-      "breakeven": 162.85,
-      "profit_target": "50% of max profit",
-      "stop_loss": "1.75x credit",
-      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
-      "rationale": [
-        "IV 59.4% vs HV30 37.5% \u2014 premium is rich (IV/HV 1.59)",
-        "Pullback in Uptrend on the daily; underlying $164.30"
-      ]
-    },
-    {
-      "ticker": "PFE",
-      "name": "Pfizer Inc.",
-      "strategy": "Iron Condor",
-      "trend": "Range / Mean-Reverting",
-      "underlying_price": 27.82,
-      "expiration": "2027-01-15",
-      "dte": 33,
-      "atm_iv": 29.6,
-      "hv30": 23.2,
-      "iv_hv_ratio": 1.28,
-      "legs": {
-        "short_call": 28.0,
-        "long_call": 30.0,
-        "short_put": 28.0,
-        "long_put": 27.0
-      },
-      "net_debit": null,
-      "net_credit": 1.07,
-      "max_profit": 107.0,
-      "max_loss": 93.0,
-      "breakeven": "26.93 / 29.07",
-      "profit_target": "50% of max profit",
-      "stop_loss": "1.75x credit",
-      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
-      "rationale": [
-        "IV 29.6% vs HV30 23.2% \u2014 premium is rich (IV/HV 1.28)",
-        "Range / Mean-Reverting on the daily; underlying $27.82"
-      ]
-    },
-    {
-      "ticker": "WMT",
-      "name": "Walmart Inc.",
-      "strategy": "Bull Put Credit Spread",
-      "trend": "Pullback in Uptrend",
-      "underlying_price": 124.17,
-      "expiration": "2027-01-15",
-      "dte": 33,
-      "atm_iv": 27.0,
-      "hv30": 23.1,
-      "iv_hv_ratio": 1.17,
-      "legs": {
-        "short_put": 125.0,
-        "long_put": 120.0
-      },
-      "net_debit": null,
-      "net_credit": 1.98,
-      "max_profit": 198.0,
-      "max_loss": 302.0,
-      "breakeven": 123.02,
-      "profit_target": "50% of max profit",
-      "stop_loss": "1.75x credit",
-      "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
-      "rationale": [
-        "IV 27.0% vs HV30 23.1% \u2014 premium is rich (IV/HV 1.17)",
-        "Pullback in Uptrend on the daily; underlying $124.17"
-      ]
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
-      "strategy": "Bull Call Debit Spread",
-      "trend": "Uptrend (developing)",
-      "underlying_price": 687.34,
-      "expiration": "2026-12-24",
-      "dte": 11,
       "atm_iv": 46.2,
+      "avg_spread_pct": 6.5,
+      "breakeven": 696.06,
+      "contracts": {
+        "long_call": "META261224C00685000",
+        "short_call": "META261224C00710000"
+      },
+      "dte": 11,
+      "earnings_date": "2027-01-27",
+      "earnings_source": "yahoo",
+      "earnings_warning": false,
+      "entry_fill": 11.0625,
+      "ex_div_warning": null,
+      "expiration": "2026-12-24",
       "hv30": 46.5,
+      "is_credit": false,
       "iv_hv_ratio": 0.99,
+      "leg_details": {
+        "long_call": {
+          "ask": 24.1,
+          "bid": 22.8,
+          "contract_symbol": "META261224C00685000",
+          "fill": 23.645,
+          "mid": 23.45,
+          "side": "buy",
+          "strike": 685.0
+        },
+        "short_call": {
+          "ask": 13.2,
+          "bid": 12.25,
+          "contract_symbol": "META261224C00710000",
+          "fill": 12.5825,
+          "mid": 12.725,
+          "side": "sell",
+          "strike": 710.0
+        }
+      },
       "legs": {
         "long_call": 685.0,
         "short_call": 710.0
       },
-      "net_debit": 10.73,
+      "max_loss": 1106.25,
+      "max_profit": 1393.75,
+      "mid_price": 10.725,
+      "name": "Meta Platforms, Inc.",
       "net_credit": null,
-      "max_profit": 1427.0,
-      "max_loss": 1073.0,
-      "breakeven": 695.73,
-      "profit_target": "50% of max profit",
-      "stop_loss": "-40% of debit",
-      "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
+      "net_debit": 11.0625,
+      "profit_target": "+50% of debit",
       "rationale": [
-        "IV 46.2% roughly in line with HV30 46.5%",
-        "Uptrend (developing) on the daily; underlying $687.34"
-      ]
+        "Implied volatility 46.2% roughly matches recent actual 46.5%",
+        "Uptrend (developing) on the daily chart; underlying $687.34",
+        "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
+      ],
+      "regime_at_entry": "RISK_OFF",
+      "ror": 1.2599,
+      "score": 2.0,
+      "sector": "Communication Services",
+      "signal_date": "2026-12-12",
+      "stop_loss": "-40% of debit",
+      "strategy": "Bull Call Debit Spread",
+      "ticker": "META",
+      "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
+      "trend": "Uptrend (developing)",
+      "underlying_price": 687.34
     },
     {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc.",
-      "strategy": "Bull Call Debit Spread",
-      "trend": "Uptrend (developing)",
-      "underlying_price": 117.58,
-      "expiration": "2027-01-15",
-      "dte": 33,
       "atm_iv": 41.0,
+      "avg_spread_pct": 8.78,
+      "breakeven": 123.1,
+      "contracts": {
+        "long_call": "CSCO270115C00120000",
+        "short_call": "CSCO270115C00130000"
+      },
+      "dte": 33,
+      "earnings_date": "2027-02-10",
+      "earnings_source": "yahoo",
+      "earnings_warning": false,
+      "entry_fill": 3.101,
+      "ex_div_warning": null,
+      "expiration": "2027-01-15",
       "hv30": 57.6,
+      "is_credit": false,
       "iv_hv_ratio": 0.71,
+      "leg_details": {
+        "long_call": {
+          "ask": 4.8,
+          "bid": 4.4,
+          "contract_symbol": "CSCO270115C00120000",
+          "fill": 4.66,
+          "mid": 4.6,
+          "side": "buy",
+          "strike": 120.0
+        },
+        "short_call": {
+          "ask": 1.65,
+          "bid": 1.51,
+          "contract_symbol": "CSCO270115C00130000",
+          "fill": 1.559,
+          "mid": 1.58,
+          "side": "sell",
+          "strike": 130.0
+        }
+      },
       "legs": {
         "long_call": 120.0,
         "short_call": 130.0
       },
-      "net_debit": 3.02,
+      "max_loss": 310.1,
+      "max_profit": 689.9,
+      "mid_price": 3.02,
+      "name": "Cisco Systems, Inc.",
       "net_credit": null,
-      "max_profit": 698.0,
-      "max_loss": 302.0,
-      "breakeven": 123.02,
-      "profit_target": "50% of max profit",
+      "net_debit": 3.101,
+      "profit_target": "+50% of debit",
+      "rationale": [
+        "Implied volatility 41.0% vs recent actual 57.6% \u2014 options are cheap (ratio 0.71)",
+        "Uptrend (developing) on the daily chart; underlying $117.58",
+        "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
+      ],
+      "regime_at_entry": "RISK_OFF",
+      "ror": 2.2248,
+      "score": 2.0,
+      "sector": "Technology",
+      "signal_date": "2026-12-12",
       "stop_loss": "-40% of debit",
+      "strategy": "Bull Call Debit Spread",
+      "ticker": "CSCO",
       "time_exit": "Close/roll at 3 DTE (exp 2027-01-15)",
-      "rationale": [
-        "IV 41.0% vs HV30 57.6% \u2014 premium is cheap (IV/HV 0.71)",
-        "Uptrend (developing) on the daily; underlying $117.58"
-      ]
-    },
-    {
-      "ticker": "INTC",
-      "name": "Intel Corporation",
-      "strategy": "Bear Put Debit Spread",
-      "trend": "Breakdown",
-      "underlying_price": 54.65,
-      "expiration": "2026-12-24",
-      "dte": 11,
-      "atm_iv": 81.3,
-      "hv30": 135.1,
-      "iv_hv_ratio": 0.6,
-      "legs": {
-        "long_put": 55.0,
-        "short_put": 51.0
-      },
-      "net_debit": 1.67,
-      "net_credit": null,
-      "max_profit": 233.0,
-      "max_loss": 167.0,
-      "breakeven": 53.33,
-      "profit_target": "50% of max profit",
-      "stop_loss": "-40% of debit",
-      "time_exit": "Close/roll at 3 DTE (exp 2026-12-24)",
-      "rationale": [
-        "IV 81.3% vs HV30 135.1% \u2014 premium is cheap (IV/HV 0.60)",
-        "Breakdown on the daily; underlying $54.65"
-      ]
+      "trend": "Uptrend (developing)",
+      "underlying_price": 117.58
     }
-  ]
+  ],
+  "slippage_pct_from_mid": 0.3,
+  "suppressed_by_earnings": 0,
+  "suppressed_by_regime": 16,
+  "suppressed_by_ror": 0
 }

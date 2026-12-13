@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:45:01.280956+00:00",
+  "updated": "2026-12-13T03:05:57.939366+00:00",
   "count": 105,
   "failed": [],
   "quotes": {
@@ -21,16 +21,6 @@
       "day_high": 282.74,
       "day_low": 272.4,
       "day_volume": 8821554,
-      "quote_time": "2026-12-11T21:00:03+00:00"
-    },
-    "GD": {
-      "price": 372.24,
-      "previous_close": 377.08,
-      "change": -4.84,
-      "change_pct": -1.28,
-      "day_high": 377.08,
-      "day_low": 371.34,
-      "day_volume": 1167657,
       "quote_time": "2026-12-11T21:00:03+00:00"
     },
     "LMT": {
@@ -93,16 +83,6 @@
       "day_volume": 1961577,
       "quote_time": "2026-12-11T21:00:02+00:00"
     },
-    "BKNG": {
-      "price": 155.47,
-      "previous_close": 151.16,
-      "change": 4.31,
-      "change_pct": 2.85,
-      "day_high": 158.91,
-      "day_low": 153.99,
-      "day_volume": 8960349,
-      "quote_time": "2026-12-11T21:00:01+00:00"
-    },
     "MA": {
       "price": 661.33,
       "previous_close": 663.34,
@@ -132,6 +112,16 @@
       "day_low": 131.54,
       "day_volume": 8652913,
       "quote_time": "2026-12-11T21:02:45+00:00"
+    },
+    "GD": {
+      "price": 372.24,
+      "previous_close": 377.08,
+      "change": -4.84,
+      "change_pct": -1.28,
+      "day_high": 377.08,
+      "day_low": 371.34,
+      "day_volume": 1167657,
+      "quote_time": "2026-12-11T21:00:03+00:00"
     },
     "GE": {
       "price": 346.19,
@@ -213,16 +203,6 @@
       "day_volume": 2957049,
       "quote_time": "2026-12-11T21:01:55+00:00"
     },
-    "MCD": {
-      "price": 283.78,
-      "previous_close": 283.32,
-      "change": 0.46,
-      "change_pct": 0.16,
-      "day_high": 287.39,
-      "day_low": 283.77,
-      "day_volume": 3827792,
-      "quote_time": "2026-12-11T21:00:02+00:00"
-    },
     "MMM": {
       "price": 186.55,
       "previous_close": 184.46,
@@ -232,16 +212,6 @@
       "day_low": 184.41,
       "day_volume": 3363897,
       "quote_time": "2026-12-11T21:02:40+00:00"
-    },
-    "UPS": {
-      "price": 109.63,
-      "previous_close": 109.23,
-      "change": 0.4,
-      "change_pct": 0.37,
-      "day_high": 111.68,
-      "day_low": 108.5,
-      "day_volume": 4373220,
-      "quote_time": "2026-12-11T21:02:02+00:00"
     },
     "CSCO": {
       "price": 117.58,
@@ -283,6 +253,26 @@
       "day_volume": 2895762,
       "quote_time": "2026-12-11T21:02:00+00:00"
     },
+    "UPS": {
+      "price": 109.63,
+      "previous_close": 109.23,
+      "change": 0.4,
+      "change_pct": 0.37,
+      "day_high": 111.68,
+      "day_low": 108.5,
+      "day_volume": 4373220,
+      "quote_time": "2026-12-11T21:02:02+00:00"
+    },
+    "BKNG": {
+      "price": 155.47,
+      "previous_close": 151.16,
+      "change": 4.31,
+      "change_pct": 2.85,
+      "day_high": 158.91,
+      "day_low": 153.99,
+      "day_volume": 8960349,
+      "quote_time": "2026-12-11T21:00:01+00:00"
+    },
     "CL": {
       "price": 96.65,
       "previous_close": 98.18,
@@ -292,16 +282,6 @@
       "day_low": 96.41,
       "day_volume": 7536544,
       "quote_time": "2026-12-11T21:00:02+00:00"
-    },
-    "COST": {
-      "price": 1048.88,
-      "previous_close": 1066.32,
-      "change": -17.44,
-      "change_pct": -1.64,
-      "day_high": 1072.98,
-      "day_low": 1048.02,
-      "day_volume": 2457006,
-      "quote_time": "2026-12-11T21:00:01+00:00"
     },
     "GILD": {
       "price": 166.23,
@@ -323,6 +303,16 @@
       "day_volume": 13777965,
       "quote_time": "2026-12-11T21:00:03+00:00"
     },
+    "MCD": {
+      "price": 283.78,
+      "previous_close": 283.32,
+      "change": 0.46,
+      "change_pct": 0.16,
+      "day_high": 287.39,
+      "day_low": 283.77,
+      "day_volume": 3827792,
+      "quote_time": "2026-12-11T21:00:02+00:00"
+    },
     "MRK": {
       "price": 139.17,
       "previous_close": 139.48,
@@ -332,16 +322,6 @@
       "day_low": 139.02,
       "day_volume": 7756460,
       "quote_time": "2026-12-11T21:02:04+00:00"
-    },
-    "SPG": {
-      "price": 227.78,
-      "previous_close": 226.16,
-      "change": 1.62,
-      "change_pct": 0.72,
-      "day_high": 230.83,
-      "day_low": 226.2,
-      "day_volume": 1807523,
-      "quote_time": "2026-12-11T21:00:02+00:00"
     },
     "TGT": {
       "price": 164.3,
@@ -362,16 +342,6 @@
       "day_low": 173.11,
       "day_volume": 18593241,
       "quote_time": "2026-12-11T21:00:01+00:00"
-    },
-    "SO": {
-      "price": 92.47,
-      "previous_close": 93.93,
-      "change": -1.46,
-      "change_pct": -1.55,
-      "day_high": 94.58,
-      "day_low": 92.33,
-      "day_volume": 6770481,
-      "quote_time": "2026-12-11T21:01:33+00:00"
     },
     "AAPL": {
       "price": 338.65,
@@ -403,16 +373,6 @@
       "day_volume": 5499445,
       "quote_time": "2026-12-11T21:00:25+00:00"
     },
-    "KO": {
-      "price": 94.18,
-      "previous_close": 95.18,
-      "change": -1.0,
-      "change_pct": -1.05,
-      "day_high": 95.65,
-      "day_low": 94.14,
-      "day_volume": 14834418,
-      "quote_time": "2026-12-11T21:00:03+00:00"
-    },
     "PFE": {
       "price": 27.82,
       "previous_close": 28.05,
@@ -422,6 +382,16 @@
       "day_low": 27.81,
       "day_volume": 28033593,
       "quote_time": "2026-12-11T21:01:23+00:00"
+    },
+    "SPG": {
+      "price": 227.78,
+      "previous_close": 226.16,
+      "change": 1.62,
+      "change_pct": 0.72,
+      "day_high": 230.83,
+      "day_low": 226.2,
+      "day_volume": 1807523,
+      "quote_time": "2026-12-11T21:00:02+00:00"
     },
     "WMT": {
       "price": 124.17,
@@ -443,15 +413,15 @@
       "day_volume": 60400300,
       "quote_time": "2026-12-11T21:00:00+00:00"
     },
-    "CVX": {
-      "price": 198.47,
-      "previous_close": 210.08,
-      "change": -11.61,
-      "change_pct": -5.53,
-      "day_high": 202.16,
-      "day_low": 198.09,
-      "day_volume": 10756134,
-      "quote_time": "2026-12-11T21:02:53+00:00"
+    "KO": {
+      "price": 94.18,
+      "previous_close": 95.18,
+      "change": -1.0,
+      "change_pct": -1.05,
+      "day_high": 95.65,
+      "day_low": 94.14,
+      "day_volume": 14834418,
+      "quote_time": "2026-12-11T21:00:03+00:00"
     },
     "MDLZ": {
       "price": 64.59,
@@ -533,6 +503,16 @@
       "day_volume": 9844324,
       "quote_time": "2026-12-11T21:00:03+00:00"
     },
+    "COST": {
+      "price": 1048.88,
+      "previous_close": 1066.32,
+      "change": -17.44,
+      "change_pct": -1.64,
+      "day_high": 1072.98,
+      "day_low": 1048.02,
+      "day_volume": 2457006,
+      "quote_time": "2026-12-11T21:00:01+00:00"
+    },
     "DE": {
       "price": 629.22,
       "previous_close": 634.52,
@@ -582,16 +562,6 @@
       "day_low": 75.39,
       "day_volume": 8120404,
       "quote_time": "2026-12-11T21:00:02+00:00"
-    },
-    "SCHW": {
-      "price": 90.36,
-      "previous_close": 92.46,
-      "change": -2.1,
-      "change_pct": -2.27,
-      "day_high": 92.33,
-      "day_low": 90.26,
-      "day_volume": 13607583,
-      "quote_time": "2026-12-11T21:00:58+00:00"
     },
     "UNP": {
       "price": 286.6,
@@ -653,16 +623,6 @@
       "day_volume": 10486988,
       "quote_time": "2026-12-11T21:00:02+00:00"
     },
-    "SBUX": {
-      "price": 102.76,
-      "previous_close": 104.19,
-      "change": -1.43,
-      "change_pct": -1.37,
-      "day_high": 105.28,
-      "day_low": 102.59,
-      "day_volume": 7508084,
-      "quote_time": "2026-12-11T21:00:01+00:00"
-    },
     "UNH": {
       "price": 341.69,
       "previous_close": 346.02,
@@ -672,6 +632,16 @@
       "day_low": 339.9,
       "day_volume": 7333256,
       "quote_time": "2026-12-11T21:00:03+00:00"
+    },
+    "SO": {
+      "price": 92.47,
+      "previous_close": 93.93,
+      "change": -1.46,
+      "change_pct": -1.55,
+      "day_high": 94.58,
+      "day_low": 92.33,
+      "day_volume": 6770481,
+      "quote_time": "2026-12-11T21:01:33+00:00"
     },
     "CVS": {
       "price": 80.16,
@@ -693,15 +663,15 @@
       "day_volume": 42481725,
       "quote_time": "2026-12-11T21:00:00+00:00"
     },
-    "MET": {
-      "price": 88.72,
-      "previous_close": 91.56,
-      "change": -2.84,
-      "change_pct": -3.1,
-      "day_high": 91.19,
-      "day_low": 88.5,
-      "day_volume": 5911997,
-      "quote_time": "2026-12-11T21:00:02+00:00"
+    "SBUX": {
+      "price": 102.76,
+      "previous_close": 104.19,
+      "change": -1.43,
+      "change_pct": -1.37,
+      "day_high": 105.28,
+      "day_low": 102.59,
+      "day_volume": 7508084,
+      "quote_time": "2026-12-11T21:00:01+00:00"
     },
     "TSLA": {
       "price": 349.17,
@@ -743,6 +713,16 @@
       "day_volume": 17289018,
       "quote_time": "2026-12-11T21:00:02+00:00"
     },
+    "SCHW": {
+      "price": 90.36,
+      "previous_close": 92.46,
+      "change": -2.1,
+      "change_pct": -2.27,
+      "day_high": 92.33,
+      "day_low": 90.26,
+      "day_volume": 13607583,
+      "quote_time": "2026-12-11T21:00:58+00:00"
+    },
     "AXP": {
       "price": 300.52,
       "previous_close": 302.18,
@@ -753,15 +733,15 @@
       "day_volume": 2755359,
       "quote_time": "2026-12-11T21:01:17+00:00"
     },
-    "EXC": {
-      "price": 43.6,
-      "previous_close": 44.44,
-      "change": -0.84,
-      "change_pct": -1.89,
-      "day_high": 44.73,
-      "day_low": 43.58,
-      "day_volume": 8316738,
-      "quote_time": "2026-12-11T21:00:01+00:00"
+    "CVX": {
+      "price": 198.47,
+      "previous_close": 210.08,
+      "change": -11.61,
+      "change_pct": -5.53,
+      "day_high": 202.16,
+      "day_low": 198.09,
+      "day_volume": 10756134,
+      "quote_time": "2026-12-11T21:02:53+00:00"
     },
     "FDX": {
       "price": 297.66,
@@ -793,16 +773,6 @@
       "day_volume": 7854106,
       "quote_time": "2026-12-11T21:00:02+00:00"
     },
-    "PEP": {
-      "price": 133.97,
-      "previous_close": 134.17,
-      "change": -0.2,
-      "change_pct": -0.15,
-      "day_high": 135.5,
-      "day_low": 133.89,
-      "day_volume": 9056712,
-      "quote_time": "2026-12-11T21:00:00+00:00"
-    },
     "PM": {
       "price": 179.46,
       "previous_close": 181.91,
@@ -813,16 +783,6 @@
       "day_volume": 6480004,
       "quote_time": "2026-12-11T21:00:03+00:00"
     },
-    "XOM": {
-      "price": 152.54,
-      "previous_close": 161.01,
-      "change": -8.47,
-      "change_pct": -5.26,
-      "day_high": 154.75,
-      "day_low": 152.26,
-      "day_volume": 18715846,
-      "quote_time": "2026-12-11T21:02:57+00:00"
-    },
     "AIG": {
       "price": 74.5,
       "previous_close": 75.69,
@@ -832,6 +792,16 @@
       "day_low": 74.35,
       "day_volume": 4936129,
       "quote_time": "2026-12-11T21:00:03+00:00"
+    },
+    "EXC": {
+      "price": 43.6,
+      "previous_close": 44.44,
+      "change": -0.84,
+      "change_pct": -1.89,
+      "day_high": 44.73,
+      "day_low": 43.58,
+      "day_volume": 8316738,
+      "quote_time": "2026-12-11T21:00:01+00:00"
     },
     "NEE": {
       "price": 80.04,
@@ -853,15 +823,15 @@
       "day_volume": 9022229,
       "quote_time": "2026-12-11T21:00:00+00:00"
     },
-    "WFC": {
-      "price": 75.61,
-      "previous_close": 76.81,
-      "change": -1.2,
-      "change_pct": -1.56,
-      "day_high": 77.18,
-      "day_low": 75.54,
-      "day_volume": 13442523,
-      "quote_time": "2026-12-11T21:03:24+00:00"
+    "XOM": {
+      "price": 152.54,
+      "previous_close": 161.01,
+      "change": -8.47,
+      "change_pct": -5.26,
+      "day_high": 154.75,
+      "day_low": 152.26,
+      "day_volume": 18715846,
+      "quote_time": "2026-12-11T21:02:57+00:00"
     },
     "AMD": {
       "price": 420.28,
@@ -923,6 +893,16 @@
       "day_volume": 25681537,
       "quote_time": "2026-12-11T21:00:01+00:00"
     },
+    "PEP": {
+      "price": 133.97,
+      "previous_close": 134.17,
+      "change": -0.2,
+      "change_pct": -0.15,
+      "day_high": 135.5,
+      "day_low": 133.89,
+      "day_volume": 9056712,
+      "quote_time": "2026-12-11T21:00:00+00:00"
+    },
     "QCOM": {
       "price": 155.65,
       "previous_close": 151.96,
@@ -932,6 +912,16 @@
       "day_low": 151.62,
       "day_volume": 7741986,
       "quote_time": "2026-12-11T21:00:00+00:00"
+    },
+    "WFC": {
+      "price": 75.61,
+      "previous_close": 76.81,
+      "change": -1.2,
+      "change_pct": -1.56,
+      "day_high": 77.18,
+      "day_low": 75.54,
+      "day_volume": 13442523,
+      "quote_time": "2026-12-11T21:03:24+00:00"
     },
     "ADBE": {
       "price": 207.89,
@@ -952,6 +942,16 @@
       "day_low": 163.75,
       "day_volume": 10457230,
       "quote_time": "2026-12-11T21:00:03+00:00"
+    },
+    "MET": {
+      "price": 88.72,
+      "previous_close": 91.56,
+      "change": -2.84,
+      "change_pct": -3.1,
+      "day_high": 91.19,
+      "day_low": 88.5,
+      "day_volume": 5911997,
+      "quote_time": "2026-12-11T21:00:02+00:00"
     },
     "NVDA": {
       "price": 127.53,
