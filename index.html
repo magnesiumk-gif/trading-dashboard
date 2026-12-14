@@ -97,6 +97,7 @@
       <button data-tab="options" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Options Ideas</span><span class="sm:hidden">Options</span></button>
       <button data-tab="positions" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">My Positions</span><span class="sm:hidden">Mine</span></button>
       <button data-tab="charts" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Charts</span><span class="sm:hidden">Charts</span></button>
+      <button data-tab="accuracy" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Track Record</span><span class="sm:hidden">Accuracy</span></button>
       <button data-tab="news" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">News &amp; Method</span><span class="sm:hidden">News</span></button>
     </div>
   </nav>
@@ -162,6 +163,19 @@
   </section>
 
   <!-- NEWS -->
+  <section id="panel-accuracy" class="panel hidden">
+    <div class="mb-4">
+      <h2 class="text-lg font-semibold text-white">Track Record: Recommendations vs Reality</h2>
+      <p class="text-xs text-gray-500">
+        What the site projected, and what the stock actually did. Every directional
+        rating is logged with its published target price and checked daily against
+        the real closing price.
+      </p>
+    </div>
+    <div id="accuracy-summary" class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4"></div>
+    <div id="accuracy-table" class="space-y-2"></div>
+  </section>
+
   <section id="panel-news" class="panel hidden">
     <div class="grid grid-cols-1 xl:grid-cols-3 gap-4">
       <div class="xl:col-span-2">
@@ -744,6 +758,53 @@ function renderCompanyAbout(s) {
     </div>`;
 }
 
+/* ---------- Drawer: projection vs reality for this ticker ---------- */
+function renderProjectionBlock(s) {
+  const acc = state.accuracy && state.accuracy.equity;
+  if (!acc || !acc.projections) return '';
+
+  const rows = acc.projections.filter(p => p.ticker === s.ticker);
+  if (!rows.length) return '';
+
+  const fmtPct = (v) => (v === null || v === undefined) ? '—' : `${v >= 0 ? '+' : ''}${fmt(v, 1)}%`;
+
+  return `
+    <div class="pt-3 border-t border-[#1f2328]">
+      <h4 class="text-sm font-semibold text-white mb-2">Projection vs Reality</h4>
+      <div class="space-y-2">
+        ${rows.slice(0, 3).map(p => {
+          const dirUp = p.direction === 'up';
+          const prog = p.pct_to_target;
+          const barW = Math.max(0, Math.min(100, prog === null ? 0 : prog));
+          const barCls = p.reached_target || (prog !== null && prog >= 100)
+            ? 'bg-emerald-500' : (prog !== null && prog > 0) ? 'bg-blue-500' : 'bg-amber-500';
+          return `<div class="bg-[#0a0c0f] rounded-lg p-2.5">
+            <div class="flex items-center justify-between text-[11px] mb-1.5">
+              <span class="text-gray-400">Logged ${esc(p.signal_date || '')}</span>
+              <span class="px-1.5 py-0.5 rounded text-[9px] font-bold ${sStyle(p.signal).bg} ${sStyle(p.signal).fg}">${esc(p.signal)}</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-[10px] text-center mb-2">
+              <div><div class="text-gray-500">Entry</div><div class="mono text-gray-200">$${fmt(p.entry_price)}</div></div>
+              <div><div class="text-gray-500">Projected</div><div class="mono ${dirUp ? 'text-emerald-400' : 'text-red-400'}">${dirUp ? '↑' : '↓'} $${fmt(p.target_price)}</div></div>
+              <div><div class="text-gray-500">Real now</div><div class="mono text-white">${p.last_price !== null ? '$' + fmt(p.last_price) : '—'}</div></div>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="flex-1 h-2 bg-[#0f1216] rounded overflow-hidden"><div class="${barCls} h-full" style="width:${barW}%"></div></div>
+              <span class="mono text-[10px] text-gray-400 w-14 text-right">${prog === null ? '—' : fmt(prog, 0) + '%'}</span>
+            </div>
+            <div class="text-[10px] mt-1 ${p.reached_target ? 'text-emerald-400' : 'text-gray-500'}">
+              ${p.reached_target ? 'Target reached' : (prog !== null ? fmt(Math.abs(prog), 0) + '% of the way to target' : 'awaiting a daily mark')}
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+      <div class="text-[10px] text-gray-500 leading-relaxed mt-2">
+        Projected = published target (entry ± 3×ATR). Real now = latest close.
+        Progress is measured daily from entry toward that target.
+      </div>
+    </div>`;
+}
+
 function openDetail(ticker) {
   if (!ticker) return;
   const s = (state.signals?.signals || []).find(x => x.ticker === ticker);
@@ -851,6 +912,8 @@ function openDetail(ticker) {
     </div>
 
     ${renderCompanyAbout(s)}
+
+    ${renderProjectionBlock(s)}
 
     ${s.entry_zone && s.entry_zone.low > 0 ? `
     <div>
@@ -1482,6 +1545,125 @@ function drawChart() {
 
 /* ---------- News / Audit ---------- */
 /* ---------- System accuracy by rating ---------- */
+/* ---------- Track Record tab: projections vs reality ---------- */
+function renderAccuracyTab() {
+  const el = document.getElementById('accuracy-table');
+  const sum = document.getElementById('accuracy-summary');
+  const acc = state.accuracy && state.accuracy.equity;
+  if (!el) return;
+
+  if (!acc || !acc.projections || !acc.projections.length) {
+    el.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500">
+      No projections logged yet. Every directional rating gets a target price the
+      next time the pipeline runs.</div>`;
+    if (sum) sum.innerHTML = '';
+    return;
+  }
+
+  const projs = acc.projections;
+
+  // ---- summary strip ----
+  const overall = acc.overall || {};
+  const agg = { 5: {n: 0, hits: 0, th: 0, tn: 0}, 21: {n: 0, hits: 0, th: 0, tn: 0} };
+  Object.values(overall).forEach(b => {
+    [5, 21].forEach(h => {
+      const st = ((b.live || {})[`${h}d`]) || {};
+      agg[h].n += st.n || 0;
+      agg[h].hits += st.hits || 0;
+      agg[h].th += st.target_hits || 0;
+      agg[h].tn += st.target_n || 0;
+    });
+  });
+
+  const active = projs.filter(p => p.last_price !== null).length;
+  const reached = projs.filter(p => p.reached_target).length;
+
+  if (sum) {
+    const tile = (label, value, sub, cls) => `
+      <div class="card rounded-lg p-3">
+        <div class="text-[9px] uppercase tracking-wide text-gray-500">${label}</div>
+        <div class="text-xl font-bold mono ${cls || 'text-gray-100'}">${value}</div>
+        <div class="text-[10px] text-gray-500">${sub}</div>
+      </div>`;
+    sum.innerHTML = [
+      tile('Tracking', projs.length, 'logged projections', 'text-gray-100'),
+      tile('Targets reached', reached, `of ${active} with a live mark`, reached ? 'text-emerald-400' : 'text-gray-100'),
+      tile('Target hit rate (5d)', agg[5].tn ? `${(agg[5].th / agg[5].tn * 100).toFixed(1)}%` : '—',
+           agg[5].tn ? `${agg[5].th} of ${agg[5].tn} resolved` : 'awaiting resolutions'),
+      tile('Direction hit rate (5d)', agg[5].n ? `${(agg[5].hits / agg[5].n * 100).toFixed(1)}%` : '—',
+           agg[5].n ? `${agg[5].hits} of ${agg[5].n} resolved` : 'awaiting resolutions'),
+    ].join('');
+  }
+
+  // ---- table rows ----
+  const fmtPct = (v) => (v === null || v === undefined) ? '—' : `${v >= 0 ? '+' : ''}${fmt(v, 1)}%`;
+
+  el.innerHTML = `
+    <div class="card rounded-lg overflow-hidden">
+      <div class="hidden md:flex items-center gap-2 px-3 py-2 border-b border-[#1f2328] text-[9px] uppercase tracking-wide text-gray-500">
+        <span class="w-14">Ticker</span>
+        <span class="w-24">Rating</span>
+        <span class="w-28 text-right">Entry</span>
+        <span class="w-28 text-right">Projected</span>
+        <span class="w-28 text-right">Real now</span>
+        <span class="flex-1">Progress to target</span>
+        <span class="w-24 text-right">Status</span>
+      </div>
+      <div class="divide-y divide-[#1f2328]">
+        ${projs.map((p, i) => {
+          const dirUp = p.direction === 'up';
+          const st = sStyle(p.signal);
+          const prog = p.pct_to_target;
+          const barW = Math.max(0, Math.min(100, prog === null ? 0 : prog));
+          const barCls = p.reached_target || (prog !== null && prog >= 100)
+            ? 'bg-emerald-500'
+            : (prog !== null && prog > 0) ? 'bg-blue-500' : 'bg-amber-500';
+          const statusHtml = p.reached_target
+            ? '<span class="text-emerald-400 font-semibold">TARGET HIT</span>'
+            : (p.target_hit_5d === true) ? '<span class="text-emerald-400">hit in 1W</span>'
+            : (p.target_hit_21d === true) ? '<span class="text-emerald-400">hit in 1M</span>'
+            : (p.hit_5d === false) ? '<span class="text-red-400">wrong dir</span>'
+            : (p.hit_5d === true) ? '<span class="text-gray-300">direction ok</span>'
+            : '<span class="text-gray-500">pending</span>';
+
+          return `<div class="px-3 py-2.5 hover:bg-[#0f1216] transition">
+            <div class="flex flex-wrap md:flex-nowrap items-center gap-2">
+              <span class="w-20 md:w-14 shrink-0 text-[13px] font-semibold text-white cursor-pointer underline decoration-dotted decoration-gray-600 underline-offset-4" data-open="${esc(p.ticker)}">${esc(p.ticker)}</span>
+              <span class="w-28 md:w-24 shrink-0"><span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(p.signal)}</span></span>
+              <span class="w-24 md:w-28 shrink-0 md:text-right mono text-[12px] text-gray-300">$${fmt(p.entry_price)}</span>
+              <span class="w-24 md:w-28 shrink-0 md:text-right mono text-[12px] ${dirUp ? 'text-emerald-400' : 'text-red-400'}">${dirUp ? '↑' : '↓'} $${fmt(p.target_price)}</span>
+              <span class="w-24 md:w-28 shrink-0 md:text-right mono text-[12px] text-white">${p.last_price !== null ? '$' + fmt(p.last_price) : '—'}</span>
+              <span class="flex-1 min-w-[140px]">
+                <div class="flex items-center gap-2">
+                  <div class="flex-1 h-2 bg-[#0a0c0f] rounded overflow-hidden">
+                    <div class="${barCls} h-full" style="width:${barW}%"></div>
+                  </div>
+                  <span class="w-12 text-right mono text-[10px] text-gray-400">${prog === null ? '—' : fmt(prog, 0) + '%'}</span>
+                </div>
+              </span>
+              <span class="w-28 shrink-0 text-[11px] md:text-right">${statusHtml}</span>
+              ${(p.marks && p.marks.length) ? `<button class="text-[10px] text-gray-500 hover:text-gray-300 ml-auto" onclick="document.getElementById('marks-${i}').classList.toggle('hidden')">daily ▾</button>` : ''}
+            </div>
+            ${(p.marks && p.marks.length) ? `<div id="marks-${i}" class="hidden mt-2 pl-2 border-l border-[#1f2328] space-y-1">
+              ${p.marks.slice(-14).map(m => `<div class="flex items-center gap-3 text-[10px] mono text-gray-500">
+                <span class="w-20">${esc(m.date)}</span>
+                <span class="w-20 text-gray-300">$${fmt(m.price)}</span>
+                <span class="w-24 ${m.pct_to_target >= 100 ? 'text-emerald-400' : m.pct_to_target >= 0 ? 'text-gray-300' : 'text-amber-400'}">${fmt(m.pct_to_target, 1)}% to target</span>
+                ${m.reached_target ? '<span class="text-emerald-400">target reached</span>' : ''}
+              </div>`).join('')}
+            </div>` : ''}
+          </div>`;
+        }).join('')}
+      </div>
+    </div>
+    <div class="text-[10px] text-gray-500 leading-relaxed mt-2">
+      Projected = the published target (entry ± 3×ATR). Real now = latest close.
+      Progress = how far the price has moved from entry toward the target
+      (100% = target reached). "Direction" counts a call right if the sign of the
+      move matched the rating, independent of hitting the target.
+    </div>`;
+}
+
 function renderAccuracyTable() {
   const acc = state.accuracy && state.accuracy.equity;
   if (!acc || !acc.overall) {
@@ -1615,6 +1797,7 @@ function switchTab(name) {
   });
   document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== `panel-${name}`));
   if (name === 'charts') { renderChartPicker(); drawChart(); }
+  if (name === 'accuracy') { renderAccuracyTab(); }
 }
 
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchTab(t.dataset.tab));
@@ -1761,6 +1944,7 @@ async function boot() {
     renderOptions();
     renderTrackRecord();
     renderPositions();
+    renderAccuracyTab();
     renderNews();
     if (state.selected) { renderChartPicker(); }
     setInterval(renderMarketStatus, 60000);

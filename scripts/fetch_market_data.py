@@ -2043,11 +2043,21 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
     signal = signal_from_score(score)
     why = [f["reason"] for f in factors if f["points"] != 0 or f["name"] == "Trend"]
 
+    # Price projection. Only directional ratings get one: WATCH and NEUTRAL
+    # make no directional claim, so a target would be invented.
+    direction = None
     if signal in ("STRONG BUY", "ACCUMULATE"):
+        direction = "up"
         entry_low = round(price - atr * 0.5, 2)
         entry_high = round(price + atr * 0.2, 2)
         stop_loss = round(price - atr * 2.0, 2)
         target = round(price + atr * 3.0, 2)
+    elif signal in ("TRIM / SELL", "AVOID"):
+        direction = "down"
+        entry_low = round(price - atr * 0.2, 2)
+        entry_high = round(price + atr * 0.5, 2)
+        stop_loss = round(price + atr * 2.0, 2)
+        target = round(price - atr * 3.0, 2)
     else:
         entry_low = entry_high = stop_loss = target = 0.0
 
@@ -2071,6 +2081,7 @@ def build_equity_signal(ticker_symbol, hist, spy_close, news, earnings) -> Optio
         "entry_zone": {"low": entry_low, "high": entry_high},
         "stop_loss": stop_loss,
         "target": target,
+        "direction": direction,
         "why": why,
         "factors": factors,
         "score_breakdown": {
@@ -2443,6 +2454,7 @@ def main() -> None:
         accuracy["equity"] = {
             "overall": equity_block["overall"],
             "by_ticker": equity_block["by_ticker"],
+            "projections": equity_block.get("projections", []),
             "method": equity_block["method"],
             "updated": equity_block["updated"],
         }

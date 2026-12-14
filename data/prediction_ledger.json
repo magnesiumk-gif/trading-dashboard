@@ -1,13 +1,29 @@
 {
   "entries": [
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 189.2,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 189.2,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 11.3,
+          "price": 190.6,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -18,16 +34,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 180.93,
+      "target_price": 201.6,
       "ticker": "AMT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 275.3,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 275.3,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -7.2,
+          "price": 272.98,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -38,16 +72,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 253.84,
+      "target_price": 307.49,
       "ticker": "IBM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 610.34,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 610.34,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -1.3,
+          "price": 609.83,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -58,16 +110,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 583.82,
+      "target_price": 650.12,
       "ticker": "LMT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 350.8,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 350.8,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.6,
+          "price": 353.88,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -78,16 +148,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 314.26,
+      "target_price": 405.6,
       "ticker": "AVGO"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 26.38,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 26.38,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -8.1,
+          "price": 26.17,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -98,16 +186,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 24.61,
+      "target_price": 29.03,
       "ticker": "CMCSA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 47.93,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 47.93,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 16.3,
+          "price": 48.44,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -118,16 +224,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 45.82,
+      "target_price": 51.09,
       "ticker": "VZ"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 290.78,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 290.78,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -16.6,
+          "price": 287.67,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -138,16 +262,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 278.3,
+      "target_price": 309.51,
       "ticker": "ABBV"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 472.32,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 472.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -0.5,
+          "price": 472.13,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -158,16 +300,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 447.88,
+      "target_price": 508.97,
       "ticker": "AMGN"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 661.33,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 661.33,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -4.2,
+          "price": 659.73,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -178,16 +338,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 636.18,
+      "target_price": 699.06,
       "ticker": "MA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 173.06,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 173.06,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 0.1,
+          "price": 173.07,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -198,16 +376,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 168.21,
+      "target_price": 180.33,
       "ticker": "PG"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 131.7,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 131.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 12.8,
+          "price": 132.68,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -218,16 +414,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 126.57,
+      "target_price": 139.4,
       "ticker": "DIS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 372.24,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 372.24,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 13.3,
+          "price": 374.79,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -238,16 +452,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 359.42,
+      "target_price": 391.47,
       "ticker": "GD"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 346.19,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 346.19,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -14.4,
+          "price": 342.2,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -258,16 +490,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 327.72,
+      "target_price": 373.89,
       "ticker": "GE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 206.04,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 206.04,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -1.5,
+          "price": 205.88,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -278,16 +528,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 199.13,
+      "target_price": 216.41,
       "ticker": "RTX"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 238.93,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 238.93,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -18.2,
+          "price": 232.95,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -298,16 +566,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 217.06,
+      "target_price": 271.74,
       "ticker": "ACN"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 175.76,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 175.76,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -3.4,
+          "price": 174.76,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -318,16 +604,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 156.24,
+      "target_price": 205.04,
       "ticker": "CHTR"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 429.4,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 429.4,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 6.3,
+          "price": 430.92,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -338,16 +642,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 413.24,
+      "target_price": 453.64,
       "ticker": "V"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 346.02,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 346.02,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -18.6,
+          "price": 341.58,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -358,16 +680,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 330.08,
+      "target_price": 369.93,
       "ticker": "HD"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 227.76,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 227.76,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -5.3,
+          "price": 226.79,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -378,16 +718,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 215.48,
+      "target_price": 246.18,
       "ticker": "HON"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 228.63,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 228.63,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -11.5,
+          "price": 226.65,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -398,16 +756,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 217.18,
+      "target_price": 245.81,
       "ticker": "LOW"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 186.55,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 186.55,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -18.8,
+          "price": 184.18,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -418,16 +794,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 178.14,
+      "target_price": 199.17,
       "ticker": "MMM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 117.58,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 117.58,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 22.8,
+          "price": 120.63,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -438,16 +832,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 108.66,
+      "target_price": 130.96,
       "ticker": "CSCO"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 687.34,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 687.34,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -28.9,
+          "price": 664.89,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -458,16 +870,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 635.59,
+      "target_price": 764.96,
       "ticker": "META"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 84.13,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 84.13,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -15.3,
+          "price": 82.96,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -478,16 +908,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 79.06,
+      "target_price": 91.73,
       "ticker": "GM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 1374.86,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 1374.86,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -12.0,
+          "price": 1361.19,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -498,16 +946,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 1299.1,
+      "target_price": 1488.5,
       "ticker": "LLY"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 109.63,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 109.63,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -9.6,
+          "price": 108.82,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -518,16 +984,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 104.02,
+      "target_price": 118.05,
       "ticker": "UPS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 530.0,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 530.0,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -11.9,
+          "price": 537.63,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -538,16 +1022,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 572.78,
+      "target_price": 465.82,
       "ticker": "CAT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 154.38,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 154.38,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -11.7,
+          "price": 156.09,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -558,16 +1060,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 164.09,
+      "target_price": 139.81,
       "ticker": "EMR"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 671.34,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 671.34,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -4.0,
+          "price": 673.54,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -578,16 +1098,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 708.47,
+      "target_price": 615.65,
       "ticker": "TMO"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 11.67,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 11.67,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 3.0,
+          "price": 11.63,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -598,16 +1136,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 12.48,
+      "target_price": 10.45,
       "ticker": "F"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 91.3,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 91.3,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -25.6,
+          "price": 93.35,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -618,16 +1174,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 96.65,
+      "target_price": 83.28,
       "ticker": "MDT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 341.69,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 341.69,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 2.4,
+          "price": 340.94,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -638,16 +1212,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 362.39,
+      "target_price": 310.64,
       "ticker": "UNH"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 92.47,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 92.47,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -5.1,
+          "price": 92.69,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -658,16 +1250,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 95.39,
+      "target_price": 88.08,
       "ticker": "SO"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 80.16,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 80.16,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 4.4,
+          "price": 79.85,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -678,16 +1288,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 84.83,
+      "target_price": 73.15,
       "ticker": "CVS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 268.85,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 268.85,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -1.9,
+          "price": 269.39,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -698,16 +1326,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 288.15,
+      "target_price": 239.91,
       "ticker": "GOOGL"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 102.76,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 102.76,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -13.4,
+          "price": 103.73,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -718,16 +1364,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 107.57,
+      "target_price": 95.54,
       "ticker": "SBUX"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 349.17,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 349.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -31.3,
+          "price": 367.1,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -738,16 +1402,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 387.32,
+      "target_price": 291.94,
       "ticker": "TSLA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 275.85,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 275.85,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 20.5,
+          "price": 267.3,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -758,16 +1440,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 303.66,
+      "target_price": 234.13,
       "ticker": "TXN"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 159.87,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 159.87,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 44.2,
+          "price": 153.51,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -778,16 +1478,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 169.46,
+      "target_price": 145.48,
       "ticker": "BA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 34.16,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 34.16,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -14.1,
+          "price": 34.68,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -798,16 +1516,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 36.63,
+      "target_price": 30.46,
       "ticker": "NKE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 90.36,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 90.36,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -12.7,
+          "price": 91.25,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -818,16 +1554,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 95.02,
+      "target_price": 83.37,
       "ticker": "SCHW"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 300.52,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 300.52,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -8.4,
+          "price": 302.26,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -838,16 +1592,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 314.39,
+      "target_price": 279.72,
       "ticker": "AXP"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 198.47,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 198.47,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.8,
+          "price": 197.71,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -858,16 +1630,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 207.23,
+      "target_price": 185.33,
       "ticker": "CVX"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 297.66,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 297.66,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 10.9,
+          "price": 295.05,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -878,16 +1668,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 313.56,
+      "target_price": 273.82,
       "ticker": "FDX"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 54.65,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 54.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 13.9,
+          "price": 53.06,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -898,16 +1706,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 62.32,
+      "target_price": 43.15,
       "ticker": "INTC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 302.9,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 302.9,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 34.1,
+          "price": 295.79,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -918,16 +1744,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 316.79,
+      "target_price": 282.06,
       "ticker": "JPM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 179.46,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 179.46,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -18.8,
+          "price": 182.1,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -938,16 +1782,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 188.78,
+      "target_price": 165.47,
       "ticker": "PM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 74.5,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 74.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -5.2,
+          "price": 74.75,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -958,16 +1820,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 77.7,
+      "target_price": 69.71,
       "ticker": "AIG"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 43.6,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 43.6,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -1.2,
+          "price": 43.62,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -978,16 +1858,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 45.03,
+      "target_price": 41.46,
       "ticker": "EXC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 80.04,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 80.04,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -9.4,
+          "price": 80.5,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -998,16 +1896,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 83.28,
+      "target_price": 75.18,
       "ticker": "NEE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 158.27,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 158.27,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -5.3,
+          "price": 159.0,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1018,16 +1934,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 167.43,
+      "target_price": 144.52,
       "ticker": "TMUS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 152.54,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 152.54,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.9,
+          "price": 151.95,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1038,16 +1972,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 159.16,
+      "target_price": 142.61,
       "ticker": "XOM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 420.28,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 420.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 2.3,
+          "price": 417.96,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1058,16 +2010,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 487.24,
+      "target_price": 319.84,
       "ticker": "AMD"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 45.33,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 45.33,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 25.2,
+          "price": 44.55,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1078,16 +2048,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 47.4,
+      "target_price": 42.23,
       "ticker": "BAC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 107.68,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 107.68,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 6.3,
+          "price": 107.11,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1098,16 +2086,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 113.75,
+      "target_price": 98.57,
       "ticker": "C"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 792.53,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 792.53,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 9.9,
+          "price": 785.54,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1118,16 +2124,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 839.71,
+      "target_price": 721.77,
       "ticker": "GS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 162.16,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 162.16,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 8.0,
+          "price": 161.07,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1138,16 +2162,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 171.26,
+      "target_price": 148.51,
       "ticker": "MS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 439.91,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 439.91,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 15.7,
+          "price": 432.8,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1158,16 +2200,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 470.11,
+      "target_price": 394.6,
       "ticker": "MSFT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 133.97,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 133.97,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -50.8,
+          "price": 137.8,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1178,16 +2238,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 139.0,
+      "target_price": 126.42,
       "ticker": "PEP"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 155.65,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 155.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 20.0,
+          "price": 151.21,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1198,16 +2276,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 170.47,
+      "target_price": 133.43,
       "ticker": "QCOM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 75.61,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 75.61,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 17.8,
+          "price": 74.53,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1218,16 +2314,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 79.66,
+      "target_price": 69.53,
       "ticker": "WFC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 207.89,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 207.89,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 9.9,
+          "price": 205.29,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1238,16 +2352,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 225.38,
+      "target_price": 181.65,
       "ticker": "ADBE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 164.55,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 164.55,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -4.8,
+          "price": 165.77,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1258,16 +2390,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 181.39,
+      "target_price": 139.29,
       "ticker": "CRM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 88.72,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 88.72,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 2.0,
+          "price": 88.57,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1278,16 +2428,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 93.86,
+      "target_price": 81.01,
       "ticker": "MET"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 127.53,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 127.53,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.5,
+          "price": 126.04,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1298,16 +2466,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 145.62,
+      "target_price": 100.4,
       "ticker": "NVDA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 97.18,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 97.18,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -18.8,
+          "price": 100.43,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1318,16 +2504,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 108.71,
+      "target_price": 79.88,
       "ticker": "ORCL"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 52.49,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 52.49,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 19.4,
+          "price": 51.69,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1338,16 +2542,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 55.25,
+      "target_price": 48.36,
       "ticker": "USB"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 169.67,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": 0.0,
+          "price": 169.67,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 4.6,
+          "price": 169.01,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1358,16 +2580,34 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 179.35,
+      "target_price": 155.15,
       "ticker": "COF"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 25.61,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-11",
+          "pct_to_target": -0.0,
+          "price": 25.61,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.5,
+          "price": 25.45,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1378,16 +2618,28 @@
       "spy_entry_price": 705.29,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 27.5,
+      "target_price": 22.78,
       "ticker": "DOW"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 190.65,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -0.4,
+          "price": 190.6,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1398,16 +2650,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 182.87,
+      "target_price": 202.31,
       "ticker": "AMT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 362.57,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -16.4,
+          "price": 353.88,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1418,16 +2682,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 327.22,
+      "target_price": 415.59,
       "ticker": "AVGO"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 275.86,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -8.9,
+          "price": 272.98,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1438,16 +2714,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 254.37,
+      "target_price": 308.09,
       "ticker": "IBM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 205.8,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 0.8,
+          "price": 205.88,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1458,16 +2746,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 198.91,
+      "target_price": 216.13,
       "ticker": "RTX"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 26.66,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -18.4,
+          "price": 26.17,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1478,16 +2778,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 24.87,
+      "target_price": 29.35,
       "ticker": "CMCSA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 339.92,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 8.2,
+          "price": 342.2,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1498,16 +2810,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 321.32,
+      "target_price": 367.81,
       "ticker": "GE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 181.81,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -17.0,
+          "price": 177.63,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1518,16 +2842,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 165.47,
+      "target_price": 206.33,
       "ticker": "PLTR"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 48.78,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -10.6,
+          "price": 48.44,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1538,16 +2874,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 46.67,
+      "target_price": 51.94,
       "ticker": "VZ"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 475.2,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -8.6,
+          "price": 472.13,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1558,16 +2906,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 451.52,
+      "target_price": 510.72,
       "ticker": "AMGN"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 605.92,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 9.9,
+          "price": 609.83,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1578,16 +2938,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 579.54,
+      "target_price": 645.5,
       "ticker": "LMT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 660.39,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -1.8,
+          "price": 659.73,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1598,16 +2970,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 635.44,
+      "target_price": 697.82,
       "ticker": "MA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 173.57,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -7.1,
+          "price": 173.07,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1618,16 +3002,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 168.87,
+      "target_price": 180.62,
       "ticker": "PG"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 431.82,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -3.8,
+          "price": 430.92,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1638,16 +3034,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 416.2,
+      "target_price": 455.26,
       "ticker": "V"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 132.78,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -1.3,
+          "price": 132.68,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1658,16 +3066,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 127.88,
+      "target_price": 140.13,
       "ticker": "DIS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 375.55,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -4.0,
+          "price": 374.79,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1678,16 +3098,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 363.01,
+      "target_price": 394.36,
       "ticker": "GD"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 680.65,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -19.6,
+          "price": 664.89,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1698,16 +3130,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 627.08,
+      "target_price": 761.01,
       "ticker": "META"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 226.58,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 1.1,
+          "price": 226.79,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1718,16 +3162,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 214.25,
+      "target_price": 245.07,
       "ticker": "HON"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 123.66,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -21.6,
+          "price": 120.63,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1738,16 +3194,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 114.32,
+      "target_price": 137.67,
       "ticker": "CSCO"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 1099.83,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 15.6,
+          "price": 1086.8,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1758,16 +3226,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 1155.44,
+      "target_price": 1016.41,
       "ticker": "BLK"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 631.7,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.2,
+          "price": 628.21,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1778,16 +3258,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 676.68,
+      "target_price": 564.23,
       "ticker": "DE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 260.38,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 0.9,
+          "price": 260.21,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1798,16 +3290,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 272.92,
+      "target_price": 241.56,
       "ticker": "JNJ"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 273.04,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 14.4,
+          "price": 267.3,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1818,16 +3322,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 299.6,
+      "target_price": 233.21,
       "ticker": "TXN"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 126.87,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 2.4,
+          "price": 126.63,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1838,16 +3354,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 133.68,
+      "target_price": 116.66,
       "ticker": "COP"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 541.27,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.8,
+          "price": 537.63,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1858,16 +3386,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 582.81,
+      "target_price": 478.96,
       "ticker": "CAT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 138.99,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 14.6,
+          "price": 137.8,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1878,16 +3418,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 144.4,
+      "target_price": 130.87,
       "ticker": "PEP"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 91.36,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 1.6,
+          "price": 91.25,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1898,16 +3450,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 95.98,
+      "target_price": 84.43,
       "ticker": "SCHW"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 437.63,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 21.6,
+          "price": 417.96,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1918,16 +3482,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 498.24,
+      "target_price": 346.71,
       "ticker": "AMD"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 304.24,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 9.4,
+          "price": 302.26,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1938,16 +3514,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 318.22,
+      "target_price": 283.26,
       "ticker": "AXP"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 54.49,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 13.0,
+          "price": 53.06,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1958,16 +3546,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 61.86,
+      "target_price": 43.43,
       "ticker": "INTC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 89.61,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 13.4,
+          "price": 88.57,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1978,16 +3578,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 94.83,
+      "target_price": 81.79,
       "ticker": "MET"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 35.03,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 9.5,
+          "price": 34.68,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -1998,16 +3610,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 37.49,
+      "target_price": 31.34,
       "ticker": "NKE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 181.93,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -1.2,
+          "price": 182.1,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2018,16 +3642,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 191.27,
+      "target_price": 167.92,
       "ticker": "PM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 341.07,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 0.5,
+          "price": 340.94,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2038,16 +3674,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 360.18,
+      "target_price": 312.41,
       "ticker": "UNH"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 80.22,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.5,
+          "price": 79.85,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2058,16 +3706,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 84.74,
+      "target_price": 73.44,
       "ticker": "CVS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 198.19,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 3.7,
+          "price": 197.71,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2078,16 +3738,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 206.92,
+      "target_price": 185.1,
       "ticker": "CVX"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 43.76,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 6.5,
+          "price": 43.62,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2098,16 +3770,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 45.14,
+      "target_price": 41.68,
       "ticker": "EXC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 296.44,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 5.9,
+          "price": 295.05,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2118,16 +3802,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 312.13,
+      "target_price": 272.9,
       "ticker": "FDX"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 272.75,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 11.9,
+          "price": 269.39,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2138,16 +3834,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 291.59,
+      "target_price": 244.49,
       "ticker": "GOOGL"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 80.82,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 6.8,
+          "price": 80.5,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2158,16 +3866,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 84.01,
+      "target_price": 76.03,
       "ticker": "NEE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 102.92,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 14.7,
+          "price": 100.43,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2178,16 +3898,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 114.23,
+      "target_price": 85.95,
       "ticker": "ORCL"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 160.38,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 10.2,
+          "price": 159.0,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2198,16 +3930,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 169.4,
+      "target_price": 146.85,
       "ticker": "TMUS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 365.1,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -3.5,
+          "price": 367.1,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2218,16 +3962,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 403.2,
+      "target_price": 307.95,
       "ticker": "TSLA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 152.07,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 1.2,
+          "price": 151.95,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2238,16 +3994,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 158.66,
+      "target_price": 142.18,
       "ticker": "XOM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 75.81,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 22.1,
+          "price": 74.75,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2258,16 +4026,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 79.01,
+      "target_price": 71.01,
       "ticker": "AIG"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 55.28,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 20.6,
+          "price": 54.03,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2278,16 +4058,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 59.3,
+      "target_price": 49.25,
       "ticker": "BMY"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 793.9,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 11.9,
+          "price": 785.54,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2298,16 +4090,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 840.81,
+      "target_price": 723.53,
       "ticker": "GS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 154.23,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 13.3,
+          "price": 151.21,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2318,16 +4122,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 169.33,
+      "target_price": 131.57,
       "ticker": "QCOM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 151.86,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -10.6,
+          "price": 153.51,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2338,16 +4154,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 162.24,
+      "target_price": 136.28,
       "ticker": "BA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 45.1,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 17.1,
+          "price": 44.55,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2358,16 +4186,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 47.24,
+      "target_price": 41.88,
       "ticker": "BAC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 108.05,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 10.2,
+          "price": 107.11,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2378,16 +4218,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 114.2,
+      "target_price": 98.83,
       "ticker": "C"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 170.84,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 12.5,
+          "price": 169.01,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2398,16 +4250,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 180.59,
+      "target_price": 156.21,
       "ticker": "COF"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 167.53,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 7.0,
+          "price": 165.77,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2418,16 +4282,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 184.41,
+      "target_price": 142.22,
       "ticker": "CRM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 25.83,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 13.6,
+          "price": 25.45,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2438,16 +4314,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 27.67,
+      "target_price": 23.07,
       "ticker": "DOW"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 298.93,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 14.3,
+          "price": 295.79,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2458,16 +4346,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 313.58,
+      "target_price": 276.96,
       "ticker": "JPM"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 162.52,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 10.5,
+          "price": 161.07,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2478,16 +4378,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 171.7,
+      "target_price": 148.75,
       "ticker": "MS"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 436.87,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 9.2,
+          "price": 432.8,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2498,16 +4410,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 466.35,
+      "target_price": 392.64,
       "ticker": "MSFT"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 209.54,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 16.0,
+          "price": 205.29,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2518,16 +4442,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 227.22,
+      "target_price": 183.03,
       "ticker": "ADBE"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 52.36,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 15.6,
+          "price": 51.69,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2538,16 +4474,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 55.23,
+      "target_price": 48.06,
       "ticker": "USB"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 75.33,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 12.8,
+          "price": 74.53,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2558,16 +4506,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 79.49,
+      "target_price": 69.1,
       "ticker": "WFC"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 128.32,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 9.5,
+          "price": 126.04,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2578,16 +4538,28 @@
       "spy_entry_price": 710.08,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 144.31,
+      "target_price": 104.34,
       "ticker": "NVDA"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "up",
       "entry_price": 177.25,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -8.5,
+          "price": 174.76,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2598,16 +4570,28 @@
       "spy_entry_price": 708.48,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 157.67,
+      "target_price": 206.62,
       "ticker": "CHTR"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 156.95,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 6.0,
+          "price": 156.09,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2618,16 +4602,28 @@
       "spy_entry_price": 708.48,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 166.49,
+      "target_price": 142.63,
       "ticker": "EMR"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 137.33,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -9.4,
+          "price": 138.32,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2638,16 +4634,28 @@
       "spy_entry_price": 708.48,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 144.41,
+      "target_price": 126.7,
       "ticker": "MRK"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 92.82,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 2.9,
+          "price": 92.69,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2658,16 +4666,28 @@
       "spy_entry_price": 708.48,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 95.7,
+      "target_price": 88.51,
       "ticker": "SO"
     },
     {
+      "backfilled": true,
       "beat_spy_21d": null,
       "beat_spy_5d": null,
+      "direction": "down",
       "entry_price": 59.15,
       "excess_21d_pct": null,
       "excess_5d_pct": null,
       "hit_21d": null,
       "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": -2.4,
+          "price": 59.3,
+          "reached_target": false
+        }
+      ],
       "relative_hit_21d": null,
       "relative_hit_5d": null,
       "return_21d_pct": null,
@@ -2678,9 +4698,42 @@
       "spy_entry_price": 708.48,
       "spy_return_21d_pct": null,
       "spy_return_5d_pct": null,
+      "stop_price": 63.36,
+      "target_price": 52.83,
       "ticker": "NFLX"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 11.64,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-14",
+          "pct_to_target": 0.6,
+          "price": 11.63,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-14",
+      "spy_entry_price": 703.36,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 12.47,
+      "target_price": 10.4,
+      "ticker": "F"
     }
   ],
   "first_run": "2026-12-13T03:32:39.761135",
-  "last_run": "2026-12-14T15:51:29.988870"
+  "last_run": "2026-12-14T18:54:35.079631"
 }

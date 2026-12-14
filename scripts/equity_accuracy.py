@@ -264,12 +264,19 @@ def walk_forward_ticker(ticker: str, df: pd.DataFrame,
         entry_date = dates[t]
         spy_entry = _spy_exact(spy_close_map, entry_date)
 
+        # Same projection rule the live pipeline publishes (3 ATR target).
+        bullish_dir = signal in BULLISH
+        tgt = round(float(price + a * 3.0) if bullish_dir
+                    else float(price - a * 3.0), 2)
+
         rec = {
             "ticker": ticker,
             "signal": signal,
             "score": round(float(score), 2),
             "entry_date": entry_date,
             "entry_price": round(float(price), 2),
+            "target_price": tgt,
+            "direction": "up" if bullish_dir else "down",
             "spy_entry_price": round(spy_entry, 2) if spy_entry else None,
         }
 
@@ -282,6 +289,14 @@ def walk_forward_ticker(ticker: str, df: pd.DataFrame,
             spy_exit = _spy_on_or_after(spy_close_map, exit_date)
             rec.update(_evaluate(signal, float(price), float(exit_px) if pd.notna(exit_px) else None,
                                  spy_entry, spy_exit, h))
+            # Target touched inside the window? Uses the intraday high/low.
+            try:
+                hi = float(high.iloc[t + 1:idx + 1].max())
+                lo = float(low.iloc[t + 1:idx + 1].min())
+                rec[f"target_hit_{h}d"] = (bool(hi >= tgt) if bullish_dir
+                                           else bool(lo <= tgt))
+            except Exception:
+                pass
 
         records.append(rec)
 
@@ -342,12 +357,21 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
             continue
 
         spy_entry = _spy_exact(spy_close_map, signal_date)
+        # The projection the site actually published (may be 0 for a rating
+        # that makes no directional claim).
+        tgt = sig.get("target") or 0.0
+        stp = sig.get("stop_loss") or 0.0
         ledger["entries"].append({
             "ticker": ticker,
             "signal": sig["signal"],
             "score": sig.get("score"),
             "signal_date": signal_date,
             "entry_price": round(float(sig["price"]), 2),
+            "target_price": round(float(tgt), 2) if tgt else None,
+            "stop_price": round(float(stp), 2) if stp else None,
+            "direction": (sig.get("direction") or
+                          ("up" if sig["signal"] in BULLISH else "down")),
+            "marks": [],
             "spy_entry_price": round(spy_entry, 2) if spy_entry else None,
             **{k: None for h in HORIZONS for k in (
                 f"return_{h}d_pct", f"spy_return_{h}d_pct", f"excess_{h}d_pct",
@@ -356,6 +380,105 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
         existing.add(key)
         added += 1
     logger.info(f"live ledger: {added} new directional ratings logged")
+
+    # ---- 1a. backfill projection for entries logged before it existed ----
+    # Older entries were recorded when only the direction was tracked. We can
+    # reconstruct the exact target the site would have published, because the
+    # rule is deterministic (3×ATR) and we still hold the bar history.
+    backfilled = 0
+    for entry in ledger["entries"]:
+        if entry.get("target_price"):
+            continue
+        ticker = entry.get("ticker")
+        df = bars.get(ticker)
+        if df is None or df.empty:
+            continue
+        close = df["Close"].astype(float)
+        dates = [ts.strftime("%Y-%m-%d") if hasattr(ts, "strftime")
+                 else str(ts)[:10] for ts in close.index]
+        sd = entry.get("signal_date")
+        if sd not in dates:
+            continue
+        idx = dates.index(sd)
+        if idx < 15:
+            continue
+        # ATR at the signal bar, using only data up to that bar.
+        hi = df["High"].astype(float).iloc[max(0, idx - 13):idx + 1]
+        lo = df["Low"].astype(float).iloc[max(0, idx - 13):idx + 1]
+        cl = close.iloc[max(0, idx - 13):idx + 1]
+        tr = pd.concat([hi - lo, (hi - cl.shift()).abs(), (lo - cl.shift()).abs()],
+                       axis=1).max(axis=1)
+        atr = float(tr.mean())
+        if not atr or atr != atr:
+            continue
+
+        entry_px = float(entry.get("entry_price") or close.iloc[idx])
+        direction = entry.get("direction") or ("up" if entry.get("signal") in BULLISH else "down")
+        if direction == "up":
+            tgt = entry_px + atr * 3.0
+            stp = entry_px - atr * 2.0
+        else:
+            tgt = entry_px - atr * 3.0
+            stp = entry_px + atr * 2.0
+
+        entry["target_price"] = round(tgt, 2)
+        entry["stop_price"] = round(stp, 2)
+        entry["direction"] = direction
+        entry["backfilled"] = True
+        backfilled += 1
+
+    if backfilled:
+        logger.info(f"live ledger: backfilled {backfilled} targets from bar history")
+
+    # ---- 1b. daily reality mark: one per trading day per open entry ------
+    today_iso = datetime.utcnow().date().isoformat()
+    marked = 0
+    for entry in ledger["entries"]:
+        if entry.get("hit_21d") is not None:
+            continue  # fully resolved, no longer tracked daily
+        tgt = entry.get("target_price")
+        if not tgt:
+            continue  # no projection to measure against
+        df = bars.get(entry.get("ticker"))
+        if df is None or df.empty:
+            continue
+        close = df["Close"].astype(float)
+        dates = [ts.strftime("%Y-%m-%d") if hasattr(ts, "strftime")
+                 else str(ts)[:10] for ts in close.index]
+        if today_iso not in dates:
+            continue
+        entry_px = float(entry.get("entry_price") or 0)
+        if not entry_px:
+            continue
+
+        direction = entry.get("direction") or "up"
+        if direction == "up":
+            total = tgt - entry_px
+        else:
+            total = entry_px - tgt
+        if not total:
+            continue
+
+        # Rebuild the full daily series from the signal date forward, so older
+        # entries show their whole real-price history (not just today).
+        sd = entry.get("signal_date")
+        start = dates.index(sd) if sd in dates else max(0, len(dates) - 30)
+        marks = []
+        for i in range(start, len(dates)):
+            px = float(close.iloc[i])
+            if px != px:
+                continue
+            moved = (px - entry_px) if direction == "up" else (entry_px - px)
+            marks.append({
+                "date": dates[i],
+                "price": round(px, 2),
+                "pct_to_target": round(moved / total * 100.0, 1),
+                "reached_target": bool(moved >= total),
+            })
+        entry["marks"] = marks[-30:]
+        marked += 1
+
+    logger.info(f"live ledger: {marked} daily marks recorded for {today_iso}")
 
     # ---- 2. resolve matured entries using the bars we already hold -------
     resolved = 0
@@ -391,6 +514,23 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
             entry.update(_evaluate(
                 entry["signal"], float(entry["entry_price"]), float(exit_px),
                 spy_entry, spy_exit, h))
+
+            # Did price actually TOUCH the published target inside the window?
+            # Uses the high/low path, not just the close at the horizon.
+            tgt = entry.get("target_price")
+            if tgt:
+                window = slice(t + 1, idx + 1)
+                try:
+                    hi = float(df["High"].astype(float).iloc[window].max())
+                    lo = float(df["Low"].astype(float).iloc[window].min())
+                    direction = entry.get("direction") or "up"
+                    if direction == "up":
+                        entry[f"target_hit_{h}d"] = bool(hi >= float(tgt))
+                    else:
+                        entry[f"target_hit_{h}d"] = bool(lo <= float(tgt))
+                except Exception:
+                    pass
+
             if entry.get(key) is not None:
                 changed = True
         if changed:
@@ -407,15 +547,26 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
 # ---------------------------------------------------------------------------
 
 def _stats(preds: List[Dict], horizon: int) -> Dict:
-    kh, kr, krel = f"hit_{horizon}d", f"return_{horizon}d_pct", f"relative_hit_{horizon}d"
+    kh = f"hit_{horizon}d"
+    kr = f"return_{horizon}d_pct"
+    krel = f"relative_hit_{horizon}d"
+    ktgt = f"target_hit_{horizon}d"
+
     resolved = [p for p in preds if p.get(kh) is not None]
     n = len(resolved)
     if n == 0:
         return {"n": 0, "hits": 0, "hit_rate_pct": None,
-                "avg_return_pct": None, "rel_hits": 0, "rel_hit_rate_pct": None}
+                "avg_return_pct": None, "rel_hits": 0, "rel_hit_rate_pct": None,
+                "target_n": 0, "target_hits": 0, "target_hit_rate_pct": None}
+
     hits = sum(1 for p in resolved if p.get(kh))
     rets = [p[kr] for p in resolved if p.get(kr) is not None]
     rel_hits = sum(1 for p in resolved if p.get(krel))
+
+    # Target-based stats: among predictions that published a target.
+    with_target = [p for p in resolved if p.get(ktgt) is not None]
+    target_hits = sum(1 for p in with_target if p.get(ktgt))
+
     return {
         "n": n,
         "hits": hits,
@@ -423,6 +574,10 @@ def _stats(preds: List[Dict], horizon: int) -> Dict:
         "avg_return_pct": round(sum(rets) / len(rets), 2) if rets else None,
         "rel_hits": rel_hits,
         "rel_hit_rate_pct": round(rel_hits / n * 100.0, 1),
+        "target_n": len(with_target),
+        "target_hits": target_hits,
+        "target_hit_rate_pct": (round(target_hits / len(with_target) * 100.0, 1)
+                                if with_target else None),
     }
 
 
@@ -482,14 +637,61 @@ def summarize(walk_forward: Dict[str, List[Dict]], ledger: Dict) -> Dict:
         lb, hb = _bucket(live_preds), _bucket(hist_preds)
         by_ticker[tk] = {"live": lb, "historical": hb, "display": _display(lb, hb)}
 
+    # ---- projections: the daily "recommendation vs reality" table -------
+    projections = []
+    for e in live_entries:
+        tgt = e.get("target_price")
+        entry_px = e.get("entry_price")
+        if not tgt or not entry_px:
+            continue
+        marks = e.get("marks") or []
+        last = marks[-1] if marks else None
+        direction = e.get("direction") or "up"
+
+        # progress toward target: +100 means target reached, 0 at entry
+        progress = None
+        if last and last.get("price") is not None:
+            total = (tgt - entry_px) if direction == "up" else (entry_px - tgt)
+            moved = ((last["price"] - entry_px) if direction == "up"
+                     else (entry_px - last["price"]))
+            if total:
+                progress = round(moved / total * 100.0, 1)
+
+        projections.append({
+            "ticker": e.get("ticker"),
+            "signal": e.get("signal"),
+            "signal_date": e.get("signal_date"),
+            "entry_price": entry_px,
+            "target_price": tgt,
+            "stop_price": e.get("stop_price"),
+            "direction": direction,
+            "last_price": last.get("price") if last else None,
+            "last_date": last.get("date") if last else None,
+            "pct_to_target": progress,
+            "reached_target": bool(last.get("reached_target")) if last else False,
+            "target_hit_5d": e.get("target_hit_5d"),
+            "target_hit_21d": e.get("target_hit_21d"),
+            "hit_5d": e.get("hit_5d"),
+            "hit_21d": e.get("hit_21d"),
+            "return_5d_pct": e.get("return_5d_pct"),
+            "return_21d_pct": e.get("return_21d_pct"),
+            "marks": marks[-30:],
+        })
+
+    projections.sort(key=lambda x: (x.get("signal_date") or ""), reverse=True)
+
     return {
         "overall": overall,
         "by_ticker": by_ticker,
+        "projections": projections,
         "method": (
             "Walk-forward replays every 5th bar from index 200; indicators at bar t "
             "use bars 0..t only, outcomes read at t+5 and t+21. Live entries are "
             "logged once per trading day and resolved against actual closes. "
-            "Headline accuracy is directional hit rate at 5 trading days."
+            "Headline accuracy is directional hit rate at 5 trading days. "
+            "Projections compare the published target price (+/- 3 ATR) against "
+            "the real price path: pct_to_target is progress (100 = target reached), "
+            "target_hit_5d/21d mark whether the target was touched within the window."
         ),
         "updated": datetime.utcnow().astimezone().isoformat(),
     }
