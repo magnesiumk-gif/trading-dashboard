@@ -74,8 +74,8 @@
     </div>
 
     <div class="flex flex-wrap items-center gap-x-3 gap-y-0.5 pb-1.5 text-[10px] sm:text-[11px] leading-tight">
-      <span class="hidden sm:inline text-gray-500">Source: Yahoo Finance</span>
-      <span class="hidden sm:inline text-amber-500/80">~1-min delayed · weekly horizon</span>
+      <span id="price-source" class="hidden sm:inline text-gray-500">Source: Yahoo Finance</span>
+      <span id="price-delay" class="hidden sm:inline text-amber-500/80">~1-min delayed · weekly horizon</span>
       <span id="breadth-line" class="text-gray-500"></span>
       <span id="coverage-line" class="text-gray-500"></span>
     </div>
@@ -378,7 +378,24 @@ function renderHeader() {
   const lu = document.getElementById('last-updated');
   if (lu) lu.textContent = new Date(ov.last_updated).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
   const qa = document.getElementById('quote-age');
-  if (qa) qa.textContent = state.quotes ? ageLabel() : 'no quote file';
+  if (qa) {
+    qa.textContent = state.quotes ? ageLabel() : 'no quote file';
+    qa.className = 'text-xs mono ' + (isLiveSource() ? 'text-emerald-400' : (quotesFresh() ? 'text-gray-300' : 'text-amber-400'));
+  }
+
+  const srcEl = document.getElementById('price-source');
+  const dlyEl = document.getElementById('price-delay');
+  if (srcEl && dlyEl) {
+    if (isLiveSource()) {
+      srcEl.textContent = 'Source: CNBC live quotes';
+      dlyEl.textContent = 'live prices fetched in your browser';
+      dlyEl.className = 'hidden sm:inline text-emerald-500/70';
+    } else {
+      srcEl.textContent = 'Source: Yahoo Finance';
+      dlyEl.textContent = '~1-min delayed · weekly horizon';
+      dlyEl.className = 'hidden sm:inline text-amber-500/80';
+    }
+  }
 
   const b = ov.breadth || {};
   const breadthEl = document.getElementById('breadth-line');
@@ -394,13 +411,18 @@ function renderHeader() {
   if (hc && sig) hc.textContent = sig.coverage;
 
   document.getElementById('benchmark-strip').innerHTML = (ov.benchmarks || []).map(x => {
-    const up = x.change_1d >= 0;
+    // Prefer the live quote; the daily file figure is the fallback.
+    const lq = liveQuote(x.symbol);
+    const price = lq ? lq.price : x.price;
+    const chg = lq && lq.change_pct !== null && lq.change_pct !== undefined ? lq.change_pct : x.change_1d;
+    const up = chg >= 0;
+    const liveTag = lq && quotesFresh() ? ' <span class="text-emerald-500">live</span>' : '';
     return `<div class="card rounded-lg px-2 py-1.5 sm:p-3 cursor-pointer hover:ring-1 hover:ring-blue-500/40 transition shrink-0 w-[100px] sm:w-auto snap-start" data-open="${esc(x.symbol)}">
       <div class="flex items-center justify-between gap-1">
         <span class="text-[10px] sm:text-xs font-medium text-gray-400 truncate">${esc(x.symbol)}</span>
-        <span class="text-[9px] sm:text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'} shrink-0">${pct(x.change_1d)}</span>
+        <span class="text-[9px] sm:text-[10px] mono ${up ? 'text-emerald-400' : 'text-red-400'} shrink-0">${pct(chg)}</span>
       </div>
-      <div class="text-[15px] sm:text-lg font-bold mono text-white leading-tight">${fmt(x.price)}</div>
+      <div class="text-[15px] sm:text-lg font-bold mono text-white leading-tight">${fmt(price)}</div>
       <div class="hidden sm:block text-[10px] mono text-gray-500">1W ${pct(x.change_1w)}</div>
     </div>`;
   }).join('');
@@ -461,19 +483,35 @@ function liveQuote(ticker) {
   return (state.quotes && state.quotes.quotes) ? state.quotes.quotes[ticker] : null;
 }
 
+function isLiveSource() {
+  return !!(state.quotes && state.quotes.source && String(state.quotes.source).startsWith('cnbc'));
+}
+
 function quoteAge() {
-  if (!state.quotes || !state.quotes.updated) return null;
+  if (!state.quotes) return null;
+  if (isLiveSource()) return 0;   // fetched just now in this browser
+  if (!state.quotes.updated) return null;
   const ms = Date.now() - new Date(state.quotes.updated).getTime();
   return Math.round(ms / 1000);
 }
 
 function ageLabel() {
+  if (isLiveSource()) return 'LIVE';
   const a = quoteAge();
   if (a === null) return '—';
   if (a < 60) return a + 's ago';
   const m = Math.round(a / 60);
   if (m < 60) return m + 'm ago';
-  return Math.round(m / 60) + 'h ago';
+  const h = Math.round(m / 60);
+  if (h < 48) return h + 'h ago';
+  return Math.round(h / 24) + 'd ago';
+}
+
+/* A quote is "fresh" if it came from the browser fetch, or the file is < 15 min old. */
+function quotesFresh() {
+  if (isLiveSource()) return true;
+  const a = quoteAge();
+  return a !== null && a < 15 * 60;
 }
 
 function sparkline(values, w = 96, h = 26) {
@@ -529,14 +567,15 @@ function renderSignals() {
     const price = q ? q.price : s.price;
     const chg = q ? q.change_pct : s.performance_1w;
     const up = chg >= 0;
-    const live = !!q;
+    const live = !!q && quotesFresh();
     return `<div class="card rounded-xl p-4 fade-in flex flex-col cursor-pointer hover:ring-1 hover:ring-blue-500/40" data-open="${esc(s.ticker)}">
       <div class="flex items-start justify-between gap-2">
         <div>
           <div class="flex items-center gap-2 flex-wrap">
             <span class="text-lg font-bold text-white">${esc(s.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
-            ${live ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" title="Live quote"></span>' : ''}
+            ${live ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" title="Live quote"></span>'
+                   : '<span class="text-[9px] px-1 py-0.5 rounded bg-[#0a0c0f] text-gray-500" title="Quotes are stale">delayed</span>'}
             ${accPill(s)}
           </div>
           <div class="text-xs text-gray-300 mt-0.5 truncate max-w-[190px] sm:max-w-none">${esc(s.name || s.ticker)}</div>
@@ -728,7 +767,7 @@ function openDetail(ticker) {
         <div class="flex items-center gap-2 flex-wrap">
           <span class="text-2xl font-bold text-white">${esc(s.ticker)}</span>
           <span class="px-2.5 py-1 rounded text-[11px] font-bold ${st.bg} ${st.fg}">${esc(s.signal)}</span>
-          ${q ? '<span class="text-[10px] text-emerald-400 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>live</span>' : ''}
+          ${q && quotesFresh() ? '<span class="text-[10px] text-emerald-400 flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>live</span>' : (q ? '<span class="text-[10px] text-gray-500">delayed</span>' : '')}
         </div>
         <div class="text-sm text-white font-medium mt-1">${esc(s.name || s.ticker)}</div>
         <div class="text-xs text-gray-500 mt-0.5">${esc(s.trend)}</div>
@@ -1611,6 +1650,80 @@ document.getElementById('pos-clear').onclick = () => {
   }
 };
 
+/* ---------- Live quotes (CNBC public endpoint, CORS-enabled) ---------- */
+
+/* Map our ticker to the symbol CNBC expects. */
+function cnbcSymbol(t) {
+  return t.replace('^', '.').replace('-', '.');
+}
+
+/* CNBC returns numbers as strings with commas and percent signs. */
+function cnbcNum(v) {
+  if (v === null || v === undefined) return null;
+  const n = parseFloat(String(v).replace(/[,%]/g, ''));
+  return Number.isFinite(n) ? n : null;
+}
+
+async function fetchCnbcQuotes(symbols) {
+  const out = {};
+  const CHUNK = 50;
+  for (let i = 0; i < symbols.length; i += CHUNK) {
+    const chunk = symbols.slice(i, i + CHUNK).map(cnbcSymbol);
+    const url = 'https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol'
+      + '?symbols=' + encodeURIComponent(chunk.join('|'))
+      + '&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json';
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('cnbc HTTP ' + res.status);
+    const j = await res.json();
+    const rows = (j.FormattedQuoteResult && j.FormattedQuoteResult.FormattedQuote) || [];
+    for (const r of rows) {
+      if (!r || !r.last) continue;
+      // CNBC symbol -> our ticker form
+      const key = String(r.symbol || '').replace(/^\./, '^').replace(/\./g, '-');
+      const price = cnbcNum(r.last);
+      if (price === null) continue;
+      out[key] = {
+        price: price,
+        previous_close: cnbcNum(r.previous_day_closing),
+        change: cnbcNum(r.change),
+        change_pct: cnbcNum(r.change_pct),
+        day_high: cnbcNum(r.high),
+        day_low: cnbcNum(r.low),
+        day_volume: cnbcNum(r.volume),
+        quote_time: r.last_time || null,
+        source: 'cnbc',
+      };
+    }
+  }
+  return out;
+}
+
+/* Replace state.quotes with live data. Returns true when at least one quote
+   came back; the caller keeps the file-based data on any failure. */
+async function loadLiveQuotes() {
+  try {
+    const sigs = (state.signals && state.signals.signals) || [];
+    const symbols = sigs.map(s => s.ticker);
+    // Benchmarks too, so the strip is live as well.
+    ['SPY', 'QQQ', 'IWM', '^VIX', 'GLD'].forEach(b => { if (!symbols.includes(b)) symbols.push(b); });
+    if (!symbols.length) return false;
+
+    const live = await fetchCnbcQuotes(symbols);
+    if (!Object.keys(live).length) return false;
+
+    state.quotes = {
+      updated: new Date().toISOString(),
+      count: Object.keys(live).length,
+      quotes: live,
+      source: 'cnbc-live',
+    };
+    return true;
+  } catch (e) {
+    console.warn('live quote fetch failed, keeping file quotes:', e.message);
+    return false;
+  }
+}
+
 /* ---------- Live quote refresh ---------- */
 async function refreshQuotes() {
   try {
@@ -1640,6 +1753,9 @@ document.getElementById('refresh-btn').onclick = async () => {
 async function boot() {
   try {
     await loadAll();
+    // Prefer live prices straight from the browser. Falls back to the
+    // quotes.json file if the endpoint is unreachable.
+    await loadLiveQuotes();
     renderHeader();
     renderSignals();
     renderOptions();
@@ -1648,9 +1764,22 @@ async function boot() {
     renderNews();
     if (state.selected) { renderChartPicker(); }
     setInterval(renderMarketStatus, 60000);
-    // Live prices: poll the quote file (written by the fast refresher).
-    // 60s cadence is honest about what this actually is.
-    setInterval(refreshQuotes, 60000);
+    // Live prices: re-fetch straight from the browser every 60s.
+    // Fall back to the static file if the live endpoint is unreachable.
+    setInterval(async () => {
+      const ok = await loadLiveQuotes();
+      if (ok) {
+        renderHeader();
+        renderSignals();
+        if (state.detail && !document.getElementById('detail').classList.contains('hidden')) {
+          const sc = document.getElementById('detail').scrollTop;
+          openDetail(state.detail);
+          document.getElementById('detail').scrollTop = sc;
+        }
+      } else {
+        await refreshQuotes();
+      }
+    }, 60000);
     setInterval(() => {
       const qa = document.getElementById('quote-age');
       if (qa && state.quotes) qa.textContent = ageLabel();
