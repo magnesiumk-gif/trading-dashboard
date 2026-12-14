@@ -1,0 +1,13 @@
+name: Scheduler Probe
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping
+        run: echo "scheduler probe fired $(date -u +%Y-%m-%dT%H:%M:%SZ)"
