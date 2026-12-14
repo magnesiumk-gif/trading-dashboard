@@ -8,6 +8,7 @@ on:
     #   EDT (UTC-4): 13:00-21:30 UTC = 09:00-17:30 ET  (covers 09:30-16:00)
     # Extra off-hours runs simply produce no data change and exit without committing.
     - cron: '*/30 13-21 * * 1-5'
+    - cron: '*/5 * * * *'   # TEMP scheduler probe
   workflow_dispatch:
 
 permissions:
