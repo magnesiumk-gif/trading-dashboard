@@ -30,6 +30,17 @@
     padding-left: env(safe-area-inset-left, 0px);
     padding-right: env(safe-area-inset-right, 0px);
   }
+  .about-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .about-clamp.about-open {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
   .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
   .scrollbar-none::-webkit-scrollbar { display: none; }
   body.modal-open { overflow: hidden; }
@@ -642,6 +653,58 @@ function renderTickerTrackRecord(s) {
 }
 
 /* ---------- Detail drawer with full justification ---------- */
+/* ---------- Company "About" section ---------- */
+function renderCompanyAbout(s) {
+  const p = (s && s.profile) || null;
+  if (!p) return '';
+
+  const title = s.name || s.ticker;
+
+  // Sector / industry line: "Real Estate · REIT - Specialty"
+  const sectorBits = [p.sector, p.industry].filter(Boolean);
+  const sectorLine = sectorBits.length
+    ? `<div class="text-[11px] text-gray-400 mb-2">
+         <span class="uppercase tracking-wide text-[9px] text-gray-500">Sector</span>
+         <span class="ml-1.5 text-gray-300">${esc(sectorBits.join(' · '))}</span>
+       </div>`
+    : '';
+
+  const desc = p.description ? esc(p.description) : '';
+  const descHtml = desc ? `
+      <div class="text-[12px] sm:text-[13px] text-gray-300 leading-relaxed">
+        <p id="about-desc" class="about-clamp">${desc}</p>
+        <a href="#" id="about-more" class="hidden text-emerald-400 underline underline-offset-2 text-[12px] mt-1 inline-block hover:text-emerald-300">Show more</a>
+      </div>` : '';
+
+  // CEO / Founded grid — only render cells that have data
+  const facts = [];
+  if (p.ceo) facts.push(['CEO', esc(p.ceo)]);
+  if (p.founded) facts.push(['Founded', esc(String(p.founded))]);
+  if (p.employees) facts.push(['Employees', esc(Number(p.employees).toLocaleString())]);
+  const hq = [p.city, p.state, p.country].filter(Boolean).join(', ');
+  if (hq) facts.push(['Headquarters', esc(hq)]);
+
+  const factsHtml = facts.length ? `<div class="grid grid-cols-2 gap-x-4 gap-y-2 mt-3">
+    ${facts.map(([k, v]) => `<div>
+        <div class="text-[10px] text-gray-500">${k}</div>
+        <div class="text-[12px] sm:text-[13px] text-gray-200">${v}</div>
+      </div>`).join('')}
+  </div>` : '';
+
+  const webHtml = p.website
+    ? `<div class="mt-3 text-[11px]"><a href="${esc(encodeURI(p.website))}" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">${esc(p.website.replace(/^https?:\/\//, '').replace(/\/$/, ''))} ↗</a></div>`
+    : '';
+
+  return `
+    <div class="pt-3 border-t border-[#1f2328]">
+      <h4 class="text-base font-semibold text-white mb-1">About ${esc(title)}</h4>
+      ${sectorLine}
+      ${descHtml}
+      ${factsHtml}
+      ${webHtml}
+    </div>`;
+}
+
 function openDetail(ticker) {
   if (!ticker) return;
   const s = (state.signals?.signals || []).find(x => x.ticker === ticker);
@@ -748,6 +811,8 @@ function openDetail(ticker) {
       </div>
     </div>
 
+    ${renderCompanyAbout(s)}
+
     ${s.entry_zone && s.entry_zone.low > 0 ? `
     <div>
       <h4 class="text-sm font-semibold text-white mb-2">Trade plan</h4>
@@ -785,6 +850,21 @@ function openDetail(ticker) {
   document.getElementById('detail-close').onclick = closeDetail;
   document.getElementById('detail').classList.remove('hidden');
   document.body.classList.add('modal-open');
+
+  // ---- "Show more" on the company description ---------------------------
+  const moreLink = document.getElementById('about-more');
+  const descEl = document.getElementById('about-desc');
+  if (moreLink && descEl) {
+    // Only offer expansion when the text really is longer than 3 lines.
+    if (descEl.scrollHeight > descEl.clientHeight + 2) {
+      moreLink.classList.remove('hidden');
+    }
+    moreLink.onclick = (ev) => {
+      ev.preventDefault();
+      const open = descEl.classList.toggle('about-open');
+      moreLink.textContent = open ? 'Show less' : 'Show more';
+    };
+  }
 }
 
 /* Ticker with a live quote but no scored signal (benchmarks, watchlist

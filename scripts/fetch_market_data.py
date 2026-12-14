@@ -476,15 +476,82 @@ def _cache_is_stale(updated_iso: Optional[str], days: int = SECTOR_CACHE_TTL_DAY
         return True
 
 
+def _extract_ceo(info: Dict) -> Optional[str]:
+    """
+    Pick the chief executive from Yahoo's companyOfficers list.
+
+    Prefer an entry whose title mentions CEO / Chief Executive; otherwise fall
+    back to the first listed officer. Yahoo prefixes names with honorifics
+    ("Mr. Jen-Hsun Huang") and sometimes doubles spaces, so both are cleaned.
+    """
+    officers = info.get("companyOfficers") or []
+    chosen = None
+    for o in officers:
+        title = (o.get("title") or "").lower()
+        if "ceo" in title or "chief executive" in title:
+            chosen = o
+            break
+    if chosen is None and officers:
+        chosen = officers[0]
+    if not chosen:
+        return None
+    name = (chosen.get("name") or "").strip()
+    if not name:
+        return None
+    # strip honorific prefixes
+    for pre in ("Mr. ", "Ms. ", "Mrs. ", "Dr. ", "Prof. "):
+        if name.startswith(pre):
+            name = name[len(pre):]
+    # collapse repeated whitespace (Yahoo inserts double spaces)
+    name = " ".join(name.split())
+    return name or None
+
+
+def _clean_description(text: Optional[str], limit: int = 1600) -> Optional[str]:
+    """Normalise whitespace and cap runaway summaries."""
+    if not text:
+        return None
+    t = " ".join(str(text).split())
+    if len(t) > limit:
+        t = t[:limit].rsplit(" ", 1)[0] + "…"
+    return t or None
+
+
+def build_profile(ticker: str, info: Dict, founded_map: Dict[str, str]) -> Dict:
+    """The company-profile block shown in the detail drawer."""
+    return {
+        "description": _clean_description(info.get("longBusinessSummary")),
+        "industry": info.get("industry") or None,
+        "employees": info.get("fullTimeEmployees"),
+        "city": info.get("city") or None,
+        "state": info.get("state") or None,
+        "country": info.get("country") or None,
+        "website": info.get("website") or None,
+        "ceo": _extract_ceo(info),
+        "founded": str(founded_map.get(ticker)) if founded_map.get(ticker) else None,
+    }
+
+
+def load_founded_map() -> Dict[str, str]:
+    """Static founding years (harvested once; immutable)."""
+    data = read_json(os.path.join(DATA_DIR, "company_founded.json"), {})
+    return data if isinstance(data, dict) else {}
+
+
 def refresh_sectors(tickers: List[str]) -> Dict:
     """Load data/sectors.json; refresh only missing/stale entries."""
     path = os.path.join(DATA_DIR, "sectors.json")
-    cache = read_json(path, {"updated": None, "sectors": {}, "ex_div": {}})
+    cache = read_json(path, {"updated": None, "sectors": {}, "ex_div": {},
+                             "profiles": {}})
     cache.setdefault("sectors", {})
     cache.setdefault("ex_div", {})
+    cache.setdefault("profiles", {})
 
     stale = _cache_is_stale(cache.get("updated"))
-    missing = [t for t in tickers if t not in cache["sectors"]]
+    # A ticker needs a refresh if its sector OR its profile is missing, so an
+    # older cache (written before profiles existed) fills in on the next run.
+    missing = [t for t in tickers
+               if t not in cache["sectors"] or t not in cache["profiles"]]
     need = list(missing)
     if stale:
         need = [t for t in tickers if t not in need] + need
@@ -495,6 +562,8 @@ def refresh_sectors(tickers: List[str]) -> Dict:
             f"(stale={stale}, missing={len(missing)})"
         )
         from concurrent.futures import ThreadPoolExecutor, as_completed
+
+        founded_map = load_founded_map()
 
         def _one(t: str):
             try:
@@ -509,18 +578,21 @@ def refresh_sectors(tickers: List[str]) -> Dict:
                         ).strftime("%Y-%m-%d")
                     except Exception:
                         exd_str = None
-                return t, sector, exd_str
+                profile = build_profile(t, info, founded_map)
+                return t, sector, exd_str, profile
             except Exception:
-                return t, "Unknown", None
+                return t, "Unknown", None, None
 
         done = 0
         with ThreadPoolExecutor(max_workers=8) as pool:
             futures = [pool.submit(_one, t) for t in need]
             for fut in as_completed(futures):
-                t, sector, exd_str = fut.result()
+                t, sector, exd_str, profile = fut.result()
                 cache["sectors"][t] = sector
                 if exd_str:
                     cache["ex_div"][t] = exd_str
+                if profile:
+                    cache["profiles"][t] = profile
                 done += 1
                 if done % 25 == 0:
                     logger.info(f"  sectors ...{done}/{len(need)}")
@@ -2199,7 +2271,19 @@ def main() -> None:
             logger.info(f"scored ...{i}/{len(usable)}")
 
     signals.sort(key=lambda x: x["score"], reverse=True)
-    logger.info(f"signals built: {len(signals)}")
+
+    # ---- join company profiles onto each signal -------------------------
+    profiles = sectors.get("profiles", {}) or {}
+    sector_map = sectors.get("sectors", {}) or {}
+    joined = 0
+    for sig in signals:
+        prof = profiles.get(sig["ticker"])
+        if prof:
+            prof = dict(prof)          # never mutate the cache dict
+            prof["sector"] = sector_map.get(sig["ticker"]) or prof.get("sector")
+            sig["profile"] = prof
+            joined += 1
+    logger.info(f"signals built: {len(signals)} (profiles joined: {joined})")
 
     # ---- news only for the most interesting names ----------------------
     news_feed: List[Dict] = []
@@ -2317,6 +2401,7 @@ def main() -> None:
         "universe_size": len(universe),
         "coverage": len(signals),
         "signals": signals,
+        "profiles": sectors.get("profiles", {}) or {},
     })
     write_json(os.path.join(DATA_DIR, "options_setups.json"), {
         "last_updated": now,
