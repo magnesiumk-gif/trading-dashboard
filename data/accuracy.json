@@ -2525,7 +2525,7 @@
             "target_n": 40
           },
           "5d": {
-            "avg_return_pct": 0.8,
+            "avg_return_pct": 0.81,
             "hit_rate_pct": 45.0,
             "hits": 18,
             "n": 40,
@@ -3501,7 +3501,7 @@
             "target_n": 46
           },
           "5d": {
-            "avg_return_pct": 0.57,
+            "avg_return_pct": 0.56,
             "hit_rate_pct": 45.7,
             "hits": 21,
             "n": 46,
@@ -4477,7 +4477,7 @@
             "target_n": 38
           },
           "5d": {
-            "avg_return_pct": 0.21,
+            "avg_return_pct": 0.2,
             "hit_rate_pct": 57.9,
             "hits": 22,
             "n": 38,
@@ -10410,9 +10410,9 @@
         "ticker": "DOW"
       }
     ],
-    "updated": "2026-12-14T18:54:37.145568-05:00"
+    "updated": "2026-12-15T14:29:51.236555+00:00"
   },
-  "last_updated": "2026-12-14T13:54:37.145568-05:00",
+  "last_updated": "2026-12-15T14:30:28.938638+00:00",
   "options_performance": {
     "avg_pnl_pct_of_risk": null,
     "by_exit_reason": {},
@@ -10424,8 +10424,8 @@
     "open_entries": [
       {
         "expiration": "2026-12-24",
-        "last_mark_date": "2026-12-14",
-        "last_mark_pnl_dollars": -196.5,
+        "last_mark_date": "2026-12-15",
+        "last_mark_pnl_dollars": -378.0,
         "signal_date": "2026-12-12",
         "strategy": "Bull Call Debit Spread",
         "ticker": "META"
@@ -10440,24 +10440,24 @@
       },
       {
         "expiration": "2027-01-15",
-        "last_mark_date": "2026-12-14",
-        "last_mark_pnl_dollars": -9.5,
+        "last_mark_date": "2026-12-15",
+        "last_mark_pnl_dollars": 67.75,
         "signal_date": "2026-12-14",
         "strategy": "Bear Put Debit Spread",
         "ticker": "NVDA"
       },
       {
         "expiration": "2027-01-15",
-        "last_mark_date": "2026-12-14",
-        "last_mark_pnl_dollars": -30.25,
+        "last_mark_date": "2026-12-15",
+        "last_mark_pnl_dollars": -220.0,
         "signal_date": "2026-12-14",
         "strategy": "Bull Call Debit Spread",
         "ticker": "AVGO"
       },
       {
         "expiration": "2027-01-15",
-        "last_mark_date": "2026-12-14",
-        "last_mark_pnl_dollars": 2.25,
+        "last_mark_date": "2026-12-15",
+        "last_mark_pnl_dollars": 177.0,
         "signal_date": "2026-12-14",
         "strategy": "Covered Call",
         "ticker": "AVGO"

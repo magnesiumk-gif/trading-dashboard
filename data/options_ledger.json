@@ -12,9 +12,9 @@
       "expiration": "2026-12-24",
       "id": "2026-12-12|META|Bull Call Debit Spread|2026-12-24",
       "is_credit": false,
-      "last_mark_date": "2026-12-14",
-      "last_mark_pct_of_risk": -17.76,
-      "last_mark_pnl_dollars": -196.5,
+      "last_mark_date": "2026-12-15",
+      "last_mark_pct_of_risk": -34.17,
+      "last_mark_pnl_dollars": -378.0,
       "last_underlying": null,
       "legs": {
         "long_call": 685.0,
@@ -154,9 +154,9 @@
       "horizon": "medium",
       "id": "2026-12-14|NVDA|Bear Put Debit Spread|2027-01-15",
       "is_credit": false,
-      "last_mark_date": "2026-12-14",
-      "last_mark_pct_of_risk": -2.19,
-      "last_mark_pnl_dollars": -9.5,
+      "last_mark_date": "2026-12-15",
+      "last_mark_pct_of_risk": 15.58,
+      "last_mark_pnl_dollars": 67.75,
       "last_underlying": null,
       "legs": {
         "long_put": 130.0,
@@ -192,9 +192,9 @@
       "horizon": "medium",
       "id": "2026-12-14|AVGO|Bull Call Debit Spread|2027-01-15",
       "is_credit": false,
-      "last_mark_date": "2026-12-14",
-      "last_mark_pct_of_risk": -3.35,
-      "last_mark_pnl_dollars": -30.25,
+      "last_mark_date": "2026-12-15",
+      "last_mark_pct_of_risk": -24.35,
+      "last_mark_pnl_dollars": -220.0,
       "last_underlying": null,
       "legs": {
         "long_call": 360.0,
@@ -229,9 +229,9 @@
       "horizon": "medium",
       "id": "2026-12-14|AVGO|Covered Call|2027-01-15",
       "is_credit": true,
-      "last_mark_date": "2026-12-14",
-      "last_mark_pct_of_risk": 0.01,
-      "last_mark_pnl_dollars": 2.25,
+      "last_mark_date": "2026-12-15",
+      "last_mark_pct_of_risk": 0.5,
+      "last_mark_pnl_dollars": 177.0,
       "last_underlying": null,
       "legs": {
         "short_call": 400.0
@@ -292,5 +292,5 @@
     }
   ],
   "first_run": "2026-12-13T03:00:49.062343+00:00",
-  "last_run": "2026-12-14T15:51:55.522645+00:00"
+  "last_run": "2026-12-15T14:30:28.936722+00:00"
 }
