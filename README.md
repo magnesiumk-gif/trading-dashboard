@@ -23,6 +23,7 @@ index.html                      dashboard (single file, no build step)
 scripts/fetch_market_data.py    pipeline: OHLCV -> scores -> regime -> setups
 scripts/scoring.py              scoring rules + per-factor audit trail
 scripts/fetch_quotes.py         near-live price file for the cards
+scripts/fetch_longterm.py       5/10/15-year growth screen + mutual funds
 scripts/evaluate_accuracy.py    options ledger: mark-to-market + track record
 scripts/refresh_and_push.py     orchestrates all three, validates, commits, pushes
 .github/workflows/update_data.yml
@@ -38,6 +39,44 @@ watchlist.json                  extra tickers + every tunable threshold
 4. **Equity scores** come from the cached bars — zero extra network.
 5. **Options chains** are fetched only for high-conviction candidates (|score| ≥ 1.75, capped at 28 names), because chains still require individual requests.
 6. **The ledger** (`scripts/evaluate_accuracy.py`) logs every published setup once, marks open positions to market, and closes them when an exit rule fires.
+
+---
+
+## Long-term growth screen (5 / 10 / 15 years)
+
+The **Long-Term Growth** tab answers a different question from the short-term ratings: not "what is moving now" but "is this a business worth owning for 5 to 15 years, and is today's price near its 52-week low".
+
+**Universe.** The S&P 100 (the same names as the daily ratings) plus ~40 quality growth names outside the index (ASML, TSM, ISRG, VRTX, AMAT, LRCX, ANET, NOW, INTU, UBER, SHOP, MELI, MSCI, SPGI, CDNS, CRWD, AXON and similar). 142 stocks in total.
+
+**Sub-scores (0-100 each; missing inputs are excluded and coverage is recorded):**
+
+- **Growth** - revenue growth YoY, earnings growth YoY, and the 3-4 year revenue and net-income CAGR from the annual statements.
+- **Quality** - return on equity, operating margin, gross margin, net margin.
+- **Durability** - debt/equity, number of profitable years in the reported history, worst year of revenue growth, volatility of revenue growth, operating-margin trend, and company scale. This is the 15-year lens: does the business survive a bad decade.
+- **Valuation** - forward PE, PEG, price/sales, and forward PE per point of revenue growth. Kept separate so a great business at a silly price is visible rather than hidden.
+
+**Horizon fits.** `y5`, `y10`, `y15` blend those four sub-scores with different weights: 5-year leans on growth and valuation (40/25/10/25), 10-year on quality (25/35/25/15), 15-year on durability (15/35/40/10). They are durability screens, not price targets or forecasts.
+
+**52-week low and the buy verdict.** Every row shows the 52-week low/high and how far the price sits above the low. The verdict combines that with the fundamental score:
+
+| Condition | Verdict |
+|---|---|
+| Fundamentals 65+ and price within 8% of the 52w low | **BUY - QUALITY (NEAR) 52W LOW** |
+| Fundamentals 65+ but price well off the low | **QUALITY - NOT AT LOW** (hold; wait for a pullback) |
+| Price within 8% of the low but fundamentals under 45 | **LOW BUT WEAK - AVOID** (value trap) |
+| Fundamentals 50-65 | **WATCH - MIXED** |
+| Otherwise | **AVOID** |
+
+The distinction matters: a stock at its 52-week low is not a buy on its own. The low is the entry point; the fundamentals decide whether the entry is worth taking.
+
+**Mutual funds.** Two sections, both with real annualised returns from month-end NAVs (dividends and splits reinvested) and the fund's actual expense ratio:
+
+- **Index funds** - S&P 500, total US market, large-cap growth, mid-cap, small-cap, developed and total international, emerging markets, dividend growth, and US bond. Grouped by role; each row also shows its distance from the 52-week low.
+- **Sector funds** - technology, semiconductors, health care, financials, energy, utilities, staples, discretionary, industrials, materials, real estate. Grouped by sector and ranked by 10-year annualised return; the leader in each sector is marked `#1 IN SECTOR`. Sector funds are judged on cost and record but labelled as concentrated, not as a core holding.
+
+**Caching.** Fundamentals change slowly, so `fetch_longterm.py` rebuilds `data/long_term.json` at most once every 20 hours and exits immediately when the file is fresh (`--force` overrides). The file is written with `allow_nan=False` and a sanitize pass, so a NaN can never produce invalid JSON for the browser.
+
+**Drawers.** Growth cards open a drawer with the full breakdown - sub-scores, 52-week range, revenue and net-income history, strengths and risks. S&P 100 names show the same growth block inside their existing drawer, below the short-term factors.
 
 ---
 
@@ -229,7 +268,7 @@ Every file in `data/` is written with `sort_keys=True` and `indent=2` so diffs s
 python scripts/refresh_and_push.py
 ```
 
-Runs all three steps, validates, commits, pushes. Exit `0` = pushed, `2` = nothing meaningfully changed, `1` = failure. Entirely optional — nothing invokes it automatically.
+Runs market data, long-term growth, live quotes and the options ledger, validates, commits, pushes. Exit `0` = pushed, `2` = nothing meaningfully changed, `1` = failure. Entirely optional — nothing invokes it automatically.
 
 Full pipeline timing is roughly **3 minutes** for 100 names: batched download a few seconds, scoring under a second, sector cache only when stale, and the balance spent on options chains and ledger marks.
 

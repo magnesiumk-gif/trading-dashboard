@@ -57,6 +57,15 @@ jobs:
       run: |
         python -u scripts/fetch_quotes.py
 
+    - name: Refresh long-term growth data
+      env:
+        PYTHONUNBUFFERED: 1
+      timeout-minutes: 15
+      # Non-fatal: a fundamentals hiccup must never stop the dashboard updating.
+      continue-on-error: true
+      run: |
+        python -u scripts/fetch_longterm.py
+
     - name: Mark options ledger to market
       env:
         PYTHONUNBUFFERED: 1

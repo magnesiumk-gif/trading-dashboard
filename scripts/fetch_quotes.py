@@ -55,6 +55,19 @@ def load_symbols():
         if bench not in symbols:
             symbols.append(bench)
 
+    # Long-term growth tickers (includes names outside the S&P 100)
+    lt_path = os.path.join(DATA_DIR, "long_term.json")
+    if os.path.exists(lt_path):
+        try:
+            with open(lt_path, encoding="utf-8") as f:
+                lt = json.load(f)
+            for row in (lt.get("growth_stocks") or []):
+                t = str(row.get("ticker") or "").upper().strip()
+                if t and t not in symbols:
+                    symbols.append(t)
+        except Exception as e:
+            sys.stderr.write(f"could not read long_term.json: {e}\n")
+
     return symbols
 
 

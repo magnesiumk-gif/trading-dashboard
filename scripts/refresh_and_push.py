@@ -35,6 +35,7 @@ REQUIRED = [
     "options_ledger.json",
     "prediction_ledger.json",
     "accuracy.json",
+    "long_term.json",
 ]
 
 # Ledgers and caches: never deleted, only merged.
@@ -150,6 +151,7 @@ def main():
     print(f"[{datetime.now().isoformat(timespec='seconds')}] refreshing dashboard data")
 
     step("market data", "fetch_market_data.py", required=True)
+    step("long-term growth", "fetch_longterm.py", required=False)
     step("live quotes", "fetch_quotes.py", required=False)
     step("options ledger", "evaluate_accuracy.py", required=False)
 
