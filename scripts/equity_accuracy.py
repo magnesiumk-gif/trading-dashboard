@@ -27,7 +27,7 @@ numbers are produced by identical logic.
 
 import logging
 import os
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Dict, List, Optional, Tuple
 
 import numpy as np
@@ -334,7 +334,7 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
     """Log today's directional ratings (deduped) and resolve matured entries."""
     ledger.setdefault("entries", [])
     if ledger.get("first_run") is None:
-        ledger["first_run"] = datetime.utcnow().isoformat()
+        ledger["first_run"] = datetime.now(timezone.utc).isoformat()
 
     spy_close_map, _ = _spy_maps(spy_close)
 
@@ -431,8 +431,11 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
         logger.info(f"live ledger: backfilled {backfilled} targets from bar history")
 
     # ---- 1b. daily reality mark: one per trading day per open entry ------
-    today_iso = datetime.utcnow().date().isoformat()
+    # Anchor on the latest bar actually present in the data, NOT the wall clock:
+    # evening EST, weekend and holiday runs would otherwise look for "today"
+    # in a series that stops at the last close and record nothing.
     marked = 0
+    latest_dates = []
     for entry in ledger["entries"]:
         if entry.get("hit_21d") is not None:
             continue  # fully resolved, no longer tracked daily
@@ -445,8 +448,10 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
         close = df["Close"].astype(float)
         dates = [ts.strftime("%Y-%m-%d") if hasattr(ts, "strftime")
                  else str(ts)[:10] for ts in close.index]
-        if today_iso not in dates:
+        if not dates:
             continue
+        latest_bar = dates[-1]
+        latest_dates.append(latest_bar)
         entry_px = float(entry.get("entry_price") or 0)
         if not entry_px:
             continue
@@ -478,7 +483,8 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
         entry["marks"] = marks[-30:]
         marked += 1
 
-    logger.info(f"live ledger: {marked} daily marks recorded for {today_iso}")
+    latest_bar_label = max(latest_dates) if latest_dates else datetime.now(timezone.utc).date().isoformat()
+    logger.info(f"live ledger: {marked} daily marks recorded against bar {latest_bar_label}")
 
     # ---- 2. resolve matured entries using the bars we already hold -------
     resolved = 0
@@ -536,7 +542,7 @@ def update_live_ledger(bars: Dict[str, pd.DataFrame], spy_close: Optional[pd.Ser
         if changed:
             resolved += 1
 
-    ledger["last_run"] = datetime.utcnow().isoformat()
+    ledger["last_run"] = datetime.now(timezone.utc).isoformat()
     logger.info(f"live ledger: {resolved} entries updated, "
                 f"{len(ledger['entries'])} total")
     return ledger
@@ -693,5 +699,5 @@ def summarize(walk_forward: Dict[str, List[Dict]], ledger: Dict) -> Dict:
             "the real price path: pct_to_target is progress (100 = target reached), "
             "target_hit_5d/21d mark whether the target was touched within the window."
         ),
-        "updated": datetime.utcnow().astimezone().isoformat(),
+        "updated": datetime.now(timezone.utc).astimezone().isoformat(),
     }

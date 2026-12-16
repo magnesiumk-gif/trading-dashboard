@@ -19,8 +19,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 11.3,
-          "price": 190.6,
+          "pct_to_target": 2.5,
+          "price": 189.51,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 18.8,
+          "price": 191.53,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 51.7,
+          "price": 195.61,
           "reached_target": false
         }
       ],
@@ -57,8 +69,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -7.2,
-          "price": 272.98,
+          "pct_to_target": -14.1,
+          "price": 270.75,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -30.0,
+          "price": 265.64,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -23.4,
+          "price": 267.77,
           "reached_target": false
         }
       ],
@@ -95,8 +119,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -1.3,
-          "price": 609.83,
+          "pct_to_target": -0.1,
+          "price": 610.31,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -55.6,
+          "price": 588.22,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -80.5,
+          "price": 578.3,
           "reached_target": false
         }
       ],
@@ -133,8 +169,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.6,
-          "price": 353.88,
+          "pct_to_target": -4.9,
+          "price": 348.12,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -1.6,
+          "price": 349.95,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 18.0,
+          "price": 360.68,
           "reached_target": false
         }
       ],
@@ -171,8 +219,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -8.1,
-          "price": 26.17,
+          "pct_to_target": -10.2,
+          "price": 26.11,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -22.3,
+          "price": 25.79,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -29.8,
+          "price": 25.59,
           "reached_target": false
         }
       ],
@@ -209,8 +269,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 16.3,
-          "price": 48.44,
+          "pct_to_target": 19.3,
+          "price": 48.54,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -4.1,
+          "price": 47.8,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -3.2,
+          "price": 47.83,
           "reached_target": false
         }
       ],
@@ -247,8 +319,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -16.6,
-          "price": 287.67,
+          "pct_to_target": -22.4,
+          "price": 286.58,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -54.7,
+          "price": 280.53,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -33.5,
+          "price": 284.5,
           "reached_target": false
         }
       ],
@@ -285,8 +369,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -0.5,
-          "price": 472.13,
+          "pct_to_target": 6.8,
+          "price": 474.83,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -22.5,
+          "price": 464.08,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -14.8,
+          "price": 466.91,
           "reached_target": false
         }
       ],
@@ -323,8 +419,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -4.2,
-          "price": 659.73,
+          "pct_to_target": -12.4,
+          "price": 656.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -56.9,
+          "price": 639.88,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -49.5,
+          "price": 642.64,
           "reached_target": false
         }
       ],
@@ -361,8 +469,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 0.1,
-          "price": 173.07,
+          "pct_to_target": -4.7,
+          "price": 172.72,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -16.8,
+          "price": 171.84,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -3.9,
+          "price": 172.78,
           "reached_target": false
         }
       ],
@@ -399,8 +519,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 12.8,
-          "price": 132.68,
+          "pct_to_target": 6.6,
+          "price": 132.21,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -25.7,
+          "price": 129.72,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -70.9,
+          "price": 126.24,
           "reached_target": false
         }
       ],
@@ -437,8 +569,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 13.3,
-          "price": 374.79,
+          "pct_to_target": 3.3,
+          "price": 372.88,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -44.7,
+          "price": 363.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -69.0,
+          "price": 358.98,
           "reached_target": false
         }
       ],
@@ -475,8 +619,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -14.4,
-          "price": 342.2,
+          "pct_to_target": -28.1,
+          "price": 338.4,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -61.5,
+          "price": 329.15,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -93.8,
+          "price": 320.2,
           "reached_target": false
         }
       ],
@@ -513,8 +669,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -1.5,
-          "price": 205.88,
+          "pct_to_target": -8.8,
+          "price": 205.13,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -61.6,
+          "price": 199.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -90.9,
+          "price": 196.61,
           "reached_target": false
         }
       ],
@@ -551,8 +719,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -18.2,
-          "price": 232.95,
+          "pct_to_target": -15.2,
+          "price": 233.94,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -34.0,
+          "price": 227.78,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -55.0,
+          "price": 220.9,
           "reached_target": false
         }
       ],
@@ -589,8 +769,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -3.4,
-          "price": 174.76,
+          "pct_to_target": -4.1,
+          "price": 174.55,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -7.8,
+          "price": 173.47,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -11.6,
+          "price": 172.35,
           "reached_target": false
         }
       ],
@@ -627,8 +819,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 6.3,
-          "price": 430.92,
+          "pct_to_target": -2.9,
+          "price": 428.69,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -50.9,
+          "price": 417.06,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -43.1,
+          "price": 418.96,
           "reached_target": false
         }
       ],
@@ -665,8 +869,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -18.6,
-          "price": 341.58,
+          "pct_to_target": -26.7,
+          "price": 339.63,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -65.6,
+          "price": 330.34,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -73.1,
+          "price": 328.54,
           "reached_target": false
         }
       ],
@@ -703,8 +919,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -5.3,
-          "price": 226.79,
+          "pct_to_target": -19.5,
+          "price": 224.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -56.9,
+          "price": 217.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -64.2,
+          "price": 215.94,
           "reached_target": false
         }
       ],
@@ -741,8 +969,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -11.5,
-          "price": 226.65,
+          "pct_to_target": -20.7,
+          "price": 225.07,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -69.2,
+          "price": 216.74,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -76.4,
+          "price": 215.51,
           "reached_target": false
         }
       ],
@@ -779,8 +1019,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -18.8,
-          "price": 184.18,
+          "pct_to_target": -39.9,
+          "price": 181.51,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -65.8,
+          "price": 178.25,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -62.6,
+          "price": 178.65,
           "reached_target": false
         }
       ],
@@ -817,8 +1069,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 22.8,
-          "price": 120.63,
+          "pct_to_target": 10.7,
+          "price": 119.01,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 6.4,
+          "price": 118.44,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 19.2,
+          "price": 120.15,
           "reached_target": false
         }
       ],
@@ -855,8 +1119,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -28.9,
-          "price": 664.89,
+          "pct_to_target": -36.3,
+          "price": 659.14,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -38.2,
+          "price": 657.72,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -12.1,
+          "price": 677.91,
           "reached_target": false
         }
       ],
@@ -893,8 +1169,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -15.3,
-          "price": 82.96,
+          "pct_to_target": -12.2,
+          "price": 83.2,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -42.6,
+          "price": 80.89,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -20.8,
+          "price": 82.55,
           "reached_target": false
         }
       ],
@@ -931,8 +1219,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -12.0,
-          "price": 1361.19,
+          "pct_to_target": -10.1,
+          "price": 1363.35,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -24.1,
+          "price": 1347.48,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -38.5,
+          "price": 1331.11,
           "reached_target": false
         }
       ],
@@ -969,8 +1269,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -9.6,
-          "price": 108.82,
+          "pct_to_target": -12.4,
+          "price": 108.59,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -29.2,
+          "price": 107.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -23.0,
+          "price": 107.69,
           "reached_target": false
         }
       ],
@@ -1007,8 +1319,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -11.9,
-          "price": 537.63,
+          "pct_to_target": -3.4,
+          "price": 532.2,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 2.3,
+          "price": 528.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -22.8,
+          "price": 544.63,
           "reached_target": false
         }
       ],
@@ -1045,8 +1369,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -11.7,
-          "price": 156.09,
+          "pct_to_target": -0.2,
+          "price": 154.41,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 27.8,
+          "price": 150.33,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -17.4,
+          "price": 156.92,
           "reached_target": false
         }
       ],
@@ -1083,8 +1419,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -4.0,
-          "price": 673.54,
+          "pct_to_target": -1.9,
+          "price": 672.39,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 15.6,
+          "price": 662.67,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -48.7,
+          "price": 698.45,
           "reached_target": false
         }
       ],
@@ -1121,8 +1469,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 3.0,
-          "price": 11.63,
+          "pct_to_target": 7.4,
+          "price": 11.58,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 24.6,
+          "price": 11.37,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 19.7,
+          "price": 11.43,
           "reached_target": false
         }
       ],
@@ -1159,8 +1519,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -25.6,
-          "price": 93.35,
+          "pct_to_target": -25.7,
+          "price": 93.36,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -37.2,
+          "price": 94.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -39.3,
+          "price": 94.45,
           "reached_target": false
         }
       ],
@@ -1197,8 +1569,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 2.4,
-          "price": 340.94,
+          "pct_to_target": 6.0,
+          "price": 339.82,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 12.7,
+          "price": 337.76,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 9.0,
+          "price": 338.88,
           "reached_target": false
         }
       ],
@@ -1235,8 +1619,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -5.1,
-          "price": 92.69,
+          "pct_to_target": 1.6,
+          "price": 92.4,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 22.1,
+          "price": 91.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 39.4,
+          "price": 90.74,
           "reached_target": false
         }
       ],
@@ -1273,8 +1669,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 4.4,
-          "price": 79.85,
+          "pct_to_target": 6.6,
+          "price": 79.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 32.7,
+          "price": 77.87,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 48.8,
+          "price": 76.74,
           "reached_target": false
         }
       ],
@@ -1311,8 +1719,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -1.9,
-          "price": 269.39,
+          "pct_to_target": 7.8,
+          "price": 266.59,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 21.7,
+          "price": 262.57,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 9.8,
+          "price": 266.0,
           "reached_target": false
         }
       ],
@@ -1349,8 +1769,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -13.4,
-          "price": 103.73,
+          "pct_to_target": -23.1,
+          "price": 104.43,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -1.9,
+          "price": 102.9,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 29.8,
+          "price": 100.61,
           "reached_target": false
         }
       ],
@@ -1387,8 +1819,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -31.3,
-          "price": 367.1,
+          "pct_to_target": -23.4,
+          "price": 362.57,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -29.7,
+          "price": 366.18,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -25.1,
+          "price": 363.56,
           "reached_target": false
         }
       ],
@@ -1425,8 +1869,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 20.5,
-          "price": 267.3,
+          "pct_to_target": 33.6,
+          "price": 261.85,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 40.3,
+          "price": 259.04,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 6.2,
+          "price": 273.26,
           "reached_target": false
         }
       ],
@@ -1463,8 +1919,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 44.2,
-          "price": 153.51,
+          "pct_to_target": 60.5,
+          "price": 151.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 67.4,
+          "price": 150.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 65.0,
+          "price": 150.52,
           "reached_target": false
         }
       ],
@@ -1501,8 +1969,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -14.1,
-          "price": 34.68,
+          "pct_to_target": -9.7,
+          "price": 34.52,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 9.7,
+          "price": 33.8,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 15.4,
+          "price": 33.59,
           "reached_target": false
         }
       ],
@@ -1539,8 +2019,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -12.7,
-          "price": 91.25,
+          "pct_to_target": -9.7,
+          "price": 91.04,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 17.7,
+          "price": 89.12,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 12.0,
+          "price": 89.52,
           "reached_target": false
         }
       ],
@@ -1577,8 +2069,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -8.4,
-          "price": 302.26,
+          "pct_to_target": 2.0,
+          "price": 300.11,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 52.5,
+          "price": 289.59,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 55.0,
+          "price": 289.07,
           "reached_target": false
         }
       ],
@@ -1615,8 +2119,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.8,
-          "price": 197.71,
+          "pct_to_target": 12.1,
+          "price": 196.88,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 53.7,
+          "price": 191.42,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 43.1,
+          "price": 192.81,
           "reached_target": false
         }
       ],
@@ -1653,8 +2169,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 10.9,
-          "price": 295.05,
+          "pct_to_target": 14.7,
+          "price": 294.15,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 33.4,
+          "price": 289.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 22.9,
+          "price": 292.2,
           "reached_target": false
         }
       ],
@@ -1691,8 +2219,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 13.9,
-          "price": 53.06,
+          "pct_to_target": 24.3,
+          "price": 51.86,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 29.0,
+          "price": 51.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 8.7,
+          "price": 53.65,
           "reached_target": false
         }
       ],
@@ -1729,8 +2269,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 34.1,
-          "price": 295.79,
+          "pct_to_target": 42.3,
+          "price": 294.09,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 59.9,
+          "price": 290.41,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 52.3,
+          "price": 292.01,
           "reached_target": false
         }
       ],
@@ -1767,8 +2319,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -18.8,
-          "price": 182.1,
+          "pct_to_target": -18.0,
+          "price": 181.98,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -7.4,
+          "price": 180.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 16.8,
+          "price": 177.11,
           "reached_target": false
         }
       ],
@@ -1805,8 +2369,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -5.2,
-          "price": 74.75,
+          "pct_to_target": 11.5,
+          "price": 73.95,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 34.9,
+          "price": 72.83,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 25.3,
+          "price": 73.29,
           "reached_target": false
         }
       ],
@@ -1843,8 +2419,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -1.2,
-          "price": 43.62,
+          "pct_to_target": 15.9,
+          "price": 43.26,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 37.4,
+          "price": 42.8,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 37.9,
+          "price": 42.79,
           "reached_target": false
         }
       ],
@@ -1881,8 +2469,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -9.4,
-          "price": 80.5,
+          "pct_to_target": -4.9,
+          "price": 80.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 17.3,
+          "price": 79.2,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -1.0,
+          "price": 80.09,
           "reached_target": false
         }
       ],
@@ -1919,8 +2519,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -5.3,
-          "price": 159.0,
+          "pct_to_target": 4.2,
+          "price": 157.69,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 17.5,
+          "price": 155.86,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 30.5,
+          "price": 154.07,
           "reached_target": false
         }
       ],
@@ -1957,8 +2569,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.9,
-          "price": 151.95,
+          "pct_to_target": 13.2,
+          "price": 151.23,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 59.5,
+          "price": 146.63,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 56.8,
+          "price": 146.9,
           "reached_target": false
         }
       ],
@@ -1995,8 +2619,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 2.3,
-          "price": 417.96,
+          "pct_to_target": 11.7,
+          "price": 408.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 4.5,
+          "price": 415.79,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -34.0,
+          "price": 454.45,
           "reached_target": false
         }
       ],
@@ -2033,8 +2669,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 25.2,
-          "price": 44.55,
+          "pct_to_target": 34.5,
+          "price": 44.26,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 36.1,
+          "price": 44.21,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 17.7,
+          "price": 44.78,
           "reached_target": false
         }
       ],
@@ -2071,8 +2719,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 6.3,
-          "price": 107.11,
+          "pct_to_target": 14.9,
+          "price": 106.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 37.2,
+          "price": 104.29,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 24.4,
+          "price": 105.46,
           "reached_target": false
         }
       ],
@@ -2109,8 +2769,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 9.9,
-          "price": 785.54,
+          "pct_to_target": 20.1,
+          "price": 778.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 26.5,
+          "price": 773.76,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.6,
+          "price": 792.94,
           "reached_target": false
         }
       ],
@@ -2147,8 +2819,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 8.0,
-          "price": 161.07,
+          "pct_to_target": 12.7,
+          "price": 160.43,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 28.7,
+          "price": 158.24,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 5.9,
+          "price": 161.36,
           "reached_target": false
         }
       ],
@@ -2185,8 +2869,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 15.7,
-          "price": 432.8,
+          "pct_to_target": 25.9,
+          "price": 428.19,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 38.9,
+          "price": 422.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 38.9,
+          "price": 422.29,
           "reached_target": false
         }
       ],
@@ -2223,8 +2919,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -50.8,
-          "price": 137.8,
+          "pct_to_target": -64.1,
+          "price": 138.81,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -44.9,
+          "price": 137.36,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -28.2,
+          "price": 136.1,
           "reached_target": false
         }
       ],
@@ -2261,8 +2969,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 20.0,
-          "price": 151.21,
+          "pct_to_target": 32.9,
+          "price": 148.35,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 43.5,
+          "price": 145.98,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -7.0,
+          "price": 157.21,
           "reached_target": false
         }
       ],
@@ -2299,8 +3019,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 17.8,
-          "price": 74.53,
+          "pct_to_target": 27.5,
+          "price": 73.94,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 39.1,
+          "price": 73.23,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 22.5,
+          "price": 74.24,
           "reached_target": false
         }
       ],
@@ -2337,8 +3069,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 9.9,
-          "price": 205.29,
+          "pct_to_target": 11.3,
+          "price": 204.93,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 37.2,
+          "price": 198.12,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 25.2,
+          "price": 201.28,
           "reached_target": false
         }
       ],
@@ -2375,8 +3119,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -4.8,
-          "price": 165.77,
+          "pct_to_target": 0.2,
+          "price": 164.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 13.7,
+          "price": 161.1,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 30.8,
+          "price": 156.77,
           "reached_target": false
         }
       ],
@@ -2413,8 +3169,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 2.0,
-          "price": 88.57,
+          "pct_to_target": 8.9,
+          "price": 88.03,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 44.6,
+          "price": 85.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 35.4,
+          "price": 85.99,
           "reached_target": false
         }
       ],
@@ -2451,8 +3219,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.5,
-          "price": 126.04,
+          "pct_to_target": 14.4,
+          "price": 123.62,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 30.6,
+          "price": 119.22,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 15.7,
+          "price": 123.28,
           "reached_target": false
         }
       ],
@@ -2489,8 +3269,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": -18.8,
-          "price": 100.43,
+          "pct_to_target": -8.2,
+          "price": 98.6,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -64.4,
+          "price": 108.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -88.1,
+          "price": 112.42,
           "reached_target": false
         }
       ],
@@ -2527,8 +3319,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 19.4,
-          "price": 51.69,
+          "pct_to_target": 26.6,
+          "price": 51.39,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 48.4,
+          "price": 50.49,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 42.4,
+          "price": 50.74,
           "reached_target": false
         }
       ],
@@ -2565,8 +3369,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 4.6,
-          "price": 169.01,
+          "pct_to_target": 10.5,
+          "price": 168.14,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 39.3,
+          "price": 163.96,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 42.4,
+          "price": 163.51,
           "reached_target": false
         }
       ],
@@ -2603,8 +3419,20 @@
         },
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.5,
-          "price": 25.45,
+          "pct_to_target": 4.6,
+          "price": 25.48,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 18.4,
+          "price": 25.09,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 20.5,
+          "price": 25.03,
           "reached_target": false
         }
       ],
@@ -2635,8 +3463,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -0.4,
-          "price": 190.6,
+          "pct_to_target": -9.8,
+          "price": 189.51,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 7.5,
+          "price": 191.53,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 42.5,
+          "price": 195.61,
           "reached_target": false
         }
       ],
@@ -2667,8 +3507,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -16.4,
-          "price": 353.88,
+          "pct_to_target": -27.3,
+          "price": 348.12,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -23.8,
+          "price": 349.95,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -3.6,
+          "price": 360.68,
           "reached_target": false
         }
       ],
@@ -2699,8 +3551,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -8.9,
-          "price": 272.98,
+          "pct_to_target": -15.9,
+          "price": 270.75,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -31.7,
+          "price": 265.64,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -25.1,
+          "price": 267.77,
           "reached_target": false
         }
       ],
@@ -2731,8 +3595,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 0.8,
-          "price": 205.88,
+          "pct_to_target": -6.5,
+          "price": 205.13,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -59.5,
+          "price": 199.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -89.0,
+          "price": 196.61,
           "reached_target": false
         }
       ],
@@ -2763,8 +3639,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -18.4,
-          "price": 26.17,
+          "pct_to_target": -20.4,
+          "price": 26.11,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -32.3,
+          "price": 25.79,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -39.8,
+          "price": 25.59,
           "reached_target": false
         }
       ],
@@ -2795,8 +3683,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 8.2,
-          "price": 342.2,
+          "pct_to_target": -5.5,
+          "price": 338.4,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -38.6,
+          "price": 329.15,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -70.7,
+          "price": 320.2,
           "reached_target": false
         }
       ],
@@ -2827,8 +3727,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -17.0,
-          "price": 177.63,
+          "pct_to_target": -24.1,
+          "price": 175.89,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -15.7,
+          "price": 177.96,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 4.7,
+          "price": 182.96,
           "reached_target": false
         }
       ],
@@ -2859,8 +3771,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -10.6,
-          "price": 48.44,
+          "pct_to_target": -7.6,
+          "price": 48.54,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -31.0,
+          "price": 47.8,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -30.1,
+          "price": 47.83,
           "reached_target": false
         }
       ],
@@ -2891,8 +3815,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -8.6,
-          "price": 472.13,
+          "pct_to_target": -1.0,
+          "price": 474.83,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -31.3,
+          "price": 464.08,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -23.3,
+          "price": 466.91,
           "reached_target": false
         }
       ],
@@ -2923,8 +3859,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 9.9,
-          "price": 609.83,
+          "pct_to_target": 11.1,
+          "price": 610.31,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -44.7,
+          "price": 588.22,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -69.8,
+          "price": 578.3,
           "reached_target": false
         }
       ],
@@ -2955,8 +3903,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -1.8,
-          "price": 659.73,
+          "pct_to_target": -10.0,
+          "price": 656.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -54.8,
+          "price": 639.88,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -47.4,
+          "price": 642.64,
           "reached_target": false
         }
       ],
@@ -2987,8 +3947,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -7.1,
-          "price": 173.07,
+          "pct_to_target": -12.1,
+          "price": 172.72,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -24.5,
+          "price": 171.84,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -11.2,
+          "price": 172.78,
           "reached_target": false
         }
       ],
@@ -3019,8 +3991,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -3.8,
-          "price": 430.92,
+          "pct_to_target": -13.4,
+          "price": 428.69,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -63.0,
+          "price": 417.06,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -54.9,
+          "price": 418.96,
           "reached_target": false
         }
       ],
@@ -3051,8 +4035,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -1.3,
-          "price": 132.68,
+          "pct_to_target": -7.8,
+          "price": 132.21,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -41.6,
+          "price": 129.72,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -89.0,
+          "price": 126.24,
           "reached_target": false
         }
       ],
@@ -3083,8 +4079,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -4.0,
-          "price": 374.79,
+          "pct_to_target": -14.2,
+          "price": 372.88,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -63.3,
+          "price": 363.65,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -88.1,
+          "price": 358.98,
           "reached_target": false
         }
       ],
@@ -3115,8 +4123,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -19.6,
-          "price": 664.89,
+          "pct_to_target": -26.8,
+          "price": 659.14,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -28.5,
+          "price": 657.72,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -3.4,
+          "price": 677.91,
           "reached_target": false
         }
       ],
@@ -3147,8 +4167,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 1.1,
-          "price": 226.79,
+          "pct_to_target": -13.0,
+          "price": 224.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -50.3,
+          "price": 217.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -57.5,
+          "price": 215.94,
           "reached_target": false
         }
       ],
@@ -3179,8 +4211,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -21.6,
-          "price": 120.63,
+          "pct_to_target": -33.2,
+          "price": 119.01,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -37.3,
+          "price": 118.44,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -25.1,
+          "price": 120.15,
           "reached_target": false
         }
       ],
@@ -3211,8 +4255,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 15.6,
-          "price": 1086.8,
+          "pct_to_target": 33.0,
+          "price": 1072.26,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 46.4,
+          "price": 1061.13,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 20.7,
+          "price": 1082.6,
           "reached_target": false
         }
       ],
@@ -3243,8 +4299,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.2,
-          "price": 628.21,
+          "pct_to_target": 8.3,
+          "price": 626.12,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 29.0,
+          "price": 612.11,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 41.0,
+          "price": 604.01,
           "reached_target": false
         }
       ],
@@ -3275,8 +4343,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 0.9,
-          "price": 260.21,
+          "pct_to_target": 4.5,
+          "price": 259.54,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 25.0,
+          "price": 255.67,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 36.6,
+          "price": 253.5,
           "reached_target": false
         }
       ],
@@ -3307,8 +4387,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 14.4,
-          "price": 267.3,
+          "pct_to_target": 28.1,
+          "price": 261.85,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 35.1,
+          "price": 259.04,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.6,
+          "price": 273.26,
           "reached_target": false
         }
       ],
@@ -3339,8 +4431,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 2.4,
-          "price": 126.63,
+          "pct_to_target": 15.7,
+          "price": 125.27,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 37.5,
+          "price": 123.04,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 32.6,
+          "price": 123.54,
           "reached_target": false
         }
       ],
@@ -3371,8 +4475,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.8,
-          "price": 537.63,
+          "pct_to_target": 14.6,
+          "price": 532.2,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 20.5,
+          "price": 528.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -5.4,
+          "price": 544.63,
           "reached_target": false
         }
       ],
@@ -3403,8 +4519,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 14.6,
-          "price": 137.8,
+          "pct_to_target": 2.2,
+          "price": 138.81,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 20.1,
+          "price": 137.36,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 35.6,
+          "price": 136.1,
           "reached_target": false
         }
       ],
@@ -3435,8 +4563,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 1.6,
-          "price": 91.25,
+          "pct_to_target": 4.6,
+          "price": 91.04,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 32.3,
+          "price": 89.12,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 26.6,
+          "price": 89.52,
           "reached_target": false
         }
       ],
@@ -3467,8 +4607,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 21.6,
-          "price": 417.96,
+          "pct_to_target": 32.0,
+          "price": 408.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 24.0,
+          "price": 415.79,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -18.5,
+          "price": 454.45,
           "reached_target": false
         }
       ],
@@ -3499,8 +4651,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 9.4,
-          "price": 302.26,
+          "pct_to_target": 19.7,
+          "price": 300.11,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 69.8,
+          "price": 289.59,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 72.3,
+          "price": 289.07,
           "reached_target": false
         }
       ],
@@ -3531,8 +4695,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 13.0,
-          "price": 53.06,
+          "pct_to_target": 23.8,
+          "price": 51.86,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 28.7,
+          "price": 51.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 7.6,
+          "price": 53.65,
           "reached_target": false
         }
       ],
@@ -3563,8 +4739,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 13.4,
-          "price": 88.57,
+          "pct_to_target": 20.2,
+          "price": 88.03,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 55.4,
+          "price": 85.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 46.3,
+          "price": 85.99,
           "reached_target": false
         }
       ],
@@ -3595,8 +4783,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 9.5,
-          "price": 34.68,
+          "pct_to_target": 13.8,
+          "price": 34.52,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 33.3,
+          "price": 33.8,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 39.0,
+          "price": 33.59,
           "reached_target": false
         }
       ],
@@ -3627,8 +4827,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -1.2,
-          "price": 182.1,
+          "pct_to_target": -0.4,
+          "price": 181.98,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 10.2,
+          "price": 180.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 34.4,
+          "price": 177.11,
           "reached_target": false
         }
       ],
@@ -3659,8 +4871,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 0.5,
-          "price": 340.94,
+          "pct_to_target": 4.4,
+          "price": 339.82,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 11.5,
+          "price": 337.76,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 7.6,
+          "price": 338.88,
           "reached_target": false
         }
       ],
@@ -3691,8 +4915,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.5,
-          "price": 79.85,
+          "pct_to_target": 7.7,
+          "price": 79.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 34.7,
+          "price": 77.87,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 51.3,
+          "price": 76.74,
           "reached_target": false
         }
       ],
@@ -3723,8 +4959,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 3.7,
-          "price": 197.71,
+          "pct_to_target": 10.0,
+          "price": 196.88,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 51.7,
+          "price": 191.42,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 41.1,
+          "price": 192.81,
           "reached_target": false
         }
       ],
@@ -3755,8 +5003,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 6.5,
-          "price": 43.62,
+          "pct_to_target": 24.0,
+          "price": 43.26,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 46.2,
+          "price": 42.8,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 46.6,
+          "price": 42.79,
           "reached_target": false
         }
       ],
@@ -3787,8 +5047,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 5.9,
-          "price": 295.05,
+          "pct_to_target": 9.7,
+          "price": 294.15,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 28.6,
+          "price": 289.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 18.0,
+          "price": 292.2,
           "reached_target": false
         }
       ],
@@ -3819,8 +5091,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 11.9,
-          "price": 269.39,
+          "pct_to_target": 21.8,
+          "price": 266.59,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 36.0,
+          "price": 262.57,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 23.9,
+          "price": 266.0,
           "reached_target": false
         }
       ],
@@ -3851,8 +5135,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 6.8,
-          "price": 80.5,
+          "pct_to_target": 11.3,
+          "price": 80.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 33.8,
+          "price": 79.2,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 15.2,
+          "price": 80.09,
           "reached_target": false
         }
       ],
@@ -3883,8 +5179,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 14.7,
-          "price": 100.43,
+          "pct_to_target": 25.5,
+          "price": 98.6,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -31.8,
+          "price": 108.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -56.0,
+          "price": 112.42,
           "reached_target": false
         }
       ],
@@ -3915,8 +5223,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 10.2,
-          "price": 159.0,
+          "pct_to_target": 19.9,
+          "price": 157.69,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 33.4,
+          "price": 155.86,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 46.6,
+          "price": 154.07,
           "reached_target": false
         }
       ],
@@ -3947,8 +5267,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -3.5,
-          "price": 367.1,
+          "pct_to_target": 4.4,
+          "price": 362.57,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -1.9,
+          "price": 366.18,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 2.7,
+          "price": 363.56,
           "reached_target": false
         }
       ],
@@ -3979,8 +5311,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 1.2,
-          "price": 151.95,
+          "pct_to_target": 8.5,
+          "price": 151.23,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 55.0,
+          "price": 146.63,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 52.3,
+          "price": 146.9,
           "reached_target": false
         }
       ],
@@ -4011,8 +5355,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 22.1,
-          "price": 74.75,
+          "pct_to_target": 38.8,
+          "price": 73.95,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 62.1,
+          "price": 72.83,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 52.5,
+          "price": 73.29,
           "reached_target": false
         }
       ],
@@ -4043,8 +5399,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 20.6,
-          "price": 54.03,
+          "pct_to_target": 6.8,
+          "price": 54.87,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 29.5,
+          "price": 53.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 30.2,
+          "price": 53.46,
           "reached_target": false
         }
       ],
@@ -4075,8 +5443,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 11.9,
-          "price": 785.54,
+          "pct_to_target": 22.1,
+          "price": 778.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 28.6,
+          "price": 773.76,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 1.4,
+          "price": 792.94,
           "reached_target": false
         }
       ],
@@ -4107,8 +5487,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 13.3,
-          "price": 151.21,
+          "pct_to_target": 25.9,
+          "price": 148.35,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 36.4,
+          "price": 145.98,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -13.2,
+          "price": 157.21,
           "reached_target": false
         }
       ],
@@ -4139,8 +5531,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -10.6,
-          "price": 153.51,
+          "pct_to_target": 4.4,
+          "price": 151.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 10.8,
+          "price": 150.17,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 8.6,
+          "price": 150.52,
           "reached_target": false
         }
       ],
@@ -4171,8 +5575,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 17.1,
-          "price": 44.55,
+          "pct_to_target": 26.1,
+          "price": 44.26,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 27.6,
+          "price": 44.21,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 9.9,
+          "price": 44.78,
           "reached_target": false
         }
       ],
@@ -4203,8 +5619,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 10.2,
-          "price": 107.11,
+          "pct_to_target": 18.8,
+          "price": 106.32,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 40.8,
+          "price": 104.29,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 28.1,
+          "price": 105.46,
           "reached_target": false
         }
       ],
@@ -4235,8 +5663,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 12.5,
-          "price": 169.01,
+          "pct_to_target": 18.5,
+          "price": 168.14,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 47.0,
+          "price": 163.96,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 50.1,
+          "price": 163.51,
           "reached_target": false
         }
       ],
@@ -4267,8 +5707,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 7.0,
-          "price": 165.77,
+          "pct_to_target": 12.0,
+          "price": 164.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 25.4,
+          "price": 161.1,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 42.5,
+          "price": 156.77,
           "reached_target": false
         }
       ],
@@ -4299,8 +5751,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 13.6,
-          "price": 25.45,
+          "pct_to_target": 12.7,
+          "price": 25.48,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 26.8,
+          "price": 25.09,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 29.0,
+          "price": 25.03,
           "reached_target": false
         }
       ],
@@ -4331,8 +5795,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 14.3,
-          "price": 295.79,
+          "pct_to_target": 22.0,
+          "price": 294.09,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 38.8,
+          "price": 290.41,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 31.5,
+          "price": 292.01,
           "reached_target": false
         }
       ],
@@ -4363,8 +5839,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 10.5,
-          "price": 161.07,
+          "pct_to_target": 15.2,
+          "price": 160.43,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 31.1,
+          "price": 158.24,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 8.4,
+          "price": 161.36,
           "reached_target": false
         }
       ],
@@ -4395,8 +5883,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 9.2,
-          "price": 432.8,
+          "pct_to_target": 19.6,
+          "price": 428.19,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 33.0,
+          "price": 422.28,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 33.0,
+          "price": 422.29,
           "reached_target": false
         }
       ],
@@ -4427,8 +5927,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 16.0,
-          "price": 205.29,
+          "pct_to_target": 17.4,
+          "price": 204.93,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 43.1,
+          "price": 198.12,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 31.2,
+          "price": 201.28,
           "reached_target": false
         }
       ],
@@ -4459,8 +5971,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 15.6,
-          "price": 51.69,
+          "pct_to_target": 22.6,
+          "price": 51.39,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 43.5,
+          "price": 50.49,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 37.7,
+          "price": 50.74,
           "reached_target": false
         }
       ],
@@ -4491,8 +6015,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 12.8,
-          "price": 74.53,
+          "pct_to_target": 22.3,
+          "price": 73.94,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 33.7,
+          "price": 73.23,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 17.5,
+          "price": 74.24,
           "reached_target": false
         }
       ],
@@ -4523,8 +6059,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 9.5,
-          "price": 126.04,
+          "pct_to_target": 19.6,
+          "price": 123.62,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 37.9,
+          "price": 119.22,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 21.0,
+          "price": 123.28,
           "reached_target": false
         }
       ],
@@ -4555,8 +6103,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -8.5,
-          "price": 174.76,
+          "pct_to_target": -9.2,
+          "price": 174.55,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": -12.9,
+          "price": 173.47,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -16.7,
+          "price": 172.35,
           "reached_target": false
         }
       ],
@@ -4587,8 +6147,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 6.0,
-          "price": 156.09,
+          "pct_to_target": 17.7,
+          "price": 154.41,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 46.2,
+          "price": 150.33,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.2,
+          "price": 156.92,
           "reached_target": false
         }
       ],
@@ -4619,8 +6191,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -9.4,
-          "price": 138.32,
+          "pct_to_target": -15.6,
+          "price": 138.99,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 13.1,
+          "price": 135.94,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 28.8,
+          "price": 134.27,
           "reached_target": false
         }
       ],
@@ -4651,8 +6235,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 2.9,
-          "price": 92.69,
+          "pct_to_target": 9.7,
+          "price": 92.4,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 30.6,
+          "price": 91.5,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 48.3,
+          "price": 90.74,
           "reached_target": false
         }
       ],
@@ -4683,8 +6279,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": -2.4,
-          "price": 59.3,
+          "pct_to_target": -4.1,
+          "price": 59.41,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 9.2,
+          "price": 58.57,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -7.1,
+          "price": 59.6,
           "reached_target": false
         }
       ],
@@ -4714,8 +6322,20 @@
       "marks": [
         {
           "date": "2026-12-14",
-          "pct_to_target": 0.6,
-          "price": 11.63,
+          "pct_to_target": 4.8,
+          "price": 11.58,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-15",
+          "pct_to_target": 21.8,
+          "price": 11.37,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 16.9,
+          "price": 11.43,
           "reached_target": false
         }
       ],
@@ -4732,8 +6352,2240 @@
       "stop_price": 12.47,
       "target_price": 10.4,
       "ticker": "F"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 195.61,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 195.61,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 4.75,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 187.8,
+      "target_price": 207.33,
+      "ticker": "AMT"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 267.77,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 267.77,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 4.75,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 246.72,
+      "target_price": 299.34,
+      "ticker": "IBM"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 677.91,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 677.91,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 3.75,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 626.5,
+      "target_price": 755.03,
+      "ticker": "META"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 182.96,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 182.96,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 3.75,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 167.27,
+      "target_price": 206.49,
+      "ticker": "PLTR"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 360.68,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 360.68,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 3.0,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 325.74,
+      "target_price": 413.09,
+      "ticker": "AVGO"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 172.35,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 172.35,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 3.0,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 154.47,
+      "target_price": 199.17,
+      "ticker": "CHTR"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 120.15,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 120.15,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 3.0,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 110.34,
+      "target_price": 134.86,
+      "ticker": "CSCO"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 1082.6,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 1082.6,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 1136.65,
+      "target_price": 1001.53,
+      "ticker": "BLK"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 544.63,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 544.63,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 585.2,
+      "target_price": 483.77,
+      "ticker": "CAT"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 94.25,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 94.25,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 98.21,
+      "target_price": 88.32,
+      "ticker": "CL"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 93.14,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 93.14,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 96.28,
+      "target_price": 88.43,
+      "ticker": "KO"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 1331.11,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 1331.11,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 1399.41,
+      "target_price": 1228.65,
+      "ticker": "LLY"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 134.27,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 134.27,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 140.53,
+      "target_price": 124.88,
+      "ticker": "MRK"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 53.67,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 53.67,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 57.17,
+      "target_price": 48.42,
+      "ticker": "PYPL"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 218.79,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 218.79,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -0.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 226.66,
+      "target_price": 206.99,
+      "ticker": "SPG"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 326.57,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 326.57,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 339.23,
+      "target_price": 307.58,
+      "ticker": "AAPL"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 220.9,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 220.9,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 243.14,
+      "target_price": 187.54,
+      "ticker": "ACN"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 1013.51,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 1013.51,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 1052.27,
+      "target_price": 955.37,
+      "ticker": "COST"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 155.24,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 155.24,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 163.37,
+      "target_price": 143.05,
+      "ticker": "GILD"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 53.65,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 53.65,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 60.44,
+      "target_price": 43.46,
+      "ticker": "INTC"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 253.5,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 253.5,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 265.38,
+      "target_price": 235.68,
+      "ticker": "JNJ"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 62.59,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 62.59,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 65.23,
+      "target_price": 58.64,
+      "ticker": "MDLZ"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 119.43,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 119.43,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.25,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 124.48,
+      "target_price": 111.86,
+      "ticker": "WMT"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 146.09,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 146.09,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 156.6,
+      "target_price": 130.32,
+      "ticker": "BKNG"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 363.56,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 363.56,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -1.75,
+      "signal": "TRIM / SELL",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 399.87,
+      "target_price": 309.09,
+      "ticker": "TSLA"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 215.94,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 215.94,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 227.77,
+      "target_price": 198.19,
+      "ticker": "HON"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 22.43,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 22.43,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 23.66,
+      "target_price": 20.59,
+      "ticker": "T"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 273.26,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 273.26,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 296.82,
+      "target_price": 237.93,
+      "ticker": "TXN"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 11.43,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 11.43,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 12.22,
+      "target_price": 10.24,
+      "ticker": "F"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 266.0,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 266.0,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 284.21,
+      "target_price": 238.69,
+      "ticker": "GOOGL"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 177.11,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 177.11,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 186.61,
+      "target_price": 162.85,
+      "ticker": "PM"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 157.21,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 157.21,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 172.12,
+      "target_price": 134.85,
+      "ticker": "QCOM"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 89.52,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 89.52,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -2.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 94.14,
+      "target_price": 82.59,
+      "ticker": "SCHW"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 604.01,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 604.01,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 640.28,
+      "target_price": 549.6,
+      "ticker": "DE"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 123.92,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 123.92,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 127.48,
+      "target_price": 118.57,
+      "ticker": "DUK"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 328.54,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 328.54,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 343.15,
+      "target_price": 306.62,
+      "ticker": "HD"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 487.91,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 487.91,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 506.59,
+      "target_price": 459.89,
+      "ticker": "LIN"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 215.51,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 215.51,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 226.31,
+      "target_price": 199.31,
+      "ticker": "LOW"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 90.74,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 90.74,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 93.42,
+      "target_price": 86.73,
+      "ticker": "SO"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 338.88,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 338.88,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 357.25,
+      "target_price": 311.33,
+      "ticker": "UNH"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 150.52,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 150.52,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 160.25,
+      "target_price": 135.93,
+      "ticker": "BA"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 792.94,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 792.94,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 836.49,
+      "target_price": 727.61,
+      "ticker": "GS"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 23.31,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 23.31,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 24.91,
+      "target_price": 20.91,
+      "ticker": "KHC"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 80.09,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 80.09,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 83.33,
+      "target_price": 75.23,
+      "ticker": "NEE"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 100.61,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 100.61,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 105.26,
+      "target_price": 93.63,
+      "ticker": "SBUX"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 154.07,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 154.07,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 163.28,
+      "target_price": 140.26,
+      "ticker": "TMUS"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 275.75,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 275.75,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -3.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 286.97,
+      "target_price": 258.92,
+      "ticker": "UNP"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 73.29,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 73.29,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 76.44,
+      "target_price": 68.56,
+      "ticker": "AIG"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 289.07,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 289.07,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 302.86,
+      "target_price": 268.38,
+      "ticker": "AXP"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 44.78,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 44.78,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 46.85,
+      "target_price": 41.68,
+      "ticker": "BAC"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 105.46,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 105.46,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 111.39,
+      "target_price": 96.57,
+      "ticker": "C"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 123.54,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 123.54,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 130.12,
+      "target_price": 113.67,
+      "ticker": "COP"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 76.74,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 76.74,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 81.27,
+      "target_price": 69.94,
+      "ticker": "CVS"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 192.81,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 192.81,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 201.41,
+      "target_price": 179.91,
+      "ticker": "CVX"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 42.79,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 42.79,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 44.22,
+      "target_price": 40.65,
+      "ticker": "EXC"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 292.2,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 292.2,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 307.8,
+      "target_price": 268.8,
+      "ticker": "FDX"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 161.36,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 161.36,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 169.74,
+      "target_price": 148.79,
+      "ticker": "MS"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 422.29,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 422.29,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 450.83,
+      "target_price": 379.48,
+      "ticker": "MSFT"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 33.59,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 33.59,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 35.75,
+      "target_price": 30.34,
+      "ticker": "NKE"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 136.1,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 136.1,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 141.44,
+      "target_price": 128.09,
+      "ticker": "PEP"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 146.9,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 146.9,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 153.72,
+      "target_price": 136.68,
+      "ticker": "XOM"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 201.28,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 201.28,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 218.31,
+      "target_price": 175.73,
+      "ticker": "ADBE"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 53.46,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 53.46,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 57.39,
+      "target_price": 47.57,
+      "ticker": "BMY"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 163.51,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 163.51,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 172.57,
+      "target_price": 149.93,
+      "ticker": "COF"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 156.77,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 156.77,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 172.47,
+      "target_price": 133.23,
+      "ticker": "CRM"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 25.03,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 25.03,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 26.78,
+      "target_price": 22.41,
+      "ticker": "DOW"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 292.01,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 292.01,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 305.9,
+      "target_price": 271.18,
+      "ticker": "JPM"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 85.99,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 85.99,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 91.15,
+      "target_price": 78.25,
+      "ticker": "MET"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 25.5,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 25.5,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 26.86,
+      "target_price": 23.46,
+      "ticker": "PFE"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 50.74,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": -0.0,
+          "price": 50.74,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 53.46,
+      "target_price": 46.65,
+      "ticker": "USB"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 74.24,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 74.24,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -4.75,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 78.2,
+      "target_price": 68.31,
+      "ticker": "WFC"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "down",
+      "entry_price": 123.28,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-16",
+          "pct_to_target": 0.0,
+          "price": 123.28,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": -5.25,
+      "signal": "AVOID",
+      "signal_date": "2026-12-16",
+      "spy_entry_price": 696.15,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 137.58,
+      "target_price": 101.83,
+      "ticker": "NVDA"
     }
   ],
   "first_run": "2026-12-13T03:32:39.761135",
-  "last_run": "2026-12-16T07:13:02.681020"
+  "last_run": "2026-12-16T21:29:31.455274+00:00"
 }

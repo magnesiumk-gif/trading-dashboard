@@ -49,6 +49,8 @@ DATA_DIR = os.path.normpath(
 LEDGER_PATH = os.path.join(DATA_DIR, "options_ledger.json")
 ACCURACY_PATH = os.path.join(DATA_DIR, "accuracy.json")
 SETUPS_PATH = os.path.join(DATA_DIR, "options_setups.json")
+QUOTES_PATH = os.path.join(DATA_DIR, "quotes.json")
+SIGNALS_PATH = os.path.join(DATA_DIR, "daily_signals.json")
 WATCHLIST_PATH = os.path.normpath(os.path.join(DATA_DIR, "..", "watchlist.json"))
 
 DEFAULT_SLIPPAGE_PCT_FROM_MID = 0.30
@@ -82,6 +84,7 @@ TARGET_PCT_OF_MAX_PROFIT = 0.50
 STOP_MULTIPLE_OF_CREDIT = 1.75
 STOP_PCT_OF_DEBIT = 0.60          # close at 40% loss
 TIME_EXIT_DTE = 3
+LEAPS_TIME_EXIT_DTE = 60          # roll window for long-dated positions
 PRE_EARNINGS_EXIT_TRADING_DAYS = 2
 # Horizons that must not be held through an earnings report.
 EARNINGS_SENSITIVE_HORIZONS = ("short", "medium")
@@ -225,6 +228,47 @@ def days_to_expiry(expiration: str) -> Optional[int]:
     return (exp - datetime.now().date()).days
 
 
+def load_spot_map() -> Dict[str, float]:
+    """
+    Current underlying prices for covered-call P&L: quotes.json first,
+    daily_signals.json as the fallback. Built once per run.
+    """
+    spots: Dict[str, float] = {}
+    try:
+        quotes = (read_json(QUOTES_PATH, {}) or {}).get("quotes") or {}
+        for tkr, q in quotes.items():
+            px = q.get("price")
+            try:
+                if px is not None and float(px) > 0:
+                    spots[str(tkr).upper()] = float(px)
+            except (TypeError, ValueError):
+                continue
+    except Exception:
+        pass
+    try:
+        signals = (read_json(SIGNALS_PATH, {}) or {}).get("signals") or []
+        for s in signals:
+            tkr = str(s.get("ticker") or "").upper()
+            px = s.get("price")
+            try:
+                if tkr and tkr not in spots and px is not None and float(px) > 0:
+                    spots[tkr] = float(px)
+            except (TypeError, ValueError):
+                continue
+    except Exception:
+        pass
+    return spots
+
+
+def spot_for(ticker: str, spot_map: Optional[Dict[str, float]] = None) -> Optional[float]:
+    """Live spot from the map, else the latest close from Yahoo as a fallback."""
+    if spot_map:
+        px = spot_map.get(str(ticker).upper())
+        if px:
+            return px
+    return underlying_close(ticker, datetime.now().date().isoformat())
+
+
 # ---------------------------------------------------------------------------
 # Close-out valuation
 # ---------------------------------------------------------------------------
@@ -301,6 +345,78 @@ def pnl_from_close(entry: Dict, close_cost: float) -> Tuple[float, float]:
     return dollars, pct_of_risk
 
 
+def covered_call_entry_spot(entry: Dict) -> Optional[float]:
+    """Share price when the covered call was opened, if it was recorded."""
+    for key in ("underlying_at_entry", "underlying_close"):
+        try:
+            v = entry.get(key)
+            if v is not None and float(v) > 0:
+                return float(v)
+        except (TypeError, ValueError):
+            continue
+    return None
+
+
+def covered_call_live_pnl(entry: Dict, close_cost: float,
+                          spot: Optional[float]) -> Optional[Dict]:
+    """
+    True combined P&L for a covered call, per 100-share lot.
+
+    A covered call is a share position plus a short call. Marking it on the
+    option leg alone (what a spread does) would call a winning rally a loss:
+    the call goes against you while the shares you own go up by the same or
+    more. Combined:
+        ((spot - entry_spot) + (entry_fill - close_cost)) * 100
+
+    Returns None when the entry spot was never recorded - the caller then
+    falls back to the option-only mark rather than inventing a share leg.
+    """
+    entry_spot = covered_call_entry_spot(entry)
+    if entry_spot is None or spot is None or spot <= 0:
+        return None
+    entry_fill = float(entry.get("entry_fill") or 0.0)
+    option_pnl = round((entry_fill - close_cost) * 100.0, 2)
+    combined = round(((spot - entry_spot) + (entry_fill - close_cost)) * 100.0, 2)
+    max_loss = abs(float(entry.get("max_loss") or 0.0)) or 1.0
+    return {
+        "combined": combined,
+        "pct_of_risk": round(combined / max_loss * 100.0, 2),
+        "option_only": option_pnl,
+    }
+
+
+def covered_call_settlement(entry: Dict, spot: float) -> Optional[Dict]:
+    """
+    Covered call P&L at expiry.
+
+    If the stock is at or above the short strike the shares are called away at
+    that strike - a capped-gain outcome, not a naked-call blowout. Otherwise
+    the call expires worthless and the shares keep their value.
+        ((min(spot, strike) - entry_spot) + entry_fill) * 100
+    """
+    entry_spot = covered_call_entry_spot(entry)
+    if entry_spot is None or spot is None:
+        return None
+    try:
+        strike = float((entry.get("legs") or {}).get("short_call"))
+    except (TypeError, ValueError):
+        strike = None
+    if strike is None:
+        return None
+    entry_fill = float(entry.get("entry_fill") or 0.0)
+    assigned = bool(spot >= strike)
+    stock_exit = min(spot, strike)
+    combined = round(((stock_exit - entry_spot) + entry_fill) * 100.0, 2)
+    max_loss = abs(float(entry.get("max_loss") or 0.0)) or 1.0
+    return {
+        "combined": combined,
+        "pct_of_risk": round(combined / max_loss * 100.0, 2),
+        "option_only": round(entry_fill * 100.0, 2),
+        "assigned": assigned,
+        "stock_exit": round(stock_exit, 2),
+    }
+
+
 # ---------------------------------------------------------------------------
 # Entry creation
 # ---------------------------------------------------------------------------
@@ -331,6 +447,9 @@ def new_ledger_entry(setup: Dict) -> Dict:
         "legs": setup.get("legs") or {},
         "entry_fill": setup.get("entry_fill"),
         "mid_price": setup.get("mid_price"),
+        "underlying_at_entry": setup.get("underlying_price"),
+        "fundamental_score": setup.get("fundamental_score"),
+        "long_term_verdict": setup.get("long_term_verdict"),
         "max_profit": setup.get("max_profit"),
         "max_loss": setup.get("max_loss"),
         "ror": setup.get("ror"),
@@ -345,6 +464,8 @@ def new_ledger_entry(setup: Dict) -> Dict:
         "last_mark_date": None,
         "last_mark_pnl_dollars": None,
         "last_underlying": None,
+        "option_only_pnl_dollars": None,
+        "assigned": False,
     }
 
 
@@ -353,16 +474,22 @@ def new_ledger_entry(setup: Dict) -> Dict:
 # ---------------------------------------------------------------------------
 
 def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
-                  dte: Optional[int]) -> Optional[Dict]:
+                  dte: Optional[int],
+                  spot_map: Optional[Dict[str, float]] = None) -> Optional[Dict]:
     """
     Returns a dict describing the exit if a rule fired, else None.
 
     Rules, in priority order:
-      EXPIRED   — past expiry; settle at intrinsic
+      EXPIRED   - past expiry; settle at intrinsic
       (then TARGET_HIT / STOP_HIT / PRE_EARNINGS_EXIT / TIME_EXIT)
-      TARGET_HIT— >= 50% of max profit (spreads) or +50% of debit (long options)
-      STOP_HIT  — credit: close-out >= 1.75x credit; debit: value <= 60% of debit
-      TIME_EXIT — dte <= 3
+      TARGET_HIT- >= 50% of max profit (spreads) or +50% of debit (long options)
+      STOP_HIT  - credit: close-out >= 1.75x credit; debit: value <= 60% of debit
+                  (never for Covered Calls - an ITM short call on shares you own
+                   is a capped-gain assignment outcome, not a blowout)
+      TIME_EXIT - dte <= 3, or dte <= 60 for long-horizon (LEAPS) roll window
+
+    A Covered Call is marked as shares + short call, not as a naked option:
+    a rally that pushes the call ITM is a gain on the shares, not a loss.
     """
     today = datetime.now().date()
     exp_str = entry.get("expiration") or ""
@@ -371,11 +498,29 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
     except ValueError:
         exp_date = None
 
+    strategy = entry.get("strategy") or ""
+    is_covered_call = strategy == "Covered Call"
+    horizon = (entry.get("horizon") or "").lower()
+
     # ---- EXPIRED ------------------------------------------------------
     if exp_date is not None and today > exp_date:
         spot = underlying_close(entry["ticker"], exp_str)
         if spot is None:
             return None  # cannot settle honestly; try again next run
+
+        if is_covered_call:
+            settle = covered_call_settlement(entry, spot)
+            if settle is not None:
+                return {
+                    "reason": "EXPIRED",
+                    "exit_fill": round(-float((entry.get("legs") or {}).get("short_call") or 0.0), 4),
+                    "pnl_dollars": settle["combined"],
+                    "pnl_pct_of_risk": settle["pct_of_risk"],
+                    "underlying": spot,
+                    "option_only_pnl_dollars": settle["option_only"],
+                    "assigned": settle["assigned"],
+                }
+
         net_value = intrinsic_value_at_expiry(entry, spot)
         per_share = (
             float(entry.get("entry_fill") or 0.0) + net_value
@@ -402,17 +547,37 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
     max_profit = entry.get("max_profit")
     max_loss = abs(float(entry.get("max_loss") or 0.0)) or 1.0
 
+    # Covered calls: true combined P&L when the entry spot was recorded.
+    option_only_pnl = None
+    cc_spot = None
+    if is_covered_call:
+        cc_spot = spot_for(entry.get("ticker"), spot_map)
+        cc = covered_call_live_pnl(entry, close_cost, cc_spot)
+        if cc is not None:
+            pnl_dollars = cc["combined"]
+            pnl_pct = cc["pct_of_risk"]
+            option_only_pnl = cc["option_only"]
+
     context = {
         "exit_fill": round(close_cost, 4),
         "pnl_dollars": pnl_dollars,
         "pnl_pct_of_risk": pnl_pct,
         "underlying": None,
     }
+    if option_only_pnl is not None:
+        context["option_only_pnl_dollars"] = option_only_pnl
+    if is_covered_call and cc_spot is not None:
+        context["underlying"] = cc_spot
 
     # ---- TARGET_HIT ---------------------------------------------------
+    # For a Covered Call the target is a premium-capture rule: taking 50% of
+    # the credit is a decision about the option leg. Judging it on combined
+    # P&L would mark every covered call "target hit" the moment the shares
+    # rally, which is share appreciation, not premium income.
     if max_profit is not None:
+        target_pnl = option_only_pnl if (is_covered_call and option_only_pnl is not None) else pnl_dollars
         try:
-            if pnl_dollars >= TARGET_PCT_OF_MAX_PROFIT * float(max_profit):
+            if target_pnl >= TARGET_PCT_OF_MAX_PROFIT * float(max_profit):
                 return {**context, "reason": "TARGET_HIT"}
         except (TypeError, ValueError):
             pass
@@ -423,11 +588,13 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
             return {**context, "reason": "TARGET_HIT"}
 
     # ---- STOP_HIT -----------------------------------------------------
-    if entry.get("is_credit"):
+    # Covered calls are exempt: a covered call whose short call goes ITM is an
+    # assignment (capped gain) on shares already owned, never a naked-call loss.
+    if entry.get("is_credit") and not is_covered_call:
         credit = float(entry.get("entry_fill") or 0.0)
         if credit > 0 and close_cost >= STOP_MULTIPLE_OF_CREDIT * credit:
             return {**context, "reason": "STOP_HIT"}
-    else:
+    elif not entry.get("is_credit"):
         debit = abs(float(entry.get("entry_fill") or 0.0))
         current_value = -close_cost
         if debit > 0 and current_value <= STOP_PCT_OF_DEBIT * debit:
@@ -436,7 +603,6 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
     # ---- PRE_EARNINGS_EXIT ---------------------------------------------
     # Short and medium positions must not be carried through a report. If the
     # report is within 2 trading days, close now at the live haircut mark.
-    horizon = (entry.get("horizon") or "").lower()
     if horizon in EARNINGS_SENSITIVE_HORIZONS:
         ed = _as_date(entry.get("earnings_date")) if _as_date else None
         if ed is not None and trading_days_until is not None:
@@ -445,7 +611,12 @@ def evaluate_exit(entry: Dict, chain: Optional[Dict[str, Dict]],
                 return {**context, "reason": "PRE_EARNINGS_EXIT"}
 
     # ---- TIME_EXIT ----------------------------------------------------
-    if dte is not None and dte <= TIME_EXIT_DTE:
+    if horizon == "long":
+        # LEAPS are rolled with months left, not days. A 3-DTE rule would never
+        # fire where the premium is, so the roll window opens at 60 DTE.
+        if dte is not None and dte <= LEAPS_TIME_EXIT_DTE:
+            return {**context, "reason": "TIME_EXIT"}
+    elif dte is not None and dte <= TIME_EXIT_DTE:
         return {**context, "reason": "TIME_EXIT"}
 
     return None
@@ -533,6 +704,8 @@ def main() -> None:
 
     # ---- 2. mark to market + resolve -----------------------------------
     chain_cache: Dict[Tuple[str, str], Optional[Dict]] = {}
+    spot_map = load_spot_map()
+    logger.info(f"spot map: {len(spot_map)} tickers")
     marked = 0
     closed = 0
 
@@ -546,18 +719,31 @@ def main() -> None:
         chain = chain_cache[key]
 
         dte = days_to_expiry(entry.get("expiration"))
+        is_covered_call = (entry.get("strategy") or "") == "Covered Call"
 
         # record a live mark even if no exit fires
         if chain is not None:
             cc = close_cost_from_chain(entry, chain)
             if cc is not None:
                 pnl_dollars, pct = pnl_from_close(entry, cc)
+                live_spot = None
+                if is_covered_call:
+                    # Mark a covered call on shares + short call, not the option
+                    # leg alone: a rally that puts the call ITM is a share gain.
+                    live_spot = spot_for(entry.get("ticker"), spot_map)
+                    combined = covered_call_live_pnl(entry, cc, live_spot)
+                    if combined is not None:
+                        pnl_dollars = combined["combined"]
+                        pct = combined["pct_of_risk"]
+                        entry["option_only_pnl_dollars"] = combined["option_only"]
                 entry["last_mark_date"] = datetime.now(timezone.utc).date().isoformat()
                 entry["last_mark_pnl_dollars"] = pnl_dollars
                 entry["last_mark_pct_of_risk"] = pct
+                if live_spot is not None:
+                    entry["last_underlying"] = live_spot
                 marked += 1
 
-        exit_info = evaluate_exit(entry, chain, dte)
+        exit_info = evaluate_exit(entry, chain, dte, spot_map=spot_map)
         if exit_info:
             entry["status"] = "CLOSED"
             entry["exit_reason"] = exit_info["reason"]
@@ -567,6 +753,10 @@ def main() -> None:
             entry["pnl_pct_of_risk"] = exit_info["pnl_pct_of_risk"]
             if exit_info.get("underlying") is not None:
                 entry["last_underlying"] = exit_info["underlying"]
+            if exit_info.get("option_only_pnl_dollars") is not None:
+                entry["option_only_pnl_dollars"] = exit_info["option_only_pnl_dollars"]
+            if is_covered_call:
+                entry["assigned"] = bool(exit_info.get("assigned", False))
             closed += 1
             logger.info(
                 f"  CLOSED {entry['ticker']} {entry['strategy']} "

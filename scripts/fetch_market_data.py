@@ -199,6 +199,7 @@ CFG = {
     "max_setups_per_sector": 2,
     "block_earnings_inside_dte": True,
     "max_options_candidates": 28,
+    "max_cc_only_candidates": 10,
     "max_news_tickers": 22,
     # --- multi-horizon windows (DTE bands) ---
     "horizon_short_min_dte": 7,
@@ -382,10 +383,24 @@ def load_config() -> List[str]:
             extra = cfg.get("watchlist", {}).get("tickers", []) or []
             conf = cfg.get("config", {}) or {}
             for key in ("min_dte", "max_dte", "min_open_interest", "min_volume",
-                        "min_leg_volume", "min_leg_oi", "min_chain_volume"):
+                        "min_leg_volume", "min_leg_oi", "min_chain_volume",
+                        "max_options_candidates", "max_news_tickers",
+                        # multi-horizon DTE bands
+                        "horizon_short_min_dte", "horizon_short_max_dte",
+                        "horizon_medium_min_dte", "horizon_medium_max_dte",
+                        "horizon_long_min_dte", "horizon_long_max_dte",
+                        # earnings workflow
+                        "earnings_blackout_days", "pre_earnings_exit_trading_days",
+                        "post_earnings_reentry_window_days"):
                 if key in conf:
                     CFG[key] = int(conf[key])
-            for key in ("max_bid_ask_spread_pct", "max_leg_spread_pct"):
+            for key in ("max_bid_ask_spread_pct", "max_leg_spread_pct",
+                        "max_leg_spread_pct_long", "max_leg_spread_pct_short",
+                        "max_leg_spread_pct_medium",
+                        # delta targets
+                        "cc_short_delta_lo", "cc_short_delta_hi",
+                        "cc_medium_delta_lo", "cc_medium_delta_hi",
+                        "leaps_delta_lo", "leaps_delta_hi"):
                 if key in conf:
                     CFG[key] = float(conf[key])
             if "slippage_pct_from_mid" in conf:
@@ -1567,6 +1582,17 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
     if not strategy:
         return None
 
+    # ---- long-term quality gate ----------------------------------------
+    # LEAPS and Covered Calls are positions you may hold for months, so a weak
+    # business is not a candidate however good the chart looks. The gate only
+    # applies when long_term.json supplied a score; without it nothing changes.
+    fund = sig.get("fundamentals") or {}
+    fscore = fund.get("fundamental_score")
+    if fscore is not None and (horizon == "long" or strategy == "Covered Call"):
+        if float(fscore) < 55.0:
+            return {"__suppressed__": "quality", "ticker": sig["ticker"],
+                    "strategy": strategy}
+
     # ---- Part 2: regime gate -------------------------------------------
     label = regime.get("label", "RISK_ON")
     suppressed_regime = False
@@ -1846,7 +1872,7 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
 
     ex_div_warning = None
     ex_div = earnings_info.get("ex_dividend_date")
-    has_short_call = strategy in ("Bear Call Credit Spread", "Iron Condor")
+    has_short_call = strategy in ("Bear Call Credit Spread", "Iron Condor", "Covered Call")
     if has_short_call and ex_div:
         try:
             xd = datetime.strptime(ex_div, "%Y-%m-%d").date()
@@ -1880,7 +1906,7 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
     )
 
     mid_net = None
-    if strategy in ("Bull Put Credit Spread", "Bear Call Credit Spread", "Iron Condor"):
+    if is_credit:
         mid_net = round(sum(
             mid_price({"bid": d["bid"], "ask": d["ask"]}) * (1 if d["side"] == "sell" else -1)
             for d in details.values()
@@ -1973,6 +1999,11 @@ def build_setup(sig: Dict, opt: Dict, hv30: float, regime: Dict,
         "ror": ror,
         "avg_spread_pct": avg_spread,
         "score": score,
+        "fundamental_score": fscore,
+        "long_term_verdict": fund.get("verdict_key"),
+        "long_term_verdict_text": fund.get("verdict"),
+        "roic_pct": fund.get("roic_pct"),
+        "fcf_yield_pct": fund.get("fcf_yield_pct"),
         "earnings_date": next_earnings,
         "earnings_source": earnings_info.get("earnings_source", "unverified"),
         "earnings_warning": earnings_warning,
@@ -2296,6 +2327,45 @@ def main() -> None:
             joined += 1
     logger.info(f"signals built: {len(signals)} (profiles joined: {joined})")
 
+    # ---- long-term quality bridge --------------------------------------
+    # long_term.json is produced by fetch_longterm.py. When it exists, attach a
+    # compact fundamentals summary to every signal so options and LEAPS can be
+    # gated on business quality rather than price action alone.
+    lt_map: Dict[str, Dict] = {}
+    lt_path = os.path.join(DATA_DIR, "long_term.json")
+    if os.path.exists(lt_path):
+        try:
+            lt_doc = read_json(lt_path, {})
+            for row in (lt_doc.get("growth_stocks") or []):
+                tk = row.get("ticker")
+                if tk:
+                    lt_map[tk] = row
+            logger.info(f"long_term quality map: {len(lt_map)} tickers")
+        except Exception as e:
+            logger.warning(f"long_term.json unreadable: {e}")
+    else:
+        logger.info("long_term.json absent; quality gate inactive this run")
+
+    def lt_compact(ticker: str) -> Optional[Dict]:
+        row = lt_map.get(ticker)
+        if not row:
+            return None
+        return {
+            "fundamental_score": row.get("fundamental_score"),
+            "verdict_key": row.get("verdict_key"),
+            "verdict": row.get("verdict"),
+            "roic_pct": row.get("roic_pct"),
+            "fcf_yield_pct": row.get("fcf_yield_pct"),
+            "piotroski_score": row.get("piotroski_score"),
+            "piotroski_max": row.get("piotroski_max"),
+            "margin_of_safety_pct": row.get("margin_of_safety_pct"),
+        }
+
+    for sig in signals:
+        fund = lt_compact(sig["ticker"])
+        if fund:
+            sig["fundamentals"] = fund
+
     # ---- news only for the most interesting names ----------------------
     news_feed: List[Dict] = []
     for sig in signals[:CFG["max_news_tickers"]]:
@@ -2313,6 +2383,37 @@ def main() -> None:
     candidates.sort(key=lambda s: abs(s["score"]), reverse=True)
     candidates = candidates[:CFG["max_options_candidates"]]
     logger.info(f"options candidates: {len(candidates)}")
+
+    # ---- covered-call quality bridge ----------------------------------
+    # Covered Calls earn income from a stock you are happy to own, so the
+    # candidate filter is different from the directional one: a WATCH/NEUTRAL
+    # quality name (high IV, solid fundamentals, score > -0.75) is a legitimate
+    # covered call even though its directional score never reaches 1.75.
+    cc_only_candidates: List[Dict] = []
+    if lt_map:
+        already = {s["ticker"] for s in candidates}
+        for s in signals:
+            if s["ticker"] in already:
+                continue
+            fund = s.get("fundamentals") or {}
+            fscore = fund.get("fundamental_score")
+            if fscore is None or fscore < 60:
+                continue
+            if s.get("score", 0) <= -0.75:
+                continue
+            # HV30 from the daily bars already in memory - no extra request
+            df = bars.get(s["ticker"])
+            hv = calculate_hv30(df["Close"].dropna()) if df is not None else None
+            if hv is None or hv < 22.0:
+                continue
+            cc_only_candidates.append(s)
+        cc_only_candidates.sort(key=lambda s: (s.get("fundamentals") or {}).get("fundamental_score") or 0,
+                                reverse=True)
+        cc_only_candidates = cc_only_candidates[:CFG.get("max_cc_only_candidates", 10)]
+    logger.info(
+        f"covered-call-only quality candidates: {len(cc_only_candidates)}"
+        + (f" ({', '.join(s['ticker'] for s in cc_only_candidates)})" if cc_only_candidates else "")
+    )
 
     setups: List[Dict] = []
     suppressed = {"regime": 0, "earnings": 0, "ror": 0,
@@ -2369,6 +2470,32 @@ def main() -> None:
         if i % 10 == 0:
             logger.info(f"options ...{i}/{len(candidates)}")
 
+    # ---- covered-call-only pass: quality WATCH/NEUTRAL names ------------
+    # These tickers never cleared the directional bar but are exactly the kind
+    # of stock you would be happy to own and write calls against. Only the
+    # Covered Call strategy is evaluated - no directional spreads or LEAPS.
+    for j, sig in enumerate(cc_only_candidates, 1):
+        sym = sig["ticker"]
+        try:
+            earnings_info = fetch_earnings_info(sym, sectors.get("ex_div", {}).get(sym))
+            hv30 = calculate_hv30(bars[sym]["Close"].dropna())
+            sector = sectors["sectors"].get(sym, "Unknown")
+            for horizon in ("short", "medium"):
+                opt = fetch_horizon_chain(sym, sig["price"], horizon, stats=chain_stats)
+                if not opt:
+                    continue
+                cc = build_setup(sig, opt, hv30, regime, earnings_info,
+                                 sector, horizon=horizon,
+                                 force_strategy="Covered Call")
+                if cc is not None and "__suppressed__" not in cc:
+                    setups.append(cc)
+                time.sleep(0.2)
+            time.sleep(0.25)
+        except Exception as e:
+            logger.warning(f"cc-only {sym}: {e}")
+        if j % 5 == 0:
+            logger.info(f"cc-only ...{j}/{len(cc_only_candidates)}")
+
     capped, dropped_sector = apply_sector_cap(setups)
     logger.info(
         f"setups: {len(setups)} built -> {len(capped)} after sector cap "
@@ -2418,10 +2545,12 @@ def main() -> None:
         "last_updated": now,
         "count": len(capped),
         "candidates_evaluated": len(candidates),
+        "cc_only_candidates_evaluated": len(cc_only_candidates),
         "suppressed_by_regime": suppressed.get("regime", 0),
         "suppressed_by_earnings": suppressed.get("earnings", 0),
         "suppressed_by_ror": suppressed.get("ror", 0),
         "suppressed_by_liquidity": suppressed.get("liquidity", 0),
+        "suppressed_by_quality": suppressed.get("quality", 0),
         "liquidity_thresholds": {
             "min_leg_volume": CFG["min_leg_volume"],
             "min_leg_oi": CFG["min_leg_oi"],

@@ -268,7 +268,7 @@
 </div>
 
 <script>
-const state = { overview: null, signals: null, options: null, news: null, quotes: null, accuracy: null, longterm: null, positions: [], filter: 'ALL', horizon: 'all', growthHorizon: 'y10', growthFilter: 'all', selected: null, detail: null };
+const state = { overview: null, signals: null, options: null, news: null, quotes: null, accuracy: null, longterm: null, positions: [], filter: 'ALL', horizon: 'all', growthHorizon: 'y10', growthFilter: 'all', growthSort: '10y', selected: null, detail: null };
 const POS_KEY = 'wsd_positions_v1';
 
 const fmt = (n, d = 2) => (n === null || n === undefined || Number.isNaN(n)) ? '—' : Number(n).toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -1014,15 +1014,26 @@ function renderGrowthBlock(ticker) {
   const h = g.horizons || {};
   const ss = g.subscores || {};
   const st = gvStyle(g.verdict_key);
+  const dcf = g.dcf || null;
+  const piot = (g.piotroski_max || 0) > 0 ? `${g.piotroski_score || 0}/${g.piotroski_max}` : '-';
   const ser = (arr, label) => {
     const rows = (arr || []).slice(0, 4);
     if (!rows.length) return '';
     return `<div class="text-[10px] text-gray-500 mt-1"><span class="text-gray-400">${label}:</span> ${rows.map(r => `${esc(r.period.slice(0, 4))} $${fmt(r.value, 1)}B`).join(' \u00b7 ')}</div>`;
   };
+  const subBar = (label, v) => {
+    const w = Math.max(0, Math.min(100, v || 0));
+    const tone = v === null || v === undefined ? 'bg-gray-600' : v >= 65 ? 'bg-emerald-500' : v >= 50 ? 'bg-blue-500' : v >= 35 ? 'bg-amber-500' : 'bg-red-500';
+    return `<div class="flex items-center gap-2">
+      <span class="text-[10px] text-gray-400 w-16 shrink-0">${label}</span>
+      <div class="flex-1 h-1.5 bg-[#0a0c0f] rounded overflow-hidden"><div class="${tone} h-full" style="width:${w}%"></div></div>
+      <span class="mono text-[10px] text-gray-300 w-8 text-right">${v === null || v === undefined ? '-' : fmt(v, 0)}</span>
+    </div>`;
+  };
   return `<div>
     <h4 class="text-sm font-semibold text-white mb-2">Long-term growth view</h4>
     <div class="card rounded-lg p-3 mb-2">
-      <div class="flex items-center justify-between gap-2 mb-1.5">
+      <div class="flex items-center justify-between gap-2 mb-1.5 flex-wrap">
         <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(g.verdict || '')}</span>
         <span class="mono text-xs text-gray-300">${g.fundamental_score === null || g.fundamental_score === undefined ? '-' : fmt(g.fundamental_score, 1)} / 100 fundamentals</span>
       </div>
@@ -1033,25 +1044,50 @@ function renderGrowthBlock(ticker) {
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">15Y fit</div><div class="text-sm font-bold mono text-gray-200">${fmt(h.y15, 0)}</div></div>
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">vs 52W low</div><div class="text-sm font-bold mono ${g.pct_above_low === null || g.pct_above_low === undefined ? 'text-gray-400' : g.pct_above_low <= 8 ? 'text-emerald-400' : 'text-gray-200'}">${g.pct_above_low === null || g.pct_above_low === undefined ? '-' : '+' + fmt(g.pct_above_low, 1) + '%'}</div></div>
       </div>
+      <div class="space-y-1 mt-3">
+        ${subBar('Growth', ss.growth)}
+        ${subBar('Quality', ss.quality)}
+        ${subBar('Durability', ss.durability)}
+        ${subBar('Valuation', ss.valuation)}
+      </div>
     </div>
 
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 text-[10px]">
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">ROIC</span><span class="mono text-gray-300">${g.roic_pct === null || g.roic_pct === undefined ? '-' : fmt(g.roic_pct, 1) + '%'}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">FCF yield</span><span class="mono text-gray-300">${g.fcf_yield_pct === null || g.fcf_yield_pct === undefined ? '-' : fmt(g.fcf_yield_pct, 2) + '%'}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">FCF margin</span><span class="mono text-gray-300">${g.fcf_margin_pct === null || g.fcf_margin_pct === undefined ? '-' : fmt(g.fcf_margin_pct, 1) + '%'}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Cash conv.</span><span class="mono text-gray-300">${g.cash_conversion_pct === null || g.cash_conversion_pct === undefined ? '-' : fmt(g.cash_conversion_pct, 0) + '%'}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Piotroski</span><span class="mono text-gray-300">${piot}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Share CAGR</span><span class="mono ${(g.share_cagr_pct || 0) <= 0 ? 'text-emerald-400' : 'text-amber-400'}">${g.share_cagr_pct === null || g.share_cagr_pct === undefined ? '-' : (g.share_cagr_pct > 0 ? '+' : '') + fmt(g.share_cagr_pct, 2) + '%'}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Net Debt/FCF</span><span class="mono text-gray-300">${g.net_debt_to_fcf === null || g.net_debt_to_fcf === undefined ? '-' : (g.net_debt_to_fcf <= 0 ? 'Net cash' : fmt(g.net_debt_to_fcf, 1) + 'x')}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Int. cover</span><span class="mono text-gray-300">${g.interest_coverage === null || g.interest_coverage === undefined ? '-' : fmt(g.interest_coverage, 1) + 'x'}</span></div>
       <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Rev growth</span><span class="mono text-gray-300">${g.revenueGrowth === null || g.revenueGrowth === undefined ? '-' : pct(g.revenueGrowth * 100, 1)}</span></div>
-      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Earn growth</span><span class="mono text-gray-300">${g.earningsGrowth === null || g.earningsGrowth === undefined ? '-' : pct(g.earningsGrowth * 100, 1)}</span></div>
-      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Rev CAGR</span><span class="mono text-gray-300">${g.revenue_cagr === null || g.revenue_cagr === undefined ? '-' : fmt(g.revenue_cagr, 1) + '%'}</span></div>
-      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">ROE</span><span class="mono text-gray-300">${g.returnOnEquity === null || g.returnOnEquity === undefined ? '-' : pct(g.returnOnEquity * 100, 1)}</span></div>
       <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Op margin</span><span class="mono text-gray-300">${g.operatingMargins === null || g.operatingMargins === undefined ? '-' : pct(g.operatingMargins * 100, 1)}</span></div>
       <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Fwd PE</span><span class="mono text-gray-300">${g.forwardPE === null || g.forwardPE === undefined ? '-' : fmt(g.forwardPE, 1)}</span></div>
       <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">PEG</span><span class="mono text-gray-300">${g.pegRatio === null || g.pegRatio === undefined ? '-' : fmt(g.pegRatio, 2)}</span></div>
-      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">Debt/Equity</span><span class="mono text-gray-300">${g.debtToEquity === null || g.debtToEquity === undefined ? '-' : fmt(g.debtToEquity, 0)}</span></div>
+      <div class="bg-[#0a0c0f] rounded px-2 py-1 flex justify-between"><span class="text-gray-500">HV30</span><span class="mono text-gray-300">${g.hv30_pct === null || g.hv30_pct === undefined ? '-' : fmt(g.hv30_pct, 1) + '%'}</span></div>
     </div>
 
-    <div class="mt-2">
+    ${dcf ? `<div class="mt-3">
+      <div class="text-[11px] text-gray-400 mb-1">Est. DCF (10% hurdle)</div>
+      <div class="grid grid-cols-3 gap-1.5 text-center">
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Intrinsic</div><div class="text-sm font-bold mono text-gray-200">$${fmt(dcf.intrinsic_value)}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Margin of safety</div><div class="text-sm font-bold mono ${dcf.margin_of_safety_pct >= 15 ? 'text-emerald-400' : dcf.margin_of_safety_pct < 0 ? 'text-amber-400' : 'text-gray-200'}">${(dcf.margin_of_safety_pct >= 0 ? '+' : '') + fmt(dcf.margin_of_safety_pct, 0)}%</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Base FCF</div><div class="text-sm font-bold mono text-gray-200">$${fmt(dcf.base_fcf_b, 1)}B</div></div>
+      </div>
+      <div class="text-[10px] text-gray-500 mt-1">
+        Growth used ${fmt(dcf.growth_used_pct, 1)}%, capped at 15%, fading to 3% terminal; 10% discount rate; net debt ${fmt(g.net_debt_b, 1)}B.
+        ${esc(dcf.note || '')}
+      </div>
+    </div>` : `<div class="text-[10px] text-gray-500 mt-2">DCF not run: negative or unavailable free cash flow (or a financial sector where FCF is not a meaningful owner-earnings proxy).</div>`}
+
+    <div class="mt-3">
       ${(g.strengths || []).map(t => `<div class="text-[11px] text-emerald-400/90">+ ${esc(t)}</div>`).join('')}
       ${(g.risks || []).map(t => `<div class="text-[11px] text-amber-400/90">- ${esc(t)}</div>`).join('')}
     </div>
     ${ser(g.revenue_series, 'Revenue')}
     ${ser(g.net_income_series, 'Net income')}
+    ${ser(g.fcf_series, 'Free cash flow')}
     <div class="text-[10px] text-gray-500 leading-relaxed mt-2">
       52-week range ${fmt(g.low_52w)} - ${fmt(g.high_52w)} \u00b7 price ${fmt(g.price)}.
       Horizon fits are durability screens (growth, quality, balance sheet, valuation), not price forecasts.
@@ -1927,7 +1963,7 @@ function renderNews() {
 
 /* ---------- Long-term growth tab ---------- */
 const GROWTH_VERDICT_STYLE = {
-  buy_low:    { bg: 'bg-emerald-500/15', fg: 'text-emerald-400', ring: 'ring-emerald-500/30' },
+  buy_value:  { bg: 'bg-emerald-500/15', fg: 'text-emerald-400', ring: 'ring-emerald-500/30' },
   quality:    { bg: 'bg-blue-500/15',    fg: 'text-blue-400',    ring: 'ring-blue-500/30' },
   watch:      { bg: 'bg-cyan-500/15',    fg: 'text-cyan-400',    ring: 'ring-cyan-500/30' },
   value_trap: { bg: 'bg-orange-500/15',  fg: 'text-orange-400',  ring: 'ring-orange-500/30' },
@@ -1959,6 +1995,19 @@ function lowPill(s) {
   return `<span class="px-1.5 py-0.5 rounded text-[9px] font-semibold ${cls} cursor-help" title="52-week low ${fmt(s.low_52w)} - high ${fmt(s.high_52w)}">${txt}</span>`;
 }
 
+const moPill = (s) => {
+  const mos = s.margin_of_safety_pct;
+  if (mos === null || mos === undefined) return '';
+  const cls = mos >= 15 ? 'bg-emerald-500/15 text-emerald-400'
+            : mos >= 0 ? 'bg-blue-500/15 text-blue-400'
+            : 'bg-amber-500/15 text-amber-400';
+  return `<span class="px-1.5 py-0.5 rounded text-[9px] font-semibold ${cls} cursor-help" title="Est. DCF (10% hurdle): intrinsic value $${fmt((s.dcf || {}).intrinsic_value)} vs price. Illustrative, not a price target.">Est. DCF MoS ${mos >= 0 ? '+' : ''}${fmt(mos, 0)}%</span>`;
+};
+
+const ccPill = (s) => s.cc_ready
+  ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-semibold bg-violet-500/15 text-violet-300 cursor-help" title="Covered-call ready: fundamental score >= 60, HV30 >= 25%, and one 100-share lot costs $${fmt(s.lot_cost, 0)}.">CC READY \u00b7 LOT $${fmt((s.lot_cost || 0) / 1000, 0)}k</span>`
+  : '';
+
 function renderLongTerm() {
   const lt = state.longterm;
   const grid = document.getElementById('growth-stocks');
@@ -1982,6 +2031,9 @@ function renderLongTerm() {
     methEl.innerHTML = `
       <div class="mb-1"><span class="text-gray-400 font-semibold">How to read this.</span> ${esc(m.horizons)}</div>
       <div class="mb-1"><span class="text-gray-400 font-semibold">Fundamentals.</span> ${esc(m.fundamentals)}</div>
+      ${m.quality ? `<div class="mb-1"><span class="text-gray-400 font-semibold">Quality.</span> ${esc(m.quality)}</div>` : ''}
+      ${m.durability ? `<div class="mb-1"><span class="text-gray-400 font-semibold">Durability.</span> ${esc(m.durability)}</div>` : ''}
+      ${m.dcf ? `<div class="mb-1"><span class="text-gray-400 font-semibold">DCF.</span> ${esc(m.dcf)}</div>` : ''}
       <div class="mb-1"><span class="text-gray-400 font-semibold">Buy verdict.</span> ${esc(m.buy_verdict)}</div>
       <div class="mb-1"><span class="text-gray-400 font-semibold">Funds.</span> ${esc(m.funds)}</div>
       <div>${esc(m.not_advice || '')}</div>`;
@@ -1995,24 +2047,40 @@ function renderGrowthSummary() {
     <div class="text-[9px] uppercase tracking-wide text-gray-500 leading-tight">${label}</div>
     <div class="text-xl font-bold mono ${tone || 'text-white'} leading-tight">${value}</div>
   </div>`;
+  const buy = s.buy_count !== undefined ? s.buy_count : (s.buy_at_low_count ?? '-');
+  const cc = s.cc_ready_count !== undefined ? s.cc_ready_count : '-';
   document.getElementById('growth-summary').innerHTML =
     box('Stocks screened', s.growth_count ?? '-') +
-    box('Buy signals', s.buy_at_low_count ?? '-', 'text-emerald-400') +
-    box('Near 52W low', s.near_low_count ?? '-', 'text-amber-400') +
-    box('Quality (score 65+)', s.quality_count ?? '-', 'text-blue-400');
+    box('Buy - undervalued quality', buy, 'text-emerald-400') +
+    box('Quality (wait)', s.quality_wait_count ?? '-', 'text-blue-400') +
+    box('Covered-call ready', cc, 'text-violet-300');
 }
 
 function renderGrowthControls() {
   const HZ = { y5: '5 years', y10: '10 years', y15: '15 years' };
   const FILTERS = [
-    ['all', 'All growth'],
-    ['buy_low', 'Buy signals'],
-    ['near', 'Near 52W low'],
-    ['quality', 'Quality only'],
+    ['all', 'All'],
+    ['buy_value', 'Buy (Undervalued Quality)'],
+    ['quality', 'Quality (Wait)'],
+    ['near', 'Near 52W Low'],
+    ['cc_ready', 'Covered-Call Ready (High IV)'],
+    ['value_trap', 'Value Traps'],
+  ];
+  const SORTS = [
+    ['10y', '10Y Fit'],
+    ['fundamental', 'Fundamental Score'],
+    ['mos', 'Margin of Safety (DCF)'],
+    ['roic', 'ROIC'],
+    ['fcf_yield', 'FCF Yield'],
+    ['near_low', 'Closest to 52W Low'],
   ];
   document.getElementById('growth-controls').innerHTML =
     `<span class="text-[10px] uppercase tracking-wide text-gray-500 mr-1">Horizon</span>` +
     Object.keys(HZ).map(k => `<button data-ghz="${k}" class="px-2.5 min-h-[32px] rounded-md text-[11px] font-medium border transition active:scale-95 ${state.growthHorizon === k ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${HZ[k]}</button>`).join('') +
+    `<span class="w-px h-5 bg-[#262b33] mx-1"></span>` +
+    `<select id="growth-sort" aria-label="Sort growth stocks" class="min-h-[32px] px-2 rounded-md text-[11px] font-medium bg-[#15181d] border border-[#262b33] text-gray-200">` +
+    SORTS.map(([k, lbl]) => `<option value="${k}" ${state.growthSort === k ? 'selected' : ''}>Sort: ${lbl}</option>`).join('') +
+    `</select>` +
     `<span class="w-px h-5 bg-[#262b33] mx-1"></span>` +
     FILTERS.map(([k, lbl]) => `<button data-gflt="${k}" class="px-2.5 min-h-[32px] rounded-md text-[11px] font-medium border transition active:scale-95 ${state.growthFilter === k ? 'bg-emerald-600 border-emerald-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${lbl}</button>`).join('');
 
@@ -2022,6 +2090,8 @@ function renderGrowthControls() {
   document.querySelectorAll('[data-gflt]').forEach(el => {
     el.onclick = () => { state.growthFilter = el.dataset.gflt; renderGrowthControls(); renderGrowthStocks(); };
   });
+  const sel = document.getElementById('growth-sort');
+  if (sel) sel.onchange = () => { state.growthSort = sel.value; renderGrowthStocks(); };
 
   const note = document.getElementById('growth-horizon-note');
   if (note) {
@@ -2039,16 +2109,34 @@ function renderGrowthStocks() {
   const grid = document.getElementById('growth-stocks');
   const hz = state.growthHorizon;
   let rows = (lt.growth_stocks || []).slice();
-  if (state.growthFilter === 'buy_low') rows = rows.filter(s => s.verdict_key === 'buy_low');
+  if (state.growthFilter === 'buy_value') rows = rows.filter(s => s.verdict_key === 'buy_value');
+  else if (state.growthFilter === 'quality') rows = rows.filter(s => s.verdict_key === 'quality');
   else if (state.growthFilter === 'near') rows = rows.filter(s => s.near_52w_low);
-  else if (state.growthFilter === 'quality') rows = rows.filter(s => (s.fundamental_score || 0) >= 65);
+  else if (state.growthFilter === 'cc_ready') rows = rows.filter(s => s.cc_ready);
+  else if (state.growthFilter === 'value_trap') rows = rows.filter(s => s.verdict_key === 'value_trap');
 
-  rows.sort((a, b) => {
-    const av = (a.horizons && a.horizons[hz]) ?? -1;
-    const bv = (b.horizons && b.horizons[hz]) ?? -1;
-    if (bv !== av) return bv - av;
-    return (b.fundamental_score || 0) - (a.fundamental_score || 0);
-  });
+  const key = state.growthSort || '10y';
+  const val = (s) => {
+    if (key === 'fundamental') return s.fundamental_score;
+    if (key === 'mos') return s.margin_of_safety_pct;
+    if (key === 'roic') return s.roic_pct;
+    if (key === 'fcf_yield') return s.fcf_yield_pct;
+    return (s.horizons && s.horizons[hz]);
+  };
+  if (key === 'near_low') {
+    rows.sort((a, b) => {
+      const av = a.pct_above_low === null || a.pct_above_low === undefined ? 999 : a.pct_above_low;
+      const bv = b.pct_above_low === null || b.pct_above_low === undefined ? 999 : b.pct_above_low;
+      return av - bv;
+    });
+  } else {
+    rows.sort((a, b) => {
+      const av = val(a) === null || val(a) === undefined ? -999 : val(a);
+      const bv = val(b) === null || val(b) === undefined ? -999 : val(b);
+      if (bv !== av) return bv - av;
+      return (b.fundamental_score || 0) - (a.fundamental_score || 0);
+    });
+  }
 
   if (!rows.length) {
     grid.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500 col-span-full">No stocks match this filter right now.</div>`;
@@ -2060,6 +2148,7 @@ function renderGrowthStocks() {
     const h = s.horizons || {};
     const ss = s.subscores || {};
     const pal = s.pct_above_low;
+    const piot = (s.piotroski_max || 0) > 0 ? `${s.piotroski_score || 0}/${s.piotroski_max}` : '-';
     return `<div class="card rounded-xl p-4 fade-in flex flex-col cursor-pointer hover:ring-1 hover:ring-blue-500/40" data-open="${esc(s.ticker)}">
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
@@ -2076,8 +2165,8 @@ function renderGrowthStocks() {
         </div>
       </div>
 
-      <div class="flex items-center justify-between gap-2 mt-2">
-        ${lowPill(s)}
+      <div class="flex items-center justify-between gap-2 mt-2 flex-wrap">
+        <div class="flex items-center gap-1.5 flex-wrap">${lowPill(s)}${moPill(s)}${ccPill(s)}</div>
         <span class="text-[10px] mono text-gray-500">52W ${fmt(s.low_52w)} \u2013 ${fmt(s.high_52w)}</span>
       </div>
 
@@ -2097,11 +2186,20 @@ function renderGrowthStocks() {
         ${growthBar('15Y', h.y15, hz === 'y15')}
       </div>
 
-      <div class="grid grid-cols-4 gap-1 mt-3 text-center">
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Growth</div><div class="text-[12px] font-semibold mono text-gray-200">${fmt(ss.growth, 0)}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Quality</div><div class="text-[12px] font-semibold mono text-gray-200">${fmt(ss.quality, 0)}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Durable</div><div class="text-[12px] font-semibold mono text-gray-200">${fmt(ss.durability, 0)}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Valuation</div><div class="text-[12px] font-semibold mono text-gray-200">${fmt(ss.valuation, 0)}</div></div>
+      <div class="grid grid-cols-3 gap-1 mt-3 text-center">
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">ROIC</div><div class="text-[12px] font-semibold mono text-gray-200">${s.roic_pct === null || s.roic_pct === undefined ? '-' : fmt(s.roic_pct, 1) + '%'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">FCF Yield</div><div class="text-[12px] font-semibold mono text-gray-200">${s.fcf_yield_pct === null || s.fcf_yield_pct === undefined ? '-' : fmt(s.fcf_yield_pct, 1) + '%'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Piotroski</div><div class="text-[12px] font-semibold mono text-gray-200">${piot}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Shares/yr</div><div class="text-[12px] font-semibold mono ${(s.share_cagr_pct || 0) <= 0 ? 'text-emerald-400' : 'text-amber-400'}">${s.share_cagr_pct === null || s.share_cagr_pct === undefined ? '-' : (s.share_cagr_pct <= 0 ? '' : '+') + fmt(s.share_cagr_pct, 1) + '%'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5" title="Est. DCF (10% hurdle): margin of safety vs intrinsic value"><div class="text-[9px] uppercase text-gray-500 leading-tight">Est. DCF 10%</div><div class="text-[12px] font-semibold mono ${(s.margin_of_safety_pct || 0) >= 15 ? 'text-emerald-400' : (s.margin_of_safety_pct || 0) < 0 ? 'text-amber-400' : 'text-gray-200'}">${s.margin_of_safety_pct === null || s.margin_of_safety_pct === undefined ? '-' : (s.margin_of_safety_pct >= 0 ? '+' : '') + fmt(s.margin_of_safety_pct, 0) + '%'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">NetDebt/FCF</div><div class="text-[12px] font-semibold mono text-gray-200">${s.net_debt_to_fcf === null || s.net_debt_to_fcf === undefined ? '-' : (s.net_debt_to_fcf <= 0 ? 'Net cash' : fmt(s.net_debt_to_fcf, 1) + 'x')}</div></div>
+      </div>
+
+      <div class="flex gap-2 mt-3 text-[10px]">
+        ${growthBar('Growth', ss.growth, false)}
+        ${growthBar('Quality', ss.quality, false)}
+        ${growthBar('Durable', ss.durability, false)}
+        ${growthBar('Value', ss.valuation, false)}
       </div>
 
       ${(s.strengths || []).length || (s.risks || []).length ? `<div class="mt-3 text-[10px] leading-relaxed">
@@ -2125,28 +2223,32 @@ function fundRow(f, opts = {}) {
   const ret = f.cagr_10y === null || f.cagr_10y === undefined ? '-' : pct(f.cagr_10y, 1);
   const r15 = f.cagr_15y === null || f.cagr_15y === undefined ? '-' : pct(f.cagr_15y, 1);
   const r5 = f.cagr_5y === null || f.cagr_5y === undefined ? '-' : pct(f.cagr_5y, 1);
+  const dd = f.max_drawdown_10y === null || f.max_drawdown_10y === undefined ? '-' : fmt(f.max_drawdown_10y, 1) + '%';
+  const calmar = f.calmar === null || f.calmar === undefined ? '-' : fmt(f.calmar, 2);
+  const isBond = f.category === 'US bond';
   const pillKey = opts.verdictKey || '';
   const pillCls = pillKey === 'core' || pillKey === 'sector_cheap' ? 'bg-emerald-500/15 text-emerald-400'
     : pillKey === 'solid' ? 'bg-blue-500/15 text-blue-400'
     : pillKey === 'dear' || pillKey === 'sector_dear' ? 'bg-amber-500/15 text-amber-400'
     : 'bg-[#0a0c0f] text-gray-400';
-  return `<div class="card rounded-lg p-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+  return `<div class="card rounded-lg p-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 ${isBond ? 'border-sky-500/40 bg-sky-500/[0.04]' : ''}">
     <div class="min-w-0 sm:w-64 shrink-0">
       <div class="flex items-center gap-1.5 flex-wrap">
         <span class="text-sm font-bold text-white">${esc(f.ticker)}</span>
+        ${isBond ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-sky-500/15 text-sky-300">BOND</span>` : ''}
         ${opts.rank ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-bold ${opts.rank === 1 ? 'bg-emerald-500/15 text-emerald-400' : 'bg-[#0a0c0f] text-gray-400'}">#${opts.rank} IN SECTOR</span>` : ''}
         ${opts.verdict ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-semibold ${pillCls}">${esc(f.verdict || '')}</span>` : ''}
       </div>
       <div class="text-[11px] text-gray-300 truncate">${esc(f.longName || '')}</div>
-      <div class="text-[10px] text-gray-500">${esc(f.category || '')}</div>
+      <div class="text-[10px] text-gray-500">${esc(f.category || '')}${f.yield_pct ? ' \u00b7 yield ' + fmt(f.yield_pct, 1) + '%' : ''}</div>
     </div>
     <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 flex-1 text-center">
       <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Cost</div><div class="text-[11px] font-semibold mono text-gray-200">${er}</div></div>
       <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">5Y</div><div class="text-[11px] font-semibold mono text-gray-200">${r5}</div></div>
-      <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">10Y</div><div class="text-[11px] font-semibold mono text-emerald-400">${ret}</div></div>
+      <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">10Y</div><div class="text-[11px] font-semibold mono ${isBond ? 'text-gray-200' : 'text-emerald-400'}">${ret}</div></div>
       <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">15Y</div><div class="text-[11px] font-semibold mono text-gray-200">${r15}</div></div>
-      <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">vs 52W low</div><div class="text-[11px] font-semibold">${ps}</div></div>
-      <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Assets</div><div class="text-[11px] font-semibold mono text-gray-200">${f.assets_b ? '$' + fmt(f.assets_b, 0) + 'B' : '-'}</div></div>
+      <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Max DD</div><div class="text-[11px] font-semibold mono text-gray-200">${dd}</div></div>
+      <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Calmar</div><div class="text-[11px] font-semibold mono text-gray-200">${calmar}</div></div>
     </div>
   </div>`;
 }

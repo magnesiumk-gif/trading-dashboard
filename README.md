@@ -44,39 +44,54 @@ watchlist.json                  extra tickers + every tunable threshold
 
 ## Long-term growth screen (5 / 10 / 15 years)
 
-The **Long-Term Growth** tab answers a different question from the short-term ratings: not "what is moving now" but "is this a business worth owning for 5 to 15 years, and is today's price near its 52-week low".
+The **Long-Term Growth** tab answers a different question from the short-term ratings: not "what is moving now" but "is this a business worth owning for 5 to 15 years, and is the price offering a margin of safety".
 
 **Universe.** The S&P 100 (the same names as the daily ratings) plus ~40 quality growth names outside the index (ASML, TSM, ISRG, VRTX, AMAT, LRCX, ANET, NOW, INTU, UBER, SHOP, MELI, MSCI, SPGI, CDNS, CRWD, AXON and similar). 142 stocks in total.
 
+**Statement-level inputs.** `probe_stock()` reads `t.financials`, `t.balance_sheet` and `t.cashflow` (each defensively wrapped) on top of `info`. The annual cash-flow statement is preferred over Yahoo's `freeCashflow` info field, which is frequently stale or wrong (MSFT reports ~$3B there against ~$67B in its statements).
+
+**Core compounding and accounting metrics:**
+
+- **ROIC (`roic_pct`)** = NOPAT / invested capital, NOPAT = EBIT x (1 - effective tax). Effective tax = Tax Provision / Pretax Income, clamped to 10-35%, default 21%. Invested capital uses the `Invested Capital` row when present, else Total Debt + Stockholders Equity - Cash. ROIC is **null for Financial Services and Real Estate** where the denominator is not an operating asset base; those names fall back to ROE and margins.
+- **FCF yield (`fcf_yield_pct`)** = FCF / market cap x 100; **FCF margin** = FCF / revenue; **cash conversion** = FCF / net income (only when net income is positive). FCF-based metrics are reported as null for financials, where free cash flow tracks the loan book rather than earnings power.
+- **Share count CAGR (`share_cagr_pct`)** from Diluted Average Shares (or Ordinary Shares Number) across the annual periods. Negative = buybacks, positive > +2%/yr = dilution, penalized in Durability and flagged as a risk.
+- **Net Debt / FCF** = (Total Debt - Cash) / FCF. Net cash (<= 0) is a full pass; 6x is the fail line. Non-financials only.
+- **Interest coverage** = EBIT / |Interest Expense|, 2x-10x band. Non-financials only.
+- **Piotroski F-score (`piotroski_score` / `piotroski_max`)** - the 9 standard YoY checks: NI > 0, operating cash flow > 0, ROA improving, OCF > NI, long-term leverage falling, current ratio rising, no >1% dilution, gross margin rising, asset turnover rising. `piotroski_max` records how many checks had data, so missing Yahoo rows are never silently graded as failures.
+
+**Owner-earnings DCF (margin of safety).** Runs only when FCF > 0, shares > 0, and the sector is not Financial Services (banks get `dcf: null`). Base FCF is the median of available positive annual FCFs. Stage 1 (years 1-5) grows at `clamp(min(revenue CAGR, 15%), 2%, 15%)`; stage 2 fades linearly to a 3% terminal rate; a 10% discount rate (hurdle) is applied throughout; terminal value = FCF_10 x 1.03 / (0.10 - 0.03); equity value = EV - Total Debt + Cash, divided by diluted shares. Exported as `dcf: { intrinsic_value, margin_of_safety_pct, base_fcf_b, growth_used_pct, discount_rate_pct: 10.0, note: "Illustrative 10% hurdle-rate DCF - not a price target" }`. This is an illustrative screen, not a valuation opinion.
+
 **Sub-scores (0-100 each; missing inputs are excluded and coverage is recorded):**
 
-- **Growth** - revenue growth YoY, earnings growth YoY, and the 3-4 year revenue and net-income CAGR from the annual statements.
-- **Quality** - return on equity, operating margin, gross margin, net margin.
-- **Durability** - debt/equity, number of profitable years in the reported history, worst year of revenue growth, volatility of revenue growth, operating-margin trend, and company scale. This is the 15-year lens: does the business survive a bad decade.
-- **Valuation** - forward PE, PEG, price/sales, and forward PE per point of revenue growth. Kept separate so a great business at a silly price is visible rather than hidden.
+- **Growth** - revenue growth YoY, earnings growth YoY, 3-4 year revenue and net-income CAGR.
+- **Quality** - ROIC (preferred over ROE for non-financials), operating margin, gross margin, FCF margin, cash conversion. Banks add net margin.
+- **Durability** - Net Debt/FCF, interest coverage, profitable-year share, revenue stability, operating-margin trend, share-count CAGR, and the Piotroski ratio. A 0-5 point scale term is added *after* averaging, never inside it - otherwise a mega-cap's durability would be diluted by the same term it was supposed to be rewarded by.
+- **Valuation** - forward PE, PEG, price/sales, forward PE per point of revenue growth, FCF yield, and price-to-book for financials. **Cheaper scores higher** (bounds are reversed on purpose), so a high-FCF-yield stock outranks a low-FCF-yield stock at the same growth rate.
 
-**Horizon fits.** `y5`, `y10`, `y15` blend those four sub-scores with different weights: 5-year leans on growth and valuation (40/25/10/25), 10-year on quality (25/35/25/15), 15-year on durability (15/35/40/10). They are durability screens, not price targets or forecasts.
+**Horizon fits.** `y5`, `y10`, `y15` blend those four sub-scores: 5-year leans on growth and valuation (40/25/10/25), 10-year on quality (25/35/25/15), 15-year on durability (15/35/40/10). They are durability screens, not price targets or forecasts.
 
-**52-week low and the buy verdict.** Every row shows the 52-week low/high and how far the price sits above the low. The verdict combines that with the fundamental score:
+**Buy verdict (decoupled from 52-week-low-only):**
 
 | Condition | Verdict |
 |---|---|
-| Fundamentals 65+ and price within 8% of the 52w low | **BUY - QUALITY (NEAR) 52W LOW** |
-| Fundamentals 65+ but price well off the low | **QUALITY - NOT AT LOW** (hold; wait for a pullback) |
-| Price within 8% of the low but fundamentals under 45 | **LOW BUT WEAK - AVOID** (value trap) |
-| Fundamentals 50-65 | **WATCH - MIXED** |
-| Otherwise | **AVOID** |
+| Fundamentals 65+ and (DCF margin of safety >= 15% OR valuation >= 65 OR price within 8% of the 52-week low) | **BUY - UNDERVALUED QUALITY** (`buy_value`) |
+| Fundamentals 65+ but valuation stretched and not near the low | **QUALITY - FAIR / WAIT** (`quality`) |
+| Price within 10% of the low and fundamentals under 48 | **LOW BUT WEAK - VALUE TRAP** (`value_trap`) |
+| Fundamentals 50-65 | **WATCH - MIXED** (`watch`) |
+| Fundamentals under 50 | **AVOID** (`avoid`) |
 
-The distinction matters: a stock at its 52-week low is not a buy on its own. The low is the entry point; the fundamentals decide whether the entry is worth taking.
+The verdict text states which support applies: DCF discount, valuation multiples, or the 52-week low. A stock at its 52-week low is not a buy on its own.
 
-**Mutual funds.** Two sections, both with real annualised returns from month-end NAVs (dividends and splits reinvested) and the fund's actual expense ratio:
+**Covered-call compatibility.** Each stock carries `hv30_pct`, `lot_cost` (price x 100) and `cc_ready` (fundamental score >= 60 AND HV30 >= 25% AND one lot <= $50,000), so high-IV long-term compounders suitable for weekly/monthly covered calls filter in one click.
 
-- **Index funds** - S&P 500, total US market, large-cap growth, mid-cap, small-cap, developed and total international, emerging markets, dividend growth, and US bond. Grouped by role; each row also shows its distance from the 52-week low.
-- **Sector funds** - technology, semiconductors, health care, financials, energy, utilities, staples, discretionary, industrials, materials, real estate. Grouped by sector and ranked by 10-year annualised return; the leader in each sector is marked `#1 IN SECTOR`. Sector funds are judged on cost and record but labelled as concentrated, not as a core holding.
+**Mutual funds.** Two sections, both with real annualised returns from month-end NAVs (dividends and splits reinvested), expense ratio, **10-year annualised volatility (`vol_10y_pct`)**, **max 10-year drawdown** and **Calmar ratio** (10y CAGR / |max drawdown|):
+
+- **Index funds** - S&P 500, total US market, large-cap growth, mid-cap, small-cap, developed and total international, emerging markets, dividend growth, and US bond. Grouped by role. Bond funds are judged on expense ratio, yield and drawdown stability, **not** against the 2%-14% equity return band.
+- **Sector funds** - technology, semiconductors, health care, financials, energy, utilities, staples, discretionary, industrials, materials, real estate. Grouped by sector and ranked by 10-year annualised return; the leader in each sector is marked `#1 IN SECTOR`. Sector funds are labelled as concentrated, not as a core holding.
 
 **Caching.** Fundamentals change slowly, so `fetch_longterm.py` rebuilds `data/long_term.json` at most once every 20 hours and exits immediately when the file is fresh (`--force` overrides). The file is written with `allow_nan=False` and a sanitize pass, so a NaN can never produce invalid JSON for the browser.
 
-**Drawers.** Growth cards open a drawer with the full breakdown - sub-scores, 52-week range, revenue and net-income history, strengths and risks. S&P 100 names show the same growth block inside their existing drawer, below the short-term factors.
+**Drawers.** Growth cards open a drawer with the full breakdown - sub-scores, 52-week range and bar, ROIC, FCF yield, Piotroski, share dilution, DCF assumptions, Net Debt/FCF, interest coverage, revenue and net-income and FCF history, strengths and risks. S&P 100 names show the same growth block inside their existing drawer, below the short-term factors.
 
 ---
 
@@ -110,7 +125,7 @@ If Nasdaq's endpoint is slow or blocking, a circuit breaker disables it after tw
 - `block_earnings_inside_dte: true` (default) — the setup is skipped and counted in `suppressed_by_earnings`
 - `false` — the setup is published with `earnings_warning: true` and a red **EARNINGS INSIDE DTE** badge on the card
 
-**Ex-dividend risk.** Any strategy holding a short call (`Bear Call Credit Spread`, `Iron Condor`) where the ex-dividend date falls before expiry gets `ex_div_warning` and an amber **EX-DIV RISK** badge — early assignment risk is real on short calls before ex-div.
+**Ex-dividend risk.** Any strategy holding a short call (`Bear Call Credit Spread`, `Iron Condor`, `Covered Call`) where the ex-dividend date falls before expiry gets `ex_div_warning` and an amber **EX-DIV RISK** badge — early assignment risk is real on short calls before ex-div.
 
 ---
 
@@ -125,7 +140,19 @@ buying  a leg:  fill = mid + 0.30 × (ask − mid)
 
 `net_credit`, `net_debit`, `max_profit`, `max_loss` and `breakeven` are all computed from those haircut fills. The optimistic mid value is kept alongside as `mid_price` so the difference is visible — on the card you will see something like `Fill used $11.06 vs mid $10.73`.
 
-**Return-on-risk floor.** Every credit strategy reports `ror = max_profit / max_loss`. Anything below `min_credit_ror` (default 0.25), or with a non-positive credit or max loss, is rejected and counted in `suppressed_by_ror`.
+
+**Return-on-risk floor.** Every credit strategy reports `ror = max_profit / max_loss`. Anything below `min_credit_ror` (default 0.25), or with a non-positive credit or max loss, is rejected and counted in `suppressed_by_ror`. Covered Calls are exempt: their max loss is the whole share position, so a spread-shaped RoR floor would reject every one. Their economics (annualised premium yield, upside buffer, return if called) are reported separately in `covered_call`.
+
+**Mid price is positive for Covered Calls.** A Covered Call is a credit strategy, so its `mid_price` uses the credit sign convention like the other credit spreads. Previously it fell through the debit branch and reported a negative mid for a positive credit.
+
+**Probability of profit (`pop_pct`).** Black-Scholes risk-neutral probability of finishing beyond the haircut breakeven, computed from Yahoo's implied-volatility model (for Covered Calls, the probability the short call expires OTM). Labelled **Est. PoP (BS)** in the UI: an estimate, not a measured win rate.
+
+**Time-scaled liquidity gate.** The per-leg volume floor tracks how much of the session has elapsed: 25% of the floor before 10:30 ET, 50% before 12:00 ET, the full floor after. Outside market hours the prior session's complete volume is held to the full floor. A fixed floor would reject every strike at 09:45 and wave through dead strikes at 15:00.
+
+**Covered-call quality bridge.** When `data/long_term.json` exists, `fetch_market_data.py` loads it into a `{ticker: record}` map and attaches a compact `fundamentals` summary (fundamental score, verdict key, ROIC, FCF yield, Piotroski, margin of safety) to every signal in `daily_signals.json`. Two consequences:
+
+- **WATCH / NEUTRAL quality names can emit Covered Calls.** The directional candidate list only takes `|score| >= 1.75`, which excludes names like AMZN or PLTR. A dedicated pass adds tickers with score > -0.75, HV30 >= 22% and fundamental score >= 60 (capped by `max_cc_only_candidates`, default 10) and evaluates only the Covered Call strategy for them.
+- **Long-dated positions are gated on quality.** For `horizon == "long"` (LEAPS) and Covered Calls, a name needs fundamental score >= 55 when a score is available; otherwise the setup is suppressed and counted in `suppressed_by_quality`. `fundamental_score` and `long_term_verdict` are attached to the setup JSON. If `long_term.json` is absent the gate is simply inactive.
 
 **Sector concentration cap.** Passing setups are ranked by absolute conviction score (ties broken by tighter bid-ask spread), and at most `max_setups_per_sector` (default 2) survive per sector. The number dropped is recorded as `dropped_by_sector_cap`.
 
@@ -135,20 +162,25 @@ buying  a leg:  fill = mid + 0.30 × (ask − mid)
 
 `data/options_ledger.json` is append-only. Entries are never deleted or rebuilt — only their exit fields are filled in.
 
-**Logging.** Once per trading day, every published setup is recorded with its exact OCC contract symbols (`TGT270115P00165000`), entry fill, max profit/loss, and the regime at entry. Deduplicated by `signal_date + ticker + strategy + expiration`, so back-to-back runs cannot double-log.
+**Logging.** Once per trading day, every published setup is recorded with its exact OCC contract symbols (`TGT270115P00165000`), entry fill, max profit/loss, the regime at entry, and `underlying_at_entry` (the share price when the position was opened - needed to mark Covered Calls as a position rather than an option alone). Deduplicated by `signal_date + ticker + strategy + expiration`, so back-to-back runs cannot double-log.
 
 **Marking.** On every run, each open entry is priced against the live chain using the same 30% haircut, producing `last_mark_pnl_dollars`. Marks use the haircut rather than mid so unrealised P&L is not flattered — the practical consequence is that a position typically shows a small loss immediately after entry, which is honest about the spread you actually cross.
+
+**Covered Calls are marked as shares + short call, not as naked options.** Marking the option leg alone would call a rally a loss: the short call goes against you while the shares you own rise by the same or more. The combined mark is `((spot - entry_spot) + (entry_fill - close_cost)) x 100`, with spot from `quotes.json` falling back to `daily_signals.json`. At expiry the settlement is `((min(spot, strike) - entry_spot) + entry_fill) x 100` and `assigned` is set when spot >= strike - a capped-gain outcome. `option_only_pnl_dollars` is recorded alongside so premium income and total-position performance stay separately visible.
 
 **Exit rules**, in priority order:
 
 | Rule | Trigger |
 |---|---|
-| `TARGET_HIT` | P&L ≥ 50% of max profit (spreads) or ≥ +50% of debit (long options) |
-| `STOP_HIT` | Credit: close-out debit ≥ 1.75× credit. Debit: current value ≤ 60% of debit (−40%) |
-| `TIME_EXIT` | DTE ≤ 3 |
-| `EXPIRED` | Past expiry — settled at intrinsic value against the underlying's close |
+| `EXPIRED` | Past expiry - settled at intrinsic value against the underlying's close (Covered Call: at `min(spot, strike)` plus credit) |
+| `TARGET_HIT` | P&L >= 50% of max profit (spreads) or >= +50% of debit (long options). Covered Calls judge the premium leg, so share appreciation does not auto-trigger it |
+| `STOP_HIT` | Credit: close-out debit >= 1.75x credit. Debit: current value <= 60% of debit (-40%). **Never fires for Covered Calls** - an ITM short call on shares you own is assignment, not a blowout |
+| `PRE_EARNINGS_EXIT` | Short/medium position with a report inside `pre_earnings_exit_trading_days` (default 2) |
+| `TIME_EXIT` | DTE <= 3; for `horizon == "long"` (LEAPS) the roll window opens at DTE <= 60 |
 
 If Yahoo has no chain for a name on a given run, the entry is left `OPEN` and unmarked rather than guessed at.
+
+**Multi-horizon DTE bands.** Short 7-14d, medium 31-45d, long 180-365d; each horizon has its own delta targets for Covered Calls (0.15-0.25 short, 0.20-0.30 medium) and LEAPS (0.75-0.85), plus its own spread cap (8% short/medium, 10% long). All of them, together with the earnings blackout/window days, load from `watchlist.json` when present.
 
 **Aggregates** land in `data/accuracy.json` under `options_performance`: open count, closed count, win rate, total P&L, average P&L as a percentage of risk, and breakdowns by strategy and exit reason. These render as a summary strip on the Options tab and a table on the News & Method tab.
 
