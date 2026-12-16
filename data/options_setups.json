@@ -2,7 +2,7 @@
   "candidates_evaluated": 28,
   "count": 0,
   "dropped_by_sector_cap": 0,
-  "last_updated": "2026-12-15T14:29:51.236757+00:00",
+  "last_updated": "2026-12-16T07:13:04.109321+00:00",
   "liquidity_thresholds": {
     "effective_min_volume_now": 100,
     "max_leg_spread_pct": 8.0,
@@ -15,7 +15,7 @@
   "setups": [],
   "slippage_pct_from_mid": 0.3,
   "suppressed_by_earnings": 0,
-  "suppressed_by_liquidity": 73,
+  "suppressed_by_liquidity": 78,
   "suppressed_by_regime": 0,
   "suppressed_by_ror": 0
 }
