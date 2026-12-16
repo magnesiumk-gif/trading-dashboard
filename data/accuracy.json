@@ -1467,38 +1467,38 @@
       },
       "COP": {
         "display": {
-          "historical_n": 46,
-          "hit_rate_pct": 52.2,
+          "historical_n": 0,
+          "hit_rate_pct": null,
           "horizon": "5d",
-          "label": "Acc 52% (46)",
+          "label": "UNVERIFIED",
           "live_n": 0,
-          "n": 46,
-          "source": "historical"
+          "n": 0,
+          "source": "UNVERIFIED"
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 3.75,
-            "hit_rate_pct": 47.8,
-            "hits": 22,
-            "n": 46,
-            "rel_hit_rate_pct": 50.0,
-            "rel_hits": 23,
-            "target_hit_rate_pct": 45.7,
-            "target_hits": 21,
-            "target_n": 46
+            "avg_return_pct": null,
+            "hit_rate_pct": null,
+            "hits": 0,
+            "n": 0,
+            "rel_hit_rate_pct": null,
+            "rel_hits": 0,
+            "target_hit_rate_pct": null,
+            "target_hits": 0,
+            "target_n": 0
           },
           "5d": {
-            "avg_return_pct": 1.21,
-            "hit_rate_pct": 52.2,
-            "hits": 24,
-            "n": 46,
-            "rel_hit_rate_pct": 54.3,
-            "rel_hits": 25,
-            "target_hit_rate_pct": 2.2,
-            "target_hits": 1,
-            "target_n": 46
+            "avg_return_pct": null,
+            "hit_rate_pct": null,
+            "hits": 0,
+            "n": 0,
+            "rel_hit_rate_pct": null,
+            "rel_hits": 0,
+            "target_hit_rate_pct": null,
+            "target_hits": 0,
+            "target_n": 0
           },
-          "total_predictions": 46
+          "total_predictions": 0
         },
         "live": {
           "21d": {
@@ -6106,38 +6106,38 @@
     "overall": {
       "ACCUMULATE": {
         "display": {
-          "historical_n": 696,
+          "historical_n": 690,
           "hit_rate_pct": 53.2,
           "horizon": "5d",
-          "label": "Acc 53% (696)",
+          "label": "Acc 53% (690)",
           "live_n": 0,
-          "n": 696,
+          "n": 690,
           "source": "historical"
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 1.04,
+            "avg_return_pct": 1.03,
             "hit_rate_pct": 52.2,
-            "hits": 363,
-            "n": 696,
-            "rel_hit_rate_pct": 51.7,
-            "rel_hits": 360,
-            "target_hit_rate_pct": 41.4,
-            "target_hits": 288,
-            "target_n": 696
+            "hits": 360,
+            "n": 690,
+            "rel_hit_rate_pct": 51.6,
+            "rel_hits": 356,
+            "target_hit_rate_pct": 41.2,
+            "target_hits": 284,
+            "target_n": 690
           },
           "5d": {
-            "avg_return_pct": 0.38,
+            "avg_return_pct": 0.39,
             "hit_rate_pct": 53.2,
-            "hits": 370,
-            "n": 696,
+            "hits": 367,
+            "n": 690,
             "rel_hit_rate_pct": 52.9,
-            "rel_hits": 368,
-            "target_hit_rate_pct": 8.0,
+            "rel_hits": 365,
+            "target_hit_rate_pct": 8.1,
             "target_hits": 56,
-            "target_n": 696
+            "target_n": 690
           },
-          "total_predictions": 696
+          "total_predictions": 690
         },
         "live": {
           "21d": {
@@ -6167,38 +6167,38 @@
       },
       "AVOID": {
         "display": {
-          "historical_n": 1256,
-          "hit_rate_pct": 49.2,
+          "historical_n": 1248,
+          "hit_rate_pct": 49.4,
           "horizon": "5d",
-          "label": "Acc 49% (1256)",
+          "label": "Acc 49% (1248)",
           "live_n": 0,
-          "n": 1256,
+          "n": 1248,
           "source": "historical"
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 1.43,
-            "hit_rate_pct": 44.7,
-            "hits": 562,
-            "n": 1256,
-            "rel_hit_rate_pct": 49.9,
-            "rel_hits": 627,
-            "target_hit_rate_pct": 29.6,
-            "target_hits": 372,
-            "target_n": 1256
+            "avg_return_pct": 1.42,
+            "hit_rate_pct": 45.0,
+            "hits": 561,
+            "n": 1248,
+            "rel_hit_rate_pct": 50.1,
+            "rel_hits": 625,
+            "target_hit_rate_pct": 29.7,
+            "target_hits": 371,
+            "target_n": 1248
           },
           "5d": {
-            "avg_return_pct": 0.27,
-            "hit_rate_pct": 49.2,
-            "hits": 618,
-            "n": 1256,
-            "rel_hit_rate_pct": 51.0,
-            "rel_hits": 640,
+            "avg_return_pct": 0.25,
+            "hit_rate_pct": 49.4,
+            "hits": 617,
+            "n": 1248,
+            "rel_hit_rate_pct": 51.1,
+            "rel_hits": 638,
             "target_hit_rate_pct": 5.4,
             "target_hits": 68,
-            "target_n": 1256
+            "target_n": 1248
           },
-          "total_predictions": 1256
+          "total_predictions": 1248
         },
         "live": {
           "21d": {
@@ -6228,38 +6228,38 @@
       },
       "STRONG BUY": {
         "display": {
-          "historical_n": 1325,
-          "hit_rate_pct": 51.3,
+          "historical_n": 1302,
+          "hit_rate_pct": 51.0,
           "horizon": "5d",
-          "label": "Acc 51% (1325)",
+          "label": "Acc 51% (1302)",
           "live_n": 0,
-          "n": 1325,
+          "n": 1302,
           "source": "historical"
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 0.62,
-            "hit_rate_pct": 51.3,
-            "hits": 680,
-            "n": 1325,
+            "avg_return_pct": 0.56,
+            "hit_rate_pct": 51.2,
+            "hits": 666,
+            "n": 1302,
             "rel_hit_rate_pct": 52.2,
-            "rel_hits": 692,
-            "target_hit_rate_pct": 36.4,
-            "target_hits": 482,
-            "target_n": 1325
+            "rel_hits": 680,
+            "target_hit_rate_pct": 35.9,
+            "target_hits": 467,
+            "target_n": 1302
           },
           "5d": {
-            "avg_return_pct": 0.18,
-            "hit_rate_pct": 51.3,
-            "hits": 680,
-            "n": 1325,
-            "rel_hit_rate_pct": 50.9,
-            "rel_hits": 675,
-            "target_hit_rate_pct": 8.6,
-            "target_hits": 114,
-            "target_n": 1325
+            "avg_return_pct": 0.16,
+            "hit_rate_pct": 51.0,
+            "hits": 664,
+            "n": 1302,
+            "rel_hit_rate_pct": 50.5,
+            "rel_hits": 658,
+            "target_hit_rate_pct": 8.7,
+            "target_hits": 113,
+            "target_n": 1302
           },
-          "total_predictions": 1325
+          "total_predictions": 1302
         },
         "live": {
           "21d": {
@@ -6289,38 +6289,38 @@
       },
       "TRIM / SELL": {
         "display": {
-          "historical_n": 1040,
+          "historical_n": 1031,
           "hit_rate_pct": 48.6,
           "horizon": "5d",
-          "label": "Acc 49% (1040)",
+          "label": "Acc 49% (1031)",
           "live_n": 0,
-          "n": 1040,
+          "n": 1031,
           "source": "historical"
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 1.31,
+            "avg_return_pct": 1.28,
             "hit_rate_pct": 45.4,
-            "hits": 472,
-            "n": 1040,
+            "hits": 468,
+            "n": 1031,
             "rel_hit_rate_pct": 51.4,
-            "rel_hits": 535,
-            "target_hit_rate_pct": 29.2,
-            "target_hits": 304,
-            "target_n": 1040
+            "rel_hits": 530,
+            "target_hit_rate_pct": 29.4,
+            "target_hits": 303,
+            "target_n": 1031
           },
           "5d": {
-            "avg_return_pct": 0.29,
+            "avg_return_pct": 0.28,
             "hit_rate_pct": 48.6,
-            "hits": 505,
-            "n": 1040,
-            "rel_hit_rate_pct": 51.7,
-            "rel_hits": 538,
+            "hits": 501,
+            "n": 1031,
+            "rel_hit_rate_pct": 51.9,
+            "rel_hits": 535,
             "target_hit_rate_pct": 5.2,
             "target_hits": 54,
-            "target_n": 1040
+            "target_n": 1031
           },
-          "total_predictions": 1040
+          "total_predictions": 1031
         },
         "live": {
           "21d": {
@@ -13974,9 +13974,9 @@
         "ticker": "DOW"
       }
     ],
-    "updated": "2026-12-16T16:29:34.019186-05:00"
+    "updated": "2026-12-16T21:46:25.590380+00:00"
   },
-  "last_updated": "2026-12-16T16:35:01.653279-05:00",
+  "last_updated": "2026-12-16T21:47:04.345869+00:00",
   "options_performance": {
     "avg_pnl_pct_of_risk": null,
     "by_exit_reason": {},
@@ -13984,7 +13984,7 @@
     "closed_count": 0,
     "closed_entries": [],
     "note": "Simulated fills only \u2014 no real orders. Closes use the same 30% slippage haircut applied at entry.",
-    "open_count": 8,
+    "open_count": 9,
     "open_entries": [
       {
         "expiration": "2026-12-24",
@@ -14045,10 +14045,18 @@
       {
         "expiration": "2027-01-22",
         "last_mark_date": "2026-12-16",
-        "last_mark_pnl_dollars": -12.75,
+        "last_mark_pnl_dollars": -16.0,
         "signal_date": "2026-12-16",
         "strategy": "Bear Put Debit Spread",
         "ticker": "NVDA"
+      },
+      {
+        "expiration": "2026-12-24",
+        "last_mark_date": "2026-12-16",
+        "last_mark_pnl_dollars": -19.5,
+        "signal_date": "2026-12-16",
+        "strategy": "Bull Call Debit Spread",
+        "ticker": "PLTR"
       }
     ],
     "simulated": true,

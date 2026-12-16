@@ -232,7 +232,7 @@
       "last_mark_date": "2026-12-16",
       "last_mark_pct_of_risk": -0.01,
       "last_mark_pnl_dollars": -4.5,
-      "last_underlying": 349.95,
+      "last_underlying": 360.68,
       "legs": {
         "short_call": 400.0
       },
@@ -350,8 +350,8 @@
       "id": "2026-12-16|NVDA|Bear Put Debit Spread|2027-01-22",
       "is_credit": false,
       "last_mark_date": "2026-12-16",
-      "last_mark_pct_of_risk": -2.9,
-      "last_mark_pnl_dollars": -12.75,
+      "last_mark_pct_of_risk": -3.64,
+      "last_mark_pnl_dollars": -16.0,
       "last_underlying": null,
       "legs": {
         "long_put": 125.0,
@@ -375,8 +375,51 @@
       "strategy": "Bear Put Debit Spread",
       "ticker": "NVDA",
       "underlying_at_entry": 123.28
+    },
+    {
+      "assigned": false,
+      "contracts": {
+        "long_call": "PLTR261224C00182500",
+        "short_call": "PLTR261224C00190000"
+      },
+      "earnings_date": "2027-02-01",
+      "entry_fill": 3.4725,
+      "exit_date": null,
+      "exit_fill": null,
+      "exit_reason": null,
+      "expiration": "2026-12-24",
+      "fundamental_score": 92.4,
+      "horizon": "short",
+      "id": "2026-12-16|PLTR|Bull Call Debit Spread|2026-12-24",
+      "is_credit": false,
+      "last_mark_date": "2026-12-16",
+      "last_mark_pct_of_risk": -5.62,
+      "last_mark_pnl_dollars": -19.5,
+      "last_underlying": null,
+      "legs": {
+        "long_call": 182.5,
+        "short_call": 190.0
+      },
+      "long_term_verdict": "quality",
+      "max_loss": 347.25,
+      "max_profit": 402.75,
+      "mid_price": 3.375,
+      "name": "Palantir Technologies Inc.",
+      "option_only_pnl_dollars": null,
+      "pnl_dollars": null,
+      "pnl_pct_of_risk": null,
+      "pre_earnings_exit_date": null,
+      "regime_at_entry": "RISK_OFF",
+      "ror": 1.1598,
+      "score_at_entry": 3.75,
+      "sector": "Technology",
+      "signal_date": "2026-12-16",
+      "status": "OPEN",
+      "strategy": "Bull Call Debit Spread",
+      "ticker": "PLTR",
+      "underlying_at_entry": 182.96
     }
   ],
   "first_run": "2026-12-13T03:00:49.062343+00:00",
-  "last_run": "2026-12-16T21:35:01.636846+00:00"
+  "last_run": "2026-12-16T21:47:04.344044+00:00"
 }

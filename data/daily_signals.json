@@ -1,6 +1,6 @@
 {
-  "coverage": 100,
-  "last_updated": "2026-12-16T16:29:34.022189-05:00",
+  "coverage": 99,
+  "last_updated": "2026-12-16T21:46:25.590478+00:00",
   "profiles": {
     "AAPL": {
       "ceo": "John Ternus",
@@ -1971,6 +1971,12 @@
       "name": "Palantir Technologies Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-palantir-technologies-pltr-back-211327754.html",
+          "published": 1797455607,
+          "publisher": "Simply Wall St.",
+          "title": "Why Palantir Technologies (PLTR) Is Back In The Spotlight"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html",
           "published": 1797451804,
           "publisher": "Simply Wall St.",
@@ -1981,12 +1987,6 @@
           "published": 1797438853,
           "publisher": "TIKR",
           "title": "Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn\u2019t Follow Her Out"
-        },
-        {
-          "link": "https://finance.yahoo.com/technology/ai/articles/billionaire-ceo-alex-karp-says-155418687.html",
-          "published": 1797436458,
-          "publisher": "Fortune",
-          "title": "Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the \u2018unusually jagged\u2019 talent that often gets fired elsewhere"
         }
       ],
       "performance_1m": 14.07,
@@ -2234,6 +2234,12 @@
       "name": "Broadcom Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-spacex-developing-ai-212845490.html",
+          "published": 1797456525,
+          "publisher": "MT Newswires",
+          "title": "Market Chatter: SpaceX Developing AI Chip With Broadcom"
+        },
+        {
           "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html",
           "published": 1797455144,
           "publisher": "TipRanks",
@@ -2244,12 +2250,6 @@
           "published": 1797455116,
           "publisher": "Yahoo Finance",
           "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robust-growth-continues-q1-2027-205731537.html",
-          "published": 1797454651,
-          "publisher": "24/7 Wall St.",
-          "title": "\u2018The Robust Growth Continues in Q1 2027,\u2019 Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally"
         }
       ],
       "performance_1m": 8.18,
@@ -3287,6 +3287,12 @@
       "name": "Comcast Corporation",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-insider-sold-shares-worth-212310267.html",
+          "published": 1797456190,
+          "publisher": "MT Newswires",
+          "title": "Comcast Insider Sold Shares Worth $5,416,502, According to a Recent SEC Filing"
+        },
+        {
           "link": "https://finance.yahoo.com/m/245c07cd-c893-36af-8c0a-d16eaf21c481/sphere-entertainment%2C.html",
           "published": 1797437472,
           "publisher": "The Wall Street Journal",
@@ -3297,12 +3303,6 @@
           "published": 1797434160,
           "publisher": "Proactive",
           "title": "Sphere and Universal propose Las Vegas-scale venue for Orlando"
-        },
-        {
-          "link": "https://finance.yahoo.com/technology/articles/xfinity-makes-getting-connected-easier-143500193.html",
-          "published": 1797431700,
-          "publisher": "Business Wire",
-          "title": "Xfinity Makes Getting Connected Easier Than Ever with Free Same-Day Delivery of Mobile Devices Nationwide"
         }
       ],
       "performance_1m": -0.04,
@@ -4073,6 +4073,12 @@
       "name": "Verizon Communications Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bear-market-comes-telecom-dividend-213048764.html",
+          "published": 1797456648,
+          "publisher": "24/7 Wall St.",
+          "title": "If a Bear Market Comes, These Telecom Dividend Stocks Are the Safe Place to Be"
+        },
+        {
           "link": "https://finance.yahoo.com/technology/articles/spacex-t-compete-without-terrestrial-211032977.html",
           "published": 1797455432,
           "publisher": "TIKR",
@@ -4083,12 +4089,6 @@
           "published": 1797453384,
           "publisher": "Insider Monkey",
           "title": "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/couple-1-million-live-off-192808709.html",
-          "published": 1797449288,
-          "publisher": "24/7 Wall St.",
-          "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts"
         }
       ],
       "performance_1m": 3.22,
@@ -5838,7 +5838,7 @@
         "n": 44,
         "source": "historical"
       },
-      "atr": 2.72,
+      "atr": 2.71,
       "atr_percent": 2.52,
       "bollinger": {
         "lower": 104.15,
@@ -8103,7 +8103,7 @@
         "n": 49,
         "source": "historical"
       },
-      "atr": 2.46,
+      "atr": 2.45,
       "atr_percent": 1.42,
       "bollinger": {
         "lower": 168.0,
@@ -20760,250 +20760,6 @@
         "A momentum reading of 32.0 is weak. Buyers are absent, not merely quiet.",
         "The short-term trend is falling behind the longer-term trend (-0.909). The move is losing steam.",
         "Lagging the S&P 500 by 7.2 points over the past month. Weakness that large usually means holders are selling."
-      ]
-    },
-    {
-      "accuracy": {
-        "hit_rate_pct": 52.2,
-        "label": "Acc 52% (46)",
-        "n": 46,
-        "source": "historical"
-      },
-      "atr": 3.29,
-      "atr_percent": 2.66,
-      "bollinger": {
-        "lower": 123.89,
-        "mid": 134.12,
-        "upper": 144.35
-      },
-      "direction": "down",
-      "earnings_date": null,
-      "entry_zone": {
-        "high": 125.18,
-        "low": 122.88
-      },
-      "factors": [
-        {
-          "name": "Trend",
-          "points": -1.5,
-          "reason": "The price (123.54) is below both its 20-day (134.12) and 50-day (138.91) averages. Sellers control the medium term.",
-          "threshold": "20 > 50 > 200 day averages",
-          "value": "Downtrend"
-        },
-        {
-          "name": "Momentum",
-          "points": -1.0,
-          "reason": "A momentum reading of 27.3 is deeply oversold. Falling prices often keep falling; oversold is a condition, not a buy signal.",
-          "threshold": "55\u201370 preferred",
-          "value": 27.3
-        },
-        {
-          "name": "Trend acceleration",
-          "points": -0.75,
-          "reason": "The short-term trend is falling behind the longer-term trend (-1.513). The move is losing steam.",
-          "threshold": "> 0",
-          "value": -1.513
-        },
-        {
-          "name": "Strength vs market",
-          "points": -1.0,
-          "reason": "Lagging the S&P 500 by 6.2 points over the past month. Weakness that large usually means holders are selling.",
-          "threshold": "> +1.0",
-          "value": -6.16
-        },
-        {
-          "name": "Volume",
-          "points": 0.0,
-          "reason": "Trading volume is 1.13 times normal \u2014 unremarkable.",
-          "threshold": "\u2265 1.5x with positive slope",
-          "value": 1.13
-        },
-        {
-          "name": "Daily swing size",
-          "points": 0.0,
-          "reason": "This stock typically moves 2.66% a day \u2014 a normal range, so no size reduction is needed.",
-          "threshold": "\u2264 5.0%",
-          "value": 2.66
-        }
-      ],
-      "fundamentals": {
-        "fcf_yield_pct": 4.96,
-        "fundamental_score": 54.0,
-        "margin_of_safety_pct": -34.3,
-        "piotroski_max": 9,
-        "piotroski_score": 7,
-        "roic_pct": 10.36,
-        "verdict": "WATCH - MIXED",
-        "verdict_key": "watch"
-      },
-      "macd_histogram": -1.513,
-      "name": "ConocoPhillips",
-      "news": [],
-      "performance_1m": -12.08,
-      "performance_1w": -9.24,
-      "performance_3m": -7.25,
-      "price": 123.54,
-      "profile": {
-        "ceo": "Andrew M. O'Brien",
-        "city": "Houston",
-        "country": "United States",
-        "description": "ConocoPhillips explores for, produces, transports, and markets crude oil, bitumen, natural gas, liquefied natural gas (LNG), and natural gas liquids. It operates in five segments: Alaska; Lower 48; Canada; Europe, Middle East and North Africa; and Asia Pacific. The company's portfolio includes unconventional plays in North America; conventional assets in North America, Europe, Asia, and Australia; global LNG developments; oil sands assets in Canada; and an inventory of global exploration prospects. It serves in the United States, Canada, China, Equatorial Guinea, Libya, Malaysia, Norway, Singapore, the United Kingdom, and internationally. ConocoPhillips was founded in 1917 and is headquartered in Houston, Texas.",
-        "employees": 9600,
-        "founded": "1875",
-        "industry": "Oil & Gas E&P",
-        "sector": "Energy",
-        "state": "TX",
-        "website": "https://www.conocophillips.com"
-      },
-      "relative_strength_1m": -6.16,
-      "rsi": 27.3,
-      "rvol": 1.13,
-      "score": -4.25,
-      "score_breakdown": {
-        "max_possible": 5.0,
-        "min_possible": -5.0,
-        "negative": -4.25,
-        "positive": 0,
-        "total": -4.25
-      },
-      "signal": "AVOID",
-      "slope_14": -1.265,
-      "sma_20": 134.12,
-      "sma_200": 126.07,
-      "sma_50": 138.91,
-      "sparkline": [
-        128.09,
-        129.34,
-        127.3,
-        126.04,
-        125.44,
-        125.15,
-        127.06,
-        126.75,
-        128.4,
-        129.35,
-        129.84,
-        134.19,
-        134.1,
-        137.56,
-        140.9,
-        142.34,
-        141.73,
-        146.51,
-        145.24,
-        145.95,
-        145.67,
-        145.63,
-        150.8,
-        151.37,
-        147.96,
-        149.06,
-        150.03,
-        154.03,
-        146.84,
-        144.4,
-        136.94,
-        135.46,
-        136.27,
-        134.47,
-        135.59,
-        137.86,
-        140.06,
-        142.28,
-        140.52,
-        139.48,
-        134.4,
-        134.99,
-        136.12,
-        132.19,
-        134.64,
-        135.02,
-        136.8,
-        138.48,
-        140.0,
-        140.68,
-        137.51,
-        137.33,
-        136.01,
-        136.75,
-        136.12,
-        135.2,
-        128.37,
-        125.27,
-        123.04,
-        123.54
-      ],
-      "sparkline_dates": [
-        "2026-09-23",
-        "2026-09-24",
-        "2026-09-25",
-        "2026-09-28",
-        "2026-09-29",
-        "2026-09-30",
-        "2026-10-01",
-        "2026-10-02",
-        "2026-10-05",
-        "2026-10-06",
-        "2026-10-07",
-        "2026-10-08",
-        "2026-10-09",
-        "2026-10-12",
-        "2026-10-13",
-        "2026-10-14",
-        "2026-10-15",
-        "2026-10-16",
-        "2026-10-19",
-        "2026-10-20",
-        "2026-10-21",
-        "2026-10-22",
-        "2026-10-23",
-        "2026-10-26",
-        "2026-10-27",
-        "2026-10-28",
-        "2026-10-29",
-        "2026-10-30",
-        "2026-11-02",
-        "2026-11-03",
-        "2026-11-04",
-        "2026-11-05",
-        "2026-11-06",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16"
-      ],
-      "stop_loss": 130.12,
-      "target": 113.67,
-      "ticker": "COP",
-      "trend": "Downtrend",
-      "why": [
-        "The price (123.54) is below both its 20-day (134.12) and 50-day (138.91) averages. Sellers control the medium term.",
-        "A momentum reading of 27.3 is deeply oversold. Falling prices often keep falling; oversold is a condition, not a buy signal.",
-        "The short-term trend is falling behind the longer-term trend (-1.513). The move is losing steam.",
-        "Lagging the S&P 500 by 6.2 points over the past month. Weakness that large usually means holders are selling."
       ]
     },
     {

@@ -64,6 +64,13 @@
       "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-palantir-technologies-pltr-back-211327754.html",
+      "published": 1797455607,
+      "publisher": "Simply Wall St.",
+      "ticker": "PLTR",
+      "title": "Why Palantir Technologies (PLTR) Is Back In The Spotlight"
+    },
+    {
       "link": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html",
       "published": 1797451804,
       "publisher": "Simply Wall St.",
@@ -78,11 +85,11 @@
       "title": "Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn\u2019t Follow Her Out"
     },
     {
-      "link": "https://finance.yahoo.com/technology/ai/articles/billionaire-ceo-alex-karp-says-155418687.html",
-      "published": 1797436458,
-      "publisher": "Fortune",
-      "ticker": "PLTR",
-      "title": "Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the \u2018unusually jagged\u2019 talent that often gets fired elsewhere"
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-spacex-developing-ai-212845490.html",
+      "published": 1797456525,
+      "publisher": "MT Newswires",
+      "ticker": "AVGO",
+      "title": "Market Chatter: SpaceX Developing AI Chip With Broadcom"
     },
     {
       "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html",
@@ -97,13 +104,6 @@
       "publisher": "Yahoo Finance",
       "ticker": "AVGO",
       "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/robust-growth-continues-q1-2027-205731537.html",
-      "published": 1797454651,
-      "publisher": "24/7 Wall St.",
-      "ticker": "AVGO",
-      "title": "\u2018The Robust Growth Continues in Q1 2027,\u2019 Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/fund-exited-group-1-automotive-162749775.html",
@@ -169,6 +169,13 @@
       "title": "Amgen Inc. (AMGN) is Attracting Investor Attention: Here is What You Should Know"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-insider-sold-shares-worth-212310267.html",
+      "published": 1797456190,
+      "publisher": "MT Newswires",
+      "ticker": "CMCSA",
+      "title": "Comcast Insider Sold Shares Worth $5,416,502, According to a Recent SEC Filing"
+    },
+    {
       "link": "https://finance.yahoo.com/m/245c07cd-c893-36af-8c0a-d16eaf21c481/sphere-entertainment%2C.html",
       "published": 1797437472,
       "publisher": "The Wall Street Journal",
@@ -181,13 +188,6 @@
       "publisher": "Proactive",
       "ticker": "CMCSA",
       "title": "Sphere and Universal propose Las Vegas-scale venue for Orlando"
-    },
-    {
-      "link": "https://finance.yahoo.com/technology/articles/xfinity-makes-getting-connected-easier-143500193.html",
-      "published": 1797431700,
-      "publisher": "Business Wire",
-      "ticker": "CMCSA",
-      "title": "Xfinity Makes Getting Connected Easier Than Ever with Free Same-Day Delivery of Mobile Devices Nationwide"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-sees-50-upside-disney-174343150.html",
@@ -232,6 +232,13 @@
       "title": "XLY ETF: How Much Rides On Amazon And Tesla?"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bear-market-comes-telecom-dividend-213048764.html",
+      "published": 1797456648,
+      "publisher": "24/7 Wall St.",
+      "ticker": "VZ",
+      "title": "If a Bear Market Comes, These Telecom Dividend Stocks Are the Safe Place to Be"
+    },
+    {
       "link": "https://finance.yahoo.com/technology/articles/spacex-t-compete-without-terrestrial-211032977.html",
       "published": 1797455432,
       "publisher": "TIKR",
@@ -244,13 +251,6 @@
       "publisher": "Insider Monkey",
       "ticker": "VZ",
       "title": "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/couple-1-million-live-off-192808709.html",
-      "published": 1797449288,
-      "publisher": "24/7 Wall St.",
-      "ticker": "VZ",
-      "title": "A Couple With $1 Million Can Live Off Dividends or Sell a Little Each Year. Here\u2019s What Each Approach Pays a Month, and Which One Lasts"
     },
     {
       "link": "https://finance.yahoo.com/healthcare/articles/drug-device-combination-products-market-155000938.html",
@@ -421,5 +421,5 @@
       "title": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell"
     }
   ],
-  "last_updated": "2026-12-16T16:29:34.022189-05:00"
+  "last_updated": "2026-12-16T21:46:25.590478+00:00"
 }
