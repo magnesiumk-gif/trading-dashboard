@@ -1,55 +1,55 @@
 {
   "benchmarks": [
     {
-      "change_1d": 3.08,
-      "change_1w": 2.0,
-      "price": 717.57,
+      "change_1d": 3.3,
+      "change_1w": 2.22,
+      "price": 719.14,
       "symbol": "SPY"
     },
     {
-      "change_1d": 4.13,
-      "change_1w": 5.17,
-      "price": 665.32,
+      "change_1d": 4.45,
+      "change_1w": 5.5,
+      "price": 667.39,
       "symbol": "QQQ"
     },
     {
-      "change_1d": 2.37,
-      "change_1w": 0.2,
-      "price": 264.67,
+      "change_1d": 2.47,
+      "change_1w": 0.3,
+      "price": 264.92,
       "symbol": "IWM"
     },
     {
-      "change_1d": -13.5,
-      "change_1w": -21.62,
-      "price": 20.56,
+      "change_1d": -14.26,
+      "change_1w": -22.3,
+      "price": 20.38,
       "symbol": "^VIX"
     },
     {
-      "change_1d": 1.58,
-      "change_1w": 0.67,
-      "price": 340.39,
+      "change_1d": 1.22,
+      "change_1w": 0.31,
+      "price": 339.19,
       "symbol": "GLD"
     }
   ],
   "breadth": {
-    "avg_score": -1.49,
+    "avg_score": -1.31,
     "counts": {
-      "ACCUMULATE": 2,
-      "AVOID": 44,
-      "NEUTRAL": 13,
-      "STRONG BUY": 8,
-      "TRIM / SELL": 22,
-      "WATCH": 11
+      "ACCUMULATE": 4,
+      "AVOID": 39,
+      "NEUTRAL": 17,
+      "STRONG BUY": 9,
+      "TRIM / SELL": 25,
+      "WATCH": 6
     },
-    "pct_above_sma50": 29.0
+    "pct_above_sma50": 30.0
   },
-  "last_updated": "2026-12-17T18:30:54.629940+00:00",
+  "last_updated": "2026-12-17T22:34:13.250684+00:00",
   "regime": {
     "label": "RISK_OFF",
     "rule_effect": "Defensive: bull put credit spreads and long calls suppressed unless score >= 3.5 (high-conviction override).",
-    "spy_price": 717.57,
-    "spy_sma50": 742.9,
+    "spy_price": 719.14,
+    "spy_sma50": 742.93,
     "verified": true,
-    "vix": 20.56
+    "vix": 20.38
   }
 }

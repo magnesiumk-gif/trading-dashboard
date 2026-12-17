@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html",
+      "published": 1797539820,
+      "publisher": "Zacks",
+      "ticker": "AMT",
+      "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova"
+    },
+    {
       "link": "https://finance.yahoo.com/technology/ai/articles/5-unstoppable-ai-chip-stocks-172240471.html",
       "published": 1797528160,
       "publisher": "Insider Monkey",
@@ -15,74 +22,95 @@
       "title": "XLRE Holds $121,000 Of Welltower In Each $1 Million"
     },
     {
-      "link": "https://finance.yahoo.com/real-estate/articles/roth-ira-could-protect-thousands-151740944.html",
-      "published": 1797347860,
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-reportedly-plans-float-enterprise-210921914.html",
+      "published": 1797541761,
+      "publisher": "Stocktwits",
+      "ticker": "IBM",
+      "title": "Meta Reportedly Plans To Float Enterprise Version Of Muse AI In First Half Of 2027"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-still-down-50-195129400.html",
+      "published": 1797537089,
       "publisher": "24/7 Wall St.",
-      "ticker": "AMT",
-      "title": "How a Roth IRA Could Protect Thousands in Annual Dividends From These 2 Tower REITs"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/could-d-wave-quantum-actually-163654689.html",
-      "published": 1797525414,
-      "publisher": "TIKR",
       "ticker": "IBM",
-      "title": "Could D-Wave Quantum Actually Climb 130%? Or Is Needham Totally Wrong?"
+      "title": "Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?"
     },
     {
-      "link": "https://finance.yahoo.com/technology/ai/articles/predictive-prescriptive-analytics-market-size-155400303.html",
-      "published": 1797522840,
-      "publisher": "GlobeNewswire",
+      "link": "https://finance.yahoo.com/technology/articles/hyde-park-capital-advises-clearobject-190700533.html",
+      "published": 1797534420,
+      "publisher": "PR Newswire",
       "ticker": "IBM",
-      "title": "Predictive and Prescriptive Analytics Market Size, Share, and Growth Forecast 2026-2035 | Generative AI and Cloud Adoption Drive 14.5% CAGR Towards USD 50 Billion"
+      "title": "Hyde Park Capital Advises ClearObject on the Sale of Its Engineering Services Business Unit to SodiusWillert"
     },
     {
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-model-risk-management-market-151200815.html",
-      "published": 1797520320,
-      "publisher": "GlobeNewswire",
-      "ticker": "IBM",
-      "title": "AI Model Risk Management Market Outlook Report, 2032 | IBM, Microsoft, Accenture, C3.ai, and DataRobot Dominate"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-rise-5-6-175541932.html",
-      "published": 1797530141,
-      "publisher": "GuruFocus.com",
-      "ticker": "META",
-      "title": "Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-stocks-gain-3-175536661.html",
-      "published": 1797530136,
-      "publisher": "GuruFocus.com",
-      "ticker": "META",
-      "title": "Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease"
-    },
-    {
-      "link": "https://finance.yahoo.com/technology/ai/articles/four-states-sue-anthropic-dont-173444311.html",
-      "published": 1797528884,
-      "publisher": "TheStreet",
-      "ticker": "META",
-      "title": "Four states sue Anthropic, and they don't even want its money"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/founder-led-giants-leading-next-145600320.html",
-      "published": 1797519360,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-thermo-fisher-203700899.html",
+      "published": 1797539820,
       "publisher": "Zacks",
-      "ticker": "PLTR",
-      "title": "Founder-Led Giants Leading the Next Wave of Market Innovation"
+      "ticker": "TMO",
+      "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-palantir-bubble-144711041.html",
-      "published": 1797518831,
-      "publisher": "24/7 Wall St.",
-      "ticker": "PLTR",
-      "title": "Michael Burry Calls Palantir \u2018a Bubble Stock With a Cult Following\u2019 and Is Betting Against It. Shares Have Climbed 44% in Six Months"
+      "link": "https://finance.yahoo.com/healthcare/articles/digital-pcr-real-time-pcr-161400383.html",
+      "published": 1797524040,
+      "publisher": "GlobeNewswire",
+      "ticker": "TMO",
+      "title": "Digital PCR and Real-Time PCR Market Forecast to Grow from $10.53 Billion (2026) to $15.42 Billion by 2031, Profiling Danaher, Roche, Thermo Fisher Scientific & 26 Other Key Players"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-eyeing-other-side-141714847.html",
-      "published": 1797517034,
-      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/healthcare/articles/dna-rna-extraction-kit-market-204300088.html",
+      "published": 1797453780,
+      "publisher": "GlobeNewswire",
+      "ticker": "TMO",
+      "title": "DNA/RNA Extraction Kit Market Forecast to Grow from $1.89 Billion (2026) to $2.68 Billion by 2031, Profiling Qiagen, Thermo Fisher Scientific, Roche & 15 Other Key Players"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-soars-10-anthropic-17-220400731.html",
+      "published": 1797545040,
+      "publisher": "TIKR",
+      "ticker": "META",
+      "title": "Nebius Soars 10% as Anthropic\u2019s $17 Billion Chip Loan Talks Lift Neoclouds"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/embecta-participate-j-p-morgan-220000398.html",
+      "published": 1797544800,
+      "publisher": "GlobeNewswire",
+      "ticker": "META",
+      "title": "Embecta to Participate at the J.P. Morgan 2027 Healthcare Conference"
+    },
+    {
+      "link": "https://finance.yahoo.com/media-advertising/articles/meta-quest-expands-3d-film-213452842.html",
+      "published": 1797543292,
+      "publisher": "MediaPost",
+      "ticker": "META",
+      "title": "Meta Quest Expands 3D Film Offerings Via NBCU Partnership"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html",
+      "published": 1797546527,
+      "publisher": "Investor's Business Daily",
       "ticker": "PLTR",
-      "title": "Michael Burry Is Eyeing the \u2018Other Side\u2019 of Cathie Wood\u2019s NVIDIA Sale, and the Stock Is Climbing 5%. Here\u2019s What It Means for a 65-Year-Old With $250,000 in NVIDIA"
+      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-soars-6-ai-rally-220445903.html",
+      "published": 1797545085,
+      "publisher": "TIKR",
+      "ticker": "PLTR",
+      "title": "Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats\u2019 Products \u201cWill Never Work\u201d"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-1-4m-190000698.html",
+      "published": 1797534000,
+      "publisher": "TipRanks",
+      "ticker": "PLTR",
+      "title": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/charter-communications-chtr-stock-still-211050986.html",
+      "published": 1797541850,
+      "publisher": "Simply Wall St.",
+      "ticker": "CHTR",
+      "title": "Charter Communications (CHTR) Stock Still Looks Undervalued After A 73% Fall"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-charter-communications-164259315.html",
@@ -99,116 +127,88 @@
       "title": "Positive Short-Term Earnings Guidance Signals Potential Cyclical Rebound for Robert Half (RHI)"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fund-exited-group-1-automotive-162749775.html",
-      "published": 1797438469,
-      "publisher": "Insider Monkey",
-      "ticker": "CHTR",
-      "title": "The Fund Exited Group 1 Automotive (GPI) Following Strategic Review"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-rise-5-6-175541932.html",
-      "published": 1797530141,
-      "publisher": "GuruFocus.com",
-      "ticker": "ORCL",
-      "title": "Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/forget-oracle-iren-more-lose-175340435.html",
-      "published": 1797530020,
-      "publisher": "TIKR",
-      "ticker": "ORCL",
-      "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs"
-    },
-    {
-      "link": "https://finance.yahoo.com/technology/article/oracle-stock-rises-on-openai-data-center-gas-pipeline-approval-173437038.html",
-      "published": 1797528877,
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
+      "published": 1797541623,
       "publisher": "Yahoo Finance",
       "ticker": "ORCL",
-      "title": "Oracle stock rises on OpenAI data center gas pipeline approval"
+      "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites"
     },
     {
-      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-index.html",
-      "published": 1797530911,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-soars-7-chip-export-200830585.html",
+      "published": 1797538110,
+      "publisher": "TIKR",
+      "ticker": "ORCL",
+      "title": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/got-room-says-citizens-analyst-190408370.html",
+      "published": 1797534248,
+      "publisher": "24/7 Wall St.",
+      "ticker": "ORCL",
+      "title": "\u2018Has Got Room to Go,\u2019 Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year"
+    },
+    {
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html",
+      "published": 1797545278,
       "publisher": "Investor's Business Daily",
       "ticker": "AVGO",
-      "title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings"
     },
     {
-      "link": "https://finance.yahoo.com/technology/articles/broadcom-rises-6-wells-fargo-175420350.html",
-      "published": 1797530060,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/joel-greenblatt-wrote-little-book-213325921.html",
+      "published": 1797543205,
       "publisher": "24/7 Wall St.",
       "ticker": "AVGO",
-      "title": "Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch \u2018Will Likely Scale Even Faster\u2019"
+      "title": "Joel Greenblatt Wrote \u2018The Little Book That Beats the Market.\u2019 His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020"
     },
     {
-      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-stocks-rise-5-57-175225749.html",
-      "published": 1797529945,
-      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-broadcom-avgo-stock-below-212002958.html",
+      "published": 1797542402,
+      "publisher": "Motley Fool",
       "ticker": "AVGO",
-      "title": "Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally"
+      "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?"
     },
     {
-      "link": "https://finance.yahoo.com/technology/ai/articles/musk-agent-traffic-bodes-well-154059935.html",
-      "published": 1797522059,
-      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html",
+      "published": 1797546527,
+      "publisher": "Investor's Business Daily",
       "ticker": "CSCO",
-      "title": "Musk: Agent Traffic \u201cBodes Well for Starlink.\u201d With Subscriber Growth Slowing, SpaceX Needs It To"
+      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings"
     },
     {
-      "link": "https://finance.yahoo.com/technology/articles/nokias-long-term-bt-deal-153500208.html",
-      "published": 1797521700,
-      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-rips.html",
+      "published": 1797544089,
+      "publisher": "Investor's Business Daily",
       "ticker": "CSCO",
-      "title": "Can Nokia's Long-Term BT Deal Drive Growth in Its Networking Business?"
+      "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)"
     },
     {
-      "link": "https://finance.yahoo.com/technology/articles/self-organizing-networks-son-global-142100284.html",
-      "published": 1797517260,
-      "publisher": "GlobeNewswire",
-      "ticker": "CSCO",
-      "title": "Self-Organizing Networks (SON) - Global Strategic Business Report 2026-2032 Featuring Nokia, Ericsson, Huawei, Cisco, Amdocs and More"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/intel-47-only-14-buy-174748883.html",
-      "published": 1797529668,
+      "link": "https://finance.yahoo.com/economy/policy/articles/ex-cisco-ceo-john-chambers-213251158.html",
+      "published": 1797543171,
       "publisher": "24/7 Wall St.",
-      "ticker": "AMD",
-      "title": "Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here\u2019s Why Wall Street Isn\u2019t Convinced"
+      "ticker": "CSCO",
+      "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession"
     },
     {
-      "link": "https://finance.yahoo.com/technology/ai/articles/5-unstoppable-ai-chip-stocks-172240471.html",
-      "published": 1797528160,
-      "publisher": "Insider Monkey",
-      "ticker": "AMD",
-      "title": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-just-171901786.html",
-      "published": 1797527941,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html",
+      "published": 1797545214,
       "publisher": "Motley Fool",
       "ticker": "AMD",
-      "title": "Why Advanced Micro Devices Just Jumped Again"
+      "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/one-analog-recovery-clue-points-174730641.html",
-      "published": 1797529650,
-      "publisher": "24/7 Wall St.",
-      "ticker": "TXN",
-      "title": "One Analog Recovery Clue Points to $385 for Texas Instruments in 2027"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-insider-sold-212941773.html",
+      "published": 1797542981,
+      "publisher": "MT Newswires",
+      "ticker": "AMD",
+      "title": "Advanced Micro Devices Insider Sold Shares Worth $4,165,304, According to a Recent SEC Filing"
     },
     {
-      "link": "https://finance.yahoo.com/technology/articles/txn-vs-cbrs-semiconductor-stock-160000761.html",
-      "published": 1797523200,
-      "publisher": "Zacks",
-      "ticker": "TXN",
-      "title": "TXN vs. CBRS: Which Semiconductor Stock Is a Better Buy Now?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sealsq-150-million-stock-offering-160000816.html",
-      "published": 1797523200,
-      "publisher": "MarketBeat",
-      "ticker": "TXN",
-      "title": "SEALSQ\u2019s $150 Million Stock Offering Exposes the Risks Behind Its Quantum Rally"
+      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
+      "published": 1797541623,
+      "publisher": "Yahoo Finance",
+      "ticker": "AMD",
+      "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites"
     },
     {
       "link": "https://finance.yahoo.com/healthcare/articles/danaher-dhr-undervalued-following-reaccelerating-171357366.html",
@@ -232,6 +232,13 @@
       "title": "Genedata Announces New Partnership to Automate CMC Operations"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-surges-11-public-195410537.html",
+      "published": 1797537250,
+      "publisher": "24/7 Wall St.",
+      "ticker": "VZ",
+      "title": "AST SpaceMobile Surges 11% After a Public-Safety Satellite Call Milestone on FirstNet. The Stock Is Still Down 65% This Year"
+    },
+    {
       "link": "https://finance.yahoo.com/media-advertising/articles/verizon-partners-nonprofits-support-southern-180000630.html",
       "published": 1797530400,
       "publisher": "GlobeNewswire",
@@ -246,53 +253,60 @@
       "title": "SpaceX Wants Starlink to Become a \u201cMajor Mobile Provider.\u201d Verizon and AT&T Have the Most to Lose"
     },
     {
-      "link": "https://finance.yahoo.com/technology/articles/ts-open-ran-milestone-boost-152700768.html",
-      "published": 1797521220,
-      "publisher": "Zacks",
-      "ticker": "VZ",
-      "title": "Can AT&T's Open RAN Milestone Boost Its Wireless Network Performance?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/meet-wall-street-safest-dividend-172758694.html",
-      "published": 1797528478,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/overlooked-semiconductor-dividend-stock-turned-184737127.html",
+      "published": 1797533257,
       "publisher": "24/7 Wall St.",
-      "ticker": "ABT",
-      "title": "Meet Wall Street\u2019s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises"
+      "ticker": "TXN",
+      "title": "This Overlooked Semiconductor Dividend Stock Turned $1,000 Into Nearly $4,700 in 10 Years"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/continue-hold-abbott-stock-portfolio-150200928.html",
-      "published": 1797519720,
-      "publisher": "Zacks",
-      "ticker": "ABT",
-      "title": "Should You Continue to Hold Abbott Stock in Your Portfolio?"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-texas-instruments-stock-5-180812150.html",
+      "published": 1797530892,
+      "publisher": "Simply Wall St.",
+      "ticker": "TXN",
+      "title": "Why Texas Instruments Stock Is Up 5.4% And What's Next"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-abbott-134926023.html",
-      "published": 1797515366,
-      "publisher": "MT Newswires",
-      "ticker": "ABT",
-      "title": "Baird Adjusts Price Target on Abbott Laboratories to $126 From $123"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/one-analog-recovery-clue-points-174730641.html",
+      "published": 1797529650,
+      "publisher": "24/7 Wall St.",
+      "ticker": "TXN",
+      "title": "One Analog Recovery Clue Points to $385 for Texas Instruments in 2027"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-vs-target-stock-better-181825555.html",
-      "published": 1797531505,
-      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/economy/policy/articles/teamsters-backed-delivery-protection-act-221700355.html",
+      "published": 1797545820,
+      "publisher": "PR Newswire",
       "ticker": "AMZN",
-      "title": "MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?"
+      "title": "TEAMSTERS-BACKED DELIVERY PROTECTION ACT PASSES IN NEW YORK CITY COUNCIL"
     },
     {
       "link": "https://finance.yahoo.com/news/york-city-due-pass-safety-171327520.html",
-      "published": 1797529176,
+      "published": 1797544012,
       "publisher": "Reuters",
       "ticker": "AMZN",
-      "title": "New York City due to pass safety bill regulating Amazon package deliveries"
+      "title": "New York City approves safety bill regulating Amazon package deliveries"
     },
     {
-      "link": "https://finance.yahoo.com/economy/policy/articles/senator-calls-retailers-keep-tariff-171300653.html",
-      "published": 1797527580,
-      "publisher": "Retail Dive",
+      "link": "https://finance.yahoo.com/m/20412e1c-0371-3c1c-9295-8964e91e895f/new-york-hits-amazon-with-new.html",
+      "published": 1797543240,
+      "publisher": "Barrons.com",
       "ticker": "AMZN",
-      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages"
+      "title": "New York Hits Amazon With New Delivery Rules. A Bigger Crackdown Could Be Coming."
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/mobilewalla-forms-telecommunications-industry-advisory-210500085.html",
+      "published": 1797541500,
+      "publisher": "Business Wire",
+      "ticker": "CMCSA",
+      "title": "Mobilewalla Forms Telecommunications Industry Advisory Board; Former Comcast and Optimum Executive David Williams Named Founding Chair"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/comcast-host-fourth-quarter-full-210000793.html",
+      "published": 1797541200,
+      "publisher": "Business Wire",
+      "ticker": "CMCSA",
+      "title": "Comcast to Host Fourth Quarter and Full Year 2026 Earnings Conference Call"
     },
     {
       "link": "https://finance.yahoo.com/media-advertising/articles/netflix-nbcu-combination-look-173250506.html",
@@ -302,39 +316,25 @@
       "title": "What Would A Netflix-NBCU Combination Look Like?"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/netflixs-disciplined-capex-plans-keep-140800381.html",
-      "published": 1797516480,
-      "publisher": "Zacks",
-      "ticker": "CMCSA",
-      "title": "Will Netflix's Disciplined Capex Plans Keep Lifting the Stock in 2027?"
-    },
-    {
-      "link": "https://finance.yahoo.com/m/43a122ea-363f-3021-98d8-e6dc7151138e/netflix-stock%E2%80%99s-55%25-plunge-is.html",
-      "published": 1797512460,
-      "publisher": "Barrons.com",
-      "ticker": "CMCSA",
-      "title": "Netflix Stock\u2019s 55% Plunge Is a Buying Opportunity"
-    },
-    {
-      "link": "https://finance.yahoo.com/technology/ai/articles/character-ai-wins-court-approval-180634400.html",
-      "published": 1797530794,
-      "publisher": "Benzinga Private Markets",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/disney-stock-drops-avengers-doomsday-220000264.html",
+      "published": 1797544800,
+      "publisher": "Moneywise",
       "ticker": "DIS",
-      "title": "Character.AI Wins Court Approval to Sell Business for $25M Despite Higher Bid"
+      "title": "Disney stock drops after 'Avengers: Doomsday' scores a record low on Rotten Tomatoes"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/barron-says-netflix-55-plunge-162009938.html",
-      "published": 1797524409,
-      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/m/2c38f0e2-1cd5-3ad2-9a48-3051b9abdfa8/rotten-%27avengers%3A-doomsday%27.html",
+      "published": 1797542246,
+      "publisher": "Investor's Business Daily",
       "ticker": "DIS",
-      "title": "Barron\u2019s Says Netflix\u2019s 55% Plunge Is a Buying Opportunity. Is It Right?"
+      "title": "Rotten 'Avengers: Doomsday' Reviews Lash Disney Stock; Skydance Jumps"
     },
     {
-      "link": "https://finance.yahoo.com/small-business/articles/first-responders-childrens-foundation-announces-153100047.html",
-      "published": 1797521460,
-      "publisher": "PR Newswire",
+      "link": "https://finance.yahoo.com/technology/ai/articles/disney-wins-court-approval-license-204704476.html",
+      "published": 1797540424,
+      "publisher": "MT Newswires",
       "ticker": "DIS",
-      "title": "FIRST RESPONDERS CHILDREN'S FOUNDATION ANNOUNCES THREE NEW MEMBERS TO THEIR DISTINGUISHED NATIONAL BOARD OF DIRECTORS"
+      "title": "Disney Wins Court Approval to License Character.AI Technology"
     },
     {
       "link": "https://finance.yahoo.com/news/amd-under-armour-downgraded-wall-133533194.html",
@@ -379,47 +379,47 @@
       "title": "Can Undersea Testing Systems Contract Support Leidos' Growth?"
     },
     {
-      "link": "https://finance.yahoo.com/healthcare/articles/digital-pcr-real-time-pcr-161400383.html",
-      "published": 1797524040,
-      "publisher": "GlobeNewswire",
-      "ticker": "TMO",
-      "title": "Digital PCR and Real-Time PCR Market Forecast to Grow from $10.53 Billion (2026) to $15.42 Billion by 2031, Profiling Danaher, Roche, Thermo Fisher Scientific & 26 Other Key Players"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-22-bilionaire-chuck-akre-213122046.html",
+      "published": 1797543082,
+      "publisher": "24/7 Wall St.",
+      "ticker": "V",
+      "title": "Mastercard Is 22% of Bilionaire Chuck Akre\u2019s $4.4 Billion Portfolio After a 12% Trim"
     },
     {
-      "link": "https://finance.yahoo.com/healthcare/articles/dna-rna-extraction-kit-market-204300088.html",
-      "published": 1797453780,
-      "publisher": "GlobeNewswire",
-      "ticker": "TMO",
-      "title": "DNA/RNA Extraction Kit Market Forecast to Grow from $1.89 Billion (2026) to $2.68 Billion by 2031, Profiling Qiagen, Thermo Fisher Scientific, Roche & 15 Other Key Players"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-id-buy-without-210000560.html",
+      "published": 1797541200,
+      "publisher": "Motley Fool",
+      "ticker": "V",
+      "title": "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027"
     },
     {
-      "link": "https://finance.yahoo.com/healthcare/articles/affinity-ligands-market-forecast-grow-143000783.html",
-      "published": 1797431400,
-      "publisher": "GlobeNewswire",
-      "ticker": "TMO",
-      "title": "Affinity Ligands Market Forecast to Grow from $1.97 Billion (2026) to $2.66 Billion by 2030, Profiling Thermo Fisher Scientific, Sartorius, Repligen & 20 Other Key Players"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/northern-trust-down-nearly-13-164716299.html",
+      "published": 1797526036,
+      "publisher": "24/7 Wall St.",
+      "ticker": "V",
+      "title": "Northern Trust Is Down Nearly 13% in a Month and These 3 Custody Banks Keep Growing Their Dividends"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-lands-ups-freighter-order-170140904.html",
-      "published": 1797526900,
-      "publisher": "Stocktwits",
-      "ticker": "UPS",
-      "title": "Boeing Lands UPS Freighter Order, Boosting 777-8F Firm Orders Past 100"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meet-wall-street-safest-dividend-172758694.html",
+      "published": 1797528478,
+      "publisher": "24/7 Wall St.",
+      "ticker": "ABT",
+      "title": "Meet Wall Street\u2019s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ups-orders-boeing-777-freighter-154946428.html",
-      "published": 1797522586,
-      "publisher": "FreightWaves",
-      "ticker": "UPS",
-      "title": "UPS orders Boeing 777 freighter aircraft for first time"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/continue-hold-abbott-stock-portfolio-150200928.html",
+      "published": 1797519720,
+      "publisher": "Zacks",
+      "ticker": "ABT",
+      "title": "Should You Continue to Hold Abbott Stock in Your Portfolio?"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ups-expand-global-air-fleet-145830881.html",
-      "published": 1797519510,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-abbott-134926023.html",
+      "published": 1797515366,
       "publisher": "MT Newswires",
-      "ticker": "UPS",
-      "title": "UPS to Expand Global Air Fleet With At Least 20 Boeing 777 Aircraft"
+      "ticker": "ABT",
+      "title": "Baird Adjusts Price Target on Abbott Laboratories to $126 From $123"
     }
   ],
-  "last_updated": "2026-12-17T18:30:54.629940+00:00"
+  "last_updated": "2026-12-17T22:34:13.250684+00:00"
 }
