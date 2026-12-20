@@ -20,14 +20,19 @@ A static dashboard that scores the 100 largest US stocks from −5 (sell) to +5 
 
 ```
 index.html                      dashboard (single file, no build step)
+research.js                     Research Lab: 9 institutional-style modules
 scripts/fetch_market_data.py    pipeline: OHLCV -> scores -> regime -> setups
 scripts/scoring.py              scoring rules + per-factor audit trail
 scripts/fetch_quotes.py         near-live price file for the cards
 scripts/fetch_longterm.py       5/10/15-year growth screen + mutual funds
+scripts/fetch_research.py       research snapshot: technical, earnings, dividends, sectors, patterns
+scripts/research/price_analysis.py   indicators, seasonality, event reactions, support/resistance
+scripts/research/events.py      FOMC + CPI calendar parser
 scripts/evaluate_accuracy.py    options ledger: mark-to-market + track record
-scripts/refresh_and_push.py     orchestrates all three, validates, commits, pushes
+scripts/refresh_and_push.py     orchestrates all steps, validates, commits, pushes
 .github/workflows/update_data.yml
 data/*.json                     generated output
+data/research/*.json            research snapshot (9 files)
 watchlist.json                  extra tickers + every tunable threshold
 ```
 
@@ -92,6 +97,64 @@ The verdict text states which support applies: DCF discount, valuation multiples
 **Caching.** Fundamentals change slowly, so `fetch_longterm.py` rebuilds `data/long_term.json` at most once every 20 hours and exits immediately when the file is fresh (`--force` overrides). The file is written with `allow_nan=False` and a sanitize pass, so a NaN can never produce invalid JSON for the browser.
 
 **Drawers.** Growth cards open a drawer with the full breakdown - sub-scores, 52-week range and bar, ROIC, FCF yield, Piotroski, share dilution, DCF assumptions, Net Debt/FCF, interest coverage, revenue and net-income and FCF history, strengths and risks. S&P 100 names show the same growth block inside their existing drawer, below the short-term factors.
+
+---
+
+## Research Lab (nine modules)
+
+The **Research Lab** tab hosts nine institutional-style analysis modules over the
+same 142-name universe. Inputs (holdings, assumptions, watchlists, targets) are
+stored only in `localStorage` under `wsd_research_v1` with JSON import/export.
+
+**Module map** (`research.js`, one IIFE; each module is a dedicated view):
+
+| Module | What it answers | Data files |
+|---|---|---|
+| **Screener** | Top 10 matches for risk tolerance, amount, horizon and sectors - P/E vs sector, 5y revenue CAGR, D/E, dividend yield + safety, moat rating, bear/bull targets, risk score 1-10, entry zone and stop | fundamentals |
+| **DCF Valuation** | 5-year revenue/margin/FCF projection, WACC breakdown, terminal value (perpetuity or exit multiple), WACC-vs-growth sensitivity grid, fair value vs price, verdict badge, model-breaking assumptions | dcf + fundamentals |
+| **Portfolio Risk** | Correlation matrix heat map, sector/country concentration, rate sensitivity (TLT beta), 2008/2020 stress, liquidity per holding, concentration alerts, rebalancing deltas, top 3 hedges | returns, fundamentals, technical |
+| **Pre-Earnings** | Buy-before/sell-before/wait banner, last 4 quarters actual vs consensus, consensus + revisions, analyst targets, options-implied move, post-earnings reactions, bull/bear cases | earnings |
+| **Portfolio Builder** | Stocks/bonds/alternatives split with ETF tickers and core/satellite labels, expected return range, max bad-year drawdown, DCA schedule, tax notes, benchmark comparison, printable IPS | market, returns |
+| **Technical Card** | Daily/weekly/monthly trend, MAs (50/100/200 + cross), RSI/MACD/Bollinger readings, volume trend, support/resistance, patterns, Fibonacci levels, trade plan with R:R, confidence label | technical |
+| **Dividend Planner** | 15-20 picks ranked safest to most aggressive, yield, safety score 1-10, growth streak, payout flags, sector split, 5y growth, monthly income projection, 10y DRIP chart, after-tax yield | dividends |
+| **Sector Landscape** | Top competitors table (cap, revenue, margins, ROIC, valuations, R&D), moat pillars, 3y share trend, threats, SWOT for top 2, best pick, 12-month catalysts | sectors, fundamentals |
+| **Pattern Finder** | Monthly seasonality, day-of-week, FOMC/CPI day reactions, insider buying/selling, short interest + squeeze score, unusual options activity, post-earnings drift, sector correlations, edge summary - all sliced by 1/3/5/10y lookback | patterns, returns |
+
+### Data generation (`scripts/fetch_research.py`)
+
+- **Universe** - the same 142 names as the Long-Term Growth tab (`data/long_term.json`).
+- **Snapshot** - ten deterministic JSON files in `data/research/`:
+  `fundamentals.json`, `technical.json`, `dcf.json`, `earnings.json`,
+  `dividends.json`, `sectors.json`, `patterns.json`, `market.json`,
+  `returns.json`, `_stamp.json`.
+- **Price history** - one chunked, retried `yf.download` (20y daily) for the
+  universe plus 9 benchmarks and 11 sector ETFs; a separate dividend history;
+  a 15y ETF history for the Portfolio Builder.
+- **Per-ticker probe** (5 workers) - info, statements (falls back from
+  `financials` to `income_stmt` when Yahoo's crumb endpoint returns empty),
+  statements, earnings dates/history/estimates, insider transactions,
+  institutional holders, short interest, one options chain (~21 DTE) and the
+  earnings-expiry straddle for the implied move.
+- **Macro calendar** - FOMC decision dates parsed from the Fed's calendar page,
+  CPI release dates from the BLS monthly schedules (defensive parsing; empty on
+  failure, never invented).
+- **Technical** - `scripts/research/price_analysis.py`: SMA/RSI/MACD/Bollinger/
+  ATR, swing-point support/resistance clustering, patterns, Fibonacci, trade plan,
+  plus monthly weekday and event-reaction series for the lookback input.
+- **Caching** - rebuilds at most once every 20 hours (`--force` overrides).
+  A completeness guard stages writes in `data/research/_stage/` and refuses to
+  promote a degraded snapshot (e.g. a Yahoo rate-limited run), printing the
+  failing counts instead. `--limit N` writes to staging only.
+- **Workflow** - added to `.github/workflows/update_data.yml` (non-fatal,
+  `continue-on-error: true`) and to `scripts/refresh_and_push.py`.
+
+### Computed vs manual
+
+Every module footer states which fields are computed from free market data and
+which are user assumptions. In short: all metrics come from Yahoo Finance data
+(price, statements, options, insider, short interest, macro dates); the manual
+inputs are the sliders, holdings/weights, risk tolerance, age/income/savings,
+account type and tax bracket. **Nothing here is investment advice.**
 
 ---
 

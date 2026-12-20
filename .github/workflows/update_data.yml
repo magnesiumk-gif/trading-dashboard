@@ -75,6 +75,16 @@ jobs:
       run: |
         python -u scripts/evaluate_accuracy.py
 
+    - name: Refresh research data
+      env:
+        PYTHONUNBUFFERED: 1
+      timeout-minutes: 20
+      # Non-fatal. The script self-caches for 20h and has a completeness guard:
+      # a rate-limited run exits non-zero and leaves the previous snapshot intact.
+      continue-on-error: true
+      run: |
+        python -u scripts/fetch_research.py
+
     - name: Commit and push changes
       run: |
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
@@ -83,6 +93,7 @@ jobs:
         # Ledgers and caches are append-only: stage them explicitly so a
         # failed run can never leave them half-written.
         git add data/*.json
+        git add data/research/*.json
 
         if git diff --staged --quiet; then
           echo "No data changes to commit"

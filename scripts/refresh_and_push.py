@@ -154,6 +154,7 @@ def main():
     step("long-term growth", "fetch_longterm.py", required=False)
     step("live quotes", "fetch_quotes.py", required=False)
     step("options ledger", "evaluate_accuracy.py", required=False)
+    step("research data", "fetch_research.py", required=False)
 
     ledger, sectors = validate()
 

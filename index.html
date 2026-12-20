@@ -92,13 +92,14 @@
 </header>
 
   <nav class="border-y border-[#1f2328] bg-[#0b0d10] sticky top-0 z-40 shadow-sm shadow-black/40">
-    <div class="max-w-[1400px] mx-auto px-1 sm:px-2 lg:px-4 flex gap-0.5 sm:gap-1">
+    <div class="max-w-[1400px] mx-auto px-1 sm:px-2 lg:px-4 flex gap-0.5 sm:gap-1 overflow-x-auto scrollbar-none">
       <button data-tab="signals" class="tab tab-active flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 transition whitespace-nowrap"><span class="hidden sm:inline">Buy / Sell Ratings</span><span class="sm:hidden">Ratings</span></button>
       <button data-tab="options" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Options Ideas</span><span class="sm:hidden">Options</span></button>
       <button data-tab="positions" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">My Positions</span><span class="sm:hidden">Mine</span></button>
       <button data-tab="charts" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Charts</span><span class="sm:hidden">Charts</span></button>
       <button data-tab="growth" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Long-Term Growth</span><span class="sm:hidden">Growth</span></button>
       <button data-tab="accuracy" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Track Record</span><span class="sm:hidden">Accuracy</span></button>
+      <button data-tab="research" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">Research Lab</span><span class="sm:hidden">Research</span></button>
       <button data-tab="news" class="tab flex-1 sm:flex-none shrink-0 px-1.5 sm:px-4 py-3 sm:py-2.5 text-[11px] sm:text-sm font-medium border-b-2 border-transparent text-gray-400 hover:text-gray-200 transition whitespace-nowrap"><span class="hidden sm:inline">News &amp; Method</span><span class="sm:hidden">News</span></button>
     </div>
   </nav>
@@ -201,6 +202,15 @@
     </div>
     <div id="accuracy-summary" class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4"></div>
     <div id="accuracy-table" class="space-y-2"></div>
+  </section>
+
+  <section id="panel-research" class="panel hidden">
+    <div class="mb-3">
+      <h2 class="text-lg font-semibold text-white">Research Lab</h2>
+      <p class="text-xs text-gray-500">Nine institutional-style analysis modules built on free market data. Your inputs (holdings, assumptions, watchlists) are stored only in this browser and can be exported or imported as JSON.</p>
+    </div>
+    <div id="rl-nav" class="flex flex-wrap items-center gap-1.5 mb-4"></div>
+    <div id="rl-body"></div>
   </section>
 
   <section id="panel-news" class="panel hidden">
@@ -2315,6 +2325,7 @@ function switchTab(name) {
   if (name === 'charts') { renderChartPicker(); drawChart(); }
   if (name === 'accuracy') { renderAccuracyTab(); }
   if (name === 'growth') { renderLongTerm(); }
+  if (name === 'research') { window.renderResearch && window.renderResearch(); }
 }
 
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchTab(t.dataset.tab));
@@ -2497,5 +2508,6 @@ async function boot() {
 }
 window.addEventListener('DOMContentLoaded', boot);
 </script>
+<script src="research.js"></script>
 </body>
 </html>
