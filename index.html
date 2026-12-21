@@ -125,7 +125,8 @@
       <h2 class="text-lg font-semibold text-white">Long-Term Growth</h2>
       <p class="text-xs text-gray-500">5, 10 and 15-year growth candidates screened on fundamentals &mdash; revenue and earnings growth, margins, returns on capital, balance sheet durability and valuation. Each row shows how far the price is from its 52-week low and whether the fundamentals justify a buy at that price.</p>
     </div>
-    <div id="growth-summary" class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3"></div>
+    <div id="growth-top-conviction" class="mb-4"></div>
+    <div id="growth-summary" class="mb-3"></div>
     <div id="growth-controls" class="flex flex-wrap items-center gap-1.5 mb-2"></div>
     <div id="growth-horizon-note" class="text-[11px] text-gray-500 mb-3"></div>
     <div id="growth-stocks" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
@@ -1024,7 +1025,9 @@ function renderGrowthBlock(ticker) {
   const h = g.horizons || {};
   const ss = g.subscores || {};
   const st = gvStyle(g.verdict_key);
-  const dcf = g.dcf || null;
+  const dcfRaw = g.dcf || null;
+  const dcfMos = ltDcfMos(g);
+  const dcf = (dcfRaw && dcfMos !== null) ? dcfRaw : null;
   const piot = (g.piotroski_max || 0) > 0 ? `${g.piotroski_score || 0}/${g.piotroski_max}` : '-';
   const ser = (arr, label) => {
     const rows = (arr || []).slice(0, 4);
@@ -1044,10 +1047,14 @@ function renderGrowthBlock(ticker) {
     <h4 class="text-sm font-semibold text-white mb-2">Long-term growth view</h4>
     <div class="card rounded-lg p-3 mb-2">
       <div class="flex items-center justify-between gap-2 mb-1.5 flex-wrap">
-        <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(g.verdict || '')}</span>
+        <span class="flex items-center gap-1.5 flex-wrap">
+          <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(g.verdict || '')}</span>
+          ${g.verdict_key === 'buy_value' ? convPill(g, true) : ''}
+        </span>
         <span class="mono text-xs text-gray-300">${g.fundamental_score === null || g.fundamental_score === undefined ? '-' : fmt(g.fundamental_score, 1)} / 100 fundamentals</span>
       </div>
       <div class="text-[11px] text-gray-400 leading-relaxed">${esc(g.verdict_text || '')}</div>
+      ${ltWhySentences(g).length ? `<div class="text-[11px] text-gray-300 leading-relaxed mt-2 pt-2 border-t border-[#1f2328]">${ltWhySentences(g).map(w => esc(w)).join(' ')}</div>` : ''}
       <div class="grid grid-cols-4 gap-1.5 mt-2 text-center">
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">5Y fit</div><div class="text-sm font-bold mono text-gray-200">${fmt(h.y5, 0)}</div></div>
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">10Y fit</div><div class="text-sm font-bold mono text-gray-200">${fmt(h.y10, 0)}</div></div>
@@ -1082,14 +1089,14 @@ function renderGrowthBlock(ticker) {
       <div class="text-[11px] text-gray-400 mb-1">Est. DCF (10% hurdle)</div>
       <div class="grid grid-cols-3 gap-1.5 text-center">
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Intrinsic</div><div class="text-sm font-bold mono text-gray-200">$${fmt(dcf.intrinsic_value)}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Margin of safety</div><div class="text-sm font-bold mono ${dcf.margin_of_safety_pct >= 15 ? 'text-emerald-400' : dcf.margin_of_safety_pct < 0 ? 'text-amber-400' : 'text-gray-200'}">${(dcf.margin_of_safety_pct >= 0 ? '+' : '') + fmt(dcf.margin_of_safety_pct, 0)}%</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Margin of safety</div><div class="text-sm font-bold mono ${dcfMos >= 15 ? 'text-emerald-400' : dcfMos < 0 ? 'text-amber-400' : 'text-gray-200'}">${(dcfMos >= 0 ? '+' : '') + fmt(dcfMos, 0)}%</div></div>
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500">Base FCF</div><div class="text-sm font-bold mono text-gray-200">$${fmt(dcf.base_fcf_b, 1)}B</div></div>
       </div>
       <div class="text-[10px] text-gray-500 mt-1">
         Growth used ${fmt(dcf.growth_used_pct, 1)}%, capped at 15%, fading to 3% terminal; 10% discount rate; net debt ${fmt(g.net_debt_b, 1)}B.
         ${esc(dcf.note || '')}
       </div>
-    </div>` : `<div class="text-[10px] text-gray-500 mt-2">DCF not run: negative or unavailable free cash flow (or a financial sector where FCF is not a meaningful owner-earnings proxy).</div>`}
+    </div>` : `<div class="text-[10px] text-gray-500 mt-2">${g.currency_mismatch ? 'DCF skipped: the financial statements are reported in a different currency than the share price.' : (g.dcf && dcfMos === null ? 'DCF excluded: the computed margin of safety fell outside a plausible range, so it is treated as unavailable.' : 'DCF not run: negative or unavailable free cash flow (or a financial sector where FCF is not a meaningful owner-earnings proxy).')}</div>`}
 
     <div class="mt-3">
       ${(g.strengths || []).map(t => `<div class="text-[11px] text-emerald-400/90">+ ${esc(t)}</div>`).join('')}
@@ -2006,7 +2013,7 @@ function lowPill(s) {
 }
 
 const moPill = (s) => {
-  const mos = s.margin_of_safety_pct;
+  const mos = ltDcfMos(s);
   if (mos === null || mos === undefined) return '';
   const cls = mos >= 15 ? 'bg-emerald-500/15 text-emerald-400'
             : mos >= 0 ? 'bg-blue-500/15 text-blue-400'
@@ -2018,19 +2025,153 @@ const ccPill = (s) => s.cc_ready
   ? `<span class="px-1.5 py-0.5 rounded text-[9px] font-semibold bg-violet-500/15 text-violet-300 cursor-help" title="Covered-call ready: fundamental score >= 60, HV30 >= 25%, and one 100-share lot costs $${fmt(s.lot_cost, 0)}.">CC READY \u00b7 LOT $${fmt((s.lot_cost || 0) / 1000, 0)}k</span>`
   : '';
 
+/* ---------- Long-term conviction model ----------
+   Ranked conviction inside the BUY - UNDERVALUED QUALITY bucket:
+     35% fundamental score (growth, quality, durability)
+     20% 10-year fit
+     15% valuation sub-score
+     15% durability sub-score
+     15% entry score (DCF margin of safety 60% + distance above 52-week low 40%)
+   The entry score only trusts a DCF margin of safety inside a plausible band
+   (-95% .. +200%). Anything outside that band, or a known currency mismatch
+   between the financial statements and the quote, is treated as "no DCF". */
+const LT_CONV_STYLE = {
+  high:   { badge: 'bg-emerald-500/15 text-emerald-300 ring-1 ring-emerald-500/30', bar: 'bg-emerald-500', fg: 'text-emerald-400', label: 'HIGH' },
+  medium: { badge: 'bg-blue-500/15 text-blue-300', bar: 'bg-blue-500', fg: 'text-blue-400', label: 'MEDIUM' },
+  low:    { badge: 'bg-amber-500/15 text-amber-300', bar: 'bg-amber-500', fg: 'text-amber-400', label: 'LOW' },
+};
+const ltClamp100 = (v) => Math.max(0, Math.min(100, v));
+const ltNum = (v) => (v === null || v === undefined || v === '' || Number.isNaN(Number(v))) ? null : Number(v);
+
+function ltDcfMos(s) {
+  if (!s || s.currency_mismatch) return null;
+  const m = ltNum(s.margin_of_safety_pct);
+  if (m === null) return null;
+  if (m > 200 || m < -95) return null;   // implausible -> stale or mixed-currency DCF
+  return m;
+}
+window.ltDcfMos = ltDcfMos;
+
+function ltEntryScore(s) {
+  const mos = ltDcfMos(s);
+  const pal = ltNum(s && s.pct_above_low);
+  const dcfPart = mos !== null ? ltClamp100(50 + mos * 2) : null;
+  const lowPart = pal !== null ? ltClamp100(100 - pal * 2) : null;
+  if (dcfPart !== null && lowPart !== null) return { score: 0.6 * dcfPart + 0.4 * lowPart, basis: 'DCF + 52W low' };
+  if (dcfPart !== null) return { score: dcfPart, basis: 'DCF' };
+  if (lowPart !== null) return { score: lowPart, basis: '52W low' };
+  return { score: 50, basis: 'none' };
+}
+
+function ltConviction(s) {
+  if (!s) return null;
+  const fs = ltNum(s.fundamental_score);
+  const y10 = ltNum(s.horizons && s.horizons.y10);
+  const val = ltNum(s.subscores && s.subscores.valuation);
+  const dur = ltNum(s.subscores && s.subscores.durability);
+  const entry = ltEntryScore(s);
+  const parts = [[fs, 0.35], [y10, 0.20], [val, 0.15], [dur, 0.15], [entry.score, 0.15]]
+    .filter(p => p[0] !== null);
+  if (parts.length < 3) return null;
+  const tw = parts.reduce((a, p) => a + p[1], 0);
+  const score = Math.round(parts.reduce((a, p) => a + p[0] * p[1], 0) / tw * 10) / 10;
+  const level = score >= 82 ? 'high' : score >= 72 ? 'medium' : 'low';
+  return { score, level, entry, parts: parts.length };
+}
+window.ltConviction = ltConviction;
+
+/* Canonical lookup for other modules (Research Lab screener): always prefer the
+   long_term.json record, which carries the currency-guarded DCF fields. */
+window.ltConvictionForTicker = function (ticker) {
+  const lt = state.longterm;
+  const rec = lt && lt.growth_stocks ? lt.growth_stocks.find(g => g.ticker === ticker) : null;
+  return rec ? ltConviction(rec) : null;
+};
+window.ltRecordForTicker = function (ticker) {
+  const lt = state.longterm;
+  return lt && lt.growth_stocks ? (lt.growth_stocks.find(g => g.ticker === ticker) || null) : null;
+};
+
+function convPill(s, big) {
+  const c = ltConviction(s);
+  if (!c) return '';
+  const st = LT_CONV_STYLE[c.level];
+  const size = big ? 'px-2 py-0.5 text-[10px]' : 'px-1.5 py-0.5 text-[9px]';
+  return `<span class="${size} rounded font-bold ${st.badge} cursor-help" title="Conviction ${fmt(c.score, 1)}/100 — ${st.label}. 35% fundamentals, 20% 10Y fit, 15% valuation, 15% durability, 15% entry (${esc(c.entry.basis)})."><span class="opacity-80">${c.level === 'high' ? '\u25B2' : c.level === 'medium' ? '\u25CF' : '\u25BC'}</span> CONVICTION ${st.label} \u00b7 ${fmt(c.score, 0)}</span>`;
+}
+
+/* 2-3 sentence, data-derived explanation of the long-term case. */
+function ltWhySentences(s) {
+  const sentences = [];
+  const roe = ltNum(s.returnOnEquity);
+  const roic = ltNum(s.roic_pct);
+  const fcfm = ltNum(s.fcf_margin_pct);
+  const revYoy = ltNum(s.revenueGrowth) !== null ? Number(s.revenueGrowth) * 100 : null;
+  const revCagr = ltNum(s.revenue_cagr);
+
+  const eng = [];
+  if (revCagr !== null) eng.push(`revenue compounded ${fmt(revCagr, 1)}% a year over the reported history`);
+  if (revYoy !== null) eng.push(`up ${fmt(revYoy, 1)}% in the latest year`);
+  if (roic !== null) eng.push(`ROIC ${fmt(roic, 1)}%`);
+  else if (roe !== null) eng.push(`return on equity ${fmt(roe * 100, 1)}%`);
+  if (fcfm !== null) eng.push(`FCF margin ${fmt(fcfm, 1)}%`);
+  if (eng.length) sentences.push(`Business engine: ${eng.join(', ')}.`);
+
+  const dur = [];
+  const piot = (s.piotroski_max || 0) > 0 ? `${s.piotroski_score || 0}/${s.piotroski_max}` : null;
+  if (piot) dur.push(`Piotroski ${piot}`);
+  const ndf = ltNum(s.net_debt_to_fcf);
+  if (ndf !== null) dur.push(ndf <= 0 ? 'net cash' : `net debt ${fmt(ndf, 1)}x FCF`);
+  const sh = ltNum(s.share_cagr_pct);
+  if (sh !== null) dur.push(sh <= 0 ? `share count shrinking ${fmt(Math.abs(sh), 1)}%/yr` : `share dilution ${fmt(sh, 1)}%/yr`);
+  if (dur.length) sentences.push(`Durability: ${dur.join(', ')}.`);
+
+  const ent = [];
+  const mos = ltDcfMos(s);
+  const val = ltNum(s.subscores && s.subscores.valuation);
+  const pal = ltNum(s.pct_above_low);
+  if (mos !== null) {
+    ent.push(mos >= 15 ? `trades ${fmt(mos, 0)}% below the 10%-hurdle DCF value`
+      : mos >= 0 ? `about at the 10%-hurdle DCF value (${mos >= 0 ? '+' : ''}${fmt(mos, 0)}%)`
+      : `price is ${fmt(Math.abs(mos), 0)}% above the 10%-hurdle DCF value`);
+  } else if (s.is_financial) {
+    ent.push('no DCF (bank cash flows are not a meaningful owner-earnings proxy)');
+  } else if (s.currency_mismatch) {
+    ent.push('no DCF (statements reported in a different currency)');
+  }
+  if (val !== null) ent.push(`valuation ${fmt(val, 0)}/100`);
+  if (pal !== null) ent.push(pal <= 2 ? 'price at its 52-week low' : pal <= 8 ? `price within ${fmt(pal, 1)}% of its 52-week low` : `price ${fmt(pal, 0)}% above its 52-week low`);
+  if (ent.length) sentences.push(`Entry: ${ent.join(', ')}.`);
+
+  return sentences.slice(0, 3);
+}
+
+function ltDcfCell(s) {
+  const mos = ltDcfMos(s);
+  if (mos === null) return { txt: '-', cls: 'text-gray-500', title: s.currency_mismatch ? 'DCF skipped: statements and quote use different currencies' : (s.is_financial ? 'DCF not meaningful for financials' : 'No DCF available') };
+  return {
+    txt: `${mos >= 0 ? '+' : ''}${fmt(mos, 0)}%`,
+    cls: mos >= 15 ? 'text-emerald-400' : mos < 0 ? 'text-amber-400' : 'text-gray-200',
+    title: 'Est. DCF (10% hurdle): margin of safety vs intrinsic value',
+  };
+}
+
 function renderLongTerm() {
   const lt = state.longterm;
   const grid = document.getElementById('growth-stocks');
   const sumEl = document.getElementById('growth-summary');
   const methEl = document.getElementById('growth-method');
+  const topEl = document.getElementById('growth-top-conviction');
   if (!lt) {
     sumEl.innerHTML = '';
+    if (topEl) topEl.innerHTML = '';
     document.getElementById('growth-controls').innerHTML = '';
     grid.innerHTML = `<div class="card rounded-xl p-8 text-center text-sm text-gray-500 col-span-full">Long-term growth data is not loaded yet. Run the pipeline to create <span class="mono text-gray-300">data/long_term.json</span>.</div>`;
     document.getElementById('index-funds').innerHTML = '';
     document.getElementById('sector-funds').innerHTML = '';
     return;
   }
+  renderTopConviction();
   renderGrowthSummary();
   renderGrowthControls();
   renderGrowthStocks();
@@ -2050,26 +2191,135 @@ function renderLongTerm() {
   }
 }
 
+function renderTopConviction() {
+  const lt = state.longterm;
+  const el = document.getElementById('growth-top-conviction');
+  if (!el) return;
+  const buys = (lt.growth_stocks || [])
+    .filter(s => s.verdict_key === 'buy_value')
+    .map(s => ({ s, c: ltConviction(s) }))
+    .filter(x => x.c)
+    .sort((a, b) => b.c.score - a.c.score);
+  if (!buys.length) {
+    el.innerHTML = `<div class="card rounded-xl p-6 text-center text-sm text-gray-500">No stocks currently pass the BUY - UNDERVALUED QUALITY screen.</div>`;
+    return;
+  }
+  const top = buys.slice(0, 8);
+  const maxScore = Math.max(...top.map(x => x.c.score));
+  el.innerHTML = `<div class="card rounded-xl p-4 sm:p-5 border-emerald-500/20 bg-gradient-to-b from-emerald-500/[0.06] to-transparent">
+    <div class="flex flex-wrap items-start justify-between gap-2 mb-3">
+      <div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <h3 class="text-base sm:text-lg font-bold text-white">\uD83C\uDFC6 Top Conviction Long-Term Buys</h3>
+          <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-500/15 text-emerald-300">${buys.length} BUY-rated</span>
+        </div>
+        <p class="text-[11px] text-gray-400 mt-1 max-w-3xl">The highest-conviction names inside the BUY - UNDERVALUED QUALITY bucket, ranked by a composite conviction score: 35% fundamental score, 20% 10-year fit, 15% valuation, 15% durability and 15% entry (DCF margin of safety and distance above the 52-week low). Every name below passed the buy screen &mdash; the ranking only orders them.</p>
+      </div>
+    </div>
+    <div class="space-y-2">
+      ${top.map(({ s, c }, i) => {
+        const st = LT_CONV_STYLE[c.level];
+        const why = ltWhySentences(s);
+        const dcf = ltDcfCell(s);
+        const roic = ltNum(s.roic_pct);
+        const roe = ltNum(s.returnOnEquity);
+        const pal = ltNum(s.pct_above_low);
+        return `<div class="rounded-lg bg-[#0a0c0f]/70 border border-[#1f2328] p-3 hover:border-emerald-500/30 transition">
+          <div class="flex items-start gap-3">
+            <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg grid place-items-center text-[12px] sm:text-sm font-bold shrink-0 ${i === 0 ? 'bg-emerald-500 text-[#06240f]' : i <= 2 ? 'bg-emerald-500/20 text-emerald-300' : 'bg-[#15181d] text-gray-400'}">${i + 1}</div>
+            <div class="min-w-0 flex-1">
+              <div class="flex items-start justify-between gap-2 flex-wrap">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span class="text-base font-bold text-white cursor-pointer hover:text-blue-400" data-open="${esc(s.ticker)}">${esc(s.ticker)}</span>
+                    <span class="text-[11px] text-gray-400 truncate max-w-[200px] sm:max-w-[320px]">${esc(s.longName || '')}</span>
+                    ${convPill(s, true)}
+                  </div>
+                  <div class="text-[10px] text-gray-500 mt-0.5">${esc(s.sector || '')}${s.industry ? ' \u00b7 ' + esc(s.industry) : ''}</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="text-base sm:text-lg font-bold mono text-white">${fmt((liveQuote(s.ticker) || {}).price || s.price)}</div>
+                  <div class="text-[10px] mono ${pal === null ? 'text-gray-500' : pal <= 8 ? 'text-emerald-400' : 'text-gray-400'}">${pal === null ? '52W -' : '+' + fmt(pal, 1) + '% vs low'}</div>
+                </div>
+              </div>
+              <div class="mt-2 max-w-full">
+                <div class="flex items-center justify-between text-[10px] text-gray-500 mb-1">
+                  <span>Conviction <span class="${st.fg} font-semibold">${st.label}</span></span>
+                  <span class="mono text-gray-300">${fmt(c.score, 1)} / 100</span>
+                </div>
+                <div class="h-1.5 bg-[#15181d] rounded overflow-hidden">
+                  <div class="h-full ${st.bar}" style="width:${Math.min(100, c.score)}%"></div>
+                </div>
+              </div>
+              <div class="text-[11px] text-gray-300 leading-relaxed mt-2">${why.map(w => esc(w)).join(' ')}</div>
+              <div class="grid grid-cols-2 sm:grid-cols-5 gap-1.5 mt-2.5">
+                <div class="bg-[#0f1115] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Fundamental</div><div class="text-[12px] font-semibold mono text-gray-100">${ltNum(s.fundamental_score) === null ? '-' : fmt(s.fundamental_score, 1)}<span class="text-[9px] text-gray-500"> /100</span></div></div>
+                <div class="bg-[#0f1115] rounded p-1.5" title="10-year fit: quality, growth, durability and valuation blend"><div class="text-[9px] uppercase text-gray-500 leading-tight">10Y Fit</div><div class="text-[12px] font-semibold mono text-gray-100">${ltNum(s.horizons && s.horizons.y10) === null ? '-' : fmt(s.horizons.y10, 0)}<span class="text-[9px] text-gray-500"> /100</span></div></div>
+                <div class="bg-[#0f1115] rounded p-1.5" title="${esc(dcf.title)}"><div class="text-[9px] uppercase text-gray-500 leading-tight">DCF MoS</div><div class="text-[12px] font-semibold mono ${dcf.cls}">${dcf.txt}</div></div>
+                <div class="bg-[#0f1115] rounded p-1.5" title="${roic === null && roe !== null ? 'ROE (returns on equity), used for financials' : 'Return on invested capital'}"><div class="text-[9px] uppercase text-gray-500 leading-tight">${roic === null && roe !== null ? 'ROE' : 'ROIC'}</div><div class="text-[12px] font-semibold mono text-gray-100">${roic === null ? (roe === null ? '-' : fmt(roe * 100, 1) + '%') : fmt(roic, 1) + '%'}</div></div>
+                <div class="bg-[#0f1115] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Valuation</div><div class="text-[12px] font-semibold mono ${(ltNum(s.subscores && s.subscores.valuation) || 0) >= 85 ? 'text-emerald-400' : 'text-gray-100'}">${ltNum(s.subscores && s.subscores.valuation) === null ? '-' : fmt(s.subscores.valuation, 0)}<span class="text-[9px] text-gray-500"> /100</span></div></div>
+              </div>
+              <div class="mt-2 flex items-center justify-between gap-2 flex-wrap">
+                <div class="flex items-center gap-1.5 flex-wrap">${lowPill(s)}${ccPill(s)}${(s.risks || []).slice(0, 1).map(r => `<span class="px-1.5 py-0.5 rounded text-[9px] bg-amber-500/10 text-amber-300">Risk: ${esc(r)}</span>`).join('')}</div>
+                <button data-open="${esc(s.ticker)}" class="text-[11px] font-semibold text-blue-400 hover:text-blue-300">Why? \u2192</button>
+              </div>
+            </div>
+          </div>
+        </div>`;
+      }).join('')}
+    </div>
+    <div class="text-[10px] text-gray-500 mt-3 leading-relaxed">Conviction is a ranking device, not a probability of return. Missing DCF values (banks, non-USD reporters) fall back to the 52-week-low entry score. Full reasoning for every name is in the card's <span class="text-blue-400">Why? \u2192</span> drawer and in the stock list below.</div>
+  </div>`;
+}
+
 function renderGrowthSummary() {
   const lt = state.longterm;
   const s = lt.summary || {};
+  const rows = lt.growth_stocks || [];
+  const count = (k) => rows.filter(r => r.verdict_key === k).length;
   const box = (label, value, tone) => `<div class="card rounded-lg p-2.5">
     <div class="text-[9px] uppercase tracking-wide text-gray-500 leading-tight">${label}</div>
     <div class="text-xl font-bold mono ${tone || 'text-white'} leading-tight">${value}</div>
   </div>`;
-  const buy = s.buy_count !== undefined ? s.buy_count : (s.buy_at_low_count ?? '-');
+  const buy = s.buy_count !== undefined ? s.buy_count : count('buy_value');
   const cc = s.cc_ready_count !== undefined ? s.cc_ready_count : '-';
-  document.getElementById('growth-summary').innerHTML =
-    box('Stocks screened', s.growth_count ?? '-') +
-    box('Buy - undervalued quality', buy, 'text-emerald-400') +
-    box('Quality (wait)', s.quality_wait_count ?? '-', 'text-blue-400') +
-    box('Covered-call ready', cc, 'text-violet-300');
+  const cats = [
+    ['buy_value', 'Buy \u00b7 undervalued quality', 'text-emerald-400', '#10b981'],
+    ['quality', 'Quality \u00b7 wait', 'text-blue-400', '#3b82f6'],
+    ['watch', 'Watch \u00b7 mixed', 'text-cyan-400', '#06b6d4'],
+    ['value_trap', 'Value trap', 'text-orange-400', '#f97316'],
+    ['avoid', 'Avoid', 'text-red-400', '#ef4444'],
+  ];
+  const total = rows.length || 1;
+  const bar = cats.map(([k, , , color]) => `<div class="h-full" style="width:${count(k) / total * 100}%;background:${color}"></div>`).join('');
+  document.getElementById('growth-summary').innerHTML = `
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+      ${box('Stocks screened', s.growth_count ?? rows.length)}
+      ${box('Buy \u00b7 undervalued quality', buy, 'text-emerald-400')}
+      ${box('Covered-call ready', cc, 'text-violet-300')}
+      ${box('Avg 10Y fit', s.avg_horizon_10y ?? '-', 'text-gray-200')}
+    </div>
+    <div class="card rounded-xl p-3 mt-2">
+      <div class="flex items-center justify-between mb-2">
+        <span class="text-[10px] uppercase tracking-wide text-gray-500">Verdict breakdown \u00b7 ${rows.length} stocks</span>
+        <span class="text-[10px] text-gray-500">DCF covered ${s.dcf_covered_count ?? '-'} \u00b7 near 52W low ${s.near_low_count ?? '-'}</span>
+      </div>
+      <div class="flex h-2.5 rounded overflow-hidden bg-[#0a0c0f]">${bar}</div>
+      <div class="flex flex-wrap gap-x-4 gap-y-1.5 mt-2">
+        ${cats.map(([k, label, fg, color]) => `<div class="flex items-center gap-1.5 text-[11px]">
+          <span class="w-2 h-2 rounded-full" style="background:${color}"></span>
+          <span class="text-gray-400">${label}</span>
+          <span class="mono font-bold ${fg}">${count(k)}</span>
+        </div>`).join('')}
+      </div>
+    </div>`;
 }
 
 function renderGrowthControls() {
   const HZ = { y5: '5 years', y10: '10 years', y15: '15 years' };
   const FILTERS = [
     ['all', 'All'],
+    ['lt_buy', 'Long-Term Buy (Conviction)'],
     ['buy_value', 'Buy (Undervalued Quality)'],
     ['quality', 'Quality (Wait)'],
     ['near', 'Near 52W Low'],
@@ -2078,6 +2328,7 @@ function renderGrowthControls() {
   ];
   const SORTS = [
     ['10y', '10Y Fit'],
+    ['conviction', 'Conviction Score'],
     ['fundamental', 'Fundamental Score'],
     ['mos', 'Margin of Safety (DCF)'],
     ['roic', 'ROIC'],
@@ -2098,7 +2349,12 @@ function renderGrowthControls() {
     el.onclick = () => { state.growthHorizon = el.dataset.ghz; renderGrowthControls(); renderGrowthStocks(); };
   });
   document.querySelectorAll('[data-gflt]').forEach(el => {
-    el.onclick = () => { state.growthFilter = el.dataset.gflt; renderGrowthControls(); renderGrowthStocks(); };
+    el.onclick = () => {
+      state.growthFilter = el.dataset.gflt;
+      // "Long-Term Buy" is a conviction-ranked list, so pair it with the conviction sort.
+      if (state.growthFilter === 'lt_buy') state.growthSort = 'conviction';
+      renderGrowthControls(); renderGrowthStocks();
+    };
   });
   const sel = document.getElementById('growth-sort');
   if (sel) sel.onchange = () => { state.growthSort = sel.value; renderGrowthStocks(); };
@@ -2120,6 +2376,7 @@ function renderGrowthStocks() {
   const hz = state.growthHorizon;
   let rows = (lt.growth_stocks || []).slice();
   if (state.growthFilter === 'buy_value') rows = rows.filter(s => s.verdict_key === 'buy_value');
+  else if (state.growthFilter === 'lt_buy') rows = rows.filter(s => s.verdict_key === 'buy_value' && (ltConviction(s) || {}).level !== 'low').sort((a, b) => (ltConviction(b) || {}).score - (ltConviction(a) || {}).score);
   else if (state.growthFilter === 'quality') rows = rows.filter(s => s.verdict_key === 'quality');
   else if (state.growthFilter === 'near') rows = rows.filter(s => s.near_52w_low);
   else if (state.growthFilter === 'cc_ready') rows = rows.filter(s => s.cc_ready);
@@ -2127,8 +2384,9 @@ function renderGrowthStocks() {
 
   const key = state.growthSort || '10y';
   const val = (s) => {
+    if (key === 'conviction') return (ltConviction(s) || {}).score;
     if (key === 'fundamental') return s.fundamental_score;
-    if (key === 'mos') return s.margin_of_safety_pct;
+    if (key === 'mos') return ltDcfMos(s);
     if (key === 'roic') return s.roic_pct;
     if (key === 'fcf_yield') return s.fcf_yield_pct;
     return (s.horizons && s.horizons[hz]);
@@ -2159,12 +2417,15 @@ function renderGrowthStocks() {
     const ss = s.subscores || {};
     const pal = s.pct_above_low;
     const piot = (s.piotroski_max || 0) > 0 ? `${s.piotroski_score || 0}/${s.piotroski_max}` : '-';
+    const dcfCell = ltDcfCell(s);
+    const why = ltWhySentences(s);
     return `<div class="card rounded-xl p-4 fade-in flex flex-col cursor-pointer hover:ring-1 hover:ring-blue-500/40" data-open="${esc(s.ticker)}">
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
           <div class="flex items-center gap-2 flex-wrap">
             <span class="text-lg font-bold text-white">${esc(s.ticker)}</span>
             <span class="px-2 py-0.5 rounded text-[10px] font-bold ${st.bg} ${st.fg}">${esc(s.verdict || '')}</span>
+            ${s.verdict_key === 'buy_value' ? convPill(s) : ''}
           </div>
           <div class="text-xs text-gray-300 mt-0.5 truncate max-w-[220px] sm:max-w-[260px]">${esc(s.longName || s.ticker)}</div>
           <div class="text-[10px] text-gray-500 mt-0.5">${esc(s.sector || '')}${s.industry ? ' \u00b7 ' + esc(s.industry) : ''}</div>
@@ -2201,7 +2462,7 @@ function renderGrowthStocks() {
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">FCF Yield</div><div class="text-[12px] font-semibold mono text-gray-200">${s.fcf_yield_pct === null || s.fcf_yield_pct === undefined ? '-' : fmt(s.fcf_yield_pct, 1) + '%'}</div></div>
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Piotroski</div><div class="text-[12px] font-semibold mono text-gray-200">${piot}</div></div>
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">Shares/yr</div><div class="text-[12px] font-semibold mono ${(s.share_cagr_pct || 0) <= 0 ? 'text-emerald-400' : 'text-amber-400'}">${s.share_cagr_pct === null || s.share_cagr_pct === undefined ? '-' : (s.share_cagr_pct <= 0 ? '' : '+') + fmt(s.share_cagr_pct, 1) + '%'}</div></div>
-        <div class="bg-[#0a0c0f] rounded p-1.5" title="Est. DCF (10% hurdle): margin of safety vs intrinsic value"><div class="text-[9px] uppercase text-gray-500 leading-tight">Est. DCF 10%</div><div class="text-[12px] font-semibold mono ${(s.margin_of_safety_pct || 0) >= 15 ? 'text-emerald-400' : (s.margin_of_safety_pct || 0) < 0 ? 'text-amber-400' : 'text-gray-200'}">${s.margin_of_safety_pct === null || s.margin_of_safety_pct === undefined ? '-' : (s.margin_of_safety_pct >= 0 ? '+' : '') + fmt(s.margin_of_safety_pct, 0) + '%'}</div></div>
+        <div class="bg-[#0a0c0f] rounded p-1.5" title="${esc(dcfCell.title)}"><div class="text-[9px] uppercase text-gray-500 leading-tight">Est. DCF 10%</div><div class="text-[12px] font-semibold mono ${dcfCell.cls}">${dcfCell.txt}</div></div>
         <div class="bg-[#0a0c0f] rounded p-1.5"><div class="text-[9px] uppercase text-gray-500 leading-tight">NetDebt/FCF</div><div class="text-[12px] font-semibold mono text-gray-200">${s.net_debt_to_fcf === null || s.net_debt_to_fcf === undefined ? '-' : (s.net_debt_to_fcf <= 0 ? 'Net cash' : fmt(s.net_debt_to_fcf, 1) + 'x')}</div></div>
       </div>
 
@@ -2212,9 +2473,11 @@ function renderGrowthStocks() {
         ${growthBar('Value', ss.valuation, false)}
       </div>
 
-      ${(s.strengths || []).length || (s.risks || []).length ? `<div class="mt-3 text-[10px] leading-relaxed">
-        ${(s.strengths || []).slice(0, 2).map(t => `<div class="text-emerald-400/90">+ ${esc(t)}</div>`).join('')}
-        ${(s.risks || []).slice(0, 2).map(t => `<div class="text-amber-400/90">- ${esc(t)}</div>`).join('')}
+      ${why.length ? `<div class="mt-3 text-[10px] text-gray-400 leading-relaxed">${why.map(w => esc(w)).join(' ')}</div>` : ''}
+
+      ${(s.strengths || []).length || (s.risks || []).length ? `<div class="mt-2 text-[10px] leading-relaxed">
+        ${(s.strengths || []).slice(0, 1).map(t => `<div class="text-emerald-400/90">+ ${esc(t)}</div>`).join('')}
+        ${(s.risks || []).slice(0, 1).map(t => `<div class="text-amber-400/90">- ${esc(t)}</div>`).join('')}
       </div>` : ''}
 
       <div class="mt-auto pt-3 flex items-center justify-between text-[10px] text-gray-500">

@@ -14,7 +14,7 @@
   ];
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var DEFAULTS = {
-    screener: { risk: 'moderate', amount: 10000, horizon: 'y10', sectors: [] },
+    screener: { risk: 'moderate', amount: 10000, horizon: 'y10', sectors: [], ltBuy: false },
     dcf: { ticker: 'AAPL', growth: null, margin: null, wacc: null, mode: 'perpetuity', terminalGrowth: 2.5, terminalMultiple: 18 },
     portfolio: { totalValue: 100000, holdings: [] },
     earnings: { ticker: null },
@@ -109,14 +109,49 @@
     var pref = st.sectors || [];
     var riskMax = { low: 4, moderate: 6.5, high: 10 }[st.risk] || 10;
     var hzLabel = { y5: '5 years', y10: '10 years', y15: '15 years' };
+    var ltBuy = !!st.ltBuy;
+    var getLt = function (s) {
+      if (typeof window.ltRecordForTicker === 'function') {
+        try { return window.ltRecordForTicker(s.ticker); } catch (e) { return null; }
+      }
+      return null;
+    };
+    var getConv = function (s) {
+      if (typeof window.ltConvictionForTicker === 'function') {
+        try { return window.ltConvictionForTicker(s.ticker); } catch (e) { return null; }
+      }
+      if (typeof window.ltConviction === 'function') {
+        try { return window.ltConviction(s); } catch (e) { return null; }
+      }
+      return null;
+    };
 
-    var rows = stocks.filter(function (s) { return s.price && s.fundamental_score !== null && s.fundamental_score !== undefined; });
+    // The long_term.json record is refreshed by the long-term pipeline and is
+    // authoritative for verdict/conviction; the research snapshot can lag a day.
+    var rows = stocks.map(function (s) {
+      var lt = getLt(s);
+      if (!lt) return s;
+      return Object.assign({}, s, {
+        verdict: lt.verdict, verdict_key: lt.verdict_key,
+        fundamental_score: lt.fundamental_score !== undefined ? lt.fundamental_score : s.fundamental_score,
+        horizons: lt.horizons || s.horizons,
+        margin_of_safety_pct: lt.margin_of_safety_pct,
+        dcf_intrinsic: lt.dcf ? lt.dcf.intrinsic_value : null,
+        fcf_yield: lt.fcf_yield_pct,
+      });
+    });
+    rows = rows.filter(function (s) { return s.price && s.fundamental_score !== null && s.fundamental_score !== undefined; });
+    if (ltBuy) rows = rows.filter(function (s) { return s.verdict_key === 'buy_value'; });
     if (pref.length) rows = rows.filter(function (s) { return pref.indexOf(s.sector) >= 0; });
     rows = rows.filter(function (s) { var rk = (s.risk && s.risk.score !== null) ? s.risk.score : 5; return rk <= riskMax; });
     rows = rows.map(function (s) {
       var h = s.horizons ? s.horizons[st.horizon] : null;
       var rk = (s.risk && s.risk.score !== null) ? s.risk.score : 5;
-      return Object.assign({}, s, { _h: h, _rk: rk, _sc: 0.45 * (h || 0) + 0.35 * (s.fundamental_score || 0) + 0.2 * (100 - rk * 10) });
+      var conv = ltBuy ? getConv(s) : null;
+      var convScore = conv && conv.score !== null && conv.score !== undefined ? conv.score : 0;
+      var base = 0.45 * (h || 0) + 0.35 * (s.fundamental_score || 0) + 0.2 * (100 - rk * 10);
+      var sc = ltBuy ? (0.6 * convScore + 0.4 * base) : base;
+      return Object.assign({}, s, { _h: h, _rk: rk, _sc: sc, _conv: conv });
     }).sort(function (a, b) { return b._sc - a._sc; });
     var matchCount = rows.length;
     rows = rows.slice(0, 10);
@@ -135,7 +170,9 @@
       var shares = Math.max(0, Math.floor((st.amount / Math.max(rows.length, 1)) / s.price));
       return '<tr class="border-b border-[#1f2328] hover:bg-white/[.02]">' +
         '<td class="py-2 px-2"><div class="font-semibold text-white cursor-pointer hover:text-blue-400" data-rl-open="' + esc_(s.ticker) + '">' + esc_(s.ticker) + '</div>' +
-        '<div class="text-[10px] text-gray-500 max-w-[150px] truncate">' + esc_(s.name) + '</div></td>' +
+        '<div class="text-[10px] text-gray-500 max-w-[150px] truncate">' + esc_(s.name) + '</div>' +
+        (ltBuy && s._conv ? '<div class="mt-1">' + pill('CONVICTION ' + s._conv.level.toUpperCase() + ' \u00b7 ' + nf(s._conv.score, 0), s._conv.level === 'high' ? 'bg-emerald-500/15 text-emerald-300' : s._conv.level === 'medium' ? 'bg-blue-500/15 text-blue-300' : 'bg-amber-500/15 text-amber-300') + '</div>' : '') +
+        '</td>' +
         '<td class="py-2 px-2 text-gray-400">' + esc_(s.sector || '-') + '</td>' +
         '<td class="py-2 px-2 mono text-gray-200">$' + nf(s.price, 2) + '</td>' +
         '<td class="py-2 px-2 mono text-gray-200">' + (pe ? nf(pe, 1) + 'x' : '-') +
@@ -162,9 +199,14 @@
       '<label class="text-[10px] text-gray-500">Time horizon' + select('rl-scr-hz', [['y5', '5 years'], ['y10', '10 years'], ['y15', '15 years']], st.horizon) + '</label>' +
       '<div class="text-[10px] text-gray-500">Matches<div class="mt-1 text-lg font-bold mono text-white">' + matchCount + '</div></div>' +
       '</div>' +
+      '<div class="mt-2 flex flex-wrap items-center gap-1.5">' +
+      '<span class="text-[10px] text-gray-500 mr-1">Universe</span>' +
+      '<button id="rl-scr-ltbuy" class="px-2.5 py-1 rounded-md text-[11px] font-medium border transition ' + (ltBuy ? 'bg-emerald-600 border-emerald-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200') + '">Long-Term Buy only</button>' +
+      (ltBuy ? '<span class="text-[10px] text-gray-500">BUY - UNDERVALUED QUALITY names, ranked by conviction (60%) + horizon fit, fundamentals and risk (40%).</span>' : '<span class="text-[10px] text-gray-500">All scored stocks. Turn on Long-Term Buy only to restrict to the BUY - UNDERVALUED QUALITY bucket.</span>') +
+      '</div>' +
       '<div class="mt-2"><div class="text-[10px] text-gray-500 mb-1">Preferred sectors (none selected = all)</div><div class="flex flex-wrap gap-1">' + chips + '</div></div>' +
       '</div>' +
-      '<div class="text-[10px] text-gray-500 mb-2">Ranked by ' + hzLabel[st.horizon] + ' fit (45%) + fundamental score (35%) + risk inverse (20%). Position size shown assumes equal-weight across the ' + rows.length + ' names.</div>' +
+      '<div class="text-[10px] text-gray-500 mb-2">Ranked by ' + (ltBuy ? 'conviction score (60%) + ' : '') + hzLabel[st.horizon] + ' fit' + (ltBuy ? '' : ' (45%)') + ' + fundamental score' + (ltBuy ? '' : ' (35%)') + ' + risk inverse' + (ltBuy ? '' : ' (20%)') + '. Position size shown assumes equal-weight across the ' + rows.length + ' names.</div>' +
       (rows.length ? tableWrap(['Ticker', 'Sector', 'Price', 'P/E vs sector', '5y rev CAGR', 'D/E', 'Div yield', 'Moat', '12m bear / bull', 'Risk (1-10)', 'Entry / stop', 'Est. shares'],
         trs) : '<div class="card rounded-xl p-8 text-center text-sm text-gray-500">No stocks match these filters. Loosen the risk tolerance or clear sector filters.</div>') +
       moduleNote('P/E, sector median P/E, 5y revenue CAGR, debt/equity, dividend yield + safety score, moat rating, analyst/volatility targets, risk score, entry zone and stop (from price data).',
@@ -173,6 +215,7 @@
     var riskEl = $('rl-scr-risk'); if (riskEl) riskEl.onchange = function () { state.screener.risk = riskEl.value; saveState(); renderScreener(host); };
     var hzEl = $('rl-scr-hz'); if (hzEl) hzEl.onchange = function () { state.screener.horizon = hzEl.value; saveState(); renderScreener(host); };
     var amtEl = $('rl-scr-amt'); if (amtEl) amtEl.onchange = function () { state.screener.amount = parseFloat(amtEl.value) || 0; saveState(); renderScreener(host); };
+    var ltEl = $('rl-scr-ltbuy'); if (ltEl) ltEl.onclick = function () { state.screener.ltBuy = !state.screener.ltBuy; saveState(); renderScreener(host); };
     host.querySelectorAll('[data-rl-sec]').forEach(function (b) {
       b.onclick = function () {
         var sec = b.getAttribute('data-rl-sec');

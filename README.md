@@ -98,6 +98,16 @@ The verdict text states which support applies: DCF discount, valuation multiples
 
 **Drawers.** Growth cards open a drawer with the full breakdown - sub-scores, 52-week range and bar, ROIC, FCF yield, Piotroski, share dilution, DCF assumptions, Net Debt/FCF, interest coverage, revenue and net-income and FCF history, strengths and risks. S&P 100 names show the same growth block inside their existing drawer, below the short-term factors.
 
+**Top Conviction Long-Term Buys.** The top of the Long-Term Growth tab ranks the BUY - UNDERVALUED QUALITY bucket with a composite conviction score (0-100):
+
+`conviction = 35% fundamental_score + 20% 10Y fit + 15% valuation + 15% durability + 15% entry`
+
+Entry is 60% DCF margin of safety (`clamp(50 + 2 x MoS% own index)`) and 40% distance above the 52-week low (`clamp(100 - 2 x pct_above_low)`), so closer to the low and cheaper vs intrinsic value score higher. A DCF margin outside the plausible band (-95% .. +200%) or a currency-mismatched record is treated as no DCF and the entry score falls back to the 52-week-low component. Levels: HIGH >= 82, MEDIUM >= 72, LOW below. Each top name shows rank, conviction bar, key metrics (fundamental score, 10Y fit, DCF MoS, ROIC/ROE, valuation), a 2-3 sentence data-derived "Business engine / Durability / Entry" summary, strengths/risks pills and a Why? link into the full drawer. The list and card grid carry a conviction pill for every buy, a `Conviction Score` sort option and a `Long-Term Buy (Conviction)` filter (buy-rated names at MEDIUM or HIGH).
+
+**Verdict summary.** The counts strip above the stock grid shows stocks screened, BUY count, covered-call ready count, average 10Y fit and a stacked verdict breakdown (buy / quality wait / watch / value trap / avoid plus DCF-coverage and near-low counts).
+
+**Currency and ADR handling.** Yahoo reports the quote in `currency` and the statements in `financialCurrency`. When they differ (TSM: USD quote, TWD statements; ASML: USD quote, EUR statements) the pipeline converts statement amounts into the quote currency at the current FX rate before any ratio is computed; without an FX rate it sets `currency_mismatch` and suppresses DCF / FCF ratios instead of publishing a mixed-currency number. Where the statement share count reflects ordinary shares but the listing trades ADRs/ADS (TSM: 1 ADS = 5 ordinary shares), the market-implied share count (`marketCap / price`) is used for per-share maths and the record is flagged `shares_adjusted_for_listing`. `fetch_research.py` applies the same normalisation to its fundamentals, DCF inputs and share count.
+
 ---
 
 ## Research Lab (nine modules)
@@ -110,7 +120,7 @@ stored only in `localStorage` under `wsd_research_v1` with JSON import/export.
 
 | Module | What it answers | Data files |
 |---|---|---|
-| **Screener** | Top 10 matches for risk tolerance, amount, horizon and sectors - P/E vs sector, 5y revenue CAGR, D/E, dividend yield + safety, moat rating, bear/bull targets, risk score 1-10, entry zone and stop | fundamentals |
+| **Screener** | Top 10 matches for risk tolerance, amount, horizon and sectors - P/E vs sector, 5y revenue CAGR, D/E, dividend yield + safety, moat rating, bear/bull targets, risk score 1-10, entry zone and stop. A **Long-Term Buy only** toggle restricts the universe to BUY - UNDERVALUED QUALITY names and ranks them by conviction (60%) + horizon fit, fundamentals and risk (40%) | fundamentals + long_term |
 | **DCF Valuation** | 5-year revenue/margin/FCF projection, WACC breakdown, terminal value (perpetuity or exit multiple), WACC-vs-growth sensitivity grid, fair value vs price, verdict badge, model-breaking assumptions | dcf + fundamentals |
 | **Portfolio Risk** | Correlation matrix heat map, sector/country concentration, rate sensitivity (TLT beta), 2008/2020 stress, liquidity per holding, concentration alerts, rebalancing deltas, top 3 hedges | returns, fundamentals, technical |
 | **Pre-Earnings** | Buy-before/sell-before/wait banner, last 4 quarters actual vs consensus, consensus + revisions, analyst targets, options-implied move, post-earnings reactions, bull/bear cases | earnings |

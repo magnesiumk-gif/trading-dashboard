@@ -129,7 +129,50 @@ STOCK_INFO_KEYS = (
     "debtToEquity", "marketCap", "fiftyTwoWeekLow", "fiftyTwoWeekHigh",
     "currentPrice", "regularMarketPrice", "dividendYield", "beta", "trailingEps",
     "forwardEps", "pegRatio", "priceToSalesTrailing12Months",
+    "currency", "financialCurrency",
 )
+
+# ---------------------------------------------------------------------------
+# currency handling
+# ---------------------------------------------------------------------------
+# Yahoo reports the quote (price, market cap) in `currency` but the financial
+# statements in `financialCurrency`. For a US listing of a foreign issuer
+# (TSM: USD quote, TWD statements) mixing them turns every per-share value,
+# FCF yield and DCF into nonsense. Convert statement amounts into the quote
+# currency before any ratio is computed.
+
+_FX_CACHE: Dict[str, Optional[float]] = {}
+
+
+def _fx_rate(fin_cur: Optional[str], quote_cur: Optional[str]) -> Optional[float]:
+    """Multiplier converting one unit of `fin_cur` into `quote_cur`."""
+    if not fin_cur or not quote_cur:
+        return None
+    fin_cur = fin_cur.upper()
+    quote_cur = quote_cur.upper()
+    if fin_cur == quote_cur:
+        return 1.0
+    pair = f"{fin_cur}{quote_cur}=X"
+    if pair in _FX_CACHE:
+        return _FX_CACHE[pair]
+    rate = None
+    try:
+        tk = yf.Ticker(pair)
+        try:
+            rate = _num(tk.fast_info.last_price)
+        except Exception:
+            rate = None
+        if rate is None:
+            h = tk.history(period="5d", interval="1d")
+            if h is not None and not h.empty and "Close" in h.columns:
+                rate = _num(h["Close"].dropna().iloc[-1])
+    except Exception as e:
+        sys.stderr.write(f"fx {pair} failed: {type(e).__name__}\n")
+        rate = None
+    if rate is not None and (not math.isfinite(rate) or rate <= 0):
+        rate = None
+    _FX_CACHE[pair] = rate
+    return rate
 
 
 # ---------------------------------------------------------------------------
@@ -418,6 +461,48 @@ def probe_stock(sym: str) -> Tuple[str, Dict]:
     fcf_annual = _annual_row(cf, ["Free Cash Flow"])
     capex = _annual_row(cf, ["Capital Expenditure"])
 
+    # ---- currency normalisation ------------------------------------------
+    # Statements are reported in `financialCurrency`; the quote, market cap
+    # and 52-week range are in `currency`. Convert statement money amounts into
+    # the quote currency so per-share values (DCF, FCF yield, net debt) are
+    # comparable. If no FX rate is available, flag the record and let scoring
+    # skip the DCF rather than publish a mixed-currency number.
+    quote_cur = (rec.get("currency") or "USD")
+    fin_cur = (rec.get("financialCurrency") or quote_cur)
+    rec["currency"] = quote_cur
+    rec["financial_currency"] = fin_cur
+    rec["currency_mismatch"] = False
+    rec["fx_fin_to_quote"] = 1.0
+    if str(fin_cur).upper() != str(quote_cur).upper():
+        fx = _fx_rate(fin_cur, quote_cur)
+        if fx is None:
+            rec["currency_mismatch"] = True
+            sys.stderr.write(f"  {sym}: no FX rate {fin_cur}->{quote_cur}; DCF will be skipped\n")
+        else:
+            rec["fx_fin_to_quote"] = round(fx, 6)
+
+            def _conv(row):
+                return None if row is None else row * fx
+
+            rev = _conv(rev)
+            ni = _conv(ni)
+            ebit = _conv(ebit)
+            tax = _conv(tax)
+            pretax = _conv(pretax)
+            gross = _conv(gross)
+            interest_exp = _conv(interest_exp)
+            total_assets = _conv(total_assets)
+            cur_assets = _conv(cur_assets)
+            cur_liab = _conv(cur_liab)
+            lt_debt = _conv(lt_debt)
+            total_debt_s = _conv(total_debt_s)
+            equity = _conv(equity)
+            invested_capital_s = _conv(invested_capital_s)
+            cash_s = _conv(cash_s)
+            ocf = _conv(ocf)
+            fcf_annual = _conv(fcf_annual)
+            capex = _conv(capex)
+
     # ---- series for the UI + cagr ----------------------------------------
     def to_series(row: Optional[pd.Series], divisor: float = 1e9) -> List[Dict]:
         if row is None:
@@ -517,15 +602,27 @@ def probe_stock(sym: str) -> Tuple[str, Dict]:
     rec["fcf_source"] = "cashflow_statement"
     if trailing_fcf is None:
         trailing_fcf = _num(rec.get("freeCashflow"))
+        if trailing_fcf is not None and rec.get("currency_mismatch"):
+            trailing_fcf = None
+        elif trailing_fcf is not None:
+            trailing_fcf = trailing_fcf * float(rec.get("fx_fin_to_quote") or 1.0)
         rec["fcf_source"] = "info_field" if trailing_fcf is not None else None
     rev0 = _v(rev, 0)
     ni0 = _v(ni, 0)
-    rec["fcf_yield_pct"] = (round(trailing_fcf / market_cap * 100.0, 2)
-                            if trailing_fcf is not None and market_cap and market_cap > 0 else None)
-    rec["fcf_margin_pct"] = (round(trailing_fcf / rev0 * 100.0, 2)
-                             if trailing_fcf is not None and rev0 and rev0 > 0 else None)
-    rec["cash_conversion_pct"] = (round(trailing_fcf / ni0 * 100.0, 1)
-                                  if trailing_fcf is not None and ni0 and ni0 > 0 else None)
+    if rec.get("currency_mismatch"):
+        # No FX rate: statements and quote are in different currencies, so any
+        # ratio that divides one by the other would be meaningless.
+        rec["fcf_yield_pct"] = None
+        rec["fcf_margin_pct"] = None
+        rec["cash_conversion_pct"] = None
+        trailing_fcf = None
+    else:
+        rec["fcf_yield_pct"] = (round(trailing_fcf / market_cap * 100.0, 2)
+                                if trailing_fcf is not None and market_cap and market_cap > 0 else None)
+        rec["fcf_margin_pct"] = (round(trailing_fcf / rev0 * 100.0, 2)
+                                 if trailing_fcf is not None and rev0 and rev0 > 0 else None)
+        rec["cash_conversion_pct"] = (round(trailing_fcf / ni0 * 100.0, 1)
+                                      if trailing_fcf is not None and ni0 and ni0 > 0 else None)
     if is_financial:
         # A bank's "free cash flow" moves with loan book growth, not earnings
         # power. Report it as unavailable rather than printing a misleading
@@ -541,15 +638,30 @@ def probe_stock(sym: str) -> Tuple[str, Dict]:
     rec["share_source"] = ("diluted_average_shares" if diluted_avg is not None
                            else ("ordinary_shares" if ordinary_shares is not None else None))
     shares_latest = _v(share_series, 0)
-    if shares_latest is None and market_cap and price and price > 0:
-        shares_latest = market_cap / price
+    implied_shares = (market_cap / price) if (market_cap and price and price > 0) else None
+    if shares_latest is None and implied_shares is not None:
+        shares_latest = implied_shares
+    elif shares_latest is not None and implied_shares:
+        # An ADR/ADS ratio (TSM: 1 ADS = 5 ordinary shares) makes the
+        # statement share count a multiple of the tradable share count. The
+        # price is per listed share/ADS, so per-share maths (DCF intrinsic)
+        # must divide by the market-implied count, not the ordinary count.
+        ratio = shares_latest / implied_shares
+        if ratio > 1.25 or ratio < 0.8:
+            rec["shares_statement"] = round(float(shares_latest), 0)
+            rec["shares_adjusted_for_listing"] = True
+            shares_latest = implied_shares
+        else:
+            rec["shares_adjusted_for_listing"] = False
+    else:
+        rec["shares_adjusted_for_listing"] = False
     rec["shares_outstanding"] = round(float(shares_latest), 0) if shares_latest else None
 
     # ---- leverage & safety ------------------------------------------------
     total_debt = _v(total_debt_s, 0)
     cash = _v(cash_s, 0)
     net_debt = None
-    if total_debt is not None:
+    if total_debt is not None and not rec.get("currency_mismatch"):
         net_debt = total_debt - (cash or 0.0)
     rec["net_debt_b"] = round(net_debt / 1e9, 2) if net_debt is not None else None
 
@@ -625,7 +737,7 @@ def probe_stock(sym: str) -> Tuple[str, Dict]:
     # ---- DCF (owner earnings, 10% hurdle) ----------------------------------
     rec["dcf"] = None
     rec["margin_of_safety_pct"] = None
-    if (not is_financial) and trailing_fcf is not None and trailing_fcf > 0 and shares_latest and shares_latest > 0 and price and price > 0:
+    if (not is_financial) and (not rec.get("currency_mismatch")) and trailing_fcf is not None and trailing_fcf > 0 and shares_latest and shares_latest > 0 and price and price > 0:
         fcf_vals = [float(v) for v in fcf_annual.tolist()
                     if v == v and v is not None and v > 0] if fcf_annual is not None else []
         if fcf_vals:

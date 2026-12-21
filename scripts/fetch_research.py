@@ -381,7 +381,41 @@ INFO_KEYS = (
     "totalRevenue", "ebitda", "totalDebt", "totalCash", "freeCashflow", "returnOnEquity",
     "operatingMargins", "profitMargins", "grossMargins", "revenueGrowth", "earningsGrowth",
     "pegRatio", "priceToSalesTrailing12Months", "enterpriseValue", "fiveYearAvgDividendYield",
+    "currency", "financialCurrency",
 )
+
+_FX_CACHE: Dict[str, Optional[float]] = {}
+
+
+def _fx_rate(fin_cur: Optional[str], quote_cur: Optional[str]) -> Optional[float]:
+    """Multiplier converting one unit of `fin_cur` into `quote_cur`."""
+    if not fin_cur or not quote_cur:
+        return None
+    fin_cur = fin_cur.upper()
+    quote_cur = quote_cur.upper()
+    if fin_cur == quote_cur:
+        return 1.0
+    pair = f"{fin_cur}{quote_cur}=X"
+    if pair in _FX_CACHE:
+        return _FX_CACHE[pair]
+    rate = None
+    try:
+        tk = yf.Ticker(pair)
+        try:
+            rate = _num(tk.fast_info.last_price)
+        except Exception:
+            rate = None
+        if rate is None:
+            h = tk.history(period="5d", interval="1d")
+            if h is not None and not h.empty and "Close" in h.columns:
+                rate = _num(h["Close"].dropna().iloc[-1])
+    except Exception as e:
+        sys.stderr.write(f"fx {pair} failed: {type(e).__name__}\n")
+        rate = None
+    if rate is not None and (not math.isfinite(rate) or rate <= 0):
+        rate = None
+    _FX_CACHE[pair] = rate
+    return rate
 
 
 def _retry(fn, tries: int = 4, base_wait: float = 3.0):
@@ -480,6 +514,65 @@ def probe_ticker(sym: str) -> Tuple[str, Dict]:
     div_vals = [float(v) for v in div_paid.tolist() if v == v and v is not None] if div_paid is not None else []
     bb_vals = [float(v) for v in buyback.tolist() if v == v and v is not None] if buyback is not None else []
 
+    # ---- currency normalisation ------------------------------------------
+    # Statements are reported in `financialCurrency`; price/market cap are in
+    # `currency`. Convert statement money amounts into the quote currency so
+    # per-share and yield maths are comparable. Without an FX rate, drop the
+    # statement-derived money values rather than publish mixed-currency ratios.
+    quote_cur = rec.get("currency") or "USD"
+    fin_cur = rec.get("financialCurrency") or quote_cur
+    rec["currency"] = quote_cur
+    rec["financial_currency"] = fin_cur
+    rec["currency_mismatch"] = False
+    rec["fx_fin_to_quote"] = 1.0
+    if str(fin_cur).upper() != str(quote_cur).upper():
+        fx = _fx_rate(fin_cur, quote_cur)
+        if fx is None:
+            rec["currency_mismatch"] = True
+            rec["errors"].append(f"fx:{fin_cur}->{quote_cur}")
+            rev = ebit = tax = pretax = ni = gross = rd = int_exp = None
+            tot_assets = tot_debt = cash = equity = inv_cap = None
+            ocf = fcf = capex = div_paid = buyback = None
+            rev_vals, fcf_vals, ni_vals, rd_vals, div_vals, bb_vals = [], [], [], [], [], []
+        else:
+            rec["fx_fin_to_quote"] = round(fx, 6)
+
+            def _conv(row):
+                return None if row is None else row * fx
+
+            rev, ebit, tax, pretax, ni = _conv(rev), _conv(ebit), _conv(tax), _conv(pretax), _conv(ni)
+            gross, rd, int_exp = _conv(gross), _conv(rd), _conv(int_exp)
+            tot_assets, tot_debt, cash = _conv(tot_assets), _conv(tot_debt), _conv(cash)
+            equity, inv_cap = _conv(equity), _conv(inv_cap)
+            ocf, fcf, capex = _conv(ocf), _conv(fcf), _conv(capex)
+            div_paid, buyback = _conv(div_paid), _conv(buyback)
+            rev_vals = [v * fx for v in rev_vals]
+            fcf_vals = [v * fx for v in fcf_vals]
+            ni_vals = [v * fx for v in ni_vals]
+            rd_vals = [v * fx for v in rd_vals]
+            div_vals = [v * fx for v in div_vals]
+            bb_vals = [v * fx for v in bb_vals]
+
+    # An ADR/ADS ratio (TSM: 1 ADS = 5 ordinary shares) makes the statement
+    # share count a multiple of the tradable count. Price is per listed
+    # share/ADS, so per-share maths must use the market-implied count.
+    stmt_shares = _v(shares, 0)
+    mcap_probe = _num(rec.get("marketCap"))
+    price_probe = _num(rec.get("currentPrice")) or _num(rec.get("regularMarketPrice"))
+    implied_shares = (mcap_probe / price_probe) if (mcap_probe and price_probe and price_probe > 0) else None
+    shares_adjusted = False
+    if stmt_shares and implied_shares:
+        ratio = stmt_shares / implied_shares
+        if ratio > 1.25 or ratio < 0.8:
+            shares_adjusted = True
+    rec["shares_adjusted_for_listing"] = shares_adjusted
+    if stmt_shares is None:
+        shares_for_math = implied_shares
+    elif shares_adjusted:
+        shares_for_math = implied_shares
+    else:
+        shares_for_math = stmt_shares
+
     rec["financials"] = {
         "revenue_ttm": _r(rev_vals[0]) if rev_vals else None,
         "revenue_series": [
@@ -525,7 +618,7 @@ def probe_ticker(sym: str) -> Tuple[str, Dict]:
         "stockholders_equity": _v(equity, 0),
         "invested_capital": _v(inv_cap, 0),
         "interest_expense": _v(int_exp, 0),
-        "shares_diluted": _v(shares, 0),
+        "shares_diluted": shares_for_math,
         "tax_rate": (round(_clamp(_v(tax, 0) / _v(pretax, 0), 0.10, 0.35), 4)
                      if _v(tax, 0) is not None and _v(pretax, 0) and _v(pretax, 0) > 0 else None),
         "dividends_paid": abs(div_vals[0]) if div_vals else None,
