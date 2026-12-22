@@ -1,9 +1,9 @@
 {
   "candidates_evaluated": 28,
-  "cc_only_candidates_evaluated": 9,
-  "count": 6,
+  "cc_only_candidates_evaluated": 10,
+  "count": 5,
   "dropped_by_sector_cap": 0,
-  "last_updated": "2026-12-21T21:44:12.629720+00:00",
+  "last_updated": "2026-12-22T02:56:02.911940+00:00",
   "liquidity_thresholds": {
     "effective_min_volume_now": 100,
     "max_leg_spread_pct": 8.0,
@@ -15,20 +15,20 @@
   "regime": "RISK_OFF",
   "setups": [
     {
-      "atm_iv": 32.3,
+      "atm_iv": 33.9,
       "avg_spread_pct": 6.76,
       "breakeven": 717.37,
       "contracts": {
         "short_call": "META261231C00750000"
       },
       "covered_call": {
-        "annualized_yield_pct": 28.8,
+        "annualized_yield_pct": 32.3,
         "lot_cost": 72249.0,
         "premium_dollars": 512.25,
         "return_if_called_pct": 4.52,
         "upside_buffer_pct": 3.81
       },
-      "dte": 9,
+      "dte": 8,
       "earnings_date": "2027-01-27",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -45,7 +45,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 47.3,
       "is_credit": true,
-      "iv_hv_ratio": 0.68,
+      "iv_hv_ratio": 0.72,
       "leg_details": {
         "short_call": {
           "ask": 5.35,
@@ -78,13 +78,13 @@
       "name": "Meta Platforms, Inc.",
       "net_credit": 5.1225,
       "net_debit": null,
-      "pop_pct": 78.6,
+      "pop_pct": 78.9,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "50% of max profit",
       "profit_target_price": 2.5612,
       "rationale": [
-        "Implied volatility 32.3% vs recent actual 47.3% \u2014 options are cheap (ratio 0.68)",
+        "Implied volatility 33.9% vs recent actual 47.3% \u2014 options are cheap (ratio 0.72)",
         "Strong Uptrend on the daily chart; underlying $722.49",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -94,7 +94,7 @@
       "ror": 0.0071,
       "score": 4.75,
       "sector": "Communication Services",
-      "signal_date": "2026-12-21",
+      "signal_date": "2026-12-22",
       "stop_loss": "1.75x credit",
       "stop_loss_price": 8.9644,
       "strategy": "Covered Call",
@@ -104,7 +104,7 @@
       "underlying_price": 722.49
     },
     {
-      "atm_iv": 32.3,
+      "atm_iv": 33.9,
       "avg_spread_pct": 6.92,
       "breakeven": 730.64,
       "contracts": {
@@ -112,7 +112,7 @@
         "short_call": "META261231C00745000"
       },
       "covered_call": null,
-      "dte": 9,
+      "dte": 8,
       "earnings_date": "2027-01-27",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -129,7 +129,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 47.3,
       "is_credit": false,
-      "iv_hv_ratio": 0.68,
+      "iv_hv_ratio": 0.72,
       "leg_details": {
         "long_call": {
           "ask": 17.4,
@@ -175,13 +175,13 @@
       "name": "Meta Platforms, Inc.",
       "net_credit": null,
       "net_debit": 10.64,
-      "pop_pct": 41.1,
+      "pop_pct": 40.9,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "+50% of debit",
       "profit_target_price": 15.96,
       "rationale": [
-        "Implied volatility 32.3% vs recent actual 47.3% \u2014 options are cheap (ratio 0.68)",
+        "Implied volatility 33.9% vs recent actual 47.3% \u2014 options are cheap (ratio 0.72)",
         "Strong Uptrend on the daily chart; underlying $722.49",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -191,7 +191,7 @@
       "ror": 1.3496,
       "score": 4.75,
       "sector": "Communication Services",
-      "signal_date": "2026-12-21",
+      "signal_date": "2026-12-22",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 6.384,
       "strategy": "Bull Call Debit Spread",
@@ -201,7 +201,7 @@
       "underlying_price": 722.49
     },
     {
-      "atm_iv": 30.3,
+      "atm_iv": 31.8,
       "avg_spread_pct": 2.79,
       "breakeven": 63.8,
       "contracts": {
@@ -209,7 +209,7 @@
         "short_call": "NFLX261231C00065000"
       },
       "covered_call": null,
-      "dte": 9,
+      "dte": 8,
       "earnings_date": "2027-01-21",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -226,7 +226,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 31.3,
       "is_credit": false,
-      "iv_hv_ratio": 0.97,
+      "iv_hv_ratio": 1.02,
       "leg_details": {
         "long_call": {
           "ask": 1.36,
@@ -272,13 +272,13 @@
       "name": "Netflix, Inc.",
       "net_credit": null,
       "net_debit": 0.799,
-      "pop_pct": 40.4,
+      "pop_pct": 40.3,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "+50% of debit",
       "profit_target_price": 1.1985,
       "rationale": [
-        "Implied volatility 30.3% roughly matches recent actual 31.3%",
+        "Implied volatility 31.8% roughly matches recent actual 31.3%",
         "Uptrend (developing) on the daily chart; underlying $63.07",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -288,7 +288,7 @@
       "ror": 1.5031,
       "score": 4.25,
       "sector": "Communication Services",
-      "signal_date": "2026-12-21",
+      "signal_date": "2026-12-22",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 0.4794,
       "strategy": "Bull Call Debit Spread",
@@ -298,7 +298,7 @@
       "underlying_price": 63.07
     },
     {
-      "atm_iv": 45.4,
+      "atm_iv": 45.5,
       "avg_spread_pct": 4.84,
       "breakeven": 67.16,
       "contracts": {
@@ -306,7 +306,7 @@
         "short_call": "NFLX270917C00070000"
       },
       "covered_call": null,
-      "dte": 269,
+      "dte": 268,
       "earnings_date": "2027-01-21",
       "earnings_note": "Long-term hold \u2014 earnings on 2027-01-21 (hold through or hedge)",
       "earnings_source": "yahoo",
@@ -375,7 +375,7 @@
       "profit_target": "+50% of debit",
       "profit_target_price": 3.2325,
       "rationale": [
-        "Implied volatility 45.4% vs recent actual 31.3% \u2014 options are priced richly (ratio 1.45)",
+        "Implied volatility 45.5% vs recent actual 31.3% \u2014 options are priced richly (ratio 1.45)",
         "Uptrend (developing) on the daily chart; underlying $63.07",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -385,7 +385,7 @@
       "ror": 1.3202,
       "score": 4.25,
       "sector": "Communication Services",
-      "signal_date": "2026-12-21",
+      "signal_date": "2026-12-22",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 1.293,
       "strategy": "Bull Call Debit Spread",
@@ -395,20 +395,20 @@
       "underlying_price": 63.07
     },
     {
-      "atm_iv": 49.7,
+      "atm_iv": 50.2,
       "avg_spread_pct": 6.83,
       "breakeven": 119.97,
       "contracts": {
         "short_call": "ORCL261231C00130000"
       },
       "covered_call": {
-        "annualized_yield_pct": 34.0,
+        "annualized_yield_pct": 38.3,
         "lot_cost": 12098.0,
         "premium_dollars": 101.45,
         "return_if_called_pct": 8.29,
         "upside_buffer_pct": 7.46
       },
-      "dte": 9,
+      "dte": 8,
       "earnings_date": "2027-03-11",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -425,7 +425,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 77.2,
       "is_credit": true,
-      "iv_hv_ratio": 0.64,
+      "iv_hv_ratio": 0.65,
       "leg_details": {
         "short_call": {
           "ask": 1.06,
@@ -458,23 +458,23 @@
       "name": "Oracle Corporation",
       "net_credit": 1.0145,
       "net_debit": null,
-      "pop_pct": 84.1,
-      "post_earnings_reentry": true,
+      "pop_pct": 84.4,
+      "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "50% of max profit",
       "profit_target_price": 0.5072,
       "rationale": [
-        "Implied volatility 49.7% vs recent actual 77.2% \u2014 options are cheap (ratio 0.64)",
+        "Implied volatility 50.2% vs recent actual 77.2% \u2014 options are cheap (ratio 0.65)",
         "Uptrend (developing) on the daily chart; underlying $120.98",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
-      "reentry_note": "Post-earnings window open (reported 2026-12-14) \u2014 IV reset",
+      "reentry_note": null,
       "regime_at_entry": "RISK_OFF",
       "roic_pct": 12.63,
       "ror": 0.0085,
       "score": 3.25,
       "sector": "Technology",
-      "signal_date": "2026-12-21",
+      "signal_date": "2026-12-22",
       "stop_loss": "1.75x credit",
       "stop_loss_price": 1.7754,
       "strategy": "Covered Call",
@@ -482,95 +482,6 @@
       "time_exit": "Close/roll at 3 DTE (exp 2026-12-31)",
       "trend": "Uptrend (developing)",
       "underlying_price": 120.98
-    },
-    {
-      "atm_iv": 26.9,
-      "avg_spread_pct": 7.41,
-      "breakeven": 457.16,
-      "contracts": {
-        "short_call": "MSFT261231C00480000"
-      },
-      "covered_call": {
-        "annualized_yield_pct": 14.2,
-        "lot_cost": 45876.0,
-        "premium_dollars": 160.2,
-        "return_if_called_pct": 4.98,
-        "upside_buffer_pct": 4.63
-      },
-      "dte": 9,
-      "earnings_date": "2027-01-27",
-      "earnings_note": null,
-      "earnings_source": "yahoo",
-      "earnings_warning": false,
-      "entry_fill": 1.602,
-      "entry_price": 1.602,
-      "est_max_loss": 45715.8,
-      "est_max_profit": 160.2,
-      "ex_div_warning": null,
-      "expiration": "2026-12-31",
-      "fcf_yield_pct": 1.96,
-      "fundamental_score": 86.0,
-      "horizon": "short",
-      "horizon_label": "Short (7-14d)",
-      "hv30": 35.3,
-      "is_credit": true,
-      "iv_hv_ratio": 0.76,
-      "leg_details": {
-        "short_call": {
-          "ask": 1.68,
-          "bid": 1.56,
-          "contract_symbol": "MSFT261231C00480000",
-          "fill": 1.602,
-          "mid": 1.62,
-          "open_interest": 3929,
-          "side": "sell",
-          "spread_pct": 7.4,
-          "strike": 480.0,
-          "volume": 1214
-        }
-      },
-      "legs": {
-        "short_call": 480.0
-      },
-      "liquidity": {
-        "chain_volume": 34810,
-        "grade": "MODERATE",
-        "max_leg_spread_pct": 7.4,
-        "min_leg_oi": 3929,
-        "min_leg_volume": 1214
-      },
-      "long_term_verdict": "quality",
-      "long_term_verdict_text": "QUALITY - FAIR / WAIT",
-      "max_loss": 45715.8,
-      "max_profit": 160.2,
-      "mid_price": 1.62,
-      "name": "Microsoft Corporation",
-      "net_credit": 1.602,
-      "net_debit": null,
-      "pop_pct": 86.8,
-      "post_earnings_reentry": false,
-      "pre_earnings_exit_date": null,
-      "profit_target": "50% of max profit",
-      "profit_target_price": 0.801,
-      "rationale": [
-        "Implied volatility 26.9% vs recent actual 35.3% \u2014 options are cheap (ratio 0.76)",
-        "Pullback in Uptrend on the daily chart; underlying $458.76",
-        "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
-      ],
-      "reentry_note": null,
-      "regime_at_entry": "RISK_OFF",
-      "roic_pct": 28.22,
-      "ror": 0.0035,
-      "score": 0.25,
-      "sector": "Technology",
-      "signal_date": "2026-12-21",
-      "stop_loss": "1.75x credit",
-      "stop_loss_price": 2.8035,
-      "strategy": "Covered Call",
-      "ticker": "MSFT",
-      "time_exit": "Close/roll at 3 DTE (exp 2026-12-31)",
-      "trend": "Pullback in Uptrend",
-      "underlying_price": 458.76
     }
   ],
   "slippage_pct_from_mid": 0.3,

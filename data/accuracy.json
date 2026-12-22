@@ -5005,38 +5005,38 @@
       },
       "SCHW": {
         "display": {
-          "historical_n": 0,
-          "hit_rate_pct": null,
+          "historical_n": 40,
+          "hit_rate_pct": 50.0,
           "horizon": "5d",
-          "label": "UNVERIFIED",
-          "live_n": 1,
-          "n": 1,
-          "source": "UNVERIFIED"
+          "label": "Acc 50% (40)",
+          "live_n": 2,
+          "n": 40,
+          "source": "historical"
         },
         "historical": {
           "21d": {
-            "avg_return_pct": null,
-            "hit_rate_pct": null,
-            "hits": 0,
-            "n": 0,
-            "rel_hit_rate_pct": null,
-            "rel_hits": 0,
-            "target_hit_rate_pct": null,
-            "target_hits": 0,
-            "target_n": 0
+            "avg_return_pct": 1.57,
+            "hit_rate_pct": 50.0,
+            "hits": 20,
+            "n": 40,
+            "rel_hit_rate_pct": 52.5,
+            "rel_hits": 21,
+            "target_hit_rate_pct": 35.0,
+            "target_hits": 14,
+            "target_n": 40
           },
           "5d": {
-            "avg_return_pct": null,
-            "hit_rate_pct": null,
-            "hits": 0,
-            "n": 0,
-            "rel_hit_rate_pct": null,
-            "rel_hits": 0,
-            "target_hit_rate_pct": null,
-            "target_hits": 0,
-            "target_n": 0
+            "avg_return_pct": 0.57,
+            "hit_rate_pct": 50.0,
+            "hits": 20,
+            "n": 40,
+            "rel_hit_rate_pct": 45.0,
+            "rel_hits": 18,
+            "target_hit_rate_pct": 7.5,
+            "target_hits": 3,
+            "target_n": 40
           },
-          "total_predictions": 0
+          "total_predictions": 40
         },
         "live": {
           "21d": {
@@ -5051,15 +5051,15 @@
             "target_n": 0
           },
           "5d": {
-            "avg_return_pct": 3.31,
+            "avg_return_pct": 3.12,
             "hit_rate_pct": 0.0,
             "hits": 0,
-            "n": 1,
-            "rel_hit_rate_pct": 0.0,
-            "rel_hits": 0,
+            "n": 2,
+            "rel_hit_rate_pct": 50.0,
+            "rel_hits": 1,
             "target_hit_rate_pct": 0.0,
             "target_hits": 0,
-            "target_n": 1
+            "target_n": 2
           },
           "total_predictions": 6
         }
@@ -6106,7 +6106,7 @@
     "overall": {
       "ACCUMULATE": {
         "display": {
-          "historical_n": 633,
+          "historical_n": 642,
           "hit_rate_pct": 53.3,
           "horizon": "5d",
           "label": "Acc 53% (15)",
@@ -6116,28 +6116,28 @@
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 1.33,
-            "hit_rate_pct": 52.3,
-            "hits": 331,
-            "n": 633,
-            "rel_hit_rate_pct": 50.9,
-            "rel_hits": 322,
-            "target_hit_rate_pct": 39.2,
-            "target_hits": 248,
-            "target_n": 633
+            "avg_return_pct": 1.34,
+            "hit_rate_pct": 52.5,
+            "hits": 337,
+            "n": 642,
+            "rel_hit_rate_pct": 51.1,
+            "rel_hits": 328,
+            "target_hit_rate_pct": 39.4,
+            "target_hits": 253,
+            "target_n": 642
           },
           "5d": {
-            "avg_return_pct": 0.44,
+            "avg_return_pct": 0.43,
             "hit_rate_pct": 54.0,
-            "hits": 342,
-            "n": 633,
-            "rel_hit_rate_pct": 52.1,
-            "rel_hits": 330,
+            "hits": 347,
+            "n": 642,
+            "rel_hit_rate_pct": 52.2,
+            "rel_hits": 335,
             "target_hit_rate_pct": 11.4,
-            "target_hits": 72,
-            "target_n": 633
+            "target_hits": 73,
+            "target_n": 642
           },
-          "total_predictions": 633
+          "total_predictions": 642
         },
         "live": {
           "21d": {
@@ -6167,7 +6167,7 @@
       },
       "AVOID": {
         "display": {
-          "historical_n": 1294,
+          "historical_n": 1308,
           "hit_rate_pct": 21.2,
           "horizon": "5d",
           "label": "Acc 21% (66)",
@@ -6177,28 +6177,28 @@
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 1.98,
-            "hit_rate_pct": 43.5,
-            "hits": 563,
-            "n": 1294,
+            "avg_return_pct": 1.96,
+            "hit_rate_pct": 43.6,
+            "hits": 570,
+            "n": 1308,
             "rel_hit_rate_pct": 48.7,
-            "rel_hits": 630,
+            "rel_hits": 637,
             "target_hit_rate_pct": 27.4,
-            "target_hits": 354,
-            "target_n": 1294
+            "target_hits": 358,
+            "target_n": 1308
           },
           "5d": {
             "avg_return_pct": 0.21,
             "hit_rate_pct": 50.5,
-            "hits": 654,
-            "n": 1294,
-            "rel_hit_rate_pct": 50.6,
-            "rel_hits": 655,
-            "target_hit_rate_pct": 5.3,
-            "target_hits": 69,
-            "target_n": 1294
+            "hits": 661,
+            "n": 1308,
+            "rel_hit_rate_pct": 50.5,
+            "rel_hits": 661,
+            "target_hit_rate_pct": 5.4,
+            "target_hits": 70,
+            "target_n": 1308
           },
-          "total_predictions": 1294
+          "total_predictions": 1308
         },
         "live": {
           "21d": {
@@ -6228,7 +6228,7 @@
       },
       "STRONG BUY": {
         "display": {
-          "historical_n": 1332,
+          "historical_n": 1339,
           "hit_rate_pct": 53.3,
           "horizon": "5d",
           "label": "Acc 53% (30)",
@@ -6238,28 +6238,28 @@
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 0.48,
-            "hit_rate_pct": 49.9,
-            "hits": 665,
-            "n": 1332,
-            "rel_hit_rate_pct": 52.0,
-            "rel_hits": 693,
-            "target_hit_rate_pct": 34.3,
-            "target_hits": 457,
-            "target_n": 1332
+            "avg_return_pct": 0.49,
+            "hit_rate_pct": 50.0,
+            "hits": 669,
+            "n": 1339,
+            "rel_hit_rate_pct": 52.1,
+            "rel_hits": 698,
+            "target_hit_rate_pct": 34.4,
+            "target_hits": 461,
+            "target_n": 1339
           },
           "5d": {
-            "avg_return_pct": 0.17,
-            "hit_rate_pct": 51.1,
-            "hits": 680,
-            "n": 1332,
-            "rel_hit_rate_pct": 49.7,
-            "rel_hits": 662,
+            "avg_return_pct": 0.18,
+            "hit_rate_pct": 51.2,
+            "hits": 685,
+            "n": 1339,
+            "rel_hit_rate_pct": 49.8,
+            "rel_hits": 667,
             "target_hit_rate_pct": 8.1,
             "target_hits": 108,
-            "target_n": 1332
+            "target_n": 1339
           },
-          "total_predictions": 1332
+          "total_predictions": 1339
         },
         "live": {
           "21d": {
@@ -6289,38 +6289,38 @@
       },
       "TRIM / SELL": {
         "display": {
-          "historical_n": 994,
-          "hit_rate_pct": 30.4,
+          "historical_n": 1004,
+          "hit_rate_pct": 29.2,
           "horizon": "5d",
-          "label": "Acc 30% (23)",
-          "live_n": 23,
-          "n": 23,
+          "label": "Acc 29% (24)",
+          "live_n": 24,
+          "n": 24,
           "source": "live"
         },
         "historical": {
           "21d": {
-            "avg_return_pct": 1.23,
-            "hit_rate_pct": 46.9,
-            "hits": 466,
-            "n": 994,
-            "rel_hit_rate_pct": 52.9,
-            "rel_hits": 526,
-            "target_hit_rate_pct": 29.2,
-            "target_hits": 290,
-            "target_n": 994
+            "avg_return_pct": 1.25,
+            "hit_rate_pct": 46.7,
+            "hits": 469,
+            "n": 1004,
+            "rel_hit_rate_pct": 52.7,
+            "rel_hits": 529,
+            "target_hit_rate_pct": 29.0,
+            "target_hits": 291,
+            "target_n": 1004
           },
           "5d": {
-            "avg_return_pct": 0.41,
-            "hit_rate_pct": 46.3,
-            "hits": 460,
-            "n": 994,
-            "rel_hit_rate_pct": 50.1,
-            "rel_hits": 498,
-            "target_hit_rate_pct": 5.4,
-            "target_hits": 54,
-            "target_n": 994
+            "avg_return_pct": 0.42,
+            "hit_rate_pct": 46.1,
+            "hits": 463,
+            "n": 1004,
+            "rel_hit_rate_pct": 49.8,
+            "rel_hits": 500,
+            "target_hit_rate_pct": 5.5,
+            "target_hits": 55,
+            "target_n": 1004
           },
-          "total_predictions": 994
+          "total_predictions": 1004
         },
         "live": {
           "21d": {
@@ -6335,15 +6335,15 @@
             "target_n": 0
           },
           "5d": {
-            "avg_return_pct": 3.32,
-            "hit_rate_pct": 30.4,
+            "avg_return_pct": 3.3,
+            "hit_rate_pct": 29.2,
             "hits": 7,
-            "n": 23,
-            "rel_hit_rate_pct": 52.2,
-            "rel_hits": 12,
+            "n": 24,
+            "rel_hit_rate_pct": 54.2,
+            "rel_hits": 13,
             "target_hit_rate_pct": 0.0,
             "target_hits": 0,
-            "target_n": 23
+            "target_n": 24
           },
           "total_predictions": 131
         }
@@ -11218,17 +11218,23 @@
         "entry_price": 92.78,
         "hit_21d": null,
         "hit_5d": null,
-        "last_date": "2026-12-18",
-        "last_price": 92.78,
+        "last_date": "2026-12-21",
+        "last_price": 94.04,
         "marks": [
           {
             "date": "2026-12-18",
             "pct_to_target": 0.0,
             "price": 92.78,
             "reached_target": false
+          },
+          {
+            "date": "2026-12-21",
+            "pct_to_target": -17.4,
+            "price": 94.04,
+            "reached_target": false
           }
         ],
-        "pct_to_target": 0.0,
+        "pct_to_target": -17.4,
         "reached_target": false,
         "return_21d_pct": null,
         "return_5d_pct": null,
@@ -12649,8 +12655,8 @@
         "entry_price": 91.94,
         "hit_21d": null,
         "hit_5d": null,
-        "last_date": "2026-12-18",
-        "last_price": 92.78,
+        "last_date": "2026-12-21",
+        "last_price": 94.04,
         "marks": [
           {
             "date": "2026-12-17",
@@ -12663,9 +12669,15 @@
             "pct_to_target": -11.8,
             "price": 92.78,
             "reached_target": false
+          },
+          {
+            "date": "2026-12-21",
+            "pct_to_target": -29.6,
+            "price": 94.04,
+            "reached_target": false
           }
         ],
-        "pct_to_target": -11.8,
+        "pct_to_target": -29.6,
         "reached_target": false,
         "return_21d_pct": null,
         "return_5d_pct": null,
@@ -15760,8 +15772,8 @@
         "entry_price": 89.52,
         "hit_21d": null,
         "hit_5d": null,
-        "last_date": "2026-12-18",
-        "last_price": 92.78,
+        "last_date": "2026-12-21",
+        "last_price": 94.04,
         "marks": [
           {
             "date": "2026-12-16",
@@ -15780,9 +15792,15 @@
             "pct_to_target": -47.0,
             "price": 92.78,
             "reached_target": false
+          },
+          {
+            "date": "2026-12-21",
+            "pct_to_target": -65.2,
+            "price": 94.04,
+            "reached_target": false
           }
         ],
-        "pct_to_target": -47.0,
+        "pct_to_target": -65.2,
         "reached_target": false,
         "return_21d_pct": null,
         "return_5d_pct": null,
@@ -19084,8 +19102,8 @@
         "entry_price": 89.12,
         "hit_21d": null,
         "hit_5d": null,
-        "last_date": "2026-12-18",
-        "last_price": 92.78,
+        "last_date": "2026-12-21",
+        "last_price": 94.04,
         "marks": [
           {
             "date": "2026-12-15",
@@ -19110,9 +19128,15 @@
             "pct_to_target": -51.8,
             "price": 92.78,
             "reached_target": false
+          },
+          {
+            "date": "2026-12-21",
+            "pct_to_target": -69.7,
+            "price": 94.04,
+            "reached_target": false
           }
         ],
-        "pct_to_target": -51.8,
+        "pct_to_target": -69.7,
         "reached_target": false,
         "return_21d_pct": null,
         "return_5d_pct": null,
@@ -22338,9 +22362,9 @@
         "direction": "down",
         "entry_price": 91.36,
         "hit_21d": null,
-        "hit_5d": null,
-        "last_date": "2026-12-18",
-        "last_price": 92.78,
+        "hit_5d": false,
+        "last_date": "2026-12-21",
+        "last_price": 94.04,
         "marks": [
           {
             "date": "2026-12-14",
@@ -22371,17 +22395,23 @@
             "pct_to_target": -20.5,
             "price": 92.78,
             "reached_target": false
+          },
+          {
+            "date": "2026-12-21",
+            "pct_to_target": -38.7,
+            "price": 94.04,
+            "reached_target": false
           }
         ],
-        "pct_to_target": -20.5,
+        "pct_to_target": -38.7,
         "reached_target": false,
         "return_21d_pct": null,
-        "return_5d_pct": null,
+        "return_5d_pct": 2.93,
         "signal": "TRIM / SELL",
         "signal_date": "2026-12-14",
         "stop_price": 95.98,
         "target_hit_21d": null,
-        "target_hit_5d": null,
+        "target_hit_5d": false,
         "target_price": 84.43,
         "ticker": "SCHW"
       },
@@ -27190,8 +27220,8 @@
         "entry_price": 90.36,
         "hit_21d": null,
         "hit_5d": false,
-        "last_date": "2026-12-18",
-        "last_price": 92.78,
+        "last_date": "2026-12-21",
+        "last_price": 94.04,
         "marks": [
           {
             "date": "2026-12-11",
@@ -27228,9 +27258,15 @@
             "pct_to_target": -34.6,
             "price": 92.78,
             "reached_target": false
+          },
+          {
+            "date": "2026-12-21",
+            "pct_to_target": -52.6,
+            "price": 94.04,
+            "reached_target": false
           }
         ],
-        "pct_to_target": -34.6,
+        "pct_to_target": -52.6,
         "reached_target": false,
         "return_21d_pct": null,
         "return_5d_pct": 3.31,
@@ -29007,9 +29043,9 @@
         "ticker": "DOW"
       }
     ],
-    "updated": "2026-12-21T21:44:12.629508+00:00"
+    "updated": "2026-12-22T02:56:02.911727+00:00"
   },
-  "last_updated": "2026-12-21T21:44:46.606323+00:00",
+  "last_updated": "2026-12-22T02:56:43.951159+00:00",
   "options_performance": {
     "avg_pnl_pct_of_risk": 13.33,
     "by_exit_reason": {
@@ -29109,11 +29145,11 @@
       }
     ],
     "note": "Simulated fills only \u2014 no real orders. Closes use the same 30% slippage haircut applied at entry.",
-    "open_count": 12,
+    "open_count": 13,
     "open_entries": [
       {
         "expiration": "2027-01-15",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": -939.5,
         "signal_date": "2026-12-14",
         "strategy": "Covered Call",
@@ -29121,7 +29157,7 @@
       },
       {
         "expiration": "2027-01-15",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": -26.5,
         "signal_date": "2026-12-14",
         "strategy": "Bear Put Debit Spread",
@@ -29129,7 +29165,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": 1122.9,
         "signal_date": "2026-12-17",
         "strategy": "Covered Call",
@@ -29137,7 +29173,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": 294.4,
         "signal_date": "2026-12-17",
         "strategy": "Bull Call Debit Spread",
@@ -29145,7 +29181,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": 202.0,
         "signal_date": "2026-12-17",
         "strategy": "Bull Call Debit Spread",
@@ -29153,7 +29189,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": 1651.75,
         "signal_date": "2026-12-17",
         "strategy": "Covered Call",
@@ -29161,7 +29197,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": 231.75,
         "signal_date": "2026-12-17",
         "strategy": "Covered Call",
@@ -29169,7 +29205,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": -2.95,
         "signal_date": "2026-12-18",
         "strategy": "Bear Put Debit Spread",
@@ -29177,7 +29213,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": 925.4,
         "signal_date": "2026-12-18",
         "strategy": "Covered Call",
@@ -29185,7 +29221,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": -1.8,
         "signal_date": "2026-12-21",
         "strategy": "Bull Call Debit Spread",
@@ -29193,7 +29229,7 @@
       },
       {
         "expiration": "2027-09-17",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": -21.0,
         "signal_date": "2026-12-21",
         "strategy": "Bull Call Debit Spread",
@@ -29201,11 +29237,19 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-21",
+        "last_mark_date": "2026-12-22",
         "last_mark_pnl_dollars": -3.6,
         "signal_date": "2026-12-21",
         "strategy": "Covered Call",
         "ticker": "MSFT"
+      },
+      {
+        "expiration": "2026-12-31",
+        "last_mark_date": "2026-12-22",
+        "last_mark_pnl_dollars": -2.1,
+        "signal_date": "2026-12-22",
+        "strategy": "Covered Call",
+        "ticker": "ORCL"
       }
     ],
     "simulated": true,
