@@ -55,8 +55,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 87.7,
-          "price": 200.08,
+          "pct_to_target": 92.4,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -130,8 +130,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 15.3,
-          "price": 280.23,
+          "pct_to_target": 17.0,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -205,8 +205,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 11.0,
-          "price": 614.71,
+          "pct_to_target": 11.1,
+          "price": 614.74,
           "reached_target": false
         }
       ],
@@ -280,8 +280,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 67.1,
-          "price": 387.56,
+          "pct_to_target": 69.6,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -355,8 +355,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 11.2,
-          "price": 26.68,
+          "pct_to_target": 20.8,
+          "price": 26.93,
           "reached_target": false
         }
       ],
@@ -430,8 +430,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 75.0,
-          "price": 50.3,
+          "pct_to_target": 78.5,
+          "price": 50.41,
           "reached_target": false
         }
       ],
@@ -505,8 +505,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -13.5,
-          "price": 288.25,
+          "pct_to_target": -13.9,
+          "price": 288.17,
           "reached_target": false
         }
       ],
@@ -580,8 +580,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -14.4,
-          "price": 467.05,
+          "pct_to_target": -14.6,
+          "price": 466.96,
           "reached_target": false
         }
       ],
@@ -655,8 +655,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 17.0,
-          "price": 667.73,
+          "pct_to_target": 22.7,
+          "price": 669.88,
           "reached_target": false
         }
       ],
@@ -730,8 +730,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 16.4,
-          "price": 174.25,
+          "pct_to_target": 12.1,
+          "price": 173.94,
           "reached_target": false
         }
       ],
@@ -805,8 +805,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.2,
-          "price": 131.95,
+          "pct_to_target": 5.8,
+          "price": 132.15,
           "reached_target": false
         }
       ],
@@ -880,8 +880,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 29.6,
-          "price": 377.93,
+          "pct_to_target": 31.6,
+          "price": 378.31,
           "reached_target": false
         }
       ],
@@ -955,8 +955,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.5,
-          "price": 346.88,
+          "pct_to_target": 6.2,
+          "price": 347.91,
           "reached_target": false
         }
       ],
@@ -1030,8 +1030,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 1.0,
-          "price": 206.14,
+          "pct_to_target": 7.7,
+          "price": 206.84,
           "reached_target": false
         }
       ],
@@ -1105,8 +1105,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -57.2,
-          "price": 220.16,
+          "pct_to_target": -46.3,
+          "price": 223.75,
           "reached_target": false
         }
       ],
@@ -1180,8 +1180,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.6,
-          "price": 174.12,
+          "pct_to_target": -0.2,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -1251,6 +1251,12 @@
           "date": "2026-12-21",
           "pct_to_target": 13.6,
           "price": 432.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-22",
+          "pct_to_target": 38.4,
+          "price": 438.72,
           "reached_target": false
         }
       ],
@@ -1324,8 +1330,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -68.4,
-          "price": 329.65,
+          "pct_to_target": -65.2,
+          "price": 330.44,
           "reached_target": false
         }
       ],
@@ -1400,7 +1406,7 @@
         {
           "date": "2026-12-22",
           "pct_to_target": 7.3,
-          "price": 229.1,
+          "price": 229.11,
           "reached_target": false
         }
       ],
@@ -1474,8 +1480,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -75.1,
-          "price": 215.72,
+          "pct_to_target": -69.8,
+          "price": 216.64,
           "reached_target": false
         }
       ],
@@ -1549,8 +1555,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -15.9,
-          "price": 184.54,
+          "pct_to_target": -13.5,
+          "price": 184.85,
           "reached_target": false
         }
       ],
@@ -1624,8 +1630,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 89.0,
-          "price": 129.49,
+          "pct_to_target": 97.5,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -1699,8 +1705,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 58.0,
-          "price": 732.34,
+          "pct_to_target": 57.6,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -1774,8 +1780,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 65.8,
-          "price": 89.13,
+          "pct_to_target": 68.0,
+          "price": 89.3,
           "reached_target": false
         }
       ],
@@ -1849,8 +1855,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -48.2,
-          "price": 1320.07,
+          "pct_to_target": -46.8,
+          "price": 1321.72,
           "reached_target": false
         }
       ],
@@ -1924,8 +1930,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 39.4,
-          "price": 112.95,
+          "pct_to_target": 42.3,
+          "price": 113.19,
           "reached_target": false
         }
       ],
@@ -1999,8 +2005,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -68.2,
-          "price": 573.76,
+          "pct_to_target": -69.1,
+          "price": 574.32,
           "reached_target": false
         }
       ],
@@ -2074,8 +2080,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -49.2,
-          "price": 161.55,
+          "pct_to_target": -51.5,
+          "price": 161.89,
           "reached_target": false
         }
       ],
@@ -2149,8 +2155,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -83.8,
-          "price": 717.99,
+          "pct_to_target": -83.9,
+          "price": 718.05,
           "reached_target": false
         }
       ],
@@ -2224,8 +2230,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -66.8,
-          "price": 12.48,
+          "pct_to_target": -69.7,
+          "price": 12.52,
           "reached_target": false
         }
       ],
@@ -2299,8 +2305,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -24.5,
-          "price": 93.26,
+          "pct_to_target": -22.4,
+          "price": 93.1,
           "reached_target": false
         }
       ],
@@ -2374,8 +2380,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.6,
-          "price": 345.3,
+          "pct_to_target": -7.8,
+          "price": 344.11,
           "reached_target": false
         }
       ],
@@ -2449,8 +2455,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -3.4,
-          "price": 92.62,
+          "pct_to_target": -7.7,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -2524,8 +2530,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 13.8,
-          "price": 79.19,
+          "pct_to_target": 14.1,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -2599,8 +2605,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -70.1,
-          "price": 289.14,
+          "pct_to_target": -72.8,
+          "price": 289.92,
           "reached_target": false
         }
       ],
@@ -2674,8 +2680,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -27.9,
-          "price": 104.78,
+          "pct_to_target": -27.1,
+          "price": 104.72,
           "reached_target": false
         }
       ],
@@ -2749,8 +2755,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -74.7,
-          "price": 391.92,
+          "pct_to_target": -75.1,
+          "price": 392.16,
           "reached_target": false
         }
       ],
@@ -2824,8 +2830,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -33.4,
-          "price": 289.8,
+          "pct_to_target": -38.4,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -2899,8 +2905,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -9.5,
-          "price": 161.24,
+          "pct_to_target": -8.0,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -2974,8 +2980,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 47.6,
-          "price": 32.4,
+          "pct_to_target": 41.6,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -3049,8 +3055,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -60.3,
-          "price": 94.57,
+          "pct_to_target": -62.8,
+          "price": 94.75,
           "reached_target": false
         }
       ],
@@ -3124,8 +3130,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 5.0,
-          "price": 299.49,
+          "pct_to_target": 1.1,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -3199,8 +3205,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -75.5,
-          "price": 208.39,
+          "pct_to_target": -74.7,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -3274,8 +3280,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -28.2,
-          "price": 304.39,
+          "pct_to_target": -33.3,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -3349,8 +3355,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -17.1,
-          "price": 56.62,
+          "pct_to_target": -19.3,
+          "price": 56.87,
           "reached_target": false
         }
       ],
@@ -3424,8 +3430,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -21.3,
-          "price": 307.33,
+          "pct_to_target": -22.1,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -3499,8 +3505,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -19.6,
-          "price": 182.2,
+          "pct_to_target": -21.4,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -3574,8 +3580,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -26.2,
-          "price": 75.75,
+          "pct_to_target": -28.6,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -3649,8 +3655,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 4.4,
-          "price": 43.51,
+          "pct_to_target": -0.9,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -3724,8 +3730,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -55.9,
-          "price": 82.75,
+          "pct_to_target": -61.7,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -3799,8 +3805,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -73.1,
-          "price": 168.32,
+          "pct_to_target": -78.4,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -3874,8 +3880,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -63.8,
-          "price": 158.88,
+          "pct_to_target": -61.7,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -3949,8 +3955,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -50.3,
-          "price": 470.78,
+          "pct_to_target": -55.1,
+          "price": 475.64,
           "reached_target": false
         }
       ],
@@ -4024,8 +4030,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -35.6,
-          "price": 46.44,
+          "pct_to_target": -38.7,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -4099,8 +4105,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -24.8,
-          "price": 109.94,
+          "pct_to_target": -30.2,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -4174,8 +4180,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -26.9,
-          "price": 811.54,
+          "pct_to_target": -26.8,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -4249,8 +4255,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -34.4,
-          "price": 166.85,
+          "pct_to_target": -37.6,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -4324,8 +4330,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -37.6,
-          "price": 456.95,
+          "pct_to_target": -41.9,
+          "price": 458.91,
           "reached_target": false
         }
       ],
@@ -4399,8 +4405,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -62.7,
-          "price": 138.71,
+          "pct_to_target": -69.4,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -4474,8 +4480,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -28.2,
-          "price": 161.91,
+          "pct_to_target": -27.6,
+          "price": 161.79,
           "reached_target": false
         }
       ],
@@ -4549,8 +4555,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -42.5,
-          "price": 78.19,
+          "pct_to_target": -44.2,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -4624,8 +4630,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 12.1,
-          "price": 204.72,
+          "pct_to_target": 7.6,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -4699,8 +4705,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 39.8,
-          "price": 154.5,
+          "pct_to_target": 39.0,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -4774,8 +4780,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -16.6,
-          "price": 90.0,
+          "pct_to_target": -21.4,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -4849,8 +4855,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -28.4,
-          "price": 135.23,
+          "pct_to_target": -27.3,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -4924,8 +4930,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -116.8,
-          "price": 117.38,
+          "pct_to_target": -120.7,
+          "price": 118.06,
           "reached_target": false
         }
       ],
@@ -4999,8 +5005,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -1.1,
-          "price": 52.53,
+          "pct_to_target": -5.6,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -5074,8 +5080,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 5.8,
-          "price": 168.82,
+          "pct_to_target": -1.4,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -5149,8 +5155,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -17.8,
-          "price": 26.11,
+          "pct_to_target": -13.1,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -5218,8 +5224,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 80.9,
-          "price": 200.08,
+          "pct_to_target": 85.8,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -5287,8 +5293,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 47.1,
-          "price": 387.56,
+          "pct_to_target": 49.7,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -5356,8 +5362,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 13.6,
-          "price": 280.23,
+          "pct_to_target": 15.2,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -5425,8 +5431,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.3,
-          "price": 206.14,
+          "pct_to_target": 10.1,
+          "price": 206.84,
           "reached_target": false
         }
       ],
@@ -5494,8 +5500,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.7,
-          "price": 26.68,
+          "pct_to_target": 10.0,
+          "price": 26.93,
           "reached_target": false
         }
       ],
@@ -5563,8 +5569,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 25.0,
-          "price": 346.88,
+          "pct_to_target": 28.6,
+          "price": 347.91,
           "reached_target": false
         }
       ],
@@ -5632,8 +5638,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 91.8,
-          "price": 204.32,
+          "pct_to_target": 97.6,
+          "price": 205.75,
           "reached_target": false
         }
       ],
@@ -5701,8 +5707,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 48.1,
-          "price": 50.3,
+          "pct_to_target": 51.6,
+          "price": 50.41,
           "reached_target": false
         }
       ],
@@ -5770,8 +5776,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -22.9,
-          "price": 467.05,
+          "pct_to_target": -23.2,
+          "price": 466.96,
           "reached_target": false
         }
       ],
@@ -5839,8 +5845,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 22.2,
-          "price": 614.71,
+          "pct_to_target": 22.3,
+          "price": 614.74,
           "reached_target": false
         }
       ],
@@ -5908,8 +5914,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 19.6,
-          "price": 667.73,
+          "pct_to_target": 25.4,
+          "price": 669.88,
           "reached_target": false
         }
       ],
@@ -5977,8 +5983,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 9.6,
-          "price": 174.25,
+          "pct_to_target": 5.2,
+          "price": 173.94,
           "reached_target": false
         }
       ],
@@ -6042,6 +6048,12 @@
           "date": "2026-12-21",
           "pct_to_target": 3.8,
           "price": 432.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-22",
+          "pct_to_target": 29.4,
+          "price": 438.72,
           "reached_target": false
         }
       ],
@@ -6109,8 +6121,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.3,
-          "price": 131.95,
+          "pct_to_target": -8.6,
+          "price": 132.15,
           "reached_target": false
         }
       ],
@@ -6178,8 +6190,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 12.7,
-          "price": 377.93,
+          "pct_to_target": 14.7,
+          "price": 378.31,
           "reached_target": false
         }
       ],
@@ -6247,8 +6259,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 64.3,
-          "price": 732.34,
+          "pct_to_target": 63.9,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -6316,8 +6328,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 13.6,
-          "price": 229.1,
+          "pct_to_target": 13.7,
+          "price": 229.11,
           "reached_target": false
         }
       ],
@@ -6385,8 +6397,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 41.6,
-          "price": 129.49,
+          "pct_to_target": 49.7,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -6454,8 +6466,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -18.9,
-          "price": 1115.56,
+          "pct_to_target": -22.5,
+          "price": 1118.57,
           "reached_target": false
         }
       ],
@@ -6523,8 +6535,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.7,
-          "price": 629.2,
+          "pct_to_target": 1.4,
+          "price": 630.77,
           "reached_target": false
         }
       ],
@@ -6592,8 +6604,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 30.2,
-          "price": 254.7,
+          "pct_to_target": 31.7,
+          "price": 254.42,
           "reached_target": false
         }
       ],
@@ -6661,8 +6673,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -42.1,
-          "price": 289.8,
+          "pct_to_target": -47.3,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -6730,8 +6742,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -85.2,
-          "price": 135.57,
+          "pct_to_target": -82.0,
+          "price": 135.24,
           "reached_target": false
         }
       ],
@@ -6799,8 +6811,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -52.1,
-          "price": 573.76,
+          "pct_to_target": -53.0,
+          "price": 574.32,
           "reached_target": false
         }
       ],
@@ -6868,8 +6880,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.5,
-          "price": 138.71,
+          "pct_to_target": -2.7,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -6937,8 +6949,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.4,
-          "price": 94.57,
+          "pct_to_target": -48.9,
+          "price": 94.75,
           "reached_target": false
         }
       ],
@@ -7006,8 +7018,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -36.5,
-          "price": 470.78,
+          "pct_to_target": -41.8,
+          "price": 475.64,
           "reached_target": false
         }
       ],
@@ -7075,8 +7087,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 22.6,
-          "price": 299.49,
+          "pct_to_target": 18.8,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -7144,8 +7156,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -19.2,
-          "price": 56.62,
+          "pct_to_target": -21.5,
+          "price": 56.87,
           "reached_target": false
         }
       ],
@@ -7213,8 +7225,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.0,
-          "price": 90.0,
+          "pct_to_target": -9.7,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -7282,8 +7294,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 71.3,
-          "price": 32.4,
+          "pct_to_target": 65.3,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -7351,8 +7363,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -1.9,
-          "price": 182.2,
+          "pct_to_target": -3.8,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -7420,8 +7432,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -14.8,
-          "price": 345.3,
+          "pct_to_target": -10.6,
+          "price": 344.11,
           "reached_target": false
         }
       ],
@@ -7489,8 +7501,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 15.2,
-          "price": 79.19,
+          "pct_to_target": 15.5,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -7558,8 +7570,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -77.9,
-          "price": 208.39,
+          "pct_to_target": -77.2,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -7627,8 +7639,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 12.3,
-          "price": 43.51,
+          "pct_to_target": 6.7,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -7696,8 +7708,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -33.8,
-          "price": 304.39,
+          "pct_to_target": -38.9,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -7765,8 +7777,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -58.0,
-          "price": 289.14,
+          "pct_to_target": -60.8,
+          "price": 289.92,
           "reached_target": false
         }
       ],
@@ -7834,8 +7846,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -40.4,
-          "price": 82.75,
+          "pct_to_target": -46.3,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -7903,8 +7915,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -85.2,
-          "price": 117.38,
+          "pct_to_target": -89.2,
+          "price": 118.06,
           "reached_target": false
         }
       ],
@@ -7972,8 +7984,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -58.7,
-          "price": 168.32,
+          "pct_to_target": -64.0,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -8041,8 +8053,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.9,
-          "price": 391.92,
+          "pct_to_target": -47.3,
+          "price": 392.16,
           "reached_target": false
         }
       ],
@@ -8110,8 +8122,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -68.9,
-          "price": 158.88,
+          "pct_to_target": -66.7,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -8179,8 +8191,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 1.1,
-          "price": 75.75,
+          "pct_to_target": -1.3,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -8248,8 +8260,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -15.2,
-          "price": 56.19,
+          "pct_to_target": -12.9,
+          "price": 56.06,
           "reached_target": false
         }
       ],
@@ -8317,8 +8329,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -25.1,
-          "price": 811.54,
+          "pct_to_target": -25.0,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -8386,8 +8398,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -33.9,
-          "price": 161.91,
+          "pct_to_target": -33.4,
+          "price": 161.79,
           "reached_target": false
         }
       ],
@@ -8455,8 +8467,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -60.2,
-          "price": 161.24,
+          "pct_to_target": -58.8,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -8524,8 +8536,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -41.5,
-          "price": 46.44,
+          "pct_to_target": -44.4,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -8593,8 +8605,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -20.5,
-          "price": 109.94,
+          "pct_to_target": -25.8,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -8662,8 +8674,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 13.8,
-          "price": 168.82,
+          "pct_to_target": 6.6,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -8731,8 +8743,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 51.5,
-          "price": 154.5,
+          "pct_to_target": 50.7,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -8800,8 +8812,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.3,
-          "price": 26.11,
+          "pct_to_target": -5.4,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -8869,8 +8881,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -38.2,
-          "price": 307.33,
+          "pct_to_target": -39.0,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -8938,8 +8950,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -31.4,
-          "price": 166.85,
+          "pct_to_target": -34.6,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -9007,8 +9019,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -45.4,
-          "price": 456.95,
+          "pct_to_target": -49.8,
+          "price": 458.91,
           "reached_target": false
         }
       ],
@@ -9076,8 +9088,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 18.2,
-          "price": 204.72,
+          "pct_to_target": 13.8,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -9145,8 +9157,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -4.1,
-          "price": 52.53,
+          "pct_to_target": -8.4,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -9214,8 +9226,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.0,
-          "price": 78.19,
+          "pct_to_target": -47.7,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -9283,8 +9295,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -28.8,
-          "price": 135.23,
+          "pct_to_target": -27.6,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -9352,8 +9364,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.7,
-          "price": 174.12,
+          "pct_to_target": -5.3,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -9421,8 +9433,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -32.1,
-          "price": 161.55,
+          "pct_to_target": -34.5,
+          "price": 161.89,
           "reached_target": false
         }
       ],
@@ -9490,8 +9502,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 4.4,
-          "price": 136.87,
+          "pct_to_target": 10.7,
+          "price": 136.19,
           "reached_target": false
         }
       ],
@@ -9559,8 +9571,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 4.6,
-          "price": 92.62,
+          "pct_to_target": 0.2,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -9628,8 +9640,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -66.5,
-          "price": 63.35,
+          "pct_to_target": -64.1,
+          "price": 63.2,
           "reached_target": false
         }
       ],
@@ -9696,8 +9708,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -68.1,
-          "price": 12.48,
+          "pct_to_target": -71.0,
+          "price": 12.52,
           "reached_target": false
         }
       ],
@@ -9752,8 +9764,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 38.1,
-          "price": 200.08,
+          "pct_to_target": 43.1,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -9807,8 +9819,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 39.5,
-          "price": 280.23,
+          "pct_to_target": 41.1,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -9862,8 +9874,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 70.6,
-          "price": 732.34,
+          "pct_to_target": 70.2,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -9917,8 +9929,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 90.8,
-          "price": 204.32,
+          "pct_to_target": 96.9,
+          "price": 205.75,
           "reached_target": false
         }
       ],
@@ -9972,8 +9984,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 51.3,
-          "price": 387.56,
+          "pct_to_target": 53.9,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -10027,8 +10039,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 6.6,
-          "price": 174.12,
+          "pct_to_target": 12.5,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -10082,8 +10094,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 63.5,
-          "price": 129.49,
+          "pct_to_target": 71.2,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -10137,8 +10149,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -40.7,
-          "price": 1115.56,
+          "pct_to_target": -44.4,
+          "price": 1118.57,
           "reached_target": false
         }
       ],
@@ -10192,8 +10204,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -47.9,
-          "price": 573.76,
+          "pct_to_target": -48.8,
+          "price": 574.32,
           "reached_target": false
         }
       ],
@@ -10247,8 +10259,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -20.9,
-          "price": 95.49,
+          "pct_to_target": -14.5,
+          "price": 95.11,
           "reached_target": false
         }
       ],
@@ -10302,8 +10314,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -4.5,
-          "price": 93.35,
+          "pct_to_target": -3.0,
+          "price": 93.28,
           "reached_target": false
         }
       ],
@@ -10357,8 +10369,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 10.8,
-          "price": 1320.07,
+          "pct_to_target": 9.2,
+          "price": 1321.72,
           "reached_target": false
         }
       ],
@@ -10412,8 +10424,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -27.6,
-          "price": 136.87,
+          "pct_to_target": -20.4,
+          "price": 136.19,
           "reached_target": false
         }
       ],
@@ -10467,8 +10479,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -29.5,
-          "price": 55.22,
+          "pct_to_target": -37.0,
+          "price": 55.62,
           "reached_target": false
         }
       ],
@@ -10522,8 +10534,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -26.7,
-          "price": 221.94,
+          "pct_to_target": -23.7,
+          "price": 221.59,
           "reached_target": false
         }
       ],
@@ -10577,8 +10589,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -79.1,
-          "price": 341.6,
+          "pct_to_target": -78.8,
+          "price": 341.54,
           "reached_target": false
         }
       ],
@@ -10632,8 +10644,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.2,
-          "price": 220.16,
+          "pct_to_target": -8.5,
+          "price": 223.75,
           "reached_target": false
         }
       ],
@@ -10687,8 +10699,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -53.4,
-          "price": 1044.57,
+          "pct_to_target": -58.8,
+          "price": 1047.7,
           "reached_target": false
         }
       ],
@@ -10742,8 +10754,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -51.9,
-          "price": 161.57,
+          "pct_to_target": -51.4,
+          "price": 161.51,
           "reached_target": false
         }
       ],
@@ -10797,8 +10809,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -29.1,
-          "price": 56.62,
+          "pct_to_target": -31.6,
+          "price": 56.87,
           "reached_target": false
         }
       ],
@@ -10852,8 +10864,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -6.7,
-          "price": 254.7,
+          "pct_to_target": -5.2,
+          "price": 254.42,
           "reached_target": false
         }
       ],
@@ -10962,8 +10974,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -41.0,
-          "price": 122.53,
+          "pct_to_target": -46.4,
+          "price": 122.94,
           "reached_target": false
         }
       ],
@@ -11017,8 +11029,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -45.3,
-          "price": 153.24,
+          "pct_to_target": -42.7,
+          "price": 152.83,
           "reached_target": false
         }
       ],
@@ -11072,8 +11084,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -52.1,
-          "price": 391.92,
+          "pct_to_target": -52.5,
+          "price": 392.16,
           "reached_target": false
         }
       ],
@@ -11127,8 +11139,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -74.1,
-          "price": 229.1,
+          "pct_to_target": -74.2,
+          "price": 229.11,
           "reached_target": false
         }
       ],
@@ -11182,8 +11194,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -78.0,
-          "price": 23.86,
+          "pct_to_target": -82.6,
+          "price": 23.95,
           "reached_target": false
         }
       ],
@@ -11237,8 +11249,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.8,
-          "price": 289.8,
+          "pct_to_target": -52.6,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -11292,8 +11304,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -88.7,
-          "price": 12.48,
+          "pct_to_target": -91.6,
+          "price": 12.52,
           "reached_target": false
         }
       ],
@@ -11347,8 +11359,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -84.7,
-          "price": 289.14,
+          "pct_to_target": -87.6,
+          "price": 289.92,
           "reached_target": false
         }
       ],
@@ -11402,8 +11414,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -35.7,
-          "price": 182.2,
+          "pct_to_target": -37.5,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -11457,8 +11469,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -21.0,
-          "price": 161.91,
+          "pct_to_target": -20.5,
+          "price": 161.79,
           "reached_target": false
         }
       ],
@@ -11512,8 +11524,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -72.9,
-          "price": 94.57,
+          "pct_to_target": -75.5,
+          "price": 94.75,
           "reached_target": false
         }
       ],
@@ -11567,8 +11579,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.3,
-          "price": 629.2,
+          "pct_to_target": -49.2,
+          "price": 630.77,
           "reached_target": false
         }
       ],
@@ -11622,8 +11634,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -44.2,
-          "price": 126.29,
+          "pct_to_target": -55.3,
+          "price": 126.88,
           "reached_target": false
         }
       ],
@@ -11677,8 +11689,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.1,
-          "price": 329.65,
+          "pct_to_target": -8.7,
+          "price": 330.44,
           "reached_target": false
         }
       ],
@@ -11732,8 +11744,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -52.6,
-          "price": 502.64,
+          "pct_to_target": -52.3,
+          "price": 502.56,
           "reached_target": false
         }
       ],
@@ -11787,8 +11799,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -1.3,
-          "price": 215.72,
+          "pct_to_target": -7.0,
+          "price": 216.64,
           "reached_target": false
         }
       ],
@@ -11842,8 +11854,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.9,
-          "price": 92.62,
+          "pct_to_target": -51.6,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -11897,8 +11909,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -23.3,
-          "price": 345.3,
+          "pct_to_target": -19.0,
+          "price": 344.11,
           "reached_target": false
         }
       ],
@@ -11952,8 +11964,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -73.5,
-          "price": 161.24,
+          "pct_to_target": -72.0,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -12007,8 +12019,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -28.5,
-          "price": 811.54,
+          "pct_to_target": -28.4,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -12117,8 +12129,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -54.8,
-          "price": 82.75,
+          "pct_to_target": -60.7,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -12172,8 +12184,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -59.7,
-          "price": 104.78,
+          "pct_to_target": -58.9,
+          "price": 104.72,
           "reached_target": false
         }
       ],
@@ -12227,8 +12239,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -103.2,
-          "price": 168.32,
+          "pct_to_target": -108.4,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -12282,8 +12294,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -53.1,
-          "price": 284.69,
+          "pct_to_target": -53.7,
+          "price": 284.78,
           "reached_target": false
         }
       ],
@@ -12337,8 +12349,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -52.1,
-          "price": 75.75,
+          "pct_to_target": -54.5,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -12392,8 +12404,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -50.4,
-          "price": 299.49,
+          "pct_to_target": -54.2,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -12447,8 +12459,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -53.4,
-          "price": 46.44,
+          "pct_to_target": -56.5,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -12502,8 +12514,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -50.4,
-          "price": 109.94,
+          "pct_to_target": -55.9,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -12557,8 +12569,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -121.9,
-          "price": 135.57,
+          "pct_to_target": -118.5,
+          "price": 135.24,
           "reached_target": false
         }
       ],
@@ -12612,8 +12624,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -36.0,
-          "price": 79.19,
+          "pct_to_target": -35.7,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -12667,8 +12679,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -120.8,
-          "price": 208.39,
+          "pct_to_target": -120.0,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -12722,8 +12734,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -33.4,
-          "price": 43.51,
+          "pct_to_target": -38.8,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -12777,8 +12789,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -52.1,
-          "price": 304.39,
+          "pct_to_target": -57.3,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -12832,8 +12844,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -43.7,
-          "price": 166.85,
+          "pct_to_target": -47.2,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -12887,8 +12899,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -81.0,
-          "price": 456.95,
+          "pct_to_target": -85.5,
+          "price": 458.91,
           "reached_target": false
         }
       ],
@@ -12942,8 +12954,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 36.6,
-          "price": 32.4,
+          "pct_to_target": 29.8,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -12997,8 +13009,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -32.5,
-          "price": 138.71,
+          "pct_to_target": -38.8,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -13052,8 +13064,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -117.2,
-          "price": 158.88,
+          "pct_to_target": -115.2,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -13107,8 +13119,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -13.5,
-          "price": 204.72,
+          "pct_to_target": -18.0,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -13162,8 +13174,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.4,
-          "price": 56.19,
+          "pct_to_target": -44.1,
+          "price": 56.06,
           "reached_target": false
         }
       ],
@@ -13217,8 +13229,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -39.1,
-          "price": 168.82,
+          "pct_to_target": -46.9,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -13272,8 +13284,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 9.6,
-          "price": 154.5,
+          "pct_to_target": 8.8,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -13327,8 +13339,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -41.4,
-          "price": 26.11,
+          "pct_to_target": -36.3,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -13382,8 +13394,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -73.5,
-          "price": 307.33,
+          "pct_to_target": -74.4,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -13437,8 +13449,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -51.8,
-          "price": 90.0,
+          "pct_to_target": -56.6,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -13492,8 +13504,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -37.3,
-          "price": 26.26,
+          "pct_to_target": -37.7,
+          "price": 26.27,
           "reached_target": false
         }
       ],
@@ -13547,8 +13559,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -43.9,
-          "price": 52.53,
+          "pct_to_target": -48.4,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -13602,8 +13614,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -66.7,
-          "price": 78.19,
+          "pct_to_target": -68.5,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -13657,8 +13669,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -55.7,
-          "price": 135.23,
+          "pct_to_target": -54.3,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -13718,8 +13730,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 76.7,
-          "price": 200.08,
+          "pct_to_target": 81.9,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -13780,8 +13792,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 44.0,
-          "price": 280.23,
+          "pct_to_target": 45.6,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -13842,8 +13854,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 91.7,
-          "price": 732.34,
+          "pct_to_target": 91.4,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -13904,8 +13916,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 70.4,
-          "price": 387.56,
+          "pct_to_target": 73.0,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -13966,8 +13978,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 29.3,
-          "price": 131.95,
+          "pct_to_target": 32.0,
+          "price": 132.15,
           "reached_target": false
         }
       ],
@@ -14028,8 +14040,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.3,
-          "price": 174.12,
+          "pct_to_target": 7.7,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -14090,8 +14102,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 71.2,
-          "price": 377.93,
+          "pct_to_target": 73.1,
+          "price": 378.31,
           "reached_target": false
         }
       ],
@@ -14152,8 +14164,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 63.3,
-          "price": 346.88,
+          "pct_to_target": 67.0,
+          "price": 347.91,
           "reached_target": false
         }
       ],
@@ -14214,8 +14226,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 76.1,
-          "price": 129.49,
+          "pct_to_target": 83.9,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -14276,8 +14288,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 105.8,
-          "price": 204.32,
+          "pct_to_target": 111.6,
+          "price": 205.75,
           "reached_target": true
         }
       ],
@@ -14338,8 +14350,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -68.4,
-          "price": 341.6,
+          "pct_to_target": -68.1,
+          "price": 341.54,
           "reached_target": false
         }
       ],
@@ -14400,8 +14412,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -58.7,
-          "price": 1044.57,
+          "pct_to_target": -64.3,
+          "price": 1047.7,
           "reached_target": false
         }
       ],
@@ -14462,8 +14474,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -60.8,
-          "price": 161.57,
+          "pct_to_target": -60.4,
+          "price": 161.51,
           "reached_target": false
         }
       ],
@@ -14524,8 +14536,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -77.1,
-          "price": 63.35,
+          "pct_to_target": -74.6,
+          "price": 63.2,
           "reached_target": false
         }
       ],
@@ -14586,8 +14598,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -39.8,
-          "price": 55.22,
+          "pct_to_target": -47.1,
+          "price": 55.62,
           "reached_target": false
         }
       ],
@@ -14648,8 +14660,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 5.4,
-          "price": 254.7,
+          "pct_to_target": 6.9,
+          "price": 254.42,
           "reached_target": false
         }
       ],
@@ -14710,8 +14722,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -72.4,
-          "price": 573.76,
+          "pct_to_target": -73.3,
+          "price": 574.32,
           "reached_target": false
         }
       ],
@@ -14772,8 +14784,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -62.7,
-          "price": 229.1,
+          "pct_to_target": -62.8,
+          "price": 229.11,
           "reached_target": false
         }
       ],
@@ -14834,8 +14846,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -25.8,
-          "price": 629.2,
+          "pct_to_target": -28.2,
+          "price": 630.77,
           "reached_target": false
         }
       ],
@@ -14896,8 +14908,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -92.1,
-          "price": 12.48,
+          "pct_to_target": -95.0,
+          "price": 12.52,
           "reached_target": false
         }
       ],
@@ -14958,8 +14970,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -99.6,
-          "price": 89.13,
+          "pct_to_target": -101.7,
+          "price": 89.3,
           "reached_target": false
         }
       ],
@@ -15082,8 +15094,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -51.1,
-          "price": 502.64,
+          "pct_to_target": -50.8,
+          "price": 502.56,
           "reached_target": false
         }
       ],
@@ -15144,8 +15156,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -48.7,
-          "price": 117.38,
+          "pct_to_target": -52.3,
+          "price": 118.06,
           "reached_target": false
         }
       ],
@@ -15206,8 +15218,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.1,
-          "price": 182.2,
+          "pct_to_target": -14.0,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -15268,8 +15280,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -26.9,
-          "price": 92.62,
+          "pct_to_target": -31.5,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -15330,8 +15342,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -84.6,
-          "price": 23.86,
+          "pct_to_target": -89.2,
+          "price": 23.95,
           "reached_target": false
         }
       ],
@@ -15392,8 +15404,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -44.7,
-          "price": 391.92,
+          "pct_to_target": -45.1,
+          "price": 392.16,
           "reached_target": false
         }
       ],
@@ -15454,8 +15466,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -49.2,
-          "price": 56.62,
+          "pct_to_target": -51.6,
+          "price": 56.87,
           "reached_target": false
         }
       ],
@@ -15516,8 +15528,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 6.0,
-          "price": 215.72,
+          "pct_to_target": 0.6,
+          "price": 216.64,
           "reached_target": false
         }
       ],
@@ -15578,8 +15590,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -77.3,
-          "price": 94.57,
+          "pct_to_target": -79.7,
+          "price": 94.75,
           "reached_target": false
         }
       ],
@@ -15640,8 +15652,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -82.7,
-          "price": 289.8,
+          "pct_to_target": -88.2,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -15702,8 +15714,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -61.2,
-          "price": 470.78,
+          "pct_to_target": -66.6,
+          "price": 475.64,
           "reached_target": false
         }
       ],
@@ -15764,8 +15776,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -44.5,
-          "price": 299.49,
+          "pct_to_target": -48.1,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -15826,8 +15838,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -19.5,
-          "price": 79.19,
+          "pct_to_target": -19.2,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -15888,8 +15900,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -33.3,
-          "price": 43.51,
+          "pct_to_target": -38.7,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -15950,8 +15962,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -74.5,
-          "price": 82.75,
+          "pct_to_target": -80.5,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -16012,8 +16024,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -16.9,
-          "price": 138.71,
+          "pct_to_target": -23.2,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -16074,8 +16086,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 17.2,
-          "price": 26.26,
+          "pct_to_target": 16.7,
+          "price": 26.27,
           "reached_target": false
         }
       ],
@@ -16136,8 +16148,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -92.3,
-          "price": 168.32,
+          "pct_to_target": -97.6,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -16198,8 +16210,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -28.5,
-          "price": 345.3,
+          "pct_to_target": -24.0,
+          "price": 344.11,
           "reached_target": false
         }
       ],
@@ -16260,8 +16272,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -60.9,
-          "price": 75.75,
+          "pct_to_target": -63.3,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -16322,8 +16334,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -64.4,
-          "price": 1115.56,
+          "pct_to_target": -67.9,
+          "price": 1118.57,
           "reached_target": false
         }
       ],
@@ -16384,8 +16396,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -123.1,
-          "price": 135.57,
+          "pct_to_target": -119.8,
+          "price": 135.24,
           "reached_target": false
         }
       ],
@@ -16446,8 +16458,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -127.0,
-          "price": 208.39,
+          "pct_to_target": -126.3,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -16508,8 +16520,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -61.8,
-          "price": 304.39,
+          "pct_to_target": -66.9,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -16570,8 +16582,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -91.1,
-          "price": 289.14,
+          "pct_to_target": -93.8,
+          "price": 289.92,
           "reached_target": false
         }
       ],
@@ -16632,8 +16644,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -56.2,
-          "price": 811.54,
+          "pct_to_target": -56.1,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -16694,8 +16706,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 40.2,
-          "price": 32.4,
+          "pct_to_target": 33.9,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -16756,8 +16768,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -72.0,
-          "price": 161.24,
+          "pct_to_target": -70.6,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -16818,8 +16830,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -69.7,
-          "price": 46.44,
+          "pct_to_target": -72.7,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -16880,8 +16892,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -65.7,
-          "price": 166.85,
+          "pct_to_target": -69.0,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -16942,8 +16954,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -76.7,
-          "price": 456.95,
+          "pct_to_target": -81.1,
+          "price": 458.91,
           "reached_target": false
         }
       ],
@@ -17004,8 +17016,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -117.4,
-          "price": 158.88,
+          "pct_to_target": -115.4,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -17066,8 +17078,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -25.4,
-          "price": 204.72,
+          "pct_to_target": -29.9,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -17128,8 +17140,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -45.7,
-          "price": 56.19,
+          "pct_to_target": -43.4,
+          "price": 56.06,
           "reached_target": false
         }
       ],
@@ -17190,8 +17202,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -61.2,
-          "price": 109.94,
+          "pct_to_target": -66.5,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -17252,8 +17264,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -33.2,
-          "price": 168.82,
+          "pct_to_target": -40.4,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -17314,8 +17326,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 27.1,
-          "price": 154.5,
+          "pct_to_target": 26.3,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -17376,8 +17388,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -37.4,
-          "price": 26.11,
+          "pct_to_target": -32.5,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -17438,8 +17450,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -77.4,
-          "price": 307.33,
+          "pct_to_target": -78.2,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -17500,8 +17512,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -58.7,
-          "price": 90.0,
+          "pct_to_target": -63.3,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -17562,8 +17574,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -70.6,
-          "price": 161.91,
+          "pct_to_target": -70.1,
+          "price": 161.79,
           "reached_target": false
         }
       ],
@@ -17624,8 +17636,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -69.1,
-          "price": 135.23,
+          "pct_to_target": -67.8,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -17686,8 +17698,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -47.9,
-          "price": 52.53,
+          "pct_to_target": -52.2,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -17748,8 +17760,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -82.2,
-          "price": 78.19,
+          "pct_to_target": -83.9,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -17798,8 +17810,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 41.5,
-          "price": 200.08,
+          "pct_to_target": 46.4,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -17847,8 +17859,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 30.7,
-          "price": 280.23,
+          "pct_to_target": 32.4,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -17896,8 +17908,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 31.4,
-          "price": 732.34,
+          "pct_to_target": 31.0,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -17945,8 +17957,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 47.1,
-          "price": 204.32,
+          "pct_to_target": 53.2,
+          "price": 205.75,
           "reached_target": false
         }
       ],
@@ -17994,8 +18006,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -3.9,
-          "price": 174.12,
+          "pct_to_target": 2.0,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -18043,8 +18055,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -16.5,
-          "price": 117.38,
+          "pct_to_target": -13.0,
+          "price": 118.06,
           "reached_target": false
         }
       ],
@@ -18092,8 +18104,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.4,
-          "price": 387.56,
+          "pct_to_target": 5.9,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -18141,8 +18153,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 30.8,
-          "price": 129.49,
+          "pct_to_target": 38.2,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -18190,8 +18202,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -32.3,
-          "price": 470.78,
+          "pct_to_target": -27.2,
+          "price": 475.64,
           "reached_target": false
         }
       ],
@@ -18239,8 +18251,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.7,
-          "price": 289.8,
+          "pct_to_target": 8.5,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -18288,8 +18300,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -23.3,
-          "price": 288.25,
+          "pct_to_target": -22.9,
+          "price": 288.17,
           "reached_target": false
         }
       ],
@@ -18337,8 +18349,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -73.3,
-          "price": 582.41,
+          "pct_to_target": -80.3,
+          "price": 584.17,
           "reached_target": false
         }
       ],
@@ -18386,8 +18398,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -70.5,
-          "price": 89.13,
+          "pct_to_target": -72.6,
+          "price": 89.3,
           "reached_target": false
         }
       ],
@@ -18435,8 +18447,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 9.1,
-          "price": 811.54,
+          "pct_to_target": 9.2,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -18484,8 +18496,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.5,
-          "price": 1320.07,
+          "pct_to_target": 1.9,
+          "price": 1321.72,
           "reached_target": false
         }
       ],
@@ -18533,8 +18545,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -77.0,
-          "price": 614.71,
+          "pct_to_target": -77.1,
+          "price": 614.74,
           "reached_target": false
         }
       ],
@@ -18582,8 +18594,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 14.5,
-          "price": 93.26,
+          "pct_to_target": 16.9,
+          "price": 93.1,
           "reached_target": false
         }
       ],
@@ -18631,8 +18643,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 23.1,
-          "price": 161.91,
+          "pct_to_target": 23.7,
+          "price": 161.79,
           "reached_target": false
         }
       ],
@@ -18680,8 +18692,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -62.6,
-          "price": 341.6,
+          "pct_to_target": -62.3,
+          "price": 341.54,
           "reached_target": false
         }
       ],
@@ -18729,8 +18741,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -23.0,
-          "price": 95.49,
+          "pct_to_target": -16.6,
+          "price": 95.11,
           "reached_target": false
         }
       ],
@@ -18778,8 +18790,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -87.6,
-          "price": 135.57,
+          "pct_to_target": -84.3,
+          "price": 135.24,
           "reached_target": false
         }
       ],
@@ -18827,8 +18839,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -13.2,
-          "price": 93.35,
+          "pct_to_target": -11.7,
+          "price": 93.28,
           "reached_target": false
         }
       ],
@@ -18925,8 +18937,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -20.8,
-          "price": 55.22,
+          "pct_to_target": -28.6,
+          "price": 55.62,
           "reached_target": false
         }
       ],
@@ -18974,8 +18986,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -38.3,
-          "price": 104.78,
+          "pct_to_target": -37.6,
+          "price": 104.72,
           "reached_target": false
         }
       ],
@@ -19023,8 +19035,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.4,
-          "price": 221.94,
+          "pct_to_target": -5.6,
+          "price": 221.59,
           "reached_target": false
         }
       ],
@@ -19072,8 +19084,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -41.8,
-          "price": 122.53,
+          "pct_to_target": -47.2,
+          "price": 122.94,
           "reached_target": false
         }
       ],
@@ -19121,8 +19133,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -29.5,
-          "price": 153.24,
+          "pct_to_target": -26.9,
+          "price": 152.83,
           "reached_target": false
         }
       ],
@@ -19170,8 +19182,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -48.3,
-          "price": 1044.57,
+          "pct_to_target": -53.8,
+          "price": 1047.7,
           "reached_target": false
         }
       ],
@@ -19219,8 +19231,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -61.0,
-          "price": 161.57,
+          "pct_to_target": -60.5,
+          "price": 161.51,
           "reached_target": false
         }
       ],
@@ -19268,8 +19280,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -27.3,
-          "price": 391.92,
+          "pct_to_target": -27.8,
+          "price": 392.16,
           "reached_target": false
         }
       ],
@@ -19317,8 +19329,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 4.7,
-          "price": 345.3,
+          "pct_to_target": 8.9,
+          "price": 344.11,
           "reached_target": false
         }
       ],
@@ -19366,8 +19378,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -15.9,
-          "price": 220.16,
+          "pct_to_target": -26.0,
+          "price": 223.75,
           "reached_target": false
         }
       ],
@@ -19415,8 +19427,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -34.3,
-          "price": 1115.56,
+          "pct_to_target": -38.2,
+          "price": 1118.57,
           "reached_target": false
         }
       ],
@@ -19464,8 +19476,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -37.6,
-          "price": 289.14,
+          "pct_to_target": -40.4,
+          "price": 289.92,
           "reached_target": false
         }
       ],
@@ -19513,8 +19525,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -46.0,
-          "price": 229.1,
+          "pct_to_target": -46.1,
+          "price": 229.11,
           "reached_target": false
         }
       ],
@@ -19562,8 +19574,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -37.2,
-          "price": 94.57,
+          "pct_to_target": -39.6,
+          "price": 94.75,
           "reached_target": false
         }
       ],
@@ -19611,8 +19623,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -70.1,
-          "price": 12.48,
+          "pct_to_target": -73.0,
+          "price": 12.52,
           "reached_target": false
         }
       ],
@@ -19660,8 +19672,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 11.8,
-          "price": 135.23,
+          "pct_to_target": 13.1,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -19709,8 +19721,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -70.2,
-          "price": 23.86,
+          "pct_to_target": -74.9,
+          "price": 23.95,
           "reached_target": false
         }
       ],
@@ -19758,8 +19770,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -30.0,
-          "price": 629.2,
+          "pct_to_target": -33.0,
+          "price": 630.77,
           "reached_target": false
         }
       ],
@@ -19807,8 +19819,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -15.4,
-          "price": 304.39,
+          "pct_to_target": -20.3,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -19856,8 +19868,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -2.2,
-          "price": 299.49,
+          "pct_to_target": -5.8,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -19905,8 +19917,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -29.5,
-          "price": 126.29,
+          "pct_to_target": -40.4,
+          "price": 126.88,
           "reached_target": false
         }
       ],
@@ -19954,8 +19966,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -41.9,
-          "price": 502.64,
+          "pct_to_target": -41.6,
+          "price": 502.56,
           "reached_target": false
         }
       ],
@@ -20003,8 +20015,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -4.9,
-          "price": 215.72,
+          "pct_to_target": -10.6,
+          "price": 216.64,
           "reached_target": false
         }
       ],
@@ -20052,8 +20064,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 7.7,
-          "price": 166.85,
+          "pct_to_target": 4.3,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -20101,8 +20113,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -36.8,
-          "price": 456.95,
+          "pct_to_target": -41.2,
+          "price": 458.91,
           "reached_target": false
         }
       ],
@@ -20150,8 +20162,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -39.8,
-          "price": 82.75,
+          "pct_to_target": -45.7,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -20199,8 +20211,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 52.0,
-          "price": 32.4,
+          "pct_to_target": 45.1,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -20248,8 +20260,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -42.8,
-          "price": 284.69,
+          "pct_to_target": -43.3,
+          "price": 284.78,
           "reached_target": false
         }
       ],
@@ -20297,8 +20309,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -89.9,
-          "price": 158.88,
+          "pct_to_target": -87.8,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -20346,8 +20358,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -41.2,
-          "price": 75.75,
+          "pct_to_target": -43.6,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -20395,8 +20407,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -58.0,
-          "price": 161.24,
+          "pct_to_target": -56.5,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -20444,8 +20456,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.1,
-          "price": 46.44,
+          "pct_to_target": -14.0,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -20493,8 +20505,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -36.8,
-          "price": 56.19,
+          "pct_to_target": -34.6,
+          "price": 56.06,
           "reached_target": false
         }
       ],
@@ -20542,8 +20554,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -15.8,
-          "price": 109.94,
+          "pct_to_target": -21.2,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -20591,8 +20603,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -32.3,
-          "price": 79.19,
+          "pct_to_target": -32.0,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -20640,8 +20652,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -92.3,
-          "price": 208.39,
+          "pct_to_target": -91.5,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -20689,8 +20701,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -22.6,
-          "price": 43.51,
+          "pct_to_target": -27.9,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -20738,8 +20750,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.9,
-          "price": 329.65,
+          "pct_to_target": -9.4,
+          "price": 330.44,
           "reached_target": false
         }
       ],
@@ -20787,8 +20799,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -13.9,
-          "price": 254.7,
+          "pct_to_target": -12.3,
+          "price": 254.42,
           "reached_target": false
         }
       ],
@@ -20836,8 +20848,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -28.6,
-          "price": 307.33,
+          "pct_to_target": -29.4,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -20934,8 +20946,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -14.1,
-          "price": 90.0,
+          "pct_to_target": -18.8,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -20983,8 +20995,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -27.1,
-          "price": 138.71,
+          "pct_to_target": -33.3,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -21032,8 +21044,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -25.8,
-          "price": 182.2,
+          "pct_to_target": -27.6,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -21081,8 +21093,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -29.5,
-          "price": 92.62,
+          "pct_to_target": -34.1,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -21130,8 +21142,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -81.4,
-          "price": 168.32,
+          "pct_to_target": -86.5,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -21179,8 +21191,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -20.5,
-          "price": 78.19,
+          "pct_to_target": -22.2,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -21228,8 +21240,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.2,
-          "price": 204.72,
+          "pct_to_target": -14.8,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -21277,8 +21289,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.4,
-          "price": 168.82,
+          "pct_to_target": -4.2,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -21326,8 +21338,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 17.0,
-          "price": 154.5,
+          "pct_to_target": 16.2,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -21375,8 +21387,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -19.2,
-          "price": 26.26,
+          "pct_to_target": -19.7,
+          "price": 26.27,
           "reached_target": false
         }
       ],
@@ -21424,8 +21436,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.2,
-          "price": 52.53,
+          "pct_to_target": -16.7,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -21473,8 +21485,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.0,
-          "price": 26.11,
+          "pct_to_target": -6.0,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -21522,8 +21534,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 10.1,
-          "price": 717.99,
+          "pct_to_target": 10.2,
+          "price": 718.05,
           "reached_target": false
         }
       ],
@@ -21571,8 +21583,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 16.3,
-          "price": 236.95,
+          "pct_to_target": 19.2,
+          "price": 237.43,
           "reached_target": false
         }
       ],
@@ -21620,8 +21632,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 56.8,
-          "price": 50.3,
+          "pct_to_target": 60.2,
+          "price": 50.41,
           "reached_target": false
         }
       ],
@@ -21663,8 +21675,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 6.7,
-          "price": 280.23,
+          "pct_to_target": 8.3,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -21706,8 +21718,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 9.5,
-          "price": 717.99,
+          "pct_to_target": 9.6,
+          "price": 718.05,
           "reached_target": false
         }
       ],
@@ -21749,8 +21761,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 14.4,
-          "price": 200.08,
+          "pct_to_target": 19.4,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -21792,8 +21804,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 23.7,
-          "price": 732.34,
+          "pct_to_target": 23.3,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -21835,8 +21847,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 28.6,
-          "price": 50.3,
+          "pct_to_target": 32.0,
+          "price": 50.41,
           "reached_target": false
         }
       ],
@@ -21878,8 +21890,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -6.4,
-          "price": 129.49,
+          "pct_to_target": 0.5,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -21921,8 +21933,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -22.7,
-          "price": 467.05,
+          "pct_to_target": -23.0,
+          "price": 466.96,
           "reached_target": false
         }
       ],
@@ -21964,8 +21976,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.7,
-          "price": 117.38,
+          "pct_to_target": -9.1,
+          "price": 118.06,
           "reached_target": false
         }
       ],
@@ -22007,8 +22019,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -4.3,
-          "price": 387.56,
+          "pct_to_target": -1.8,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -22050,8 +22062,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.1,
-          "price": 204.32,
+          "pct_to_target": 8.7,
+          "price": 205.75,
           "reached_target": false
         }
       ],
@@ -22093,8 +22105,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -39.1,
-          "price": 174.12,
+          "pct_to_target": -33.4,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -22136,8 +22148,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.3,
-          "price": 26.68,
+          "pct_to_target": 11.9,
+          "price": 26.93,
           "reached_target": false
         }
       ],
@@ -22179,8 +22191,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 18.6,
-          "price": 236.95,
+          "pct_to_target": 21.4,
+          "price": 237.43,
           "reached_target": false
         }
       ],
@@ -22222,8 +22234,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -16.3,
-          "price": 289.8,
+          "pct_to_target": -10.8,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -22265,8 +22277,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -41.1,
-          "price": 470.78,
+          "pct_to_target": -36.2,
+          "price": 475.64,
           "reached_target": false
         }
       ],
@@ -22308,8 +22320,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 29.6,
-          "price": 272.01,
+          "pct_to_target": 33.4,
+          "price": 272.83,
           "reached_target": false
         }
       ],
@@ -22351,8 +22363,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 40.2,
-          "price": 23.86,
+          "pct_to_target": 44.7,
+          "price": 23.95,
           "reached_target": false
         }
       ],
@@ -22394,8 +22406,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -22.3,
-          "price": 341.6,
+          "pct_to_target": -22.0,
+          "price": 341.54,
           "reached_target": false
         }
       ],
@@ -22437,8 +22449,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -2.7,
-          "price": 1115.56,
+          "pct_to_target": -6.5,
+          "price": 1118.57,
           "reached_target": false
         }
       ],
@@ -22480,8 +22492,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -32.7,
-          "price": 582.41,
+          "pct_to_target": -39.3,
+          "price": 584.17,
           "reached_target": false
         }
       ],
@@ -22523,8 +22535,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -4.2,
-          "price": 95.49,
+          "pct_to_target": 2.2,
+          "price": 95.11,
           "reached_target": false
         }
       ],
@@ -22566,8 +22578,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -63.6,
-          "price": 135.57,
+          "pct_to_target": -60.2,
+          "price": 135.24,
           "reached_target": false
         }
       ],
@@ -22609,8 +22621,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.9,
-          "price": 1044.57,
+          "pct_to_target": -16.2,
+          "price": 1047.7,
           "reached_target": false
         }
       ],
@@ -22652,8 +22664,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -66.6,
-          "price": 208.39,
+          "pct_to_target": -65.8,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -22695,8 +22707,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 12.8,
-          "price": 329.65,
+          "pct_to_target": 9.2,
+          "price": 330.44,
           "reached_target": false
         }
       ],
@@ -22738,8 +22750,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 1.1,
-          "price": 93.35,
+          "pct_to_target": 2.6,
+          "price": 93.28,
           "reached_target": false
         }
       ],
@@ -22781,8 +22793,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -6.8,
-          "price": 1320.07,
+          "pct_to_target": -8.4,
+          "price": 1321.72,
           "reached_target": false
         }
       ],
@@ -22824,8 +22836,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 1.1,
-          "price": 93.26,
+          "pct_to_target": 3.5,
+          "price": 93.1,
           "reached_target": false
         }
       ],
@@ -22867,8 +22879,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 4.2,
-          "price": 76.18,
+          "pct_to_target": -0.2,
+          "price": 76.4,
           "reached_target": false
         }
       ],
@@ -22910,8 +22922,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.4,
-          "price": 55.22,
+          "pct_to_target": -7.5,
+          "price": 55.62,
           "reached_target": false
         }
       ],
@@ -22953,8 +22965,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 5.0,
-          "price": 104.78,
+          "pct_to_target": 5.7,
+          "price": 104.72,
           "reached_target": false
         }
       ],
@@ -22996,8 +23008,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 6.1,
-          "price": 221.94,
+          "pct_to_target": 8.9,
+          "price": 221.59,
           "reached_target": false
         }
       ],
@@ -23039,8 +23051,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 10.1,
-          "price": 345.3,
+          "pct_to_target": 14.2,
+          "price": 344.11,
           "reached_target": false
         }
       ],
@@ -23082,8 +23094,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 7.0,
-          "price": 220.16,
+          "pct_to_target": -2.7,
+          "price": 223.75,
           "reached_target": false
         }
       ],
@@ -23125,8 +23137,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.7,
-          "price": 126.29,
+          "pct_to_target": -23.9,
+          "price": 126.88,
           "reached_target": false
         }
       ],
@@ -23168,8 +23180,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -26.1,
-          "price": 289.14,
+          "pct_to_target": -29.2,
+          "price": 289.92,
           "reached_target": false
         }
       ],
@@ -23211,8 +23223,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 21.8,
-          "price": 811.54,
+          "pct_to_target": 21.9,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -23297,8 +23309,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -14.6,
-          "price": 284.69,
+          "pct_to_target": -15.1,
+          "price": 284.78,
           "reached_target": false
         }
       ],
@@ -23340,8 +23352,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -9.0,
-          "price": 122.53,
+          "pct_to_target": -14.6,
+          "price": 122.94,
           "reached_target": false
         }
       ],
@@ -23383,8 +23395,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -49.5,
-          "price": 161.57,
+          "pct_to_target": -49.0,
+          "price": 161.51,
           "reached_target": false
         }
       ],
@@ -23427,7 +23439,7 @@
         {
           "date": "2026-12-22",
           "pct_to_target": -13.9,
-          "price": 229.1,
+          "price": 229.11,
           "reached_target": false
         }
       ],
@@ -23469,8 +23481,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -1.4,
-          "price": 254.7,
+          "pct_to_target": 0.2,
+          "price": 254.42,
           "reached_target": false
         }
       ],
@@ -23512,8 +23524,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -6.3,
-          "price": 90.0,
+          "pct_to_target": -11.0,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -23555,8 +23567,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 20.0,
-          "price": 166.85,
+          "pct_to_target": 16.6,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -23598,8 +23610,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 7.8,
-          "price": 46.44,
+          "pct_to_target": 4.9,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -23641,8 +23653,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 12.1,
-          "price": 138.71,
+          "pct_to_target": 6.3,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -23684,8 +23696,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 15.5,
-          "price": 135.23,
+          "pct_to_target": 16.8,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -23727,8 +23739,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -34.9,
-          "price": 168.32,
+          "pct_to_target": -39.8,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -23770,8 +23782,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 19.6,
-          "price": 299.49,
+          "pct_to_target": 16.0,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -23813,8 +23825,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.9,
-          "price": 82.75,
+          "pct_to_target": -16.6,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -23856,8 +23868,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -3.2,
-          "price": 182.2,
+          "pct_to_target": -5.1,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -23899,8 +23911,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -51.5,
-          "price": 158.88,
+          "pct_to_target": -49.5,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -23942,8 +23954,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.8,
-          "price": 79.19,
+          "pct_to_target": -11.5,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -23985,8 +23997,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.5,
-          "price": 304.39,
+          "pct_to_target": -13.6,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -24028,8 +24040,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.8,
-          "price": 307.33,
+          "pct_to_target": -9.6,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -24114,8 +24126,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -27.8,
-          "price": 502.64,
+          "pct_to_target": -27.5,
+          "price": 502.56,
           "reached_target": false
         }
       ],
@@ -24157,8 +24169,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -19.8,
-          "price": 456.95,
+          "pct_to_target": -24.1,
+          "price": 458.91,
           "reached_target": false
         }
       ],
@@ -24200,8 +24212,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -18.2,
-          "price": 92.62,
+          "pct_to_target": -22.9,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -24243,8 +24255,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -25.9,
-          "price": 75.75,
+          "pct_to_target": -28.4,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -24286,8 +24298,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -36.1,
-          "price": 161.24,
+          "pct_to_target": -34.5,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -24329,8 +24341,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -22.5,
-          "price": 56.19,
+          "pct_to_target": -20.2,
+          "price": 56.06,
           "reached_target": false
         }
       ],
@@ -24372,8 +24384,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 6.9,
-          "price": 109.94,
+          "pct_to_target": 1.5,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -24415,8 +24427,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 9.4,
-          "price": 154.5,
+          "pct_to_target": 8.6,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -24458,8 +24470,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 11.9,
-          "price": 215.72,
+          "pct_to_target": 6.3,
+          "price": 216.64,
           "reached_target": false
         }
       ],
@@ -24501,8 +24513,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -19.4,
-          "price": 26.26,
+          "pct_to_target": -19.9,
+          "price": 26.27,
           "reached_target": false
         }
       ],
@@ -24544,8 +24556,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 5.0,
-          "price": 78.19,
+          "pct_to_target": 3.3,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -24587,8 +24599,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -9.9,
-          "price": 204.72,
+          "pct_to_target": -14.6,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -24630,8 +24642,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 18.3,
-          "price": 168.82,
+          "pct_to_target": 10.8,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -24673,8 +24685,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.0,
-          "price": 26.11,
+          "pct_to_target": -5.9,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -24716,8 +24728,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -7.0,
-          "price": 43.51,
+          "pct_to_target": -12.3,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -24759,8 +24771,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.1,
-          "price": 52.53,
+          "pct_to_target": -4.6,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -24802,8 +24814,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.1,
-          "price": 32.4,
+          "pct_to_target": -4.5,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -24845,8 +24857,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -14.7,
-          "price": 106.17,
+          "pct_to_target": -12.5,
+          "price": 105.98,
           "reached_target": false
         }
       ],
@@ -24888,8 +24900,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.0,
-          "price": 629.2,
+          "pct_to_target": -15.0,
+          "price": 630.77,
           "reached_target": false
         }
       ],
@@ -24931,8 +24943,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 6.7,
-          "price": 161.55,
+          "pct_to_target": 4.4,
+          "price": 161.89,
           "reached_target": false
         }
       ],
@@ -24974,8 +24986,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -24.8,
-          "price": 94.57,
+          "pct_to_target": -27.2,
+          "price": 94.75,
           "reached_target": false
         }
       ],
@@ -25011,8 +25023,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -3.4,
-          "price": 280.23,
+          "pct_to_target": -1.9,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -25048,8 +25060,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 12.7,
-          "price": 732.34,
+          "pct_to_target": 12.3,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -25085,8 +25097,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.8,
-          "price": 717.99,
+          "pct_to_target": -5.7,
+          "price": 718.05,
           "reached_target": false
         }
       ],
@@ -25122,8 +25134,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 9.0,
-          "price": 200.08,
+          "pct_to_target": 14.2,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -25159,8 +25171,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -24.3,
-          "price": 89.13,
+          "pct_to_target": -22.5,
+          "price": 89.3,
           "reached_target": false
         }
       ],
@@ -25196,8 +25208,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 4.7,
-          "price": 63.35,
+          "pct_to_target": 2.1,
+          "price": 63.2,
           "reached_target": false
         }
       ],
@@ -25233,8 +25245,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 16.6,
-          "price": 23.86,
+          "pct_to_target": 21.3,
+          "price": 23.95,
           "reached_target": false
         }
       ],
@@ -25270,8 +25282,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -9.1,
-          "price": 236.95,
+          "pct_to_target": -6.3,
+          "price": 237.43,
           "reached_target": false
         }
       ],
@@ -25307,8 +25319,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -23.0,
-          "price": 387.56,
+          "pct_to_target": -20.4,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -25344,8 +25356,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.2,
-          "price": 129.49,
+          "pct_to_target": -5.3,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -25381,8 +25393,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.3,
-          "price": 204.32,
+          "pct_to_target": -5.4,
+          "price": 205.75,
           "reached_target": false
         }
       ],
@@ -25418,8 +25430,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.7,
-          "price": 50.3,
+          "pct_to_target": 7.1,
+          "price": 50.41,
           "reached_target": false
         }
       ],
@@ -25455,8 +25467,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -2.7,
-          "price": 174.12,
+          "pct_to_target": 2.6,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -25492,8 +25504,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.2,
-          "price": 346.88,
+          "pct_to_target": -4.6,
+          "price": 347.91,
           "reached_target": false
         }
       ],
@@ -25529,8 +25541,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -18.7,
-          "price": 117.38,
+          "pct_to_target": -15.2,
+          "price": 118.06,
           "reached_target": false
         }
       ],
@@ -25566,8 +25578,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -36.3,
-          "price": 470.78,
+          "pct_to_target": -31.1,
+          "price": 475.64,
           "reached_target": false
         }
       ],
@@ -25603,8 +25615,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 11.5,
-          "price": 272.01,
+          "pct_to_target": 15.5,
+          "price": 272.83,
           "reached_target": false
         }
       ],
@@ -25640,8 +25652,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 14.3,
-          "price": 377.93,
+          "pct_to_target": 16.1,
+          "price": 378.31,
           "reached_target": false
         }
       ],
@@ -25677,8 +25689,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -25.1,
-          "price": 289.8,
+          "pct_to_target": -19.5,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -25710,6 +25722,12 @@
           "date": "2026-12-21",
           "pct_to_target": 0.0,
           "price": 432.7,
+          "reached_target": false
+        },
+        {
+          "date": "2026-12-22",
+          "pct_to_target": 25.2,
+          "price": 438.72,
           "reached_target": false
         }
       ],
@@ -25745,8 +25763,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 15.3,
-          "price": 26.68,
+          "pct_to_target": 23.9,
+          "price": 26.93,
           "reached_target": false
         }
       ],
@@ -25782,8 +25800,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 5.7,
-          "price": 206.14,
+          "pct_to_target": 11.2,
+          "price": 206.84,
           "reached_target": false
         }
       ],
@@ -25819,8 +25837,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -1.1,
-          "price": 12.48,
+          "pct_to_target": 1.5,
+          "price": 12.52,
           "reached_target": false
         }
       ],
@@ -25856,8 +25874,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.0,
-          "price": 341.6,
+          "pct_to_target": 2.3,
+          "price": 341.54,
           "reached_target": false
         }
       ],
@@ -25893,8 +25911,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.2,
-          "price": 153.24,
+          "pct_to_target": -9.7,
+          "price": 152.83,
           "reached_target": false
         }
       ],
@@ -25930,8 +25948,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.8,
-          "price": 289.14,
+          "pct_to_target": 0.9,
+          "price": 289.92,
           "reached_target": false
         }
       ],
@@ -25967,8 +25985,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 24.7,
-          "price": 56.62,
+          "pct_to_target": 22.3,
+          "price": 56.87,
           "reached_target": false
         }
       ],
@@ -26004,8 +26022,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.6,
-          "price": 614.71,
+          "pct_to_target": -11.7,
+          "price": 614.74,
           "reached_target": false
         }
       ],
@@ -26041,8 +26059,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -23.6,
-          "price": 667.73,
+          "pct_to_target": -29.4,
+          "price": 669.88,
           "reached_target": false
         }
       ],
@@ -26078,8 +26096,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.3,
-          "price": 136.87,
+          "pct_to_target": -1.2,
+          "price": 136.19,
           "reached_target": false
         }
       ],
@@ -26115,8 +26133,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.2,
-          "price": 288.25,
+          "pct_to_target": -4.8,
+          "price": 288.17,
           "reached_target": false
         }
       ],
@@ -26152,8 +26170,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -4.0,
-          "price": 220.16,
+          "pct_to_target": -14.0,
+          "price": 223.75,
           "reached_target": false
         }
       ],
@@ -26189,8 +26207,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.8,
-          "price": 1115.56,
+          "pct_to_target": -1.0,
+          "price": 1118.57,
           "reached_target": false
         }
       ],
@@ -26226,8 +26244,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -16.6,
-          "price": 95.49,
+          "pct_to_target": -10.0,
+          "price": 95.11,
           "reached_target": false
         }
       ],
@@ -26263,8 +26281,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -32.7,
-          "price": 135.57,
+          "pct_to_target": -29.3,
+          "price": 135.24,
           "reached_target": false
         }
       ],
@@ -26300,8 +26318,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -31.8,
-          "price": 208.39,
+          "pct_to_target": -31.1,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -26337,8 +26355,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.7,
-          "price": 93.35,
+          "pct_to_target": -11.1,
+          "price": 93.28,
           "reached_target": false
         }
       ],
@@ -26374,8 +26392,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.7,
-          "price": 1320.07,
+          "pct_to_target": -7.4,
+          "price": 1321.72,
           "reached_target": false
         }
       ],
@@ -26411,8 +26429,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -7.4,
-          "price": 76.18,
+          "pct_to_target": -11.7,
+          "price": 76.4,
           "reached_target": false
         }
       ],
@@ -26448,8 +26466,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -15.2,
-          "price": 174.25,
+          "pct_to_target": -11.3,
+          "price": 173.94,
           "reached_target": false
         }
       ],
@@ -26485,8 +26503,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 4.0,
-          "price": 55.22,
+          "pct_to_target": -3.9,
+          "price": 55.62,
           "reached_target": false
         }
       ],
@@ -26522,8 +26540,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 14.9,
-          "price": 161.91,
+          "pct_to_target": 15.5,
+          "price": 161.79,
           "reached_target": false
         }
       ],
@@ -26559,8 +26577,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -17.5,
-          "price": 104.78,
+          "pct_to_target": -16.8,
+          "price": 104.72,
           "reached_target": false
         }
       ],
@@ -26596,8 +26614,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -17.4,
-          "price": 582.41,
+          "pct_to_target": -23.9,
+          "price": 584.17,
           "reached_target": false
         }
       ],
@@ -26633,8 +26651,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -23.3,
-          "price": 1044.57,
+          "pct_to_target": -28.5,
+          "price": 1047.7,
           "reached_target": false
         }
       ],
@@ -26670,8 +26688,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.0,
-          "price": 126.29,
+          "pct_to_target": -23.0,
+          "price": 126.88,
           "reached_target": false
         }
       ],
@@ -26707,8 +26725,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -1.6,
-          "price": 254.7,
+          "pct_to_target": 0.1,
+          "price": 254.42,
           "reached_target": false
         }
       ],
@@ -26744,8 +26762,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -19.0,
-          "price": 221.94,
+          "pct_to_target": -16.2,
+          "price": 221.59,
           "reached_target": false
         }
       ],
@@ -26781,8 +26799,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -6.4,
-          "price": 160.25,
+          "pct_to_target": -8.7,
+          "price": 160.64,
           "reached_target": false
         }
       ],
@@ -26818,8 +26836,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.9,
-          "price": 284.69,
+          "pct_to_target": -12.4,
+          "price": 284.78,
           "reached_target": false
         }
       ],
@@ -26855,8 +26873,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -49.6,
-          "price": 161.57,
+          "pct_to_target": -49.1,
+          "price": 161.51,
           "reached_target": false
         }
       ],
@@ -26929,8 +26947,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 6.1,
-          "price": 90.0,
+          "pct_to_target": 1.4,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -26966,8 +26984,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 1.5,
-          "price": 168.32,
+          "pct_to_target": -3.2,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -27003,8 +27021,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -12.1,
-          "price": 122.53,
+          "pct_to_target": -17.8,
+          "price": 122.94,
           "reached_target": false
         }
       ],
@@ -27040,8 +27058,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 14.4,
-          "price": 811.54,
+          "pct_to_target": 14.5,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -27077,8 +27095,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.6,
-          "price": 182.2,
+          "pct_to_target": -13.5,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -27114,8 +27132,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 14.3,
-          "price": 46.44,
+          "pct_to_target": 11.3,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -27151,8 +27169,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 8.3,
-          "price": 109.94,
+          "pct_to_target": 2.6,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -27188,8 +27206,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.5,
-          "price": 93.26,
+          "pct_to_target": -6.0,
+          "price": 93.1,
           "reached_target": false
         }
       ],
@@ -27225,8 +27243,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 12.6,
-          "price": 166.85,
+          "pct_to_target": 9.0,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -27262,8 +27280,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 26.9,
-          "price": 135.23,
+          "pct_to_target": 28.2,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -27299,8 +27317,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.9,
-          "price": 78.19,
+          "pct_to_target": -0.8,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -27336,8 +27354,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 11.2,
-          "price": 168.82,
+          "pct_to_target": 3.6,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -27373,8 +27391,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -1.2,
-          "price": 79.19,
+          "pct_to_target": -0.9,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -27447,8 +27465,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.0,
-          "price": 502.64,
+          "pct_to_target": -7.7,
+          "price": 502.56,
           "reached_target": false
         }
       ],
@@ -27484,8 +27502,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -11.7,
-          "price": 92.62,
+          "pct_to_target": -16.4,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -27521,8 +27539,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -29.7,
-          "price": 158.88,
+          "pct_to_target": -27.6,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -27558,8 +27576,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.4,
-          "price": 161.24,
+          "pct_to_target": 1.1,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -27595,8 +27613,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -7.4,
-          "price": 56.19,
+          "pct_to_target": -5.2,
+          "price": 56.06,
           "reached_target": false
         }
       ],
@@ -27632,8 +27650,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.2,
-          "price": 329.65,
+          "pct_to_target": -14.0,
+          "price": 330.44,
           "reached_target": false
         }
       ],
@@ -27669,8 +27687,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -6.6,
-          "price": 307.33,
+          "pct_to_target": -7.4,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -27706,8 +27724,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.2,
-          "price": 215.72,
+          "pct_to_target": -5.8,
+          "price": 216.64,
           "reached_target": false
         }
       ],
@@ -27743,8 +27761,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.5,
-          "price": 82.75,
+          "pct_to_target": -16.2,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -27780,8 +27798,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -21.2,
-          "price": 138.71,
+          "pct_to_target": -27.0,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -27817,8 +27835,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -7.0,
-          "price": 26.26,
+          "pct_to_target": -7.5,
+          "price": 26.27,
           "reached_target": false
         }
       ],
@@ -27854,8 +27872,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -8.4,
-          "price": 204.72,
+          "pct_to_target": -13.1,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -27891,8 +27909,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -10.3,
-          "price": 75.75,
+          "pct_to_target": -12.8,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -27928,8 +27946,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.2,
-          "price": 299.49,
+          "pct_to_target": -3.3,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -27965,8 +27983,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.8,
-          "price": 304.39,
+          "pct_to_target": -11.2,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -28002,8 +28020,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.3,
-          "price": 32.4,
+          "pct_to_target": -6.7,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -28039,8 +28057,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 3.6,
-          "price": 154.5,
+          "pct_to_target": 2.8,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -28076,8 +28094,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.2,
-          "price": 26.11,
+          "pct_to_target": 4.9,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -28113,8 +28131,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": -5.8,
-          "price": 43.51,
+          "pct_to_target": -11.1,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -28150,8 +28168,8 @@
         },
         {
           "date": "2026-12-22",
-          "pct_to_target": 2.1,
-          "price": 52.53,
+          "pct_to_target": -2.5,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -28181,8 +28199,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 89.13,
+          "pct_to_target": 1.8,
+          "price": 89.3,
           "reached_target": false
         }
       ],
@@ -28212,8 +28230,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 280.23,
+          "pct_to_target": 1.5,
+          "price": 280.76,
           "reached_target": false
         }
       ],
@@ -28243,8 +28261,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 204.32,
+          "pct_to_target": 5.9,
+          "price": 205.75,
           "reached_target": false
         }
       ],
@@ -28274,8 +28292,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 272.01,
+          "pct_to_target": 4.1,
+          "price": 272.83,
           "reached_target": false
         }
       ],
@@ -28305,8 +28323,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 717.99,
+          "pct_to_target": 0.1,
+          "price": 718.05,
           "reached_target": false
         }
       ],
@@ -28336,8 +28354,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 732.34,
+          "pct_to_target": -0.4,
+          "price": 732.04,
           "reached_target": false
         }
       ],
@@ -28367,8 +28385,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 387.56,
+          "pct_to_target": 2.5,
+          "price": 388.94,
           "reached_target": false
         }
       ],
@@ -28398,8 +28416,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.4,
-          "price": 12.48,
+          "pct_to_target": 3.4,
+          "price": 12.52,
           "reached_target": false
         }
       ],
@@ -28429,8 +28447,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.1,
-          "price": 63.35,
+          "pct_to_target": -2.5,
+          "price": 63.2,
           "reached_target": false
         }
       ],
@@ -28460,8 +28478,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 200.08,
+          "pct_to_target": 5.1,
+          "price": 200.66,
           "reached_target": false
         }
       ],
@@ -28491,8 +28509,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 377.93,
+          "pct_to_target": 1.8,
+          "price": 378.31,
           "reached_target": false
         }
       ],
@@ -28522,8 +28540,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.3,
-          "price": 23.86,
+          "pct_to_target": 5.0,
+          "price": 23.95,
           "reached_target": false
         }
       ],
@@ -28553,8 +28571,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 50.3,
+          "pct_to_target": 3.5,
+          "price": 50.41,
           "reached_target": false
         }
       ],
@@ -28584,8 +28602,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 129.49,
+          "pct_to_target": 6.8,
+          "price": 130.62,
           "reached_target": false
         }
       ],
@@ -28615,8 +28633,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 346.88,
+          "pct_to_target": 3.6,
+          "price": 347.91,
           "reached_target": false
         }
       ],
@@ -28646,8 +28664,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 236.95,
+          "pct_to_target": 3.0,
+          "price": 237.43,
           "reached_target": false
         }
       ],
@@ -28677,8 +28695,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 391.92,
+          "pct_to_target": 0.4,
+          "price": 392.16,
           "reached_target": false
         }
       ],
@@ -28708,8 +28726,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 289.8,
+          "pct_to_target": 5.5,
+          "price": 291.86,
           "reached_target": false
         }
       ],
@@ -28739,8 +28757,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 174.12,
+          "pct_to_target": 5.4,
+          "price": 175.69,
           "reached_target": false
         }
       ],
@@ -28770,8 +28788,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.1,
-          "price": 26.68,
+          "pct_to_target": 8.5,
+          "price": 26.93,
           "reached_target": false
         }
       ],
@@ -28801,8 +28819,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.1,
-          "price": 94.57,
+          "pct_to_target": 2.6,
+          "price": 94.75,
           "reached_target": false
         }
       ],
@@ -28832,8 +28850,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 341.6,
+          "pct_to_target": 0.3,
+          "price": 341.54,
           "reached_target": false
         }
       ],
@@ -28863,8 +28881,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 1115.56,
+          "pct_to_target": -3.9,
+          "price": 1118.57,
           "reached_target": false
         }
       ],
@@ -28894,8 +28912,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 93.35,
+          "pct_to_target": 1.6,
+          "price": 93.28,
           "reached_target": false
         }
       ],
@@ -28925,8 +28943,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 184.54,
+          "pct_to_target": -2.5,
+          "price": 184.85,
           "reached_target": false
         }
       ],
@@ -28956,8 +28974,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 55.22,
+          "pct_to_target": -8.4,
+          "price": 55.62,
           "reached_target": false
         }
       ],
@@ -28987,8 +29005,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 161.91,
+          "pct_to_target": 0.5,
+          "price": 161.79,
           "reached_target": false
         }
       ],
@@ -29018,8 +29036,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.1,
-          "price": 104.78,
+          "pct_to_target": 0.8,
+          "price": 104.72,
           "reached_target": false
         }
       ],
@@ -29049,8 +29067,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.1,
-          "price": 136.87,
+          "pct_to_target": 7.6,
+          "price": 136.19,
           "reached_target": false
         }
       ],
@@ -29080,8 +29098,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 288.25,
+          "pct_to_target": 0.5,
+          "price": 288.17,
           "reached_target": false
         }
       ],
@@ -29111,8 +29129,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 220.16,
+          "pct_to_target": -10.1,
+          "price": 223.75,
           "reached_target": false
         }
       ],
@@ -29142,8 +29160,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 95.49,
+          "pct_to_target": 6.6,
+          "price": 95.11,
           "reached_target": false
         }
       ],
@@ -29173,8 +29191,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 135.57,
+          "pct_to_target": 3.2,
+          "price": 135.24,
           "reached_target": false
         }
       ],
@@ -29204,8 +29222,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 1044.57,
+          "pct_to_target": -5.2,
+          "price": 1047.7,
           "reached_target": false
         }
       ],
@@ -29235,8 +29253,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 208.39,
+          "pct_to_target": 0.8,
+          "price": 208.29,
           "reached_target": false
         }
       ],
@@ -29266,8 +29284,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 161.57,
+          "pct_to_target": 0.5,
+          "price": 161.51,
           "reached_target": false
         }
       ],
@@ -29297,8 +29315,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 56.62,
+          "pct_to_target": -2.4,
+          "price": 56.87,
           "reached_target": false
         }
       ],
@@ -29328,8 +29346,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 502.64,
+          "pct_to_target": 0.3,
+          "price": 502.56,
           "reached_target": false
         }
       ],
@@ -29359,8 +29377,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 174.25,
+          "pct_to_target": 4.0,
+          "price": 173.94,
           "reached_target": false
         }
       ],
@@ -29390,8 +29408,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 221.94,
+          "pct_to_target": 2.9,
+          "price": 221.59,
           "reached_target": false
         }
       ],
@@ -29421,8 +29439,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 160.25,
+          "pct_to_target": -2.5,
+          "price": 160.64,
           "reached_target": false
         }
       ],
@@ -29452,8 +29470,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 168.32,
+          "pct_to_target": -4.8,
+          "price": 169.04,
           "reached_target": false
         }
       ],
@@ -29483,8 +29501,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 122.53,
+          "pct_to_target": -5.8,
+          "price": 122.94,
           "reached_target": false
         }
       ],
@@ -29514,8 +29532,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 158.88,
+          "pct_to_target": 2.1,
+          "price": 158.67,
           "reached_target": false
         }
       ],
@@ -29545,8 +29563,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.1,
-          "price": 126.29,
+          "pct_to_target": -11.1,
+          "price": 126.88,
           "reached_target": false
         }
       ],
@@ -29576,8 +29594,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 329.65,
+          "pct_to_target": -4.0,
+          "price": 330.44,
           "reached_target": false
         }
       ],
@@ -29607,8 +29625,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 254.7,
+          "pct_to_target": 1.7,
+          "price": 254.42,
           "reached_target": false
         }
       ],
@@ -29638,8 +29656,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 1320.07,
+          "pct_to_target": -1.7,
+          "price": 1321.72,
           "reached_target": false
         }
       ],
@@ -29700,8 +29718,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 90.0,
+          "pct_to_target": -4.7,
+          "price": 90.37,
           "reached_target": false
         }
       ],
@@ -29731,8 +29749,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 135.23,
+          "pct_to_target": 1.3,
+          "price": 134.93,
           "reached_target": false
         }
       ],
@@ -29762,8 +29780,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 345.3,
+          "pct_to_target": 4.2,
+          "price": 344.11,
           "reached_target": false
         }
       ],
@@ -29793,8 +29811,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 284.69,
+          "pct_to_target": -0.5,
+          "price": 284.78,
           "reached_target": false
         }
       ],
@@ -29824,8 +29842,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 182.2,
+          "pct_to_target": -2.1,
+          "price": 182.46,
           "reached_target": false
         }
       ],
@@ -29855,8 +29873,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 161.24,
+          "pct_to_target": 1.6,
+          "price": 161.02,
           "reached_target": false
         }
       ],
@@ -29886,8 +29904,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 166.85,
+          "pct_to_target": -3.6,
+          "price": 167.29,
           "reached_target": false
         }
       ],
@@ -29917,8 +29935,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 811.54,
+          "pct_to_target": 0.1,
+          "price": 811.48,
           "reached_target": false
         }
       ],
@@ -29948,8 +29966,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 204.72,
+          "pct_to_target": -4.7,
+          "price": 205.89,
           "reached_target": false
         }
       ],
@@ -29979,8 +29997,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.2,
-          "price": 46.44,
+          "pct_to_target": -2.7,
+          "price": 46.53,
           "reached_target": false
         }
       ],
@@ -30010,8 +30028,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 307.33,
+          "pct_to_target": -0.8,
+          "price": 307.5,
           "reached_target": false
         }
       ],
@@ -30041,8 +30059,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.1,
-          "price": 78.19,
+          "pct_to_target": -1.8,
+          "price": 78.3,
           "reached_target": false
         }
       ],
@@ -30072,8 +30090,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 109.94,
+          "pct_to_target": -5.7,
+          "price": 110.43,
           "reached_target": false
         }
       ],
@@ -30103,8 +30121,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 168.82,
+          "pct_to_target": -8.0,
+          "price": 169.88,
           "reached_target": false
         }
       ],
@@ -30134,8 +30152,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.1,
-          "price": 138.71,
+          "pct_to_target": -5.6,
+          "price": 139.21,
           "reached_target": false
         }
       ],
@@ -30165,8 +30183,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.1,
-          "price": 75.75,
+          "pct_to_target": -2.6,
+          "price": 75.87,
           "reached_target": false
         }
       ],
@@ -30196,8 +30214,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 299.49,
+          "pct_to_target": -3.6,
+          "price": 300.29,
           "reached_target": false
         }
       ],
@@ -30227,8 +30245,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.1,
-          "price": 56.19,
+          "pct_to_target": 2.2,
+          "price": 56.06,
           "reached_target": false
         }
       ],
@@ -30258,8 +30276,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.0,
-          "price": 154.5,
+          "pct_to_target": -0.8,
+          "price": 154.69,
           "reached_target": false
         }
       ],
@@ -30289,8 +30307,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 79.19,
+          "pct_to_target": 0.3,
+          "price": 79.17,
           "reached_target": false
         }
       ],
@@ -30320,8 +30338,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 304.39,
+          "pct_to_target": -5.4,
+          "price": 305.6,
           "reached_target": false
         }
       ],
@@ -30382,8 +30400,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 215.72,
+          "pct_to_target": -5.7,
+          "price": 216.64,
           "reached_target": false
         }
       ],
@@ -30413,8 +30431,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.1,
-          "price": 82.75,
+          "pct_to_target": -6.1,
+          "price": 83.04,
           "reached_target": false
         }
       ],
@@ -30444,8 +30462,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 32.4,
+          "pct_to_target": -6.5,
+          "price": 32.62,
           "reached_target": false
         }
       ],
@@ -30475,8 +30493,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 26.26,
+          "pct_to_target": -0.5,
+          "price": 26.27,
           "reached_target": false
         }
       ],
@@ -30506,8 +30524,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.0,
-          "price": 92.62,
+          "pct_to_target": -4.9,
+          "price": 92.81,
           "reached_target": false
         }
       ],
@@ -30537,8 +30555,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.2,
-          "price": 26.11,
+          "pct_to_target": 5.1,
+          "price": 25.98,
           "reached_target": false
         }
       ],
@@ -30568,8 +30586,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": 0.2,
-          "price": 43.51,
+          "pct_to_target": -5.1,
+          "price": 43.62,
           "reached_target": false
         }
       ],
@@ -30599,8 +30617,8 @@
       "marks": [
         {
           "date": "2026-12-22",
-          "pct_to_target": -0.1,
-          "price": 52.53,
+          "pct_to_target": -4.9,
+          "price": 52.72,
           "reached_target": false
         }
       ],
@@ -30617,8 +30635,101 @@
       "stop_price": 55.12,
       "target_price": 48.65,
       "ticker": "USB"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 584.17,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-22",
+          "pct_to_target": -0.0,
+          "price": 584.17,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 3.25,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-22",
+      "spy_entry_price": 728.7,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 566.86,
+      "target_price": 610.14,
+      "ticker": "BRK-B"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 118.06,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-22",
+          "pct_to_target": -0.0,
+          "price": 118.06,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 3.25,
+      "signal": "STRONG BUY",
+      "signal_date": "2026-12-22",
+      "spy_entry_price": 728.7,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 105.24,
+      "target_price": 137.29,
+      "ticker": "ORCL"
+    },
+    {
+      "beat_spy_21d": null,
+      "beat_spy_5d": null,
+      "direction": "up",
+      "entry_price": 206.84,
+      "excess_21d_pct": null,
+      "excess_5d_pct": null,
+      "hit_21d": null,
+      "hit_5d": null,
+      "marks": [
+        {
+          "date": "2026-12-22",
+          "pct_to_target": -0.0,
+          "price": 206.84,
+          "reached_target": false
+        }
+      ],
+      "relative_hit_21d": null,
+      "relative_hit_5d": null,
+      "return_21d_pct": null,
+      "return_5d_pct": null,
+      "score": 2.75,
+      "signal": "ACCUMULATE",
+      "signal_date": "2026-12-22",
+      "spy_entry_price": 728.7,
+      "spy_return_21d_pct": null,
+      "spy_return_5d_pct": null,
+      "stop_price": 198.64,
+      "target_price": 219.14,
+      "ticker": "RTX"
     }
   ],
   "first_run": "2026-12-13T03:32:39.761135",
-  "last_run": "2026-12-22T19:59:02.650975+00:00"
+  "last_run": "2026-12-23T00:33:13.631127+00:00"
 }
