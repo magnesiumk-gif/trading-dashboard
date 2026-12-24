@@ -69,7 +69,13 @@
 
     var pf = (got.portfolio && typeof got.portfolio === 'object') ? got.portfolio : {};
     out.portfolio.totalValue = numOr(pf.totalValue, DEFAULTS.portfolio.totalValue);
-    out.portfolio.holdings = Array.isArray(pf.holdings) ? pf.holdings.filter(function (h) {
+    /* Older exports stored holdings as a {TICKER: weight} map; accept both
+       shapes instead of discarding the portfolio. */
+    var rawH = pf.holdings;
+    if (rawH && !Array.isArray(rawH) && typeof rawH === 'object') {
+      rawH = Object.keys(rawH).map(function (k) { return { ticker: k, weight: rawH[k] }; });
+    }
+    out.portfolio.holdings = Array.isArray(rawH) ? rawH.filter(function (h) {
       return h && typeof h === 'object' && !Array.isArray(h) && typeof h.ticker === 'string' && h.ticker;
     }).map(function (h) { return { ticker: h.ticker.toUpperCase(), weight: numOr(h.weight, 0) }; }) : [];
 
