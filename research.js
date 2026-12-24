@@ -29,6 +29,7 @@
   var state = loadState();
 
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  /* kept for backward compatibility with older imports */
   function merge(def, got) {
     var out = clone(def);
     if (!got || typeof got !== 'object') return out;
@@ -40,10 +41,75 @@
     Object.keys(got).forEach(function (k) { if (!(k in out)) out[k] = got[k]; });
     return out;
   }
+  function numOr(v, d) { var n = Number(v); return (v === null || v === undefined || v === '' || !isFinite(n)) ? d : n; }
+  function pickOne(v, allowed, d) { return allowed.indexOf(v) >= 0 ? v : d; }
+
+  /* Rebuild every input section from DEFAULTS, keeping only values of the
+     expected type. localStorage can hold an older schema, a hand-edited
+     import, or a value that is not an array where the UI expects one - each of
+     those used to throw inside a render function and blank the module. */
+  function repairState(got) {
+    var out = clone(DEFAULTS);
+    if (!got || typeof got !== 'object' || Array.isArray(got)) return out;
+    var sc = (got.screener && typeof got.screener === 'object') ? got.screener : {};
+    out.screener.risk = pickOne(sc.risk, ['low', 'moderate', 'high'], DEFAULTS.screener.risk);
+    out.screener.amount = numOr(sc.amount, DEFAULTS.screener.amount);
+    out.screener.horizon = pickOne(sc.horizon, ['y5', 'y10', 'y15'], DEFAULTS.screener.horizon);
+    out.screener.sectors = Array.isArray(sc.sectors) ? sc.sectors.filter(function (x) { return typeof x === 'string'; }) : [];
+    out.screener.ltBuy = !!sc.ltBuy;
+
+    var dc = (got.dcf && typeof got.dcf === 'object') ? got.dcf : {};
+    out.dcf.ticker = typeof dc.ticker === 'string' && dc.ticker ? dc.ticker : DEFAULTS.dcf.ticker;
+    out.dcf.growth = dc.growth === null || dc.growth === undefined ? null : numOr(dc.growth, null);
+    out.dcf.margin = dc.margin === null || dc.margin === undefined ? null : numOr(dc.margin, null);
+    out.dcf.wacc = dc.wacc === null || dc.wacc === undefined ? null : numOr(dc.wacc, null);
+    out.dcf.mode = pickOne(dc.mode, ['perpetuity', 'multiple'], DEFAULTS.dcf.mode);
+    out.dcf.terminalGrowth = numOr(dc.terminalGrowth, DEFAULTS.dcf.terminalGrowth);
+    out.dcf.terminalMultiple = numOr(dc.terminalMultiple, DEFAULTS.dcf.terminalMultiple);
+
+    var pf = (got.portfolio && typeof got.portfolio === 'object') ? got.portfolio : {};
+    out.portfolio.totalValue = numOr(pf.totalValue, DEFAULTS.portfolio.totalValue);
+    out.portfolio.holdings = Array.isArray(pf.holdings) ? pf.holdings.filter(function (h) {
+      return h && typeof h === 'object' && !Array.isArray(h) && typeof h.ticker === 'string' && h.ticker;
+    }).map(function (h) { return { ticker: h.ticker.toUpperCase(), weight: numOr(h.weight, 0) }; }) : [];
+
+    var ea = (got.earnings && typeof got.earnings === 'object') ? got.earnings : {};
+    out.earnings.ticker = typeof ea.ticker === 'string' && ea.ticker ? ea.ticker : null;
+
+    var bd = (got.builder && typeof got.builder === 'object') ? got.builder : {};
+    out.builder.age = numOr(bd.age, DEFAULTS.builder.age);
+    out.builder.income = numOr(bd.income, DEFAULTS.builder.income);
+    out.builder.savings = numOr(bd.savings, DEFAULTS.builder.savings);
+    out.builder.monthly = bd.monthly === null || bd.monthly === undefined ? null : numOr(bd.monthly, null);
+    out.builder.goal = typeof bd.goal === 'string' && bd.goal ? bd.goal : DEFAULTS.builder.goal;
+    out.builder.risk = pickOne(bd.risk, ['conservative', 'moderate', 'growth', 'aggressive'], DEFAULTS.builder.risk);
+    out.builder.account = typeof bd.account === 'string' && bd.account ? bd.account : DEFAULTS.builder.account;
+
+    var te = (got.technical && typeof got.technical === 'object') ? got.technical : {};
+    out.technical.ticker = typeof te.ticker === 'string' && te.ticker ? te.ticker : DEFAULTS.technical.ticker;
+    out.technical.entry = te.entry === null || te.entry === undefined ? null : numOr(te.entry, null);
+    out.technical.shares = te.shares === null || te.shares === undefined ? null : numOr(te.shares, null);
+
+    var dv = (got.dividends && typeof got.dividends === 'object') ? got.dividends : {};
+    out.dividends.amount = numOr(dv.amount, DEFAULTS.dividends.amount);
+    out.dividends.monthlyGoal = numOr(dv.monthlyGoal, DEFAULTS.dividends.monthlyGoal);
+    out.dividends.account = pickOne(dv.account, ['taxable', '401k', 'traditional-ira', 'roth-ira', 'hsa'], DEFAULTS.dividends.account);
+    out.dividends.bracket = numOr(dv.bracket, DEFAULTS.dividends.bracket);
+    out.dividends.picks = numOr(dv.picks, DEFAULTS.dividends.picks);
+
+    var se = (got.sectors && typeof got.sectors === 'object') ? got.sectors : {};
+    out.sectors.sector = typeof se.sector === 'string' && se.sector ? se.sector : DEFAULTS.sectors.sector;
+
+    var pa = (got.patterns && typeof got.patterns === 'object') ? got.patterns : {};
+    out.patterns.ticker = typeof pa.ticker === 'string' && pa.ticker ? pa.ticker : DEFAULTS.patterns.ticker;
+    out.patterns.lookback = pickOne(pa.lookback, ['1y', '3y', '5y', '10y', 'max'], DEFAULTS.patterns.lookback);
+
+    return out;
+  }
   function loadState() {
     try {
       var raw = localStorage.getItem(KEY);
-      if (raw) return merge(DEFAULTS, JSON.parse(raw));
+      if (raw) return repairState(JSON.parse(raw));
     } catch (e) {}
     return clone(DEFAULTS);
   }
@@ -59,12 +125,22 @@
   function toneClass(v, good, bad) { return v === null || v === undefined ? 'text-gray-400' : v >= good ? 'text-emerald-400' : v <= bad ? 'text-red-400' : 'text-gray-200'; }
 
   /* -------------------------------------------------- data loading */
+  function fetchOne(f, attempt) {
+    attempt = attempt || 0;
+    return fetch('data/research/' + f + '.json', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error(f + ' HTTP ' + r.status);
+      return r.json();
+    }).catch(function (err) {
+      /* A single flaky request (Pages CDN hiccup, offline blip) used to leave
+         the whole Research tab showing an error. Retry once before giving up. */
+      if (attempt < 1) return new Promise(function (res) { setTimeout(res, 500); }).then(function () { return fetchOne(f, attempt + 1); });
+      throw err;
+    });
+  }
+
   function fetchAll() {
     return Promise.all(FILES.map(function (f) {
-      return fetch('data/research/' + f + '.json', { cache: 'no-store' }).then(function (r) {
-        if (!r.ok) throw new Error(f + ' HTTP ' + r.status);
-        return r.json();
-      });
+      return fetchOne(f, 0);
     })).then(function (res) {
       S.data = {};
       FILES.forEach(function (f, i) { S.data[f] = res[i]; });
@@ -106,7 +182,7 @@
     var sectors = [];
     stocks.forEach(function (s) { if (s.sector && sectors.indexOf(s.sector) < 0) sectors.push(s.sector); });
     sectors.sort();
-    var pref = st.sectors || [];
+    var pref = Array.isArray(st.sectors) ? st.sectors : [];
     var riskMax = { low: 4, moderate: 6.5, high: 10 }[st.risk] || 10;
     var hzLabel = { y5: '5 years', y10: '10 years', y15: '15 years' };
     var ltBuy = !!st.ltBuy;
@@ -489,7 +565,7 @@
 
   function portCompute() {
     var ph = state.portfolio;
-    var holds = (ph.holdings || []).filter(function (h) { return h.ticker && h.weight > 0; });
+    var holds = (Array.isArray(ph.holdings) ? ph.holdings : []).filter(function (h) { return h && typeof h === 'object' && h.ticker && h.weight > 0; });
     var tw = holds.reduce(function (a, h) { return a + h.weight; }, 0);
     var hs = holds.map(function (h) { return { ticker: String(h.ticker).toUpperCase(), w: h.weight / (tw || 1) * 100 }; });
 
@@ -595,7 +671,7 @@
   function renderPortfolio(host) {
     var ph = state.portfolio;
     var pc = portCompute();
-    var holds = ph.holdings || [];
+    var holds = Array.isArray(ph.holdings) ? ph.holdings : [];
     var listHtml = holds.length ? holds.map(function (h, i) {
       return '<span class="inline-flex items-center gap-1 bg-[#0a0c0f] border border-[#262b33] rounded px-2 py-1 text-[11px]">' +
         '<span class="mono text-gray-200">' + esc_(h.ticker) + '</span><span class="mono text-gray-500">' + nf(h.weight, 1) + '%</span>' +
@@ -1452,7 +1528,13 @@
     if (!host) return;
     if (!S.loaded) {
       host.innerHTML = '<div class="card rounded-xl p-8 text-center text-sm text-gray-500">Loading research data…</div>';
-      if (!S.loading) S.loading = fetchAll().then(function () { S.loading = null; render(); }).catch(function (e) { S.loading = null; host.innerHTML = '<div class="card rounded-xl p-8 text-center text-sm text-red-400">Could not load research data: ' + esc_(e.message) + '</div>'; });
+      if (!S.loading) S.loading = fetchAll().then(function () { S.loading = null; render(); }).catch(function (e) {
+        S.loading = null;
+        host.innerHTML = '<div class="card rounded-xl p-8 text-center text-sm text-red-400">Could not load research data: ' + esc_(e.message) +
+          '<div class="mt-3"><button id="rl-retry" class="px-3 py-1.5 rounded-md text-[11px] font-medium bg-blue-600 border border-blue-500 text-white">Retry</button></div></div>';
+        var rt = document.getElementById('rl-retry');
+        if (rt) rt.onclick = function () { showModule(S.tab); };
+      });
       return;
     }
     render();
@@ -1469,7 +1551,15 @@
         var im = $('rl-import'); if (im) im.onclick = function () { importState(); };
       }
       var fn = RENDER[S.tab];
-      if (fn) fn(host);
+      if (!fn) return;
+      try {
+        fn(host);
+      } catch (e) {
+        /* One bad record should never blank the whole Research tab: show the
+           error in the module and keep the nav usable. */
+        host.innerHTML = '<div class="card rounded-xl p-8 text-center text-sm text-red-400">This module hit an error: ' + esc_(e && e.message ? e.message : e) +
+          '<div class="mt-2 text-[11px] text-gray-500">The other modules are still available. Export your inputs, then reset them if the problem repeats.</div></div>';
+      }
     }
   }
 
@@ -1492,7 +1582,7 @@
       rd.onload = function () {
         try {
           var parsed = JSON.parse(rd.result);
-          state = merge(DEFAULTS, parsed);
+          state = repairState(parsed);
           saveState();
           showModule(S.tab || 'screener');
         } catch (e) { alert('Could not read that JSON file.'); }
