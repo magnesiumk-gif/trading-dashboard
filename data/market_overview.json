@@ -36,14 +36,14 @@
     "counts": {
       "ACCUMULATE": 7,
       "AVOID": 18,
-      "NEUTRAL": 14,
+      "NEUTRAL": 13,
       "STRONG BUY": 18,
       "TRIM / SELL": 30,
-      "WATCH": 13
+      "WATCH": 14
     },
     "pct_above_sma50": 48.0
   },
-  "last_updated": "2026-12-24T19:35:05.053954+00:00",
+  "last_updated": "2026-12-24T23:51:00.482563+00:00",
   "regime": {
     "label": "RISK_ON",
     "rule_effect": "Standard rules. Full options set available.",

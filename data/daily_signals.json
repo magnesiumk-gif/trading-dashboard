@@ -1,6 +1,6 @@
 {
   "coverage": 100,
-  "last_updated": "2026-12-24T19:35:05.053954+00:00",
+  "last_updated": "2026-12-24T23:51:00.482563+00:00",
   "profiles": {
     "AAPL": {
       "ceo": "John Ternus",
@@ -1169,7 +1169,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.31,
+        "fcf_yield_pct": 2.29,
         "fundamental_score": 30.6,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -1182,22 +1182,22 @@
       "name": "General Motors Company",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stellantis-stock-down-71-buy-213246169.html",
+          "published": 1798147966,
+          "publisher": "24/7 Wall St.",
+          "title": "Stellantis Stock Is Down 71% This Year. Buy the Dip?"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-buy-hold-183200461.html",
+          "published": 1798137120,
+          "publisher": "Zacks",
+          "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-392-still-most-annoying-153926153.html",
           "published": 1798126766,
           "publisher": "24/7 Wall St.",
           "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-stock-paying-enough-135155718.html",
-          "published": 1798120315,
-          "publisher": "Trefis",
-          "title": "Is General Motors Stock Paying You Enough For The Swings?"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-company-gm-trending-130006987.html",
-          "published": 1798117206,
-          "publisher": "Zacks",
-          "title": "General Motors Company (GM) Is a Trending Stock: Facts to Know Before Betting on It"
         }
       ],
       "performance_1m": 11.36,
@@ -1374,8 +1374,8 @@
         "n": 42,
         "source": "historical"
       },
-      "atr": 3.97,
-      "atr_percent": 1.88,
+      "atr": 3.95,
+      "atr_percent": 1.87,
       "bollinger": {
         "lower": 195.4,
         "mid": 203.45,
@@ -1426,15 +1426,15 @@
         {
           "name": "Daily swing size",
           "points": 0.0,
-          "reason": "This stock typically moves 1.88% a day \u2014 a normal range, so no size reduction is needed.",
+          "reason": "This stock typically moves 1.87% a day \u2014 a normal range, so no size reduction is needed.",
           "threshold": "\u2264 5.0%",
-          "value": 1.88
+          "value": 1.87
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.64,
+        "fcf_yield_pct": 2.61,
         "fundamental_score": 55.2,
-        "margin_of_safety_pct": -77.0,
+        "margin_of_safety_pct": -77.3,
         "piotroski_max": 9,
         "piotroski_score": 9,
         "roic_pct": 8.29,
@@ -1444,6 +1444,12 @@
       "macd_histogram": 0.639,
       "name": "RTX Corporation",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/rtx-rtx-why-market-taking-201709307.html",
+          "published": 1798143429,
+          "publisher": "Simply Wall St.",
+          "title": "RTX (RTX), Why Is The Market Taking A Closer Look Today?"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-stock-down-26-2026-190236542.html",
           "published": 1798138956,
@@ -1455,12 +1461,6 @@
           "published": 1798135504,
           "publisher": "Trefis",
           "title": "What Did Howmet Do That RTX Stock Did Not?"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-stock-could-still-wrong-173504118.html",
-          "published": 1798133704,
-          "publisher": "Trefis",
-          "title": "Boeing Stock: What Could Still Go Wrong?"
         }
       ],
       "performance_1m": 8.22,
@@ -1619,8 +1619,8 @@
         "2026-12-23",
         "2026-12-24"
       ],
-      "stop_loss": 203.45,
-      "target": 223.28,
+      "stop_loss": 203.47,
+      "target": 223.24,
       "ticker": "RTX",
       "trend": "Strong Uptrend",
       "why": [
@@ -1695,9 +1695,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.34,
+        "fcf_yield_pct": 4.26,
         "fundamental_score": 61.8,
-        "margin_of_safety_pct": -52.2,
+        "margin_of_safety_pct": -53.0,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 11.75,
@@ -1707,6 +1707,12 @@
       "macd_histogram": 0.507,
       "name": "International Business Machines Corporation",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-beats-stock-market-214505906.html",
+          "published": 1798148705,
+          "publisher": "Zacks",
+          "title": "IBM (IBM) Beats Stock Market Upswing: What Investors Need to Know"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-recover-losing-half-180504752.html",
           "published": 1798135504,
@@ -1718,12 +1724,6 @@
           "published": 1798123500,
           "publisher": "Yahoo Finance",
           "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-track-rejoin-dogs-dow-132359100.html",
-          "published": 1798118639,
-          "publisher": "24/7 Wall St.",
-          "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?"
         }
       ],
       "performance_1m": 20.76,
@@ -1959,9 +1959,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.16,
+        "fcf_yield_pct": 3.12,
         "fundamental_score": 52.7,
-        "margin_of_safety_pct": -63.4,
+        "margin_of_safety_pct": -63.9,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 5.39,
@@ -2235,22 +2235,22 @@
       "name": "Mastercard Incorporated",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-stock-credit-card-225002491.html",
+          "published": 1798152602,
+          "publisher": "Motley Fool",
+          "title": "American Express Stock: Are Credit Card Delinquencies Rising?"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-surpasses-market-returns-214503455.html",
+          "published": 1798148703,
+          "publisher": "Zacks",
+          "title": "MasterCard (MA) Surpasses Market Returns: Some Facts Worth Knowing"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/100-000-qual-quality-etf-170006063.html",
           "published": 1798131606,
           "publisher": "Trefis",
           "title": "What $100,000 In QUAL Quality ETF Became Over 10 Years"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-sees-canadian-e-commerce-112600115.html",
-          "published": 1798111560,
-          "publisher": "Zacks",
-          "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
-          "published": 1798068080,
-          "publisher": "Insider Monkey",
-          "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027"
         }
       ],
       "performance_1m": 5.88,
@@ -2499,6 +2499,12 @@
       "name": "Palantir Technologies Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-hinges-contracts-not-194515946.html",
+          "published": 1798141515,
+          "publisher": "Trefis",
+          "title": "Palantir Stock Hinges On Contracts, Not Sales Growth"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-dumped-palantir-stock-182002367.html",
           "published": 1798136402,
           "publisher": "Motley Fool",
@@ -2509,12 +2515,6 @@
           "published": 1798133304,
           "publisher": "GuruFocus.com",
           "title": "Michael Burry Shorts Palantir Stock Again, Calls Its $500 Billion Value 'Laughable'"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html",
-          "published": 1798132285,
-          "publisher": "GuruFocus.com",
-          "title": "Two Stocks Make Nasdaq's 142% Rally Look Small"
         }
       ],
       "performance_1m": 29.15,
@@ -2749,9 +2749,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.36,
+        "fcf_yield_pct": 2.33,
         "fundamental_score": 38.7,
-        "margin_of_safety_pct": -75.5,
+        "margin_of_safety_pct": -75.8,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 8.46,
@@ -2761,6 +2761,12 @@
       "macd_histogram": 3.992,
       "name": "Thermo Fisher Scientific Inc.",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-scientific-tmo-index-191151833.html",
+          "published": 1798139511,
+          "publisher": "Simply Wall St.",
+          "title": "Thermo Fisher Scientific (TMO) Index Addition And Bioproduction Growth Put Fair Value Back In Focus"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/missed-thermo-fisher-scientific-tmo-180911183.html",
           "published": 1798135751,
@@ -2772,12 +2778,6 @@
           "published": 1798115402,
           "publisher": "Zacks",
           "title": "Here's How Much You'd Have If You Invested $1000 in Thermo Fisher Scientific a Decade Ago"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-scientific-tmo-stock-100835826.html",
-          "published": 1798106915,
-          "publisher": "Simply Wall St.",
-          "title": "Thermo Fisher Scientific (TMO) Stock Fair Value Edges Higher After Bullish Analyst Revisions"
         }
       ],
       "performance_1m": 4.69,
@@ -2955,7 +2955,7 @@
         "n": 42,
         "source": "historical"
       },
-      "atr": 7.35,
+      "atr": 7.34,
       "atr_percent": 1.64,
       "bollinger": {
         "lower": 416.66,
@@ -3026,6 +3026,12 @@
       "name": "Visa Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-stock-credit-card-225002491.html",
+          "published": 1798152602,
+          "publisher": "Motley Fool",
+          "title": "American Express Stock: Are Credit Card Delinquencies Rising?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-trending-stock-130008613.html",
           "published": 1798117208,
           "publisher": "Zacks",
@@ -3036,12 +3042,6 @@
           "published": 1798111560,
           "publisher": "Zacks",
           "title": "Visa Sees Canadian E-Commerce Growth Outpace U.S.: A Growth Catalyst?"
-        },
-        {
-          "link": "https://finance.yahoo.com/small-business/articles/ai-supposed-slow-hiring-visa-080000706.html",
-          "published": 1798099200,
-          "publisher": "Fortune",
-          "title": "AI was supposed to slow hiring. But Visa\u2019s heaviest AI users are spending 29 times more on employment and freelancers"
         }
       ],
       "performance_1m": 7.35,
@@ -3200,8 +3200,8 @@
         "2026-12-23",
         "2026-12-24"
       ],
-      "stop_loss": 432.71,
-      "target": 469.46,
+      "stop_loss": 432.72,
+      "target": 469.44,
       "ticker": "V",
       "trend": "Strong Uptrend",
       "why": [
@@ -3279,7 +3279,7 @@
       "fundamentals": {
         "fcf_yield_pct": 0.26,
         "fundamental_score": 52.0,
-        "margin_of_safety_pct": -76.2,
+        "margin_of_safety_pct": -76.4,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 16.5,
@@ -3289,6 +3289,12 @@
       "macd_histogram": 2.318,
       "name": "Amazon.com, Inc.",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/beloved-toy-retailers-comeback-draws-200000808.html",
+          "published": 1798142400,
+          "publisher": "TheStreet",
+          "title": "Beloved toy retailer's comeback draws cheers from billionaire twins"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/invest-1-000-amazon-stock-183902765.html",
           "published": 1798137542,
@@ -3300,12 +3306,6 @@
           "published": 1798133921,
           "publisher": "GuruFocus.com",
           "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/own-amazon-anthropic-stock-paid-173504386.html",
-          "published": 1798133704,
-          "publisher": "Trefis",
-          "title": "Own Amazon For Anthropic? Its Stock Has Paid Little"
         }
       ],
       "performance_1m": 8.69,
@@ -3541,9 +3541,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.98,
+        "fcf_yield_pct": 1.95,
         "fundamental_score": 70.1,
-        "margin_of_safety_pct": -66.2,
+        "margin_of_safety_pct": -66.7,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 23.79,
@@ -3804,9 +3804,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.47,
+        "fcf_yield_pct": 2.45,
         "fundamental_score": 90.7,
-        "margin_of_safety_pct": -34.4,
+        "margin_of_safety_pct": -34.9,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 22.2,
@@ -3816,6 +3816,12 @@
       "macd_histogram": 8.931,
       "name": "Meta Platforms, Inc.",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-stock-74-cents-record-210244563.html",
+          "published": 1798146164,
+          "publisher": "24/7 Wall St.",
+          "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
           "published": 1798136767,
@@ -3827,12 +3833,6 @@
           "published": 1798133924,
           "publisher": "GuruFocus.com",
           "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth"
-        },
-        {
-          "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html",
-          "published": 1798133908,
-          "publisher": "GuruFocus.com",
-          "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets"
         }
       ],
       "performance_1m": 24.93,
@@ -4068,9 +4068,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 20.04,
+        "fcf_yield_pct": 19.8,
         "fundamental_score": 53.1,
-        "margin_of_safety_pct": -11.5,
+        "margin_of_safety_pct": -12.6,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 11.76,
@@ -4080,6 +4080,12 @@
       "macd_histogram": 0.056,
       "name": "Comcast Corporation",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/too-buy-verizon-stock-200505381.html",
+          "published": 1798142705,
+          "publisher": "Trefis",
+          "title": "Is It Too Late To Buy Verizon Stock?"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/does-invescos-sphd-etf-really-165524229.html",
           "published": 1798131324,
@@ -4091,12 +4097,6 @@
           "published": 1798118280,
           "publisher": "24/7 Wall St.",
           "title": "Disney Just Raised Its Dividend 33% but Comcast Still Offers Retirees a Bigger Yield"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/could-seen-charter-stocks-run-130010971.html",
-          "published": 1798117210,
-          "publisher": "Trefis",
-          "title": "Could You Have Seen Charter Stock's Run Coming?"
         }
       ],
       "performance_1m": 7.8,
@@ -4331,9 +4331,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.59,
+        "fcf_yield_pct": 4.54,
         "fundamental_score": 64.8,
-        "margin_of_safety_pct": -53.2,
+        "margin_of_safety_pct": -53.7,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 7.74,
@@ -4594,9 +4594,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.06,
+        "fcf_yield_pct": 3.99,
         "fundamental_score": 61.6,
-        "margin_of_safety_pct": -93.4,
+        "margin_of_safety_pct": -93.5,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": null,
@@ -4857,9 +4857,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.46,
+        "fcf_yield_pct": 2.43,
         "fundamental_score": 68.5,
-        "margin_of_safety_pct": -66.5,
+        "margin_of_safety_pct": -66.9,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 18.15,
@@ -4869,6 +4869,12 @@
       "macd_histogram": 1.692,
       "name": "Cisco Systems, Inc.",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-rises-higher-214504806.html",
+          "published": 1798148704,
+          "publisher": "Zacks",
+          "title": "Cisco Systems (CSCO) Rises Higher Than Market: Key Facts"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-surged-73-2026-174739107.html",
           "published": 1798134459,
@@ -4880,12 +4886,6 @@
           "published": 1798133587,
           "publisher": "Stocktwits",
           "title": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam \u2014 FTNT, PANW Scale New Peaks"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/long-komp-etf-taken-recover-164505326.html",
-          "published": 1798130705,
-          "publisher": "Trefis",
-          "title": "How Long Has The KOMP ETF Taken To Recover?"
         }
       ],
       "performance_1m": 41.75,
@@ -5120,7 +5120,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 24.71,
+        "fcf_yield_pct": 24.49,
         "fundamental_score": 17.2,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -5133,22 +5133,22 @@
       "name": "Ford Motor Company",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-ford-motor-f-outpaced-214505144.html",
+          "published": 1798148705,
+          "publisher": "Zacks",
+          "title": "Why Ford Motor (F) Outpaced the Stock Market Today"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ford-f-stock-could-trade-210944244.html",
+          "published": 1798146584,
+          "publisher": "Simply Wall St.",
+          "title": "Ford (F) Stock Could Trade At A Premium As Import Ban Nears"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-gets-congressional-181031803.html",
           "published": 1798135831,
           "publisher": "Simply Wall St.",
           "title": "Ford Motor (F) Gets Congressional Cover, Is The Valuation Case Strong Enough?"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-ford-motor-warns-165123275.html",
-          "published": 1798131083,
-          "publisher": "MT Newswires",
-          "title": "Market Chatter: Ford Motor Warns Owners of Exhaust Fume Risks, Reverses Earlier Guidance"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/major-breakthrough-could-change-future-150405613.html",
-          "published": 1798124645,
-          "publisher": "24/7 Wall St.",
-          "title": "A Major Breakthrough Could Change the Future of Tesla Stock"
         }
       ],
       "performance_1m": 6.69,
@@ -5384,9 +5384,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.06,
+        "fcf_yield_pct": 2.03,
         "fundamental_score": 75.7,
-        "margin_of_safety_pct": -50.8,
+        "margin_of_safety_pct": -51.4,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 28.75,
@@ -5397,22 +5397,22 @@
       "name": "Alphabet Inc.",
       "news": [
         {
-          "link": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-alphabet-why-190502578.html",
-          "published": 1798139102,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html",
+          "published": 1798150122,
           "publisher": "Motley Fool",
-          "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now"
+          "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus"
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-          "published": 1798136767,
-          "publisher": "Reuters",
-          "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-dragging-market-lower-215702996.html",
+          "published": 1798149422,
+          "publisher": "Motley Fool",
+          "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio."
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-much-alphabets-stake-spacex-175602776.html",
-          "published": 1798134962,
-          "publisher": "Motley Fool",
-          "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)"
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
+          "published": 1798148705,
+          "publisher": "Zacks",
+          "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know"
         }
       ],
       "performance_1m": 4.97,
@@ -5648,9 +5648,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.57,
+        "fcf_yield_pct": 3.51,
         "fundamental_score": 82.2,
-        "margin_of_safety_pct": -40.1,
+        "margin_of_safety_pct": -41.1,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 28.36,
@@ -5660,6 +5660,12 @@
       "macd_histogram": 0.845,
       "name": "Netflix, Inc.",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-cheap-now-201101775.html",
+          "published": 1798143061,
+          "publisher": "Motley Fool",
+          "title": "Is Netflix Stock Cheap Right Now?"
+        },
         {
           "link": "https://finance.yahoo.com/media-advertising/articles/netflix-world-cup-deal-sparks-173300815.html",
           "published": 1798133580,
@@ -5671,12 +5677,6 @@
           "published": 1798131063,
           "publisher": "Yahoo Finance",
           "title": "Everything that's gone wrong for Netflix this year"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-buy-163016069.html",
-          "published": 1798129816,
-          "publisher": "Trefis",
-          "title": "What Can Make Netflix Stock A Buy?"
         }
       ],
       "performance_1m": 11.41,
@@ -5898,9 +5898,9 @@
         {
           "name": "Volume",
           "points": -0.25,
-          "reason": "Trading volume is only 0.32 times normal. Very little conviction behind the current move.",
+          "reason": "Trading volume is only 0.33 times normal. Very little conviction behind the current move.",
           "threshold": "\u2265 1.5x with positive slope",
-          "value": 0.32
+          "value": 0.33
         },
         {
           "name": "Daily swing size",
@@ -5911,7 +5911,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -6.38,
+        "fcf_yield_pct": -6.29,
         "fundamental_score": 62.1,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -5924,6 +5924,12 @@
       "name": "Oracle Corporation",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-rises-638-billion-191745607.html",
+          "published": 1798139865,
+          "publisher": "GuruFocus.com",
+          "title": "Oracle Stock Rises With $638 Billion in Contracts. When Does the Cash Arrive?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-recover-losing-half-180504752.html",
           "published": 1798135504,
           "publisher": "Trefis",
@@ -5934,12 +5940,6 @@
           "published": 1798125832,
           "publisher": "24/7 Wall St.",
           "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-trade-truce-141806688.html",
-          "published": 1798121886,
-          "publisher": "24/7 Wall St.",
-          "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell"
         }
       ],
       "performance_1m": 9.63,
@@ -5960,7 +5960,7 @@
       },
       "relative_strength_1m": 6.64,
       "rsi": 78.5,
-      "rvol": 0.32,
+      "rvol": 0.33,
       "score": 2.75,
       "score_breakdown": {
         "max_possible": 5.0,
@@ -6107,7 +6107,7 @@
         "A momentum reading of 78.5 is strong but stretched. The move is real, though buying here carries reversal risk.",
         "The short-term trend is pulling away from the longer-term trend by +2.802. In plain terms, the move is speeding up.",
         "Beating the S&P 500 by 6.6 percentage points over the past month. Money is actively rotating into this stock.",
-        "Trading volume is only 0.32 times normal. Very little conviction behind the current move."
+        "Trading volume is only 0.33 times normal. Very little conviction behind the current move."
       ]
     },
     {
@@ -6175,9 +6175,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 9.35,
+        "fcf_yield_pct": 9.26,
         "fundamental_score": 39.6,
-        "margin_of_safety_pct": -72.6,
+        "margin_of_safety_pct": -72.9,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 8.68,
@@ -6188,22 +6188,22 @@
       "name": "Verizon Communications Inc.",
       "news": [
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/does-invescos-sphd-etf-really-165524229.html",
-          "published": 1798131324,
-          "publisher": "Trefis",
-          "title": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?"
-        },
-        {
-          "link": "https://finance.yahoo.com/technology/articles/starlink-mobile-v2-promises-softbank-165154976.html",
-          "published": 1798131114,
+          "link": "https://finance.yahoo.com/markets/stocks/articles/67-old-350-000-t-215058910.html",
+          "published": 1798149058,
           "publisher": "TIKR",
-          "title": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?"
+          "title": "A 67-Year-Old With $350,000 in T. Rowe Price, Verizon and Realty Income Collects $1,596 a Month in Dividends. How Safe Is Each Check?"
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-stocks-10-cash-162524331.html",
-          "published": 1798129524,
+          "link": "https://finance.yahoo.com/technology/articles/starlink-next-gen-phone-satellites-203627153.html",
+          "published": 1798144587,
+          "publisher": "TIKR",
+          "title": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/too-buy-verizon-stock-200505381.html",
+          "published": 1798142705,
           "publisher": "Trefis",
-          "title": "Is T-Mobile Stock's 10% Cash Yield A Value Signal Or A Warning?"
+          "title": "Is It Too Late To Buy Verizon Stock?"
         }
       ],
       "performance_1m": 8.76,
@@ -6439,9 +6439,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.0,
+        "fcf_yield_pct": 3.95,
         "fundamental_score": 45.5,
-        "margin_of_safety_pct": -51.6,
+        "margin_of_safety_pct": -52.2,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 10.61,
@@ -6451,6 +6451,12 @@
       "macd_histogram": 0.368,
       "name": "Abbott Laboratories",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-rises-higher-market-215002949.html",
+          "published": 1798149002,
+          "publisher": "Zacks",
+          "title": "Abbott (ABT) Rises Higher Than Market: Key Facts"
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-laboratories-abt-trending-stock-130006567.html",
           "published": 1798117206,
@@ -6462,12 +6468,6 @@
           "published": 1798056604,
           "publisher": "Trefis",
           "title": "Is Johnson & Johnson Stock A Safe Investment?"
-        },
-        {
-          "link": "https://finance.yahoo.com/healthcare/articles/does-abbott-laboratories-abt-recall-171120313.html",
-          "published": 1798045880,
-          "publisher": "Simply Wall St.",
-          "title": "What Does Abbott Laboratories (ABT) Recall Mean After Its Centrifuge Fire Risk?"
         }
       ],
       "performance_1m": 2.5,
@@ -6702,9 +6702,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 0.98,
+        "fcf_yield_pct": 0.97,
         "fundamental_score": 56.6,
-        "margin_of_safety_pct": -93.3,
+        "margin_of_safety_pct": -93.4,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 18.06,
@@ -7210,9 +7210,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 11.95,
+        "fcf_yield_pct": 11.81,
         "fundamental_score": 50.6,
-        "margin_of_safety_pct": -26.6,
+        "margin_of_safety_pct": -27.5,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 11.87,
@@ -7455,9 +7455,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.42,
+        "fcf_yield_pct": 1.41,
         "fundamental_score": 93.2,
-        "margin_of_safety_pct": -75.3,
+        "margin_of_safety_pct": -75.4,
         "piotroski_max": 4,
         "piotroski_score": 4,
         "roic_pct": null,
@@ -7700,9 +7700,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.86,
+        "fcf_yield_pct": 3.84,
         "fundamental_score": 51.5,
-        "margin_of_safety_pct": -30.6,
+        "margin_of_safety_pct": -31.0,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 13.5,
@@ -7944,9 +7944,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 8.57,
+        "fcf_yield_pct": 8.42,
         "fundamental_score": 67.7,
-        "margin_of_safety_pct": -81.6,
+        "margin_of_safety_pct": -81.9,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 9.55,
@@ -8188,9 +8188,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.93,
+        "fcf_yield_pct": 4.86,
         "fundamental_score": 26.5,
-        "margin_of_safety_pct": -42.1,
+        "margin_of_safety_pct": -42.9,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 15.77,
@@ -8431,9 +8431,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 8.07,
+        "fcf_yield_pct": 7.99,
         "fundamental_score": 79.1,
-        "margin_of_safety_pct": 69.7,
+        "margin_of_safety_pct": 67.9,
         "piotroski_max": 8,
         "piotroski_score": 6,
         "roic_pct": 50.79,
@@ -8674,9 +8674,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.93,
+        "fcf_yield_pct": 3.92,
         "fundamental_score": 59.8,
-        "margin_of_safety_pct": -53.9,
+        "margin_of_safety_pct": -54.1,
         "piotroski_max": 9,
         "piotroski_score": 9,
         "roic_pct": 9.21,
@@ -8904,9 +8904,9 @@
         {
           "name": "Volume",
           "points": -0.25,
-          "reason": "Trading volume is only 0.58 times normal. Very little conviction behind the current move.",
+          "reason": "Trading volume is only 0.59 times normal. Very little conviction behind the current move.",
           "threshold": "\u2265 1.5x with positive slope",
-          "value": 0.58
+          "value": 0.59
         },
         {
           "name": "Daily swing size",
@@ -8947,7 +8947,7 @@
       },
       "relative_strength_1m": 13.43,
       "rsi": 55.6,
-      "rvol": 0.58,
+      "rvol": 0.59,
       "score": 1.0,
       "score_breakdown": {
         "max_possible": 5.0,
@@ -9094,7 +9094,7 @@
         "A momentum reading of 55.6 (0\u2013100) sits in the healthy 55\u201370 zone: buyers are in control without the exhaustion that sets in above 70.",
         "The short-term trend is pulling away from the longer-term trend by +8.901. In plain terms, the move is speeding up.",
         "Beating the S&P 500 by 13.4 percentage points over the past month. Money is actively rotating into this stock.",
-        "Trading volume is only 0.58 times normal. Very little conviction behind the current move.",
+        "Trading volume is only 0.59 times normal. Very little conviction behind the current move.",
         "This stock typically moves 6.19% a day. Swings that wide force smaller position sizes and wider stop distances, so the same idea carries more risk."
       ]
     },
@@ -9163,9 +9163,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.41,
+        "fcf_yield_pct": 7.29,
         "fundamental_score": 35.1,
-        "margin_of_safety_pct": -38.9,
+        "margin_of_safety_pct": -39.9,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 11.48,
@@ -9407,9 +9407,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.81,
+        "fcf_yield_pct": 4.79,
         "fundamental_score": 47.7,
-        "margin_of_safety_pct": -44.5,
+        "margin_of_safety_pct": -44.7,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 20.99,
@@ -9651,9 +9651,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.04,
+        "fcf_yield_pct": 3.97,
         "fundamental_score": 44.4,
-        "margin_of_safety_pct": -64.7,
+        "margin_of_safety_pct": -65.3,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 13.22,
@@ -9838,7 +9838,7 @@
         "n": 42,
         "source": "historical"
       },
-      "atr": 5.76,
+      "atr": 5.75,
       "atr_percent": 1.97,
       "bollinger": {
         "lower": 281.49,
@@ -9896,9 +9896,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.47,
+        "fcf_yield_pct": 3.44,
         "fundamental_score": 59.7,
-        "margin_of_safety_pct": -58.3,
+        "margin_of_safety_pct": -58.5,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 9.6,
@@ -10082,7 +10082,7 @@
         "n": 46,
         "source": "historical"
       },
-      "atr": 9.49,
+      "atr": 9.48,
       "atr_percent": 5.14,
       "bollinger": {
         "lower": 142.57,
@@ -10140,7 +10140,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 13.87,
+        "fcf_yield_pct": 13.38,
         "fundamental_score": 38.0,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -10386,9 +10386,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.64,
+        "fcf_yield_pct": 3.61,
         "fundamental_score": 52.8,
-        "margin_of_safety_pct": -52.1,
+        "margin_of_safety_pct": -52.4,
         "piotroski_max": 9,
         "piotroski_score": 4,
         "roic_pct": 19.07,
@@ -10567,6 +10567,248 @@
     },
     {
       "accuracy": {
+        "hit_rate_pct": 42.9,
+        "label": "Acc 43% (42)",
+        "n": 42,
+        "source": "historical"
+      },
+      "atr": 17.2,
+      "atr_percent": 4.37,
+      "bollinger": {
+        "lower": 333.63,
+        "mid": 385.5,
+        "upper": 437.36
+      },
+      "direction": null,
+      "earnings_date": null,
+      "entry_zone": {
+        "high": 0.0,
+        "low": 0.0
+      },
+      "factors": [
+        {
+          "name": "Trend",
+          "points": 0.0,
+          "reason": "The 20-day average (385.50) and 50-day average (382.97) are within 2.5% of each other and momentum is mid-range at 42.8. No clear directional edge either way.",
+          "threshold": "20 > 50 > 200 day averages",
+          "value": "Range / Mean-Reverting"
+        },
+        {
+          "name": "Momentum",
+          "points": 0.0,
+          "reason": "A momentum reading of 42.8 is neutral \u2014 neither pushing higher nor washed out.",
+          "threshold": "55\u201370 preferred",
+          "value": 42.8
+        },
+        {
+          "name": "Trend acceleration",
+          "points": 0.75,
+          "reason": "The short-term trend is pulling away from the longer-term trend by +2.654. In plain terms, the move is speeding up.",
+          "threshold": "> 0",
+          "value": 2.654
+        },
+        {
+          "name": "Strength vs market",
+          "points": 0.0,
+          "reason": "Roughly in line with the S&P 500 (-0.7 points). No relative edge.",
+          "threshold": "> +1.0",
+          "value": -0.69
+        },
+        {
+          "name": "Volume",
+          "points": 0.0,
+          "reason": "Trading volume is 0.60 times normal \u2014 unremarkable.",
+          "threshold": "\u2265 1.5x with positive slope",
+          "value": 0.6
+        },
+        {
+          "name": "Daily swing size",
+          "points": 0.0,
+          "reason": "This stock typically moves 4.37% a day \u2014 a normal range, so no size reduction is needed.",
+          "threshold": "\u2264 5.0%",
+          "value": 4.37
+        }
+      ],
+      "fundamentals": {
+        "fcf_yield_pct": 0.4,
+        "fundamental_score": 29.8,
+        "margin_of_safety_pct": -93.5,
+        "piotroski_max": 9,
+        "piotroski_score": 6,
+        "roic_pct": 4.54,
+        "verdict": "AVOID",
+        "verdict_key": "avoid"
+      },
+      "macd_histogram": 2.654,
+      "name": "Tesla, Inc.",
+      "news": [],
+      "performance_1m": 2.3,
+      "performance_1w": 4.65,
+      "performance_3m": 5.75,
+      "price": 393.52,
+      "profile": {
+        "ceo": "Elon R. Musk",
+        "city": "Austin",
+        "country": "United States",
+        "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment\u2026",
+        "employees": 134785,
+        "founded": "2003",
+        "industry": "Auto Manufacturers",
+        "sector": "Consumer Cyclical",
+        "state": "TX",
+        "website": "https://www.tesla.com"
+      },
+      "relative_strength_1m": -0.69,
+      "rsi": 42.8,
+      "rvol": 0.6,
+      "score": 0.75,
+      "score_breakdown": {
+        "max_possible": 5.0,
+        "min_possible": -5.0,
+        "negative": 0,
+        "positive": 0.75,
+        "total": 0.75
+      },
+      "signal": "WATCH",
+      "slope_14": 3.528,
+      "sma_20": 385.5,
+      "sma_200": 378.92,
+      "sma_50": 382.97,
+      "sparkline": [
+        354.11,
+        370.59,
+        378.73,
+        380.68,
+        377.81,
+        375.0,
+        382.7,
+        378.03,
+        375.23,
+        367.16,
+        362.44,
+        354.72,
+        368.06,
+        373.71,
+        386.47,
+        374.58,
+        372.22,
+        391.62,
+        407.46,
+        404.22,
+        403.3,
+        399.81,
+        403.82,
+        398.5,
+        385.19,
+        343.69,
+        358.22,
+        378.05,
+        379.78,
+        390.84,
+        397.45,
+        390.22,
+        379.74,
+        380.11,
+        383.72,
+        374.41,
+        345.82,
+        385.46,
+        384.68,
+        380.14,
+        400.0,
+        413.73,
+        424.46,
+        424.59,
+        424.76,
+        410.65,
+        368.12,
+        364.7,
+        349.02,
+        347.87,
+        349.17,
+        362.57,
+        366.18,
+        363.56,
+        376.03,
+        393.33,
+        391.54,
+        392.16,
+        394.02,
+        393.52
+      ],
+      "sparkline_dates": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "stop_loss": 0.0,
+      "target": 0.0,
+      "ticker": "TSLA",
+      "trend": "Range / Mean-Reverting",
+      "why": [
+        "The 20-day average (385.50) and 50-day average (382.97) are within 2.5% of each other and momentum is mid-range at 42.8. No clear directional edge either way.",
+        "The short-term trend is pulling away from the longer-term trend by +2.654. In plain terms, the move is speeding up."
+      ]
+    },
+    {
+      "accuracy": {
         "hit_rate_pct": 52.9,
         "label": "Acc 53% (34)",
         "n": 34,
@@ -10630,9 +10872,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.21,
+        "fcf_yield_pct": 3.19,
         "fundamental_score": 53.9,
-        "margin_of_safety_pct": -72.9,
+        "margin_of_safety_pct": -73.0,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 16.22,
@@ -10874,9 +11116,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.78,
+        "fcf_yield_pct": 2.77,
         "fundamental_score": 57.4,
-        "margin_of_safety_pct": -65.3,
+        "margin_of_safety_pct": -65.5,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 14.16,
@@ -11118,9 +11360,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.09,
+        "fcf_yield_pct": 7.01,
         "fundamental_score": 34.8,
-        "margin_of_safety_pct": -82.5,
+        "margin_of_safety_pct": -82.6,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 9.02,
@@ -11300,249 +11542,6 @@
     },
     {
       "accuracy": {
-        "hit_rate_pct": 42.9,
-        "label": "Acc 43% (42)",
-        "n": 42,
-        "source": "historical"
-      },
-      "atr": 17.2,
-      "atr_percent": 4.37,
-      "bollinger": {
-        "lower": 333.63,
-        "mid": 385.5,
-        "upper": 437.36
-      },
-      "direction": null,
-      "earnings_date": null,
-      "entry_zone": {
-        "high": 0.0,
-        "low": 0.0
-      },
-      "factors": [
-        {
-          "name": "Trend",
-          "points": 0.0,
-          "reason": "The 20-day average (385.50) and 50-day average (382.97) are within 2.5% of each other and momentum is mid-range at 42.8. No clear directional edge either way.",
-          "threshold": "20 > 50 > 200 day averages",
-          "value": "Range / Mean-Reverting"
-        },
-        {
-          "name": "Momentum",
-          "points": 0.0,
-          "reason": "A momentum reading of 42.8 is neutral \u2014 neither pushing higher nor washed out.",
-          "threshold": "55\u201370 preferred",
-          "value": 42.8
-        },
-        {
-          "name": "Trend acceleration",
-          "points": 0.75,
-          "reason": "The short-term trend is pulling away from the longer-term trend by +2.654. In plain terms, the move is speeding up.",
-          "threshold": "> 0",
-          "value": 2.654
-        },
-        {
-          "name": "Strength vs market",
-          "points": 0.0,
-          "reason": "Roughly in line with the S&P 500 (-0.7 points). No relative edge.",
-          "threshold": "> +1.0",
-          "value": -0.69
-        },
-        {
-          "name": "Volume",
-          "points": -0.25,
-          "reason": "Trading volume is only 0.60 times normal. Very little conviction behind the current move.",
-          "threshold": "\u2265 1.5x with positive slope",
-          "value": 0.6
-        },
-        {
-          "name": "Daily swing size",
-          "points": 0.0,
-          "reason": "This stock typically moves 4.37% a day \u2014 a normal range, so no size reduction is needed.",
-          "threshold": "\u2264 5.0%",
-          "value": 4.37
-        }
-      ],
-      "fundamentals": {
-        "fcf_yield_pct": 0.4,
-        "fundamental_score": 29.8,
-        "margin_of_safety_pct": -93.6,
-        "piotroski_max": 9,
-        "piotroski_score": 6,
-        "roic_pct": 4.54,
-        "verdict": "AVOID",
-        "verdict_key": "avoid"
-      },
-      "macd_histogram": 2.654,
-      "name": "Tesla, Inc.",
-      "news": [],
-      "performance_1m": 2.3,
-      "performance_1w": 4.65,
-      "performance_3m": 5.75,
-      "price": 393.52,
-      "profile": {
-        "ceo": "Elon R. Musk",
-        "city": "Austin",
-        "country": "United States",
-        "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment\u2026",
-        "employees": 134785,
-        "founded": "2003",
-        "industry": "Auto Manufacturers",
-        "sector": "Consumer Cyclical",
-        "state": "TX",
-        "website": "https://www.tesla.com"
-      },
-      "relative_strength_1m": -0.69,
-      "rsi": 42.8,
-      "rvol": 0.6,
-      "score": 0.5,
-      "score_breakdown": {
-        "max_possible": 5.0,
-        "min_possible": -5.0,
-        "negative": -0.25,
-        "positive": 0.75,
-        "total": 0.5
-      },
-      "signal": "NEUTRAL",
-      "slope_14": 3.528,
-      "sma_20": 385.5,
-      "sma_200": 378.92,
-      "sma_50": 382.97,
-      "sparkline": [
-        354.11,
-        370.59,
-        378.73,
-        380.68,
-        377.81,
-        375.0,
-        382.7,
-        378.03,
-        375.23,
-        367.16,
-        362.44,
-        354.72,
-        368.06,
-        373.71,
-        386.47,
-        374.58,
-        372.22,
-        391.62,
-        407.46,
-        404.22,
-        403.3,
-        399.81,
-        403.82,
-        398.5,
-        385.19,
-        343.69,
-        358.22,
-        378.05,
-        379.78,
-        390.84,
-        397.45,
-        390.22,
-        379.74,
-        380.11,
-        383.72,
-        374.41,
-        345.82,
-        385.46,
-        384.68,
-        380.14,
-        400.0,
-        413.73,
-        424.46,
-        424.59,
-        424.76,
-        410.65,
-        368.12,
-        364.7,
-        349.02,
-        347.87,
-        349.17,
-        362.57,
-        366.18,
-        363.56,
-        376.03,
-        393.33,
-        391.54,
-        392.16,
-        394.02,
-        393.52
-      ],
-      "sparkline_dates": [
-        "2026-10-01",
-        "2026-10-02",
-        "2026-10-05",
-        "2026-10-06",
-        "2026-10-07",
-        "2026-10-08",
-        "2026-10-09",
-        "2026-10-12",
-        "2026-10-13",
-        "2026-10-14",
-        "2026-10-15",
-        "2026-10-16",
-        "2026-10-19",
-        "2026-10-20",
-        "2026-10-21",
-        "2026-10-22",
-        "2026-10-23",
-        "2026-10-26",
-        "2026-10-27",
-        "2026-10-28",
-        "2026-10-29",
-        "2026-10-30",
-        "2026-11-02",
-        "2026-11-03",
-        "2026-11-04",
-        "2026-11-05",
-        "2026-11-06",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "stop_loss": 0.0,
-      "target": 0.0,
-      "ticker": "TSLA",
-      "trend": "Range / Mean-Reverting",
-      "why": [
-        "The 20-day average (385.50) and 50-day average (382.97) are within 2.5% of each other and momentum is mid-range at 42.8. No clear directional edge either way.",
-        "The short-term trend is pulling away from the longer-term trend by +2.654. In plain terms, the move is speeding up.",
-        "Trading volume is only 0.60 times normal. Very little conviction behind the current move."
-      ]
-    },
-    {
-      "accuracy": {
         "hit_rate_pct": 38.5,
         "label": "Acc 38% (39)",
         "n": 39,
@@ -11606,9 +11605,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.09,
+        "fcf_yield_pct": 7.05,
         "fundamental_score": 63.3,
-        "margin_of_safety_pct": -21.4,
+        "margin_of_safety_pct": -21.9,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 35.2,
@@ -12336,9 +12335,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.08,
+        "fcf_yield_pct": 4.05,
         "fundamental_score": 52.7,
-        "margin_of_safety_pct": -43.5,
+        "margin_of_safety_pct": -43.8,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 6.03,
@@ -13069,9 +13068,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.16,
+        "fcf_yield_pct": 3.14,
         "fundamental_score": 65.1,
-        "margin_of_safety_pct": -36.8,
+        "margin_of_safety_pct": -37.1,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 15.93,
@@ -13312,9 +13311,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.73,
+        "fcf_yield_pct": 2.71,
         "fundamental_score": 72.4,
-        "margin_of_safety_pct": -61.5,
+        "margin_of_safety_pct": -61.7,
         "piotroski_max": 9,
         "piotroski_score": 9,
         "roic_pct": 68.26,
@@ -13556,7 +13555,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.88,
+        "fcf_yield_pct": 1.87,
         "fundamental_score": 28.0,
         "margin_of_safety_pct": null,
         "piotroski_max": 4,
@@ -13744,7 +13743,7 @@
         "source": "historical"
       },
       "atr": 3.99,
-      "atr_percent": 2.13,
+      "atr_percent": 2.14,
       "bollinger": {
         "lower": 177.88,
         "mid": 187.07,
@@ -13795,15 +13794,15 @@
         {
           "name": "Daily swing size",
           "points": 0.0,
-          "reason": "This stock typically moves 2.13% a day \u2014 a normal range, so no size reduction is needed.",
+          "reason": "This stock typically moves 2.14% a day \u2014 a normal range, so no size reduction is needed.",
           "threshold": "\u2264 5.0%",
-          "value": 2.13
+          "value": 2.14
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.46,
+        "fcf_yield_pct": 1.44,
         "fundamental_score": 40.2,
-        "margin_of_safety_pct": -71.0,
+        "margin_of_safety_pct": -71.3,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 22.72,
@@ -13987,7 +13986,7 @@
         "n": 39,
         "source": "historical"
       },
-      "atr": 13.44,
+      "atr": 13.43,
       "atr_percent": 2.88,
       "bollinger": {
         "lower": 416.4,
@@ -14045,9 +14044,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.97,
+        "fcf_yield_pct": 1.93,
         "fundamental_score": 86.0,
-        "margin_of_safety_pct": -43.4,
+        "margin_of_safety_pct": -44.4,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 28.22,
@@ -14290,9 +14289,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.73,
+        "fcf_yield_pct": 3.7,
         "fundamental_score": 48.8,
-        "margin_of_safety_pct": -58.0,
+        "margin_of_safety_pct": -58.4,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 19.25,
@@ -14474,8 +14473,8 @@
         "n": 48,
         "source": "historical"
       },
-      "atr": 3.28,
-      "atr_percent": 2.41,
+      "atr": 3.27,
+      "atr_percent": 2.4,
       "bollinger": {
         "lower": 122.7,
         "mid": 133.56,
@@ -14485,7 +14484,7 @@
       "earnings_date": null,
       "entry_zone": {
         "high": 137.88,
-        "low": 135.58
+        "low": 135.59
       },
       "factors": [
         {
@@ -14526,15 +14525,15 @@
         {
           "name": "Daily swing size",
           "points": 0.0,
-          "reason": "This stock typically moves 2.41% a day \u2014 a normal range, so no size reduction is needed.",
+          "reason": "This stock typically moves 2.40% a day \u2014 a normal range, so no size reduction is needed.",
           "threshold": "\u2264 5.0%",
-          "value": 2.41
+          "value": 2.4
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.52,
+        "fcf_yield_pct": 4.5,
         "fundamental_score": 53.9,
-        "margin_of_safety_pct": -41.5,
+        "margin_of_safety_pct": -41.8,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 10.36,
@@ -14700,8 +14699,8 @@
         "2026-12-23",
         "2026-12-24"
       ],
-      "stop_loss": 142.8,
-      "target": 126.4,
+      "stop_loss": 142.79,
+      "target": 126.42,
       "ticker": "COP",
       "trend": "Downtrend (developing)",
       "why": [
@@ -14776,7 +14775,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -1.7,
+        "fcf_yield_pct": -1.68,
         "fundamental_score": 50.4,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -15021,9 +15020,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.2,
+        "fcf_yield_pct": 2.18,
         "fundamental_score": 51.7,
-        "margin_of_safety_pct": -78.7,
+        "margin_of_safety_pct": -78.8,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 11.14,
@@ -15266,9 +15265,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.58,
+        "fcf_yield_pct": 3.55,
         "fundamental_score": 60.4,
-        "margin_of_safety_pct": -71.5,
+        "margin_of_safety_pct": -71.7,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 25.68,
@@ -15509,9 +15508,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.76,
+        "fcf_yield_pct": 4.69,
         "fundamental_score": 59.9,
-        "margin_of_safety_pct": -49.5,
+        "margin_of_safety_pct": -50.3,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 6.98,
@@ -15753,9 +15752,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.98,
+        "fcf_yield_pct": 4.9,
         "fundamental_score": 58.2,
-        "margin_of_safety_pct": 1.1,
+        "margin_of_safety_pct": -0.5,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 19.98,
@@ -15997,9 +15996,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.63,
+        "fcf_yield_pct": 3.61,
         "fundamental_score": 45.5,
-        "margin_of_safety_pct": -39.7,
+        "margin_of_safety_pct": -40.0,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 10.18,
@@ -16484,9 +16483,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.78,
+        "fcf_yield_pct": 4.75,
         "fundamental_score": 57.7,
-        "margin_of_safety_pct": -42.2,
+        "margin_of_safety_pct": -42.6,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 30.57,
@@ -16728,9 +16727,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.7,
+        "fcf_yield_pct": 4.67,
         "fundamental_score": 68.3,
-        "margin_of_safety_pct": -45.7,
+        "margin_of_safety_pct": -46.1,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 19.73,
@@ -16959,9 +16958,9 @@
         {
           "name": "Volume",
           "points": 0.0,
-          "reason": "Trading volume is 0.66 times normal \u2014 unremarkable.",
+          "reason": "Trading volume is 0.67 times normal \u2014 unremarkable.",
           "threshold": "\u2265 1.5x with positive slope",
-          "value": 0.66
+          "value": 0.67
         },
         {
           "name": "Daily swing size",
@@ -16972,7 +16971,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -1.64,
+        "fcf_yield_pct": -1.63,
         "fundamental_score": 25.6,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -17002,7 +17001,7 @@
       },
       "relative_strength_1m": 1.16,
       "rsi": 47.3,
-      "rvol": 0.66,
+      "rvol": 0.67,
       "score": -1.25,
       "score_breakdown": {
         "max_possible": 5.0,
@@ -17446,9 +17445,9 @@
         {
           "name": "Volume",
           "points": 0.0,
-          "reason": "Trading volume is 0.72 times normal \u2014 unremarkable.",
+          "reason": "Trading volume is 0.73 times normal \u2014 unremarkable.",
           "threshold": "\u2265 1.5x with positive slope",
-          "value": 0.72
+          "value": 0.73
         },
         {
           "name": "Daily swing size",
@@ -17459,9 +17458,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.9,
+        "fcf_yield_pct": 2.84,
         "fundamental_score": 91.9,
-        "margin_of_safety_pct": -63.3,
+        "margin_of_safety_pct": -64.1,
         "piotroski_max": 9,
         "piotroski_score": 4,
         "roic_pct": 72.57,
@@ -17489,7 +17488,7 @@
       },
       "relative_strength_1m": -11.7,
       "rsi": 52.3,
-      "rvol": 0.72,
+      "rvol": 0.73,
       "score": -1.25,
       "score_breakdown": {
         "max_possible": 5.0,
@@ -17702,9 +17701,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.81,
+        "fcf_yield_pct": 3.78,
         "fundamental_score": 66.6,
-        "margin_of_safety_pct": -64.1,
+        "margin_of_safety_pct": -64.3,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": null,
@@ -18433,9 +18432,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.02,
+        "fcf_yield_pct": 2.01,
         "fundamental_score": 58.0,
-        "margin_of_safety_pct": -67.5,
+        "margin_of_safety_pct": -67.6,
         "piotroski_max": 8,
         "piotroski_score": 5,
         "roic_pct": 22.25,
@@ -18679,7 +18678,7 @@
       ],
       "fundamentals": {
         "fcf_yield_pct": null,
-        "fundamental_score": 80.4,
+        "fundamental_score": 80.3,
         "margin_of_safety_pct": null,
         "piotroski_max": 7,
         "piotroski_score": 4,
@@ -18846,7 +18845,7 @@
         "2026-12-23",
         "2026-12-24"
       ],
-      "stop_loss": 857.16,
+      "stop_loss": 857.15,
       "target": 762.24,
       "ticker": "GS",
       "trend": "Downtrend",
@@ -18922,9 +18921,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 12.99,
+        "fcf_yield_pct": 12.59,
         "fundamental_score": 26.9,
-        "margin_of_safety_pct": -18.5,
+        "margin_of_safety_pct": -21.1,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": -5.65,
@@ -19167,9 +19166,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.32,
+        "fcf_yield_pct": 1.31,
         "fundamental_score": 54.9,
-        "margin_of_safety_pct": -80.6,
+        "margin_of_safety_pct": -80.7,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 18.66,
@@ -19412,9 +19411,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.05,
+        "fcf_yield_pct": 4.0,
         "fundamental_score": 45.4,
-        "margin_of_safety_pct": -48.4,
+        "margin_of_safety_pct": -49.0,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 5.69,
@@ -19901,9 +19900,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.72,
+        "fcf_yield_pct": 3.71,
         "fundamental_score": 57.1,
-        "margin_of_safety_pct": -56.3,
+        "margin_of_safety_pct": -56.4,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 31.97,
@@ -20146,9 +20145,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.11,
+        "fcf_yield_pct": 3.06,
         "fundamental_score": 47.0,
-        "margin_of_safety_pct": -75.1,
+        "margin_of_safety_pct": -75.5,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 51.28,
@@ -20390,7 +20389,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -2.7,
+        "fcf_yield_pct": -2.67,
         "fundamental_score": 40.1,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -20634,9 +20633,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 5.18,
+        "fcf_yield_pct": 5.12,
         "fundamental_score": 44.1,
-        "margin_of_safety_pct": 46.0,
+        "margin_of_safety_pct": 44.3,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 9.45,
@@ -21122,9 +21121,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.93,
+        "fcf_yield_pct": 3.96,
         "fundamental_score": 43.0,
-        "margin_of_safety_pct": -47.2,
+        "margin_of_safety_pct": -46.8,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 12.42,
@@ -21366,9 +21365,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.53,
+        "fcf_yield_pct": 1.51,
         "fundamental_score": 42.9,
-        "margin_of_safety_pct": -82.4,
+        "margin_of_safety_pct": -82.6,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 16.89,
@@ -21609,9 +21608,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 8.78,
+        "fcf_yield_pct": 8.73,
         "fundamental_score": 55.8,
-        "margin_of_safety_pct": 17.4,
+        "margin_of_safety_pct": 16.7,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 20.99,
@@ -21854,9 +21853,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.83,
+        "fcf_yield_pct": 3.81,
         "fundamental_score": 35.6,
-        "margin_of_safety_pct": -58.2,
+        "margin_of_safety_pct": -58.4,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 23.32,
@@ -22099,9 +22098,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.14,
+        "fcf_yield_pct": 3.11,
         "fundamental_score": 60.7,
-        "margin_of_safety_pct": -55.5,
+        "margin_of_safety_pct": -55.8,
         "piotroski_max": 9,
         "piotroski_score": 4,
         "roic_pct": 21.32,
@@ -22346,7 +22345,7 @@
       "fundamentals": {
         "fcf_yield_pct": 0.5,
         "fundamental_score": 78.2,
-        "margin_of_safety_pct": -92.0,
+        "margin_of_safety_pct": -92.1,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 34.5,
@@ -22589,9 +22588,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 6.28,
+        "fcf_yield_pct": 6.22,
         "fundamental_score": 39.1,
-        "margin_of_safety_pct": -53.5,
+        "margin_of_safety_pct": -54.0,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 26.05,
@@ -22758,7 +22757,7 @@
         "2026-12-24"
       ],
       "stop_loss": 229.34,
-      "target": 204.48,
+      "target": 204.49,
       "ticker": "LOW",
       "trend": "Pullback in Uptrend",
       "why": [
@@ -22834,9 +22833,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 12.36,
+        "fcf_yield_pct": 12.09,
         "fundamental_score": 79.5,
-        "margin_of_safety_pct": 93.3,
+        "margin_of_safety_pct": 89.2,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 41.19,
@@ -23246,8 +23245,8 @@
         "2026-12-23",
         "2026-12-24"
       ],
-      "stop_loss": 170.97,
-      "target": 149.09,
+      "stop_loss": 170.98,
+      "target": 149.08,
       "ticker": "BA",
       "trend": "Breakdown",
       "why": [
@@ -23324,7 +23323,7 @@
       ],
       "fundamentals": {
         "fcf_yield_pct": null,
-        "fundamental_score": 49.8,
+        "fundamental_score": 49.7,
         "margin_of_safety_pct": null,
         "piotroski_max": 7,
         "piotroski_score": 3,
@@ -23568,7 +23567,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.83,
+        "fcf_yield_pct": 1.82,
         "fundamental_score": 53.4,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -24057,9 +24056,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 11.74,
+        "fcf_yield_pct": 11.55,
         "fundamental_score": 77.0,
-        "margin_of_safety_pct": 53.0,
+        "margin_of_safety_pct": 50.6,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 9.49,
@@ -24302,7 +24301,7 @@
       ],
       "fundamentals": {
         "fcf_yield_pct": null,
-        "fundamental_score": 51.3,
+        "fundamental_score": 51.2,
         "margin_of_safety_pct": null,
         "piotroski_max": 7,
         "piotroski_score": 6,
@@ -24545,9 +24544,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.67,
+        "fcf_yield_pct": 7.59,
         "fundamental_score": 32.1,
-        "margin_of_safety_pct": 0.5,
+        "margin_of_safety_pct": -0.5,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 3.04,
@@ -24790,7 +24789,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -7.75,
+        "fcf_yield_pct": -7.67,
         "fundamental_score": 25.7,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -25034,9 +25033,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.48,
+        "fcf_yield_pct": 4.42,
         "fundamental_score": 26.0,
-        "margin_of_safety_pct": 9.4,
+        "margin_of_safety_pct": 7.8,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 13.27,
@@ -25277,9 +25276,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 6.03,
+        "fcf_yield_pct": 5.96,
         "fundamental_score": 34.2,
-        "margin_of_safety_pct": -54.5,
+        "margin_of_safety_pct": -55.0,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 6.1,
@@ -25521,9 +25520,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 11.18,
+        "fcf_yield_pct": 11.12,
         "fundamental_score": 56.0,
-        "margin_of_safety_pct": 22.6,
+        "margin_of_safety_pct": 21.8,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 13.35,
@@ -25765,14 +25764,14 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -5.03,
+        "fcf_yield_pct": -4.99,
         "fundamental_score": 39.5,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 5.78,
-        "verdict": "LOW BUT WEAK - VALUE TRAP",
-        "verdict_key": "value_trap"
+        "verdict": "AVOID",
+        "verdict_key": "avoid"
       },
       "macd_histogram": -0.073,
       "name": "Exelon Corporation",
