@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="How to use Stock Signals &amp; Options Ideas: what each tab does, how the ratings and options ideas are built, and what the site is and is not for.">
+<title>How to use this site &middot; Stock Signals &amp; Options Ideas</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: 'Inter', system-ui, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #0a0a0a; }
+  ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 5px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+  .card { background: #0f1115; border: 1px solid #1f2328; }
+  .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+  html { scroll-behavior: smooth; }
+  .section-anchor { scroll-margin-top: 64px; }
+  .toc a { display: block; padding: 4px 8px; border-radius: 6px; }
+  .toc a:hover { background: #15181d; color: #e5e7eb; }
+</style>
+</head>
+<body class="bg-[#08090b] text-gray-200 min-h-screen antialiased">
+
+<header class="bg-[#0b0d10] border-b border-[#1f2328] sticky top-0 z-40">
+  <div class="max-w-[1100px] mx-auto px-4 lg:px-6 flex items-center justify-between gap-3 py-3">
+    <div class="flex items-center gap-3 min-w-0">
+      <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 grid place-items-center font-bold text-white shrink-0">W</div>
+      <div class="min-w-0">
+        <div class="text-sm font-semibold text-white leading-tight truncate">How to use this site</div>
+        <div class="text-[11px] text-gray-500 leading-tight truncate">Stock Signals &amp; Options Ideas</div>
+      </div>
+    </div>
+    <a href="index.html" class="shrink-0 px-3 py-2 rounded-md text-xs font-medium bg-blue-600 hover:bg-blue-500 text-white transition">&larr; Back to dashboard</a>
+  </div>
+</header>
+
+<main class="max-w-[1100px] mx-auto px-4 lg:px-6 py-6 pb-20">
+
+  <!-- INTRO -->
+  <section class="card rounded-xl p-5 sm:p-6 mb-6">
+    <h1 class="text-2xl font-bold text-white mb-2">What this site is for</h1>
+    <p class="text-sm text-gray-300 leading-relaxed mb-3">
+      This is a personal research dashboard for large US stocks. It does three jobs:
+    </p>
+    <ul class="space-y-2 text-sm text-gray-300 leading-relaxed mb-4">
+      <li><span class="text-white font-medium">1. Short-term signal screen.</span> It scores ~100 of the largest US stocks from <span class="mono">-5</span> (sell) to <span class="mono">+5</span> (buy) using only each stock's own price, volume and volatility history, and shows the exact reasons behind every point.</li>
+      <li><span class="text-white font-medium">2. Long-term research.</span> It screens 142 companies on fundamentals for 5, 10 and 15-year ownership, values them with a simple DCF, and scores portfolio risk, dividends, sectors and market patterns.</li>
+      <li><span class="text-white font-medium">3. A record of whether the calls work.</span> Every directional rating is logged with its target and compared against what the stock actually did, so the model has to show its hit rate rather than claim an edge.</li>
+    </ul>
+    <p class="text-xs text-amber-300/90 leading-relaxed border-t border-[#1f2328] pt-3">
+      Nothing here is financial advice, and no orders are ever placed. The options ideas are simulated fills. The long-term verdicts are screens, not recommendations. Treat the whole site as a way to research faster and to keep yourself honest, not as a signal service.
+    </p>
+  </section>
+
+  <!-- QUICK START -->
+  <section class="card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-3">Quick start: a sensible reading order</h2>
+    <ol class="space-y-2 text-sm text-gray-300 leading-relaxed list-decimal list-inside">
+      <li><span class="text-white">Check the header.</span> The regime pill tells you if the market is risk-on, cautious or risk-off. Breadth tells you how many stocks are above their 50-day average.</li>
+      <li><span class="text-white">Scan <a class="text-blue-400 hover:text-blue-300" href="#ratings">Buy / Sell Ratings</a>.</span> Filter to STRONG BUY or ACCUMULATE. Click a card to read why, and check the "Acc" pill before trusting the call.</li>
+      <li><span class="text-white">Open <a class="text-blue-400 hover:text-blue-300" href="#growth">Long-Term Growth</a></span> for names you would actually hold for years. Start with Top Conviction Long-Term Buys, then filter by horizon.</li>
+      <li><span class="text-white">Use <a class="text-blue-400 hover:text-blue-300" href="#research">Research Lab</a></span> before committing capital: DCF, portfolio risk, earnings, technicals, dividends, sector landscape and patterns.</li>
+      <li><span class="text-white">Check <a class="text-blue-400 hover:text-blue-300" href="#track">Track Record</a></span> to see how the model has done so far. If the numbers are weak, size accordingly.</li>
+    </ol>
+  </section>
+
+  <!-- TOC -->
+  <nav class="card rounded-xl p-4 sm:p-5 mb-6 toc text-sm text-gray-400">
+    <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-2">On this page</div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6">
+      <div>
+        <a href="#header">The header and what it tells you</a>
+        <a href="#ratings">1. Buy / Sell Ratings</a>
+        <a href="#options">2. Options Ideas</a>
+        <a href="#positions">3. My Positions</a>
+        <a href="#charts">4. Charts</a>
+        <a href="#growth">5. Long-Term Growth</a>
+      </div>
+      <div>
+        <a href="#track">6. Track Record</a>
+        <a href="#research">7. Research Lab (nine modules)</a>
+        <a href="#news">8. News &amp; Method</a>
+        <a href="#data">Data sources and refresh schedule</a>
+        <a href="#limits">What the site does not do</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section id="header" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-3">The header and what it tells you</h2>
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">Regime pill (RISK-ON / CAUTION / RISK-OFF).</span> Derived from the S&amp;P 500 ETF (SPY) versus its 50-day average and the VIX. RISK-ON means SPY above its 50-day and VIX under 20. CAUTION means SPY above and VIX 20&ndash;28. RISK-OFF means SPY below its 50-day or VIX above 28. Hover it to see the exact inputs. In CAUTION and RISK-OFF the options engine suppresses the riskiest setups rather than pretending the tape is friendly.</p>
+      <p><span class="text-white font-medium">Market status pill.</span> Open, pre-market, after-hours or closed, computed in Eastern time. The data itself updates on the schedule described <a class="text-blue-400 hover:text-blue-300" href="#data">below</a>.</p>
+      <p><span class="text-white font-medium">Prices / quote age.</span> Prices on the cards are fetched live in your browser from a public quote endpoint every 60 seconds (the header says "Source: CNBC live quotes" when that works). If that fails it falls back to the last saved <span class="mono">quotes.json</span> snapshot, and the age turns amber. A small dot on a card means its quote is fresh; "delayed" means it is not.</p>
+      <p><span class="text-white font-medium">Benchmark strip.</span> SPY, QQQ, IWM, the VIX and GLD, with today's move and the one-week move. Click any of them to open its drawer.</p>
+      <p><span class="text-white font-medium">Breadth line.</span> What percentage of the universe sits above its own 50-day average, plus the average score. A high average with strong breadth is a healthy tape; a negative average with weak breadth is not.</p>
+      <p><span class="text-white font-medium">Coverage.</span> How many of the universe were actually scored this run. A name is dropped if it does not have enough trading history.</p>
+      <p><span class="text-white font-medium">Refresh button.</span> Reloads the JSON files and live quotes without a full page reload.</p>
+    </div>
+  </section>
+
+  <!-- RATINGS -->
+  <section id="ratings" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">1. Buy / Sell Ratings</h2>
+    <p class="text-xs text-gray-500 mb-4">The default tab. Short-term, rules-based scoring of the ~100 largest US stocks.</p>
+
+    <h3 class="text-sm font-semibold text-white mb-2">How the score is built</h3>
+    <p class="text-sm text-gray-300 leading-relaxed mb-2">Six checks, each worth points, adding up to a score between &minus;5 and +5. No analyst ratings, price targets or opinions are used &mdash; only the stock's own price, volume and volatility history.</p>
+    <div class="overflow-x-auto mb-3">
+      <table class="w-full text-[12px]">
+        <thead><tr class="text-[10px] uppercase tracking-wide text-gray-500 border-b border-[#1f2328]">
+          <th class="text-left py-2 pr-3 font-medium">Check</th><th class="text-left py-2 pr-3 font-medium">Weight</th><th class="text-left py-2 font-medium">What it measures</th>
+        </tr></thead>
+        <tbody class="text-gray-300">
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3 text-white">Trend</td><td class="py-2 pr-3 mono">&plusmn;2.0</td><td class="py-2">Whether the price sits above its 20, 50 and 200-day averages and how they are stacked.</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3 text-white">Momentum</td><td class="py-2 pr-3 mono">&plusmn;1.0</td><td class="py-2">RSI-14: rewarded in a healthy 55&ndash;70 band, penalized when washed out or overextended.</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3 text-white">Trend acceleration</td><td class="py-2 pr-3 mono">&plusmn;0.75</td><td class="py-2">MACD histogram: is the move speeding up or fading?</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3 text-white">Strength vs market</td><td class="py-2 pr-3 mono">&plusmn;1.0</td><td class="py-2">Return versus SPY over the past month.</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3 text-white">Volume</td><td class="py-2 pr-3 mono">&plusmn;0.5</td><td class="py-2">Relative volume: heavier-than-normal trading behind the move.</td></tr>
+          <tr><td class="py-2 pr-3 text-white">Daily swing size</td><td class="py-2 pr-3 mono">&minus;0.5</td><td class="py-2">ATR as a percent of price. Big daily swings cost points because they demand smaller positions.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="text-sm font-semibold text-white mb-2 mt-4">The ratings</h3>
+    <div class="overflow-x-auto mb-3">
+      <table class="w-full text-[12px]">
+        <thead><tr class="text-[10px] uppercase tracking-wide text-gray-500 border-b border-[#1f2328]">
+          <th class="text-left py-2 pr-3 font-medium">Rating</th><th class="text-left py-2 pr-3 font-medium">Score</th><th class="text-left py-2 font-medium">Meaning</th>
+        </tr></thead>
+        <tbody class="text-gray-300">
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/15 text-emerald-400">STRONG BUY</span></td><td class="py-2 pr-3 mono">&ge; 3.00</td><td class="py-2">Scoring strongly positive on every measure tracked.</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/10 text-emerald-300">ACCUMULATE</span></td><td class="py-2 pr-3 mono">&ge; 1.75</td><td class="py-2">Leaning positive &mdash; a candidate to buy on a pullback.</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-500/15 text-amber-400">WATCH</span></td><td class="py-2 pr-3 mono">&ge; 0.75</td><td class="py-2">Slightly positive but not convincing yet. Watch, don't chase.</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-gray-500/20 text-gray-300">NEUTRAL</span></td><td class="py-2 pr-3 mono">&gt; &minus;0.75</td><td class="py-2">No clear direction.</td></tr>
+          <tr class="border-b border-[#1f2328]"><td class="py-2 pr-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-500/10 text-amber-300">TRIM / SELL</span></td><td class="py-2 pr-3 mono">&gt; &minus;2.00</td><td class="py-2">Weakening. Consider reducing an existing position.</td></tr>
+          <tr><td class="py-2 pr-3"><span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-red-500/15 text-red-400">AVOID</span></td><td class="py-2 pr-3 mono">&le; &minus;2.00</td><td class="py-2">Scoring strongly negative. Do not buy.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="text-sm font-semibold text-white mb-2 mt-4">Reading a card</h3>
+    <ul class="space-y-1.5 text-sm text-gray-300 leading-relaxed mb-3">
+      <li><span class="text-white">"Acc xx% (n)" pill</span> &mdash; how often this stock's past calls were directionally right at 5 trading days. It is the historical walk-forward replay until the live ledger has at least 10 resolved samples for that rating bucket, then it switches to live. "Acc -" means there is not enough history to say.</li>
+      <li><span class="text-white">Four mini stats</span> &mdash; <span class="mono">Mom.</span> is RSI; <span class="mono">Swing</span> is ATR as % of price; <span class="mono">Vol.</span> is relative volume; <span class="mono">vs mkt</span> is the 1-month return versus SPY.</li>
+      <li><span class="text-white">Sparkline</span> &mdash; the last 60 trading sessions.</li>
+      <li><span class="text-white">Filter tiles</span> &mdash; click a rating tile or chip above the grid to see only that bucket.</li>
+    </ul>
+
+    <h3 class="text-sm font-semibold text-white mb-2">The detail drawer</h3>
+    <p class="text-sm text-gray-300 leading-relaxed mb-2">Clicking any card (or almost any ticker on the site) opens a drawer with:</p>
+    <ul class="space-y-1.5 text-sm text-gray-300 leading-relaxed">
+      <li><span class="text-white">Score composition</span> &mdash; the positive and negative points drawn as a bar, plus each check with its threshold, the measured value, and a plain-English reason.</li>
+      <li><span class="text-white">About the company</span> &mdash; sector, industry, description, CEO, founded, employees, headquarters.</li>
+      <li><span class="text-white">Long-term growth view</span> &mdash; if the ticker is in the 142-name long-term universe: verdict, fundamental score, sub-scores, DCF margin of safety, strengths and risks.</li>
+      <li><span class="text-white">Projection vs reality</span> &mdash; the most recent logged calls for this ticker: entry, target, current price, progress bar.</li>
+      <li><span class="text-white">Trade plan</span> &mdash; entry zone, stop and target, derived from the stock's average daily range (entry &plusmn; 3&times;ATR, stop &minus;2&times;ATR), when the signal makes a directional claim.</li>
+      <li><span class="text-white">Model track record on this ticker</span> &mdash; live and historical direction hit rates at 1 week and 1 month.</li>
+      <li><span class="text-white">Raw measurements</span> &mdash; moving averages, RSI, ATR, volume ratio, slope, and 1-week / 1-month / 3-month performance.</li>
+    </ul>
+  </section>
+
+  <!-- OPTIONS -->
+  <section id="options" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">2. Options Ideas</h2>
+    <p class="text-xs text-gray-500 mb-4">Plain-language options trades for stocks with a clear direction. Simulated &mdash; no orders are ever placed.</p>
+
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">Where the ideas come from.</span> Every stock with an absolute score of at least 1.75 (ACCUMULATE / STRONG BUY / TRIM / SELL / AVOID) is a candidate, capped at about 28 names. For those, the pipeline pulls a real options chain, picks strikes from live bids and asks, and prices the trade at a realistic fill: a 30% slippage haircut away from the mid, not the mid itself.</p>
+      <p><span class="text-white font-medium">Gates every idea must pass.</span> A return-on-risk floor, a minimum open interest and volume on each leg, a maximum bid/ask spread, a per-sector concentration cap (two setups per sector), an earnings check (no setup that would be held through a report; short and medium horizons get a close-before date instead), an ex-dividend check for covered calls, and the market-regime filter from the header. Setups that fail are counted, not silently dropped.</p>
+      <p><span class="text-white font-medium">Horizon filters.</span> All, Short (7&ndash;14 days), Medium (31&ndash;45 days), Long (180&ndash;365 days), and Covered Calls. The number next to each is how many setups exist in that bucket.</p>
+      <p><span class="text-white font-medium">Options Track Record strip.</span> At the top of the tab: how many setups are open, how many have closed, the win rate and the simulated P&amp;L. Before the first exit trigger fires it reads "Tracking N open setups &mdash; awaiting first exit trigger" rather than showing a fake number. Exit rules: target hit at +50% of the max profit (or +50% of the debit), stop at a close-out worth 1.75&times; the credit for credit trades or a 60% loss of the debit for debit trades, time exit at 3 days to expiry (60 for LEAPS), close before earnings for short and medium horizons, and settlement at intrinsic on expiry.</p>
+    </div>
+
+    <h3 class="text-sm font-semibold text-white mb-2 mt-4">Reading a setup card</h3>
+    <p class="text-sm text-gray-300 leading-relaxed mb-2">Each card shows the strategy (e.g. Bull Call Debit Spread, Covered Call), whether it is a DEBIT or CREDIT trade, the horizon, estimated probability of profit, a liquidity grade, and any warning flags: <span class="mono">EARNINGS INSIDE DTE</span>, <span class="mono">CLOSE BY &lt;date&gt;</span>, <span class="mono">EX-DIV RISK</span>, <span class="mono">POST-EARNINGS RE-ENTRY</span>, <span class="mono">RISK-OFF</span> / <span class="mono">CAUTION</span>. Below that:</p>
+    <ul class="space-y-1.5 text-sm text-gray-300 leading-relaxed">
+      <li><span class="text-white">Legs</span> &mdash; each strike with the volume, open interest and bid/ask spread on that leg. A wide spread turns amber.</li>
+      <li><span class="text-white">ATM IV, Risk/Reward, Max Profit, Max Loss</span> &mdash; the headline economics. Max profit and loss assume the haircut fill and 100 shares per contract.</li>
+      <li><span class="text-white">Net, Breakeven, Target fill, Stop fill, Entry fill vs mid</span> &mdash; the prices at which the exit rules would trigger.</li>
+      <li><span class="text-white">Covered call economics</span> &mdash; when the strategy is a covered call: cost of one 100-share lot, premium collected, annualized yield, upside buffer, and the return if the shares are called away.</li>
+      <li><span class="text-white">Rationale bullets and time-exit line</span> &mdash; why this trade was selected and when it will be closed if nothing else happens.</li>
+    </ul>
+    <p class="text-xs text-gray-500 leading-relaxed mt-3">Implied volatility is Yahoo's model, not a broker quote. The IV/HV ratio is a useful relative signal; the absolute number is not tradeable. There is no IV rank because no historical IV series exists on free data &mdash; that absence is honest rather than filled with a guess.</p>
+  </section>
+
+  <!-- POSITIONS -->
+  <section id="positions" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">3. My Positions</h2>
+    <p class="text-xs text-gray-500 mb-4">A trade log that watches your exits. Stored only in this browser.</p>
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">What it is for.</span> You enter the trades you are actually holding so the site can tell you when to manage them: days to expiry, whether an earnings report is about to land, and the underlying's move since your entry.</p>
+      <p><span class="text-white font-medium">Adding a position.</span> Click <span class="text-white">+ Add Position</span> and fill in ticker, strategy, expiration, underlying entry price, net debit per share, contracts and optional notes. Tick "Long-term hold (ignore earnings)" for a position you intend to hold through reports &mdash; it suppresses the pre-earnings close warning.</p>
+      <p><span class="text-white font-medium">Status labels.</span> <span class="mono">CLOSE PRE-EARNINGS</span> when a report is within 5 trading days (unless long-term); <span class="mono">CLOSE / ROLL</span> at 3 days to expiry or less; <span class="mono">MANAGE</span> at 7 days or less; <span class="mono">HOLD</span> otherwise; <span class="mono">LT HOLD</span> for long-term positions. Each card shows entry, last price, % move and max loss (debit &times; 100 &times; contracts).</p>
+      <p><span class="text-white font-medium">Privacy.</span> Positions live in your browser's <span class="mono">localStorage</span> under <span class="mono">wsd_positions_v1</span>. They are never uploaded to the repository or the server. Clearing browser data clears them; the Clear all button inside the modal removes them deliberately.</p>
+    </div>
+  </section>
+
+  <!-- CHARTS -->
+  <section id="charts" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">4. Charts</h2>
+    <p class="text-xs text-gray-500 mb-4">A 60-day price chart plus the full score ranking.</p>
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">The chart.</span> The last 60 trading days for any scored stock, drawn from real trading dates (weekends are skipped, not invented). The line is green when the stock is up over the past week and red when it is down. The title and meta line show the ticker, price and score; clicking the ticker opens its drawer.</p>
+      <p><span class="text-white font-medium">Ticker picker.</span> The row of buttons under the chart switches the plotted stock. The picker is also driven by the score bars on the right.</p>
+      <p><span class="text-white font-medium">Score ranking.</span> Every stock in the universe, sorted from the highest score to the lowest, with a bar showing how far above or below zero it sits. Click a bar to plot that stock. This is the fastest way to see whether the whole market is leaning buy or sell.</p>
+    </div>
+  </section>
+
+  <!-- GROWTH -->
+  <section id="growth" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">5. Long-Term Growth</h2>
+    <p class="text-xs text-gray-500 mb-4">A different question from the short-term ratings: is this a business worth owning for 5 to 15 years, and is the price offering a margin of safety?</p>
+
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">Universe.</span> 142 companies: the S&amp;P 100 plus about 40 quality growth names outside the index (ASML, TSM, ISRG, AMAT, NOW, INTU, MELI, CRWD and similar). Data comes from company statements as well as quote fields, and the annual cash-flow statement is preferred over the stale summary field.</p>
+      <p><span class="text-white font-medium">How a company is scored.</span> Four sub-scores out of 100 &mdash; Growth (revenue and earnings growth, multi-year CAGRs), Quality (ROIC, margins, cash conversion), Durability (net debt/FCF, interest coverage, profit consistency, dilution, Piotroski F-score) and Valuation (forward P/E, PEG, price/sales, FCF yield; cheaper scores higher on purpose). The fundamental score is 40% growth + 35% quality + 25% durability; the 5/10/15-year "fit" scores re-weight those four, leaning on growth for 5 years, quality for 10 and durability for 15. They are durability screens, not forecasts.</p>
+      <p><span class="text-white font-medium">DCF margin of safety.</span> A simple owner-earnings DCF: 5 years of growth (capped at 15%), fading to a 3% terminal rate, discounted at a 10% hurdle. It only runs when free cash flow is positive and the company is not a bank. If the result falls outside a plausible band, or the statements and the share price use different currencies (ADRs like TSM and ASML), the DCF is suppressed rather than published as a mixed-currency number. The site calls it an illustrative 10%-hurdle DCF, not a price target.</p>
+      <p><span class="text-white font-medium">Verdicts.</span> <span class="text-emerald-400">BUY - UNDERVALUED QUALITY</span> requires a fundamental score of 65+ and at least one support: DCF margin of safety of 15%+, a valuation score of 65+, or a price within 8% of the 52-week low. A 65+ score without support is <span class="text-blue-400">QUALITY - FAIR / WAIT</span>. Near the low but with fundamentals under 48 is a <span class="text-orange-400">VALUE TRAP</span>; 50&ndash;65 is <span class="text-cyan-400">WATCH - MIXED</span>; under 50 is <span class="text-red-400">AVOID</span>.</p>
+    </div>
+
+    <h3 class="text-sm font-semibold text-white mb-2 mt-4">Top Conviction Long-Term Buys</h3>
+    <p class="text-sm text-gray-300 leading-relaxed mb-2">The strip at the top ranks the top 8 names in the BUY bucket by a conviction score out of 100: 35% fundamental score, 20% 10-year fit, 15% valuation, 15% durability and 15% entry. Entry is 60% DCF margin of safety and 40% distance above the 52-week low, so closer to the low and cheaper versus intrinsic value rank higher. Levels: HIGH at 82+, MEDIUM at 72+, LOW below. It is a ranking device inside the buy bucket, not a probability of return.</p>
+
+    <h3 class="text-sm font-semibold text-white mb-2 mt-4">Controls</h3>
+    <ul class="space-y-1.5 text-sm text-gray-300 leading-relaxed mb-3">
+      <li><span class="text-white">Horizon: 5 / 10 / 15 years.</span> Changes which fit score is highlighted on the cards. A note under the buttons explains what that horizon weights.</li>
+      <li><span class="text-white">Sort.</span> 10Y fit, Conviction Score, Fundamental Score, Margin of Safety (DCF), ROIC, FCF Yield, Closest to 52W Low.</li>
+      <li><span class="text-white">Filters.</span> All, Long-Term Buy (Conviction) &mdash; buy-rated names at MEDIUM or HIGH, ranked by conviction; Buy (Undervalued Quality); Quality (Wait); Near 52W Low; Covered-Call Ready; Value Traps.</li>
+    </ul>
+
+    <h3 class="text-sm font-semibold text-white mb-2">Verdict summary and cards</h3>
+    <p class="text-sm text-gray-300 leading-relaxed mb-2">The strip above the grid shows stocks screened, buy count, covered-call-ready count, average 10Y fit, and a stacked bar of the verdict mix, with DCF coverage and near-low counts. Cards show price and distance from the low, a fundamental score bar, 5/10/15-year fits, ROIC, FCF yield, Piotroski score, annual share-count change, DCF margin of safety, net debt/FCF, the four sub-score bars, a short data-derived "why" paragraph, and top strength and risk. Clicking a card opens the full drawer with the DCF assumptions, history tables and every sub-score.</p>
+    <p class="text-xs text-gray-500 leading-relaxed">Covered-call ready means fundamental score 60+, 30-day volatility 25%+ and one 100-share lot costing $50,000 or less &mdash; a long-term compounder volatile enough to sell options against.</p>
+
+    <h3 class="text-sm font-semibold text-white mb-2 mt-4">Mutual funds</h3>
+    <p class="text-sm text-gray-300 leading-relaxed">Two sections below the stocks. <span class="text-white">Index funds</span> (S&amp;P 500, total market, growth, mid/small cap, international, emerging, dividend, bonds) are ranked on expense ratio, 10-year annualized return from month-end NAVs, 10-year volatility, max drawdown and Calmar ratio. <span class="text-white">Sector funds</span> are grouped by sector with the best 10-year performer in each sector marked &ldquo;#1 IN SECTOR&rdquo;. Bonds are judged on cost and stability, not against an equity return band, and sector funds are labelled as concentrated bets rather than core holdings.</p>
+  </section>
+
+  <!-- TRACK RECORD -->
+  <section id="track" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">6. Track Record</h2>
+    <p class="text-xs text-gray-500 mb-4">What the site projected, and what the stock actually did.</p>
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">What gets logged.</span> Once per trading day, every directional rating (STRONG BUY, ACCUMULATE, TRIM / SELL, AVOID) is recorded with its entry price, its direction, and the target the site published (entry &plusmn; 3&times;ATR, with the stop at &minus;2&times;ATR). NEUTRAL and WATCH are not logged because they make no directional claim.</p>
+      <p><span class="text-white font-medium">When it resolves.</span> On a clock, not on the target. Each entry is checked at 5 trading days and again at 21 trading days. &ldquo;Direction&rdquo; is right if the sign of the move matched the call, independent of the target. &ldquo;Target hit&rdquo; is separate: did the high/low path touch the published target at any point inside that window. Hitting the target does not close the call or trigger a re-evaluation; the entry is frozen and settles at its 5-day and 21-day marks.</p>
+      <p><span class="text-white font-medium">Daily marks.</span> Every run also records a daily mark (price and percent progress toward target) for still-open entries. That feeds the progress bar and the &ldquo;targets reached&rdquo; count. It is mark-to-market, not re-scoring.</p>
+      <p><span class="text-white font-medium">Reading the summary strip.</span> <span class="text-white">Tracking</span> is how many projections have been logged. <span class="text-white">Targets reached</span> is how many hit their target so far. <span class="text-white">Target hit rate (5d)</span> and <span class="text-white">Direction hit rate (5d)</span> are over the entries that have actually resolved at 5 days. If the 1-month column is empty, the ledger is not 21 sessions old yet &mdash; that is a real gap, not a missing file.</p>
+      <p><span class="text-white font-medium">The table.</span> Each row is one logged call: ticker, rating, entry, projected target (arrow up or down), latest real price, progress bar toward the target, and status &mdash; <span class="text-emerald-400">TARGET HIT</span>, hit in 1W, hit in 1M, wrong direction, direction okay, or pending. Click <span class="mono">daily</span> to expand the recent daily marks.</p>
+      <p><span class="text-white font-medium">The historical replay behind the pills.</span> Separately from the live ledger, the site replays every 5th bar per ticker from bar 200 onward using only data available at that moment &mdash; no lookahead &mdash; and reads the outcome at 5 and 21 trading days. It is what the model would have said with the data it had. The "Acc xx%" pills and the table in News &amp; Method show live once there are at least 10 resolved 5-day samples, otherwise the historical replay if there are at least 5, otherwise &ldquo;unverified&rdquo;.</p>
+    </div>
+  </section>
+
+  <!-- RESEARCH LAB -->
+  <section id="research" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">7. Research Lab</h2>
+    <p class="text-xs text-gray-500 mb-4">Nine institutional-style analysis modules on the same 142-name universe. Your inputs are saved only in this browser and can be exported or imported as JSON.</p>
+    <p class="text-sm text-gray-300 leading-relaxed mb-4">Pick a module from the button row at the top. Each module has a footer stating what is computed from free data and what is your assumption. <span class="text-white">Export inputs</span> downloads a JSON of everything you have entered; <span class="text-white">Import</span> restores it, which is also the easiest way to move your work between browsers.</p>
+
+    <div class="space-y-4 text-sm text-gray-300 leading-relaxed">
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Screener</h3>
+        <p>Set risk tolerance (low &le; 4, moderate &le; 6.5, high &le; 10 on the 1&ndash;10 risk score), investment amount, time horizon and optional preferred sectors. It returns the top 10 matches ranked by horizon fit (45%), fundamental score (35%) and risk inverse (20%). The table shows P/E versus the sector median, 5-year revenue CAGR, debt/equity, dividend yield and safety, moat rating, bear/bull targets, risk, entry zone and stop, and estimated shares assuming equal weight. The <span class="text-emerald-400">Long-Term Buy only</span> toggle restricts the pool to BUY - UNDERVALUED QUALITY names and ranks them 60% by conviction, 40% by horizon fit, fundamentals and risk, with a conviction pill on each row.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">DCF Valuation</h3>
+        <p>Pick a ticker and move three sliders: revenue growth over years 1&ndash;5, operating margin, and WACC. It shows the WACC build-up from the risk-free rate, beta and an equity risk premium, lets you pick perpetuity growth or an exit multiple, and produces a fair value, upside/downside, a verdict badge and a WACC-versus-growth sensitivity grid. These are your assumptions, not facts &mdash; the module says so.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Portfolio Risk</h3>
+        <p>Enter your holdings and weights, then add what you hold. It computes portfolio beta versus SPY, rate sensitivity (TLT beta), 2008- and 2020-style stress using each stock's historical drawdowns, sector and country concentration, a correlation matrix for up to eight holdings, liquidity in days-to-exit, concentration alerts, equal-weight rebalancing deltas, and up to three suggested hedges with a reason for each. Holdings you type that are not in the universe are kept as &ldquo;Fund / Other&rdquo; rather than dropped.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Pre-Earnings</h3>
+        <p>Lists every stock in the universe by its next earnings date with days until the report. For the selected name: a BUY BEFORE / SELL BEFORE / WAIT banner based on its fundamental score and recent post-earnings reactions, consensus EPS and revenue for this quarter, next quarter, this year and next year, estimate revisions, analyst price targets, the options-implied move, the last four quarters actual versus consensus, past day-1 reactions, and bull/bear cases. You can enter a confirmed date if the feed is wrong.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Portfolio Builder</h3>
+        <p>Enter age, income, savings, goal, risk tolerance, account type and optional monthly contribution. It builds a stocks / bonds / alternatives split from your risk and age, maps it to core and satellite ETFs, estimates the expected return range, volatility, worst year and drawdown from each ETF's history, projects a DCA schedule, explains the tax treatment of your account type, and can copy a printable investment policy statement.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Technical Card</h3>
+        <p>Pick a ticker, optionally enter your entry price and share count to see live P&amp;L. It shows daily, weekly and monthly trend, the 50/100/200-day moving averages and any cross, RSI, MACD and Bollinger readings, volume trend, support and resistance levels, detected chart patterns, Fibonacci levels and bounce zone, a trade plan with entry range, stop, target and risk/reward, a confidence label from a ruleset, and a small price chart.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Dividend Planner</h3>
+        <p>Set investment amount, monthly income goal, account type, tax bracket and number of picks (15&ndash;20). It selects a mix weighted toward the safest payers and the highest yields, then shows average yield, after-tax yield, annual income, the gap to your goal, a table of picks with safety score, growth streak, payout and 5-year dividend growth, a sector split, a 10-year income projection, and a DRIP compounding chart.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Sector Landscape</h3>
+        <p>Choose a sector to see its tracked companies: market cap, revenue, revenue CAGR, margins, ROIC, P/E and forward P/E, R&amp;D as a share of revenue and moat rating. Below are the moat pillars for the top names, a three-year market-share shift, a SWOT for the top two, sector threats, the best pick with its rationale, and scheduled earnings catalysts.</p>
+      </div>
+      <div>
+        <h3 class="text-sm font-semibold text-white mb-1">Pattern Finder</h3>
+        <p>Choose a ticker and a lookback (1, 3, 5, 10 years or max). It shows monthly seasonality with win rates, day-of-week patterns, reactions to FOMC and CPI days, insider buying and selling over 180 days, short interest and a squeeze score, options volume/open-interest activity, post-earnings drift, correlations with SPY, the sector ETF and TLT, and a statistical edge summary. The module's own note is worth repeating: small samples and data mining make most patterns disappear out of sample &mdash; treat them as hypotheses to test, not signals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">8. News &amp; Method</h2>
+    <p class="text-xs text-gray-500 mb-4">Headlines, the rating method, and the options ledger summary in one place.</p>
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">Recent headlines.</span> The latest captured news with the ticker attached. Click a ticker chip to open its drawer; click a headline to read the story.</p>
+      <p><span class="text-white font-medium">How the ratings work.</span> A plain-English restatement of the six checks and their weights, the last update time, and a short list of current signals. This is the panel to read if you want to sanity-check the model without opening a drawer.</p>
+      <p><span class="text-white font-medium">System accuracy by rating.</span> A table of the live and historical direction hit rates at 1 week and 1 month for each of the four directional buckets, tagged &ldquo;live&rdquo; or &ldquo;hist&rdquo; so the two are never blended. It is the aggregate version of the per-ticker track record in the drawer.</p>
+      <p><span class="text-white font-medium">Options Track Record.</span> The closed trades from the simulated options ledger with their reasons (target, stop, time exit, expiry) and P&amp;L.</p>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section id="data" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-3">Data sources and refresh schedule</h2>
+    <ul class="space-y-2 text-sm text-gray-300 leading-relaxed">
+      <li><span class="text-white">Price and volume history:</span> Yahoo Finance daily bars (two years for the short-term signals, longer for the long-term and research tabs).</li>
+      <li><span class="text-white">Fundamentals:</span> Yahoo Finance company statements and quote fields. Annual cash-flow statements are preferred over the summary field; where the quote and the statements use different currencies, amounts are converted or the ratio is suppressed.</li>
+      <li><span class="text-white">Options chains:</span> real live bids and asks for the candidate names, priced with a 30% slippage haircut from the mid.</li>
+      <li><span class="text-white">Live quotes:</span> fetched directly in your browser from a public quote endpoint every 60 seconds, with the saved snapshot as fallback.</li>
+      <li><span class="text-white">Macro dates:</span> FOMC decisions from the Federal Reserve calendar, CPI releases from the BLS schedules.</li>
+      <li><span class="text-white">Refresh cadence:</span> a scheduled workflow runs about every 30 minutes during US market hours on weekdays and commits any changed JSON. GitHub's scheduler is best-effort, so data is realistically 30&ndash;45 minutes old at times; the header shows the actual quote age instead of assuming the schedule held. The long-term and research snapshots rebuild at most once every 20 hours because fundamentals change slowly.</li>
+      <li><span class="text-white">Manual refresh:</span> the ⟳ button reloads data in the page. A pipeline re-run outside the schedule is done from the repository, not from the site.</li>
+    </ul>
+  </section>
+
+  <!-- LIMITS -->
+  <section id="limits" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-3">What the site does not do</h2>
+    <ul class="space-y-2 text-sm text-gray-300 leading-relaxed">
+      <li>It does not place orders and has no broker connection. Every option is simulated.</li>
+      <li>It does not predict prices. Targets are entry &plusmn; 3&times;ATR &mdash; a volatility-scaled reference, not a forecast.</li>
+      <li>It does not use analyst ratings, price targets or anyone's opinion in the scoring.</li>
+      <li>It does not show IV rank (no historical IV series exists on free data) and its IV is Yahoo's model. Prefer the IV/HV ratio to the absolute number.</li>
+      <li>It does not guarantee earnings dates; Yahoo's calendar is cross-checked but not authoritative for smaller names.</li>
+      <li>It does not know your tax situation, risk capacity or time horizon. The account and bracket choices in the Research Lab are illustrative assumptions you supply.</li>
+      <li>It is not financial advice.</li>
+    </ul>
+  </section>
+
+  <div class="text-center">
+    <a href="index.html" class="inline-block px-4 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition">&larr; Back to the dashboard</a>
+  </div>
+
+</main>
+
+<footer class="border-t border-[#1f2328] py-4">
+  <div class="max-w-[1100px] mx-auto px-4 lg:px-6 text-[11px] text-gray-500 flex flex-wrap items-center justify-between gap-2">
+    <span>Stock Signals &amp; Options Ideas &mdash; personal research dashboard. Not financial advice.</span>
+    <a class="text-blue-400 hover:text-blue-300" href="index.html">Open dashboard</a>
+  </div>
+</footer>
+
+</body>
+</html>

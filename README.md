@@ -16,10 +16,17 @@ A static dashboard that scores the 100 largest US stocks from −5 (sell) to +5 
 
 ---
 
+## How to use the site
+
+`guide.html` is the user-facing walkthrough: what the site is for, a suggested reading order, and a section per tab (Buy / Sell Ratings, Options Ideas, My Positions, Charts, Long-Term Growth, Track Record, Research Lab, News & Method) plus the data sources, refresh schedule and honest limitations. It is linked from the header of `index.html` (the **How to use** button next to refresh) and links back, so it works as a standalone page on GitHub Pages.
+
+To update the guide when a tab changes, edit `guide.html` directly; it has no build step and no shared includes.
+
 ## Architecture
 
 ```
 index.html                      dashboard (single file, no build step)
+guide.html                      "How to use this site" walkthrough (standalone static page)
 research.js                     Research Lab: 9 institutional-style modules
 scripts/fetch_market_data.py    pipeline: OHLCV -> scores -> regime -> setups
 scripts/scoring.py              scoring rules + per-factor audit trail
