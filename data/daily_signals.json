@@ -1,6 +1,6 @@
 {
   "coverage": 100,
-  "last_updated": "2026-12-25T19:23:10.825331+00:00",
+  "last_updated": "2026-12-25T23:37:44.472471+00:00",
   "profiles": {
     "AAPL": {
       "ceo": "John Ternus",
@@ -2235,6 +2235,12 @@
       "name": "Mastercard Incorporated",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html",
+          "published": 1798229461,
+          "publisher": "Motley Fool",
+          "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-stock-11-times-earnings-190205055.html",
           "published": 1798225325,
           "publisher": "24/7 Wall St.",
@@ -2245,12 +2251,6 @@
           "published": 1798212982,
           "publisher": "TIKR",
           "title": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/visa-mastercard-stocks-just-hit-124753654.html",
-          "published": 1798202873,
-          "publisher": "24/7 Wall St.",
-          "title": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down"
         }
       ],
       "performance_1m": 5.88,
@@ -3290,22 +3290,22 @@
       "name": "Amazon.com, Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html",
+          "published": 1798236427,
+          "publisher": "Simply Wall St.",
+          "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html",
+          "published": 1798229461,
+          "publisher": "Motley Fool",
+          "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/bulk-power-overhang-over-why-180249455.html",
           "published": 1798221769,
           "publisher": "24/7 Wall St.",
           "title": "\u201cThe Bulk Power Overhang Is Over\u201d: Why Generac Stock Keeps Surging"
-        },
-        {
-          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-vs-palantir-ai-software-162808659.html",
-          "published": 1798216088,
-          "publisher": "Motley Fool",
-          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nancy-pelosi-congresswoman-just-disclosed-153842617.html",
-          "published": 1798213122,
-          "publisher": "24/7 Wall St.",
-          "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once"
         }
       ],
       "performance_1m": 8.69,
@@ -3817,6 +3817,12 @@
       "name": "Meta Platforms, Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-increased-214835727.html",
+          "published": 1798235315,
+          "publisher": "24/7 Wall St.",
+          "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/hold-amd-near-480-export-174751086.html",
           "published": 1798220871,
           "publisher": "24/7 Wall St.",
@@ -3827,12 +3833,6 @@
           "published": 1798218255,
           "publisher": "24/7 Wall St.",
           "title": "Prediction: This Stock Could Double by the End of 2027"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/currencies/articles/dad-74-keeps-600-000-151024456.html",
-          "published": 1798211424,
-          "publisher": "24/7 Wall St.",
-          "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?"
         }
       ],
       "performance_1m": 24.93,
@@ -4344,6 +4344,12 @@
       "name": "The Walt Disney Company",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-stock-buy-sell-hold-213602133.html",
+          "published": 1798234562,
+          "publisher": "Motley Fool",
+          "title": "Disney Stock: Buy, Sell, or Hold in 2027?"
+        },
+        {
           "link": "https://finance.yahoo.com/media-advertising/articles/avengers-doomsday-opened-977-million-000301903.html",
           "published": 1798156981,
           "publisher": "Motley Fool",
@@ -4354,12 +4360,6 @@
           "published": 1798133297,
           "publisher": "24/7 Wall St.",
           "title": "Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-buy-163016069.html",
-          "published": 1798129816,
-          "publisher": "Trefis",
-          "title": "What Can Make Netflix Stock A Buy?"
         }
       ],
       "performance_1m": 11.23,
@@ -4870,6 +4870,12 @@
       "name": "Cisco Systems, Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/warning-palo-alto-cyber-74-195019033.html",
+          "published": 1798228219,
+          "publisher": "TIKR",
+          "title": "Warning for Palo Alto: Cyber\u2019s 74% Margins Mean a Fight \u201cInto the Stone Age,\u201d per Josh Brown"
+        },
+        {
           "link": "https://finance.yahoo.com/technology/ai/articles/selling-ai-servers-beat-owning-181722860.html",
           "published": 1798222642,
           "publisher": "24/7 Wall St.",
@@ -4880,12 +4886,6 @@
           "published": 1798221986,
           "publisher": "Simply Wall St.",
           "title": "Cisco (CSCO) Commits CAD 9 Million To Agentic AI Research Consortium"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-10-123002517.html",
-          "published": 1798201802,
-          "publisher": "Zacks",
-          "title": "If You Invested $1000 in Cisco Systems 10 Years Ago, This Is How Much You'd Have Now"
         }
       ],
       "performance_1m": 41.75,
@@ -5397,6 +5397,12 @@
       "name": "Alphabet Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/real-estate/articles/mumbai-tv-rental-price-list-224200226.html",
+          "published": 1798238520,
+          "publisher": "GlobeNewswire",
+          "title": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From \u20b9458 a Month, Smart LED at \u20b9685, Google TV at \u20b9748 and 55-Inch Samsung Ultra HD at \u20b92,939"
+        },
+        {
           "link": "https://finance.yahoo.com/technology/articles/michael-burry-buying-chip-supplier-184700647.html",
           "published": 1798224420,
           "publisher": "TheStreet",
@@ -5407,12 +5413,6 @@
           "published": 1798223702,
           "publisher": "Motley Fool",
           "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-stock-could-double-end-170415515.html",
-          "published": 1798218255,
-          "publisher": "24/7 Wall St.",
-          "title": "Prediction: This Stock Could Double by the End of 2027"
         }
       ],
       "performance_1m": 4.97,
@@ -6452,6 +6452,12 @@
       "name": "Abbott Laboratories",
       "news": [
         {
+          "link": "https://finance.yahoo.com/healthcare/articles/stock-market-crash-coming-3-215002179.html",
+          "published": 1798235402,
+          "publisher": "Motley Fool",
+          "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/nvst-abt-better-value-stock-154002000.html",
           "published": 1798213202,
           "publisher": "Zacks",
@@ -6462,12 +6468,6 @@
           "published": 1798149002,
           "publisher": "Zacks",
           "title": "Abbott (ABT) Rises Higher Than Market: Key Facts"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-laboratories-abt-trending-stock-130006567.html",
-          "published": 1798117206,
-          "publisher": "Zacks",
-          "title": "Abbott Laboratories (ABT) Is a Trending Stock: Facts to Know Before Betting on It"
         }
       ],
       "performance_1m": 2.5,
