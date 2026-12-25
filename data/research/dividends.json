@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:39:56.959399+00:00",
+  "generated": "2026-12-25T19:27:34.313235+00:00",
   "payers": [
     {
       "annual_dividend": 3.92,
@@ -17,7 +17,7 @@
       "sector": "Technology",
       "streak_years": 21,
       "ticker": "MSFT",
-      "yield_pct": 0.89
+      "yield_pct": 0.84
     },
     {
       "annual_dividend": 3.12,
@@ -35,7 +35,7 @@
       "sector": "Financial Services",
       "streak_years": 18,
       "ticker": "V",
-      "yield_pct": 0.74
+      "yield_pct": 0.7
     },
     {
       "annual_dividend": 1.08,
@@ -53,7 +53,7 @@
       "sector": "Technology",
       "streak_years": 15,
       "ticker": "AAPL",
-      "yield_pct": 0.33
+      "yield_pct": 0.31
     },
     {
       "annual_dividend": 3.68,
@@ -107,7 +107,7 @@
       "sector": "Financial Services",
       "streak_years": 15,
       "ticker": "MA",
-      "yield_pct": 0.62
+      "yield_pct": 0.58
     },
     {
       "annual_dividend": 4.12,
@@ -125,7 +125,7 @@
       "sector": "Financial Services",
       "streak_years": 17,
       "ticker": "MCO",
-      "yield_pct": 0.86
+      "yield_pct": 0.85
     },
     {
       "annual_dividend": 2.38,
@@ -143,7 +143,7 @@
       "sector": "Industrials",
       "streak_years": 35,
       "ticker": "EMR",
-      "yield_pct": 1.49
+      "yield_pct": 1.45
     },
     {
       "annual_dividend": 0.99,
@@ -161,7 +161,7 @@
       "sector": "Consumer Defensive",
       "streak_years": 44,
       "ticker": "WMT",
-      "yield_pct": 0.82
+      "yield_pct": 0.79
     },
     {
       "annual_dividend": 0.6,
@@ -179,7 +179,7 @@
       "sector": "Technology",
       "streak_years": 15,
       "ticker": "APH",
-      "yield_pct": 0.78
+      "yield_pct": 0.76
     },
     {
       "annual_dividend": 5.52,
@@ -233,7 +233,7 @@
       "sector": "Industrials",
       "streak_years": 34,
       "ticker": "RTX",
-      "yield_pct": 1.49
+      "yield_pct": 1.38
     },
     {
       "annual_dividend": 1.88,
@@ -269,7 +269,7 @@
       "sector": "Basic Materials",
       "streak_years": 34,
       "ticker": "LIN",
-      "yield_pct": 1.3
+      "yield_pct": 1.26
     },
     {
       "annual_dividend": 1.32,
@@ -287,7 +287,7 @@
       "sector": "Technology",
       "streak_years": 12,
       "ticker": "LRCX",
-      "yield_pct": 0.66
+      "yield_pct": 0.74
     },
     {
       "annual_dividend": 14.4,
@@ -359,7 +359,7 @@
       "sector": "Technology",
       "streak_years": 9,
       "ticker": "AMAT",
-      "yield_pct": 0.65
+      "yield_pct": 0.71
     },
     {
       "annual_dividend": 0.92,
@@ -377,7 +377,7 @@
       "sector": "Technology",
       "streak_years": 11,
       "ticker": "KLAC",
-      "yield_pct": 0.61
+      "yield_pct": 0.66
     },
     {
       "annual_dividend": 6.52,
@@ -395,7 +395,7 @@
       "sector": "Industrials",
       "streak_years": 13,
       "ticker": "CAT",
-      "yield_pct": 1.12
+      "yield_pct": 1.11
     },
     {
       "annual_dividend": 1.6,
@@ -413,7 +413,7 @@
       "sector": "Healthcare",
       "streak_years": 9,
       "ticker": "DHR",
-      "yield_pct": 0.68
+      "yield_pct": 0.67
     },
     {
       "annual_dividend": 8.0,
@@ -431,7 +431,7 @@
       "sector": "Industrials",
       "streak_years": 10,
       "ticker": "PH",
-      "yield_pct": 0.86
+      "yield_pct": 0.84
     },
     {
       "annual_dividend": 6.76,
@@ -467,7 +467,7 @@
       "sector": "Communication Services",
       "streak_years": 2,
       "ticker": "GOOGL",
-      "yield_pct": 0.31
+      "yield_pct": 0.3
     },
     {
       "annual_dividend": 4.28,
@@ -521,7 +521,7 @@
       "sector": "Technology",
       "streak_years": 3,
       "ticker": "NVDA",
-      "yield_pct": 0.73
+      "yield_pct": 0.71
     },
     {
       "annual_dividend": 4.64,
@@ -557,7 +557,7 @@
       "sector": "Communication Services",
       "streak_years": 0,
       "ticker": "META",
-      "yield_pct": 0.3
+      "yield_pct": 0.29
     },
     {
       "annual_dividend": 3.8,
@@ -575,7 +575,7 @@
       "sector": "Financial Services",
       "streak_years": 5,
       "ticker": "AXP",
-      "yield_pct": 1.27
+      "yield_pct": 1.24
     },
     {
       "annual_dividend": 2.2,
@@ -629,7 +629,7 @@
       "sector": "Financial Services",
       "streak_years": 1,
       "ticker": "PYPL",
-      "yield_pct": 1.03
+      "yield_pct": 0.98
     },
     {
       "annual_dividend": 20.0,
@@ -665,7 +665,7 @@
       "sector": "Consumer Cyclical",
       "streak_years": 4,
       "ticker": "GM",
-      "yield_pct": 0.86
+      "yield_pct": 0.79
     },
     {
       "annual_dividend": 6.36,
@@ -701,7 +701,7 @@
       "sector": "Technology",
       "streak_years": 2,
       "ticker": "CRM",
-      "yield_pct": 1.11
+      "yield_pct": 1.12
     },
     {
       "annual_dividend": 1.68,
@@ -719,7 +719,7 @@
       "sector": "Consumer Cyclical",
       "streak_years": 2,
       "ticker": "BKNG",
-      "yield_pct": 1.13
+      "yield_pct": 1.1
     },
     {
       "annual_dividend": 3.2,
@@ -755,7 +755,7 @@
       "sector": "Financial Services",
       "streak_years": 12,
       "ticker": "MSCI",
-      "yield_pct": 1.29
+      "yield_pct": 1.25
     },
     {
       "annual_dividend": 1.88,
@@ -773,7 +773,7 @@
       "sector": "Industrials",
       "streak_years": 0,
       "ticker": "GE",
-      "yield_pct": 0.57
+      "yield_pct": 0.52
     },
     {
       "annual_dividend": 1.68,
@@ -791,7 +791,7 @@
       "sector": "Technology",
       "streak_years": 15,
       "ticker": "CSCO",
-      "yield_pct": 1.34
+      "yield_pct": 1.26
     },
     {
       "annual_dividend": 1.28,
@@ -809,7 +809,7 @@
       "sector": "Financial Services",
       "streak_years": 2,
       "ticker": "SCHW",
-      "yield_pct": 1.39
+      "yield_pct": 1.34
     },
     {
       "annual_dividend": 7.12,
@@ -1007,7 +1007,7 @@
       "sector": "Consumer Defensive",
       "streak_years": 2,
       "ticker": "COST",
-      "yield_pct": 0.58
+      "yield_pct": 0.56
     },
     {
       "annual_dividend": 2.0,
@@ -1079,7 +1079,7 @@
       "sector": "Technology",
       "streak_years": 7,
       "ticker": "AVGO",
-      "yield_pct": 0.74
+      "yield_pct": 0.72
     },
     {
       "annual_dividend": 4.88,
@@ -1169,7 +1169,7 @@
       "sector": "Industrials",
       "streak_years": 0,
       "ticker": "HON",
-      "yield_pct": 1.27
+      "yield_pct": 1.19
     },
     {
       "annual_dividend": 4.34,
@@ -1205,7 +1205,7 @@
       "sector": "Industrials",
       "streak_years": 5,
       "ticker": "CTAS",
-      "yield_pct": 0.92
+      "yield_pct": 0.91
     },
     {
       "annual_dividend": 2.66,
@@ -1277,7 +1277,7 @@
       "sector": "Industrials",
       "streak_years": 6,
       "ticker": "ETN",
-      "yield_pct": 1.33
+      "yield_pct": 1.31
     },
     {
       "annual_dividend": 10.56,
@@ -1385,7 +1385,7 @@
       "sector": "Industrials",
       "streak_years": 3,
       "ticker": "URI",
-      "yield_pct": 0.74
+      "yield_pct": 0.69
     },
     {
       "annual_dividend": 2.54,
@@ -1421,7 +1421,7 @@
       "sector": "Industrials",
       "streak_years": 0,
       "ticker": "DE",
-      "yield_pct": 1.11
+      "yield_pct": 1.06
     },
     {
       "annual_dividend": 5.92,
@@ -1547,7 +1547,25 @@
       "sector": "Healthcare",
       "streak_years": 12,
       "ticker": "LLY",
-      "yield_pct": 0.6
+      "yield_pct": 0.59
+    },
+    {
+      "annual_dividend": 9.31,
+      "div_cagr_5y_pct": 18.64,
+      "fcf_payout_pct": null,
+      "fcf_yield": 2.28,
+      "fundamental_score": 93.7,
+      "market_cap": 518209568768.0,
+      "name": "ASML Holding N.V.",
+      "payout_ratio_pct": 22.3,
+      "price": 1344.54,
+      "roic_pct": 39.54,
+      "safety_label": "Elevated risk",
+      "safety_score": 4.8,
+      "sector": "Technology",
+      "streak_years": 3,
+      "ticker": "ASML",
+      "yield_pct": 0.69
     },
     {
       "annual_dividend": 1.11,
@@ -1620,6 +1638,24 @@
       "streak_years": 0,
       "ticker": "PFE",
       "yield_pct": 6.44
+    },
+    {
+      "annual_dividend": 4.03,
+      "div_cagr_5y_pct": 16.6,
+      "fcf_payout_pct": null,
+      "fcf_yield": 1.67,
+      "fundamental_score": 88.2,
+      "market_cap": 1805463060480.0,
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "payout_ratio_pct": 24.5,
+      "price": 348.11,
+      "roic_pct": 26.7,
+      "safety_label": "Elevated risk",
+      "safety_score": 4.7,
+      "sector": "Technology",
+      "streak_years": 3,
+      "ticker": "TSM",
+      "yield_pct": 1.16
     },
     {
       "annual_dividend": 6.08,
@@ -1730,6 +1766,24 @@
       "yield_pct": 2.45
     },
     {
+      "annual_dividend": 6.4,
+      "div_cagr_5y_pct": 4.62,
+      "fcf_payout_pct": 93.5,
+      "fcf_yield": 3.71,
+      "fundamental_score": 57.1,
+      "market_cap": 287369330688.0,
+      "name": "Philip Morris International Inc.",
+      "payout_ratio_pct": 87.7,
+      "price": 184.37,
+      "roic_pct": 31.97,
+      "safety_label": "At risk",
+      "safety_score": 3.4,
+      "sector": "Consumer Defensive",
+      "streak_years": 14,
+      "ticker": "PM",
+      "yield_pct": 3.47
+    },
+    {
       "annual_dividend": 2.08,
       "div_cagr_5y_pct": 2.71,
       "fcf_payout_pct": 81.4,
@@ -1836,24 +1890,6 @@
       "streak_years": 0,
       "ticker": "AMT",
       "yield_pct": 3.5
-    },
-    {
-      "annual_dividend": 6.4,
-      "div_cagr_5y_pct": -1.51,
-      "fcf_payout_pct": 93.5,
-      "fcf_yield": 3.71,
-      "fundamental_score": 57.1,
-      "market_cap": 287369330688.0,
-      "name": "Philip Morris International Inc.",
-      "payout_ratio_pct": 87.7,
-      "price": 184.37,
-      "roic_pct": 31.97,
-      "safety_label": "At risk",
-      "safety_score": 1.9,
-      "sector": "Consumer Defensive",
-      "streak_years": 0,
-      "ticker": "PM",
-      "yield_pct": 3.47
     },
     {
       "annual_dividend": 6.56,

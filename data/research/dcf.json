@@ -2,7 +2,7 @@
   "default_erp_pct": 4.5,
   "default_terminal_growth_pct": 2.5,
   "default_terminal_multiple": 18.0,
-  "generated": "2026-12-24T19:39:54.962221+00:00",
+  "generated": "2026-12-25T19:27:31.473838+00:00",
   "risk_free_rate_pct": 5.03,
   "stocks": {
     "AAPL": {
@@ -39,7 +39,7 @@
       "fcf_margin": 29.13,
       "fcf_median": 19947000000.0,
       "fcf_ttm": 17816000000.0,
-      "forward_pe": 18.04,
+      "forward_pe": 18.02,
       "interest_expense": 2893000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -58.5,
@@ -55,7 +55,7 @@
       "shares": 1773000000.0,
       "tax_rate": 0.35,
       "total_debt": 67496000000.0,
-      "trailing_pe": 50.28
+      "trailing_pe": 50.71
     },
     "ABT": {
       "beta": 0.53,
@@ -91,7 +91,7 @@
       "fcf_margin": 15.66,
       "fcf_median": 9935228000.0,
       "fcf_ttm": 11620598000.0,
-      "forward_pe": 14.41,
+      "forward_pe": 14.42,
       "interest_expense": 303397000.0,
       "is_financial": false,
       "margin_of_safety_pct": 16.7,
@@ -107,7 +107,7 @@
       "shares": 617498483.0,
       "tax_rate": 0.2506,
       "total_debt": 13396990000.0,
-      "trailing_pe": 15.44
+      "trailing_pe": 16.03
     },
     "ADBE": {
       "beta": 1.39,
@@ -159,7 +159,7 @@
       "shares": 215000000.0,
       "tax_rate": 0.2988,
       "total_debt": 2734000000.0,
-      "trailing_pe": 24.85
+      "trailing_pe": 24.38
     },
     "AIG": {
       "beta": 0.47,
@@ -185,7 +185,7 @@
       "shares": 570349988.0,
       "tax_rate": 0.2016,
       "total_debt": 9191000000.0,
-      "trailing_pe": 12.51
+      "trailing_pe": 12.53
     },
     "AMAT": {
       "beta": 1.71,
@@ -221,7 +221,7 @@
       "fcf_margin": 19.44,
       "fcf_median": 2760000000.0,
       "fcf_ttm": 6735000000.0,
-      "forward_pe": 27.27,
+      "forward_pe": 27.33,
       "interest_expense": 131000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -90.5,
@@ -341,7 +341,7 @@
       "shares": 1275700000.0,
       "tax_rate": 0.1737,
       "total_debt": null,
-      "trailing_pe": 61.08
+      "trailing_pe": 62.88
     },
     "APH": {
       "beta": 1.27,
@@ -370,14 +370,14 @@
       "trailing_pe": 34.12
     },
     "ASML": {
-      "beta": null,
+      "beta": 1.37,
       "cash": null,
       "cost_of_debt_pct": null,
       "ev_ebitda": null,
       "fcf_margin": null,
       "fcf_median": null,
       "fcf_ttm": null,
-      "forward_pe": null,
+      "forward_pe": 20.99,
       "interest_expense": null,
       "is_financial": false,
       "margin_of_safety_pct": -50.9,
@@ -388,12 +388,12 @@
       "price": 1344.54,
       "revenue_cagr": 15.55,
       "revenue_growth": 0.55,
-      "revenue_ttm": null,
+      "revenue_ttm": 39473500160.0,
       "sector": "Technology",
-      "shares": null,
+      "shares": 385417740.46737176,
       "tax_rate": null,
       "total_debt": null,
-      "trailing_pe": null
+      "trailing_pe": 33.08
     },
     "AVGO": {
       "beta": 1.5,
@@ -445,7 +445,7 @@
       "shares": 82370000.0,
       "tax_rate": 0.1,
       "total_debt": 1909664000.0,
-      "trailing_pe": 138.97
+      "trailing_pe": 146.36
     },
     "AXP": {
       "beta": 1.07,
@@ -549,7 +549,7 @@
       "shares": 7680900000.0,
       "tax_rate": 0.1906,
       "total_debt": 365904000000.0,
-      "trailing_pe": 11.32
+      "trailing_pe": 11.41
     },
     "BKNG": {
       "beta": 1.14,
@@ -679,7 +679,7 @@
       "shares": 1873100000.0,
       "tax_rate": 0.271,
       "total_debt": 367705000000.0,
-      "trailing_pe": 10.94
+      "trailing_pe": 10.96
     },
     "CAT": {
       "beta": 1.65,
@@ -741,7 +741,7 @@
       "fcf_margin": 8.6,
       "fcf_median": 3868000000.0,
       "fcf_ttm": 4418000000.0,
-      "forward_pe": 4.03,
+      "forward_pe": 4.04,
       "interest_expense": 5042000000.0,
       "is_financial": false,
       "margin_of_safety_pct": null,
@@ -757,7 +757,7 @@
       "shares": 179051554.13888437,
       "tax_rate": 0.2269,
       "total_debt": 97121000000.0,
-      "trailing_pe": 16.32
+      "trailing_pe": 17.34
     },
     "CL": {
       "beta": 0.29,
@@ -819,7 +819,7 @@
       "fcf_margin": 48.92,
       "fcf_median": 18284500000.0,
       "fcf_ttm": 26140000000.0,
-      "forward_pe": 7.21,
+      "forward_pe": 7.22,
       "interest_expense": 15818000000.0,
       "is_financial": true,
       "margin_of_safety_pct": null,
@@ -835,7 +835,7 @@
       "shares": 541300000.0,
       "tax_rate": 0.1,
       "total_debt": 50413000000.0,
-      "trailing_pe": 10.53
+      "trailing_pe": 10.56
     },
     "COP": {
       "beta": 0.2,
@@ -861,7 +861,7 @@
       "shares": 1253446000.0,
       "tax_rate": 0.35,
       "total_debt": 23444000000.0,
-      "trailing_pe": 14.36
+      "trailing_pe": 14.05
     },
     "COST": {
       "beta": 0.82,
@@ -887,7 +887,7 @@
       "shares": 443773259.6723743,
       "tax_rate": 0.2469,
       "total_debt": 8576000000.0,
-      "trailing_pe": 47.0
+      "trailing_pe": 47.98
     },
     "CPRT": {
       "beta": 0.97,
@@ -1069,7 +1069,7 @@
       "shares": 1856000000.0,
       "tax_rate": 0.35,
       "total_debt": 40758000000.0,
-      "trailing_pe": 15.4
+      "trailing_pe": 15.1
     },
     "DDOG": {
       "beta": 1.59,
@@ -1183,7 +1183,7 @@
       "fcf_margin": -3.62,
       "fcf_median": 4068000000.0,
       "fcf_ttm": -1447000000.0,
-      "forward_pe": 14.7,
+      "forward_pe": 14.29,
       "interest_expense": 865000000.0,
       "is_financial": false,
       "margin_of_safety_pct": null,
@@ -1225,7 +1225,7 @@
       "shares": 777000000.0,
       "tax_rate": 0.1124,
       "total_debt": 90869000000.0,
-      "trailing_pe": 18.94
+      "trailing_pe": 18.91
     },
     "EMR": {
       "beta": 1.2,
@@ -1235,7 +1235,7 @@
       "fcf_margin": 18.62,
       "fcf_median": 2790000000.0,
       "fcf_ttm": 3535000000.0,
-      "forward_pe": 20.42,
+      "forward_pe": 20.38,
       "interest_expense": 438000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -54.1,
@@ -1251,7 +1251,7 @@
       "shares": 562000000.0,
       "tax_rate": 0.2281,
       "total_debt": 12869000000.0,
-      "trailing_pe": 34.32
+      "trailing_pe": 34.46
     },
     "ETN": {
       "beta": 1.17,
@@ -1313,7 +1313,7 @@
       "fcf_margin": 6.66,
       "fcf_median": 6739000000.0,
       "fcf_ttm": 12467000000.0,
-      "forward_pe": 6.89,
+      "forward_pe": 6.83,
       "interest_expense": 1333000000.0,
       "is_financial": false,
       "margin_of_safety_pct": null,
@@ -1365,7 +1365,7 @@
       "fcf_margin": 40.81,
       "fcf_median": 673406500.0,
       "fcf_ttm": 1034375000.0,
-      "forward_pe": 12.47,
+      "forward_pe": 12.69,
       "interest_expense": 223314000.0,
       "is_financial": false,
       "margin_of_safety_pct": -3.5,
@@ -1381,7 +1381,7 @@
       "shares": 22988000.0,
       "tax_rate": 0.241,
       "total_debt": 5277920000.0,
-      "trailing_pe": 17.49
+      "trailing_pe": 17.13
     },
     "FTNT": {
       "beta": 1.01,
@@ -1391,7 +1391,7 @@
       "fcf_margin": 32.73,
       "fcf_median": 1805300000.0,
       "fcf_ttm": 2225800000.0,
-      "forward_pe": 51.79,
+      "forward_pe": 51.81,
       "interest_expense": 20100000.0,
       "is_financial": false,
       "margin_of_safety_pct": -65.8,
@@ -1495,7 +1495,7 @@
       "fcf_margin": 0.96,
       "fcf_median": 1771000000.0,
       "fcf_ttm": 1771000000.0,
-      "forward_pe": 6.16,
+      "forward_pe": 6.2,
       "interest_expense": 727000000.0,
       "is_financial": false,
       "margin_of_safety_pct": null,
@@ -1511,7 +1511,7 @@
       "shares": 973000000.0,
       "tax_rate": 0.1084,
       "total_debt": 131312000000.0,
-      "trailing_pe": 19.67
+      "trailing_pe": 20.06
     },
     "GOOGL": {
       "beta": 1.2,
@@ -1537,7 +1537,7 @@
       "shares": 12230000000.0,
       "tax_rate": 0.1678,
       "total_debt": 59291000000.0,
-      "trailing_pe": 15.31
+      "trailing_pe": 15.3
     },
     "GS": {
       "beta": 1.28,
@@ -1547,7 +1547,7 @@
       "fcf_margin": -81.02,
       "fcf_median": 4960000000.0,
       "fcf_ttm": -47218000000.0,
-      "forward_pe": 11.04,
+      "forward_pe": 11.02,
       "interest_expense": 66814000000.0,
       "is_financial": true,
       "margin_of_safety_pct": null,
@@ -1573,7 +1573,7 @@
       "fcf_margin": 7.68,
       "fcf_median": 14485500000.0,
       "fcf_ttm": 12646000000.0,
-      "forward_pe": 21.22,
+      "forward_pe": 21.19,
       "interest_expense": 2412000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -58.4,
@@ -1589,7 +1589,7 @@
       "shares": 995000000.0,
       "tax_rate": 0.239,
       "total_debt": 65350000000.0,
-      "trailing_pe": 23.08
+      "trailing_pe": 23.33
     },
     "HON": {
       "beta": 0.85,
@@ -1677,7 +1677,7 @@
       "fcf_margin": 24.25,
       "fcf_median": 785479000.0,
       "fcf_ttm": 1043579000.0,
-      "forward_pe": 43.34,
+      "forward_pe": 43.37,
       "interest_expense": 38852000.0,
       "is_financial": false,
       "margin_of_safety_pct": -74.9,
@@ -1885,7 +1885,7 @@
       "fcf_margin": 27.74,
       "fcf_median": 3537429000.0,
       "fcf_ttm": 3767134000.0,
-      "forward_pe": 19.66,
+      "forward_pe": 19.49,
       "interest_expense": 284440000.0,
       "is_financial": false,
       "margin_of_safety_pct": -62.9,
@@ -1901,7 +1901,7 @@
       "shares": 1319633000.0,
       "tax_rate": 0.1383,
       "total_debt": 6151713000.0,
-      "trailing_pe": 34.39
+      "trailing_pe": 34.82
     },
     "KO": {
       "beta": 0.26,
@@ -2031,7 +2031,7 @@
       "shares": 560000000.0,
       "tax_rate": 0.2393,
       "total_debt": 44677000000.0,
-      "trailing_pe": 18.33
+      "trailing_pe": 18.41
     },
     "LRCX": {
       "beta": 2.05,
@@ -2041,7 +2041,7 @@
       "fcf_margin": 21.05,
       "fcf_median": 4784311000.0,
       "fcf_ttm": 4891252000.0,
-      "forward_pe": 14.59,
+      "forward_pe": 14.62,
       "interest_expense": 156884000.0,
       "is_financial": false,
       "margin_of_safety_pct": -53.1,
@@ -2119,7 +2119,7 @@
       "fcf_margin": 33.36,
       "fcf_median": 2200500000.0,
       "fcf_ttm": 2575000000.0,
-      "forward_pe": 26.14,
+      "forward_pe": 26.11,
       "interest_expense": 281000000.0,
       "is_financial": true,
       "margin_of_safety_pct": null,
@@ -2135,7 +2135,7 @@
       "shares": 179900000.0,
       "tax_rate": 0.2134,
       "total_debt": 7351000000.0,
-      "trailing_pe": 29.23
+      "trailing_pe": 31.32
     },
     "MDB": {
       "beta": 1.75,
@@ -2197,7 +2197,7 @@
       "fcf_margin": 14.92,
       "fcf_median": 5192500000.0,
       "fcf_ttm": 5426000000.0,
-      "forward_pe": 14.94,
+      "forward_pe": 14.95,
       "interest_expense": 715000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -50.3,
@@ -2213,7 +2213,7 @@
       "shares": 1288100000.0,
       "tax_rate": 0.2117,
       "total_debt": 27961000000.0,
-      "trailing_pe": 18.16
+      "trailing_pe": 18.27
     },
     "MELI": {
       "beta": 1.39,
@@ -2223,7 +2223,7 @@
       "fcf_margin": 37.29,
       "fcf_median": 5844500000.0,
       "fcf_ttm": 10773000000.0,
-      "forward_pe": 28.88,
+      "forward_pe": 29.07,
       "interest_expense": 160000000.0,
       "is_financial": false,
       "margin_of_safety_pct": 104.3,
@@ -2239,7 +2239,7 @@
       "shares": 50697320.0,
       "tax_rate": 0.2973,
       "total_debt": 11392000000.0,
-      "trailing_pe": 40.7
+      "trailing_pe": 40.36
     },
     "MET": {
       "beta": 0.76,
@@ -2265,7 +2265,7 @@
       "shares": 673300000.0,
       "tax_rate": 0.2699,
       "total_debt": 20183000000.0,
-      "trailing_pe": 11.89
+      "trailing_pe": 12.05
     },
     "META": {
       "beta": 1.26,
@@ -2353,7 +2353,7 @@
       "fcf_margin": 19.01,
       "fcf_median": 13533500000.0,
       "fcf_ttm": 12360000000.0,
-      "forward_pe": 15.58,
+      "forward_pe": 15.49,
       "interest_expense": 1357000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -52.4,
@@ -2369,7 +2369,7 @@
       "shares": 2507000000.0,
       "tax_rate": 0.1331,
       "total_debt": 49339000000.0,
-      "trailing_pe": 140.26
+      "trailing_pe": 138.86
     },
     "MS": {
       "beta": 1.23,
@@ -2395,7 +2395,7 @@
       "shares": 1592000000.0,
       "tax_rate": 0.2245,
       "total_debt": 370538000000.0,
-      "trailing_pe": 13.38
+      "trailing_pe": 13.34
     },
     "MSCI": {
       "beta": 1.17,
@@ -2405,7 +2405,7 @@
       "fcf_margin": 46.53,
       "fcf_median": 1265843500.0,
       "fcf_ttm": 1458585000.0,
-      "forward_pe": 29.17,
+      "forward_pe": 29.18,
       "interest_expense": 209889000.0,
       "is_financial": true,
       "margin_of_safety_pct": null,
@@ -2421,7 +2421,7 @@
       "shares": 76636001.0,
       "tax_rate": 0.1954,
       "total_debt": 6309817000.0,
-      "trailing_pe": 34.3
+      "trailing_pe": 34.33
     },
     "MSFT": {
       "beta": 1.06,
@@ -2431,7 +2431,7 @@
       "fcf_margin": 20.19,
       "fcf_median": 69299000000.0,
       "fcf_ttm": 66987000000.0,
-      "forward_pe": 19.28,
+      "forward_pe": 19.26,
       "interest_expense": 3051000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -44.4,
@@ -2473,7 +2473,7 @@
       "shares": 2070600000.0,
       "tax_rate": 0.1,
       "total_debt": 95619000000.0,
-      "trailing_pe": 15.21
+      "trailing_pe": 15.13
     },
     "NFLX": {
       "beta": 1.59,
@@ -2509,7 +2509,7 @@
       "fcf_margin": 4.71,
       "fcf_median": 4070000000.0,
       "fcf_ttm": 2184000000.0,
-      "forward_pe": 26.88,
+      "forward_pe": 25.97,
       "interest_expense": null,
       "is_financial": false,
       "margin_of_safety_pct": 7.8,
@@ -2525,7 +2525,7 @@
       "shares": 1481000000.0,
       "tax_rate": 0.2031,
       "total_debt": 11033000000.0,
-      "trailing_pe": 17.43
+      "trailing_pe": 18.7
     },
     "NOW": {
       "beta": 1.02,
@@ -2535,7 +2535,7 @@
       "fcf_margin": 34.14,
       "fcf_median": 3038000000.0,
       "fcf_ttm": 4533000000.0,
-      "forward_pe": 16.7,
+      "forward_pe": 16.77,
       "interest_expense": 23000000.0,
       "is_financial": false,
       "margin_of_safety_pct": 4.4,
@@ -2691,7 +2691,7 @@
       "fcf_margin": 14.5,
       "fcf_median": 9455000000.0,
       "fcf_ttm": 9075000000.0,
-      "forward_pe": 9.28,
+      "forward_pe": 9.07,
       "interest_expense": 2671000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -55.0,
@@ -2707,7 +2707,7 @@
       "shares": 5713000000.0,
       "tax_rate": 0.1,
       "total_debt": 63961000000.0,
-      "trailing_pe": 38.16
+      "trailing_pe": 38.71
     },
     "PG": {
       "beta": 0.33,
@@ -2769,7 +2769,7 @@
       "fcf_margin": 46.94,
       "fcf_median": 919150000.0,
       "fcf_ttm": 2100591000.0,
-      "forward_pe": 81.12,
+      "forward_pe": 81.79,
       "interest_expense": null,
       "is_financial": false,
       "margin_of_safety_pct": -94.9,
@@ -2785,7 +2785,7 @@
       "shares": 2565197005.0,
       "tax_rate": 0.1,
       "total_debt": 229338000.0,
-      "trailing_pe": 136.95
+      "trailing_pe": 139.7
     },
     "PM": {
       "beta": 0.39,
@@ -2915,7 +2915,7 @@
       "shares": 1356400000.0,
       "tax_rate": 0.1905,
       "total_debt": 39506000000.0,
-      "trailing_pe": 34.37
+      "trailing_pe": 33.5
     },
     "SBUX": {
       "beta": 0.98,
@@ -2941,7 +2941,7 @@
       "shares": 1143400000.0,
       "tax_rate": 0.3423,
       "total_debt": 22413600000.0,
-      "trailing_pe": 47.19
+      "trailing_pe": 48.26
     },
     "SCHW": {
       "beta": 0.72,
@@ -3045,7 +3045,7 @@
       "shares": 1109000000.0,
       "tax_rate": 0.1656,
       "total_debt": 74075000000.0,
-      "trailing_pe": 21.55
+      "trailing_pe": 21.75
     },
     "SPG": {
       "beta": 1.27,
@@ -3071,7 +3071,7 @@
       "shares": 326366632.0,
       "tax_rate": 0.1,
       "total_debt": 29186714000.0,
-      "trailing_pe": 16.15
+      "trailing_pe": 16.0
     },
     "SPGI": {
       "beta": 1.02,
@@ -3175,7 +3175,7 @@
       "shares": 455600000.0,
       "tax_rate": 0.2228,
       "total_debt": 20290000000.0,
-      "trailing_pe": 14.68
+      "trailing_pe": 14.36
     },
     "TMO": {
       "beta": 0.84,
@@ -3211,7 +3211,7 @@
       "fcf_margin": 17.68,
       "fcf_median": 9982000000.0,
       "fcf_ttm": 15427000000.0,
-      "forward_pe": 12.16,
+      "forward_pe": 12.03,
       "interest_expense": 3774000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -81.9,
@@ -3227,7 +3227,7 @@
       "shares": 1131076251.0,
       "tax_rate": 0.2303,
       "total_debt": 122269000000.0,
-      "trailing_pe": 16.67
+      "trailing_pe": 17.03
     },
     "TSLA": {
       "beta": 1.71,
@@ -3237,7 +3237,7 @@
       "fcf_margin": 6.56,
       "fcf_median": 5288500000.0,
       "fcf_ttm": 6220000000.0,
-      "forward_pe": 181.77,
+      "forward_pe": 182.16,
       "interest_expense": 338000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -93.5,
@@ -3253,17 +3253,17 @@
       "shares": 3528000000.0,
       "tax_rate": 0.2696,
       "total_debt": 14719000000.0,
-      "trailing_pe": 437.24
+      "trailing_pe": 432.44
     },
     "TSM": {
-      "beta": null,
+      "beta": 1.24,
       "cash": null,
       "cost_of_debt_pct": null,
       "ev_ebitda": null,
       "fcf_margin": null,
       "fcf_median": null,
       "fcf_ttm": null,
-      "forward_pe": null,
+      "forward_pe": 14.86,
       "interest_expense": null,
       "is_financial": false,
       "margin_of_safety_pct": -64.1,
@@ -3274,12 +3274,12 @@
       "price": 348.11,
       "revenue_cagr": 18.94,
       "revenue_growth": 0.51,
-      "revenue_ttm": null,
+      "revenue_ttm": 4944817553408.0,
       "sector": "Technology",
-      "shares": null,
+      "shares": 5186472840.424004,
       "tax_rate": null,
       "total_debt": null,
-      "trailing_pe": null
+      "trailing_pe": 22.56
     },
     "TXN": {
       "beta": 1.39,
@@ -3331,7 +3331,7 @@
       "shares": 2119689000.0,
       "tax_rate": 0.1,
       "total_debt": 12080000000.0,
-      "trailing_pe": 37.15
+      "trailing_pe": 36.28
     },
     "UNH": {
       "beta": 0.56,
@@ -3383,7 +3383,7 @@
       "shares": 595900000.0,
       "tax_rate": 0.2213,
       "total_debt": 32822000000.0,
-      "trailing_pe": 22.95
+      "trailing_pe": 22.54
     },
     "UPS": {
       "beta": 0.92,
@@ -3471,7 +3471,7 @@
       "fcf_margin": 37.68,
       "fcf_median": 20636500000.0,
       "fcf_ttm": 22057000000.0,
-      "forward_pe": 26.11,
+      "forward_pe": 26.09,
       "interest_expense": 758000000.0,
       "is_financial": true,
       "margin_of_safety_pct": null,
@@ -3487,7 +3487,7 @@
       "shares": 2105560400.0,
       "tax_rate": 0.1634,
       "total_debt": 22071000000.0,
-      "trailing_pe": 36.32
+      "trailing_pe": 35.94
     },
     "VRTX": {
       "beta": null,
@@ -3523,7 +3523,7 @@
       "fcf_margin": 14.24,
       "fcf_median": 15917000000.0,
       "fcf_ttm": 19676000000.0,
-      "forward_pe": 9.65,
+      "forward_pe": 9.66,
       "interest_expense": 6694000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -72.9,
@@ -3539,7 +3539,7 @@
       "shares": 4231000000.0,
       "tax_rate": 0.2234,
       "total_debt": 181643000000.0,
-      "trailing_pe": 13.08
+      "trailing_pe": 13.02
     },
     "WDAY": {
       "beta": 1.03,
@@ -3601,7 +3601,7 @@
       "fcf_margin": 2.09,
       "fcf_median": 13791500000.0,
       "fcf_ttm": 14923000000.0,
-      "forward_pe": 38.65,
+      "forward_pe": 38.63,
       "interest_expense": 2799000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -82.6,
@@ -3617,7 +3617,7 @@
       "shares": 8022000000.0,
       "tax_rate": 0.2443,
       "total_debt": 67095000000.0,
-      "trailing_pe": 47.42
+      "trailing_pe": 45.18
     },
     "XOM": {
       "beta": 0.19,
@@ -3653,7 +3653,7 @@
       "fcf_margin": 23.24,
       "fcf_median": 655821500.0,
       "fcf_ttm": 779143000.0,
-      "forward_pe": 50.87,
+      "forward_pe": 50.88,
       "interest_expense": 3628000.0,
       "is_financial": false,
       "margin_of_safety_pct": -61.8,
@@ -3679,7 +3679,7 @@
       "fcf_margin": 24.12,
       "fcf_median": 1952000000.0,
       "fcf_ttm": 2283000000.0,
-      "forward_pe": 13.24,
+      "forward_pe": 13.26,
       "interest_expense": 222000000.0,
       "is_financial": false,
       "margin_of_safety_pct": -30.7,

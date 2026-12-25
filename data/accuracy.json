@@ -46371,9 +46371,9 @@
         "ticker": "DOW"
       }
     ],
-    "updated": "2026-12-24T23:51:00.482290+00:00"
+    "updated": "2026-12-25T19:23:10.825127+00:00"
   },
-  "last_updated": "2026-12-24T23:51:48.723342+00:00",
+  "last_updated": "2026-12-25T19:24:17.560799+00:00",
   "options_performance": {
     "avg_pnl_pct_of_risk": 14.05,
     "by_exit_reason": {
@@ -46533,7 +46533,7 @@
     "open_entries": [
       {
         "expiration": "2027-01-15",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -708.75,
         "signal_date": "2026-12-14",
         "strategy": "Covered Call",
@@ -46541,7 +46541,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 1370.95,
         "signal_date": "2026-12-17",
         "strategy": "Covered Call",
@@ -46549,7 +46549,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 524.5,
         "signal_date": "2026-12-17",
         "strategy": "Bull Call Debit Spread",
@@ -46557,7 +46557,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 3110.25,
         "signal_date": "2026-12-17",
         "strategy": "Covered Call",
@@ -46565,7 +46565,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 374.15,
         "signal_date": "2026-12-17",
         "strategy": "Covered Call",
@@ -46573,7 +46573,7 @@
       },
       {
         "expiration": "2027-09-17",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 6.75,
         "signal_date": "2026-12-21",
         "strategy": "Bull Call Debit Spread",
@@ -46581,7 +46581,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -4.5,
         "signal_date": "2026-12-22",
         "strategy": "Bull Call Debit Spread",
@@ -46589,7 +46589,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 391.5,
         "signal_date": "2026-12-22",
         "strategy": "Covered Call",
@@ -46597,7 +46597,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 24.0,
         "signal_date": "2026-12-22",
         "strategy": "Bull Call Debit Spread",
@@ -46605,7 +46605,7 @@
       },
       {
         "expiration": "2027-09-17",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -64.5,
         "signal_date": "2026-12-22",
         "strategy": "Long Call",
@@ -46613,7 +46613,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 357.05,
         "signal_date": "2026-12-22",
         "strategy": "Bull Call Debit Spread",
@@ -46621,7 +46621,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -1.25,
         "signal_date": "2026-12-23",
         "strategy": "Bull Call Debit Spread",
@@ -46629,7 +46629,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 167.8,
         "signal_date": "2026-12-23",
         "strategy": "Covered Call",
@@ -46637,7 +46637,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 32.8,
         "signal_date": "2026-12-23",
         "strategy": "Bull Call Debit Spread",
@@ -46645,7 +46645,7 @@
       },
       {
         "expiration": "2026-12-31",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -16.8,
         "signal_date": "2026-12-23",
         "strategy": "Bull Call Debit Spread",
@@ -46653,7 +46653,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 3.2,
         "signal_date": "2026-12-23",
         "strategy": "Bull Call Debit Spread",
@@ -46661,7 +46661,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 181.0,
         "signal_date": "2026-12-23",
         "strategy": "Covered Call",
@@ -46669,7 +46669,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": 14.3,
         "signal_date": "2026-12-23",
         "strategy": "Bull Call Debit Spread",
@@ -46677,7 +46677,7 @@
       },
       {
         "expiration": "2027-01-08",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -9.0,
         "signal_date": "2026-12-24",
         "strategy": "Bull Call Debit Spread",
@@ -46685,7 +46685,7 @@
       },
       {
         "expiration": "2027-01-08",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -0.6,
         "signal_date": "2026-12-24",
         "strategy": "Covered Call",
@@ -46693,7 +46693,7 @@
       },
       {
         "expiration": "2027-01-08",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -3.0,
         "signal_date": "2026-12-24",
         "strategy": "Bull Call Debit Spread",
@@ -46701,7 +46701,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -22.5,
         "signal_date": "2026-12-24",
         "strategy": "Bull Call Debit Spread",
@@ -46709,7 +46709,7 @@
       },
       {
         "expiration": "2027-01-29",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -9.0,
         "signal_date": "2026-12-24",
         "strategy": "Covered Call",
@@ -46717,7 +46717,7 @@
       },
       {
         "expiration": "2027-01-08",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -12.3,
         "signal_date": "2026-12-24",
         "strategy": "Bull Call Debit Spread",
@@ -46725,7 +46725,7 @@
       },
       {
         "expiration": "2027-01-08",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -3.3,
         "signal_date": "2026-12-24",
         "strategy": "Covered Call",
@@ -46733,7 +46733,7 @@
       },
       {
         "expiration": "2027-01-08",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -12.0,
         "signal_date": "2026-12-24",
         "strategy": "Bull Call Debit Spread",
@@ -46741,7 +46741,7 @@
       },
       {
         "expiration": "2027-01-08",
-        "last_mark_date": "2026-12-24",
+        "last_mark_date": "2026-12-25",
         "last_mark_pnl_dollars": -2.4,
         "signal_date": "2026-12-24",
         "strategy": "Covered Call",

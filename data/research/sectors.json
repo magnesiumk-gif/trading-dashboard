@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:39:56.963222+00:00",
+  "generated": "2026-12-25T19:27:34.318475+00:00",
   "note": "Coverage is limited to the companies tracked in this dashboard's universe.",
   "sectors": {
     "Basic Materials": {
@@ -119,7 +119,7 @@
           "dividend_yield": 5.37,
           "esg_note": null,
           "fundamental_score": 25.7,
-          "fwd_pe": 14.7,
+          "fwd_pe": 14.29,
           "gross_margin": 11.01,
           "insider": {
             "buy_value": 0.0,
@@ -230,7 +230,7 @@
             "Revenue CAGR -11.1% with 4% operating margin"
           ],
           "strengths": [
-            "Reasonable 14.7x forward earnings"
+            "Reasonable 14.3x forward earnings"
           ],
           "threats": [
             "Concentrated: top 3 names are 100% of tracked sector market cap",
@@ -345,7 +345,7 @@
           },
           "name": "Alphabet Inc.",
           "operating_margin": 33.32,
-          "pe": 15.31,
+          "pe": 15.3,
           "profit_margin": 50.03,
           "r_and_d_cagr": 15.64,
           "r_and_d_pct": 15.16,
@@ -742,7 +742,7 @@
           "dividend_yield": 5.52,
           "esg_note": null,
           "fundamental_score": 39.6,
-          "fwd_pe": 9.65,
+          "fwd_pe": 9.66,
           "gross_margin": 59.78,
           "insider": {
             "buy_value": 0.0,
@@ -829,7 +829,7 @@
           },
           "name": "Verizon Communications Inc.",
           "operating_margin": 23.36,
-          "pe": 13.08,
+          "pe": 13.02,
           "profit_margin": 11.78,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -863,7 +863,7 @@
           "dividend_yield": 2.71,
           "esg_note": null,
           "fundamental_score": 67.7,
-          "fwd_pe": 12.16,
+          "fwd_pe": 12.03,
           "gross_margin": 62.98,
           "insider": {
             "buy_value": 0.0,
@@ -950,7 +950,7 @@
           },
           "name": "T-Mobile US, Inc.",
           "operating_margin": 22.73,
-          "pe": 16.67,
+          "pe": 17.03,
           "profit_margin": 12.05,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1105,9 +1105,9 @@
         "count": 9,
         "de_median": 94.3,
         "div_yield_median": 2.71,
-        "fwd_pe_median": 12.16,
+        "fwd_pe_median": 12.03,
         "operating_margin_median": 23.36,
-        "pe_median": 16.32,
+        "pe_median": 17.03,
         "rev_cagr_median": 3.62,
         "roic_median": 11.76
       },
@@ -1312,7 +1312,7 @@
           "dividend_yield": null,
           "esg_note": null,
           "fundamental_score": 29.8,
-          "fwd_pe": 181.77,
+          "fwd_pe": 182.16,
           "gross_margin": 19.29,
           "insider": {
             "buy_value": 0.0,
@@ -1399,7 +1399,7 @@
           },
           "name": "Tesla, Inc.",
           "operating_margin": 3.4,
-          "pe": 437.24,
+          "pe": 432.44,
           "profit_margin": 3.11,
           "r_and_d_cagr": 27.75,
           "r_and_d_pct": 6.76,
@@ -1433,7 +1433,7 @@
           "dividend_yield": 2.8,
           "esg_note": null,
           "fundamental_score": 35.6,
-          "fwd_pe": 21.22,
+          "fwd_pe": 21.19,
           "gross_margin": 32.61,
           "insider": {
             "buy_value": 0.0,
@@ -1520,7 +1520,7 @@
           },
           "name": "The Home Depot, Inc.",
           "operating_margin": 11.92,
-          "pe": 23.08,
+          "pe": 23.33,
           "profit_margin": 8.38,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1726,7 +1726,7 @@
           },
           "name": "Lowe's Companies, Inc.",
           "operating_margin": 10.94,
-          "pe": 18.33,
+          "pe": 18.41,
           "profit_margin": 7.25,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1847,7 +1847,7 @@
           },
           "name": "Starbucks Corporation",
           "operating_margin": 10.95,
-          "pe": 47.19,
+          "pe": 48.26,
           "profit_margin": 6.67,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2002,7 +2002,7 @@
         "count": 13,
         "de_median": 197.4,
         "div_yield_median": 2.69,
-        "fwd_pe_median": 21.22,
+        "fwd_pe_median": 21.19,
         "operating_margin_median": 10.95,
         "pe_median": 22.71,
         "rev_cagr_median": 5.22,
@@ -2025,7 +2025,7 @@
           "strengths": [
             "ROIC 16.5% - strong returns on invested capital",
             "Piotroski F-score 7/9",
-            "PEG 0.59 - growth is cheap relative to the multiple"
+            "PEG 0.60 - growth is cheap relative to the multiple"
           ],
           "threats": [
             "Concentrated: top 3 names are 90% of tracked sector market cap",
@@ -2087,7 +2087,7 @@
           "dividend_yield": 0.79,
           "esg_note": null,
           "fundamental_score": 42.9,
-          "fwd_pe": 38.65,
+          "fwd_pe": 38.63,
           "gross_margin": 24.92,
           "insider": {
             "buy_value": 0.0,
@@ -2174,7 +2174,7 @@
           },
           "name": "Walmart Inc.",
           "operating_margin": 4.07,
-          "pe": 47.42,
+          "pe": 45.18,
           "profit_margin": 2.8,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2295,7 +2295,7 @@
           },
           "name": "Costco Wholesale Corporation",
           "operating_margin": 3.75,
-          "pe": 47.0,
+          "pe": 47.98,
           "profit_margin": 3.12,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3115,7 +3115,7 @@
           },
           "name": "Chevron Corporation",
           "operating_margin": 15.04,
-          "pe": 15.4,
+          "pe": 15.1,
           "profit_margin": 11.87,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3209,7 +3209,7 @@
           },
           "name": "ConocoPhillips",
           "operating_margin": 25.88,
-          "pe": 14.36,
+          "pe": 14.05,
           "profit_margin": 16.76,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3245,7 +3245,7 @@
         "div_yield_median": 2.73,
         "fwd_pe_median": 12.9,
         "operating_margin_median": 15.04,
-        "pe_median": 15.4,
+        "pe_median": 15.1,
         "rev_cagr_median": -7.85,
         "roic_median": 10.18
       },
@@ -3262,7 +3262,7 @@
           "strengths": [
             "Revenue up 32.6% year over year",
             "Reasonable 13.1x forward earnings",
-            "PEG 0.29 - growth is cheap relative to the multiple"
+            "PEG 0.30 - growth is cheap relative to the multiple"
           ],
           "threats": [
             "Concentrated: top 3 names are 100% of tracked sector market cap",
@@ -3446,7 +3446,7 @@
           "dividend_yield": 0.7,
           "esg_note": null,
           "fundamental_score": 80.8,
-          "fwd_pe": 26.11,
+          "fwd_pe": 26.09,
           "gross_margin": 97.68,
           "insider": {
             "buy_value": 0.0,
@@ -3532,7 +3532,7 @@
           },
           "name": "Visa Inc.",
           "operating_margin": 66.31,
-          "pe": 36.32,
+          "pe": 35.94,
           "profit_margin": 51.2,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3892,7 +3892,7 @@
           },
           "name": "Bank of America Corporation",
           "operating_margin": 35.31,
-          "pe": 11.32,
+          "pe": 11.41,
           "profit_margin": 28.06,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -4012,7 +4012,7 @@
           },
           "name": "Morgan Stanley",
           "operating_margin": 40.2,
-          "pe": 13.38,
+          "pe": 13.34,
           "profit_margin": 25.63,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -4065,19 +4065,10 @@
               },
               {
                 "date": "2026-12-07",
-                "insider": "CARR MUNEERA S",
+                "insider": "HRANICKY KYLE G",
                 "kind": "other",
                 "position": "Officer",
-                "shares": 789.0,
-                "text": "",
-                "value": 0.0
-              },
-              {
-                "date": "2026-12-07",
-                "insider": "POWELL SCOTT E",
-                "kind": "other",
-                "position": "Chief Operating Officer",
-                "shares": 1728.0,
+                "shares": 975.0,
                 "text": "",
                 "value": 0.0
               },
@@ -4105,6 +4096,15 @@
                 "kind": "other",
                 "position": "Officer",
                 "shares": 1622.0,
+                "text": "",
+                "value": 0.0
+              },
+              {
+                "date": "2026-12-07",
+                "insider": "SOMMERS BARRY",
+                "kind": "other",
+                "position": "Officer",
+                "shares": 1592.0,
                 "text": "",
                 "value": 0.0
               }
@@ -4168,7 +4168,7 @@
         "div_yield_median": 2.01,
         "fwd_pe_median": 12.36,
         "operating_margin_median": 39.27,
-        "pe_median": 13.38,
+        "pe_median": 13.34,
         "rev_cagr_median": 10.65,
         "roic_median": null
       },
@@ -4485,7 +4485,7 @@
           "dividend_yield": 2.36,
           "esg_note": null,
           "fundamental_score": 59.7,
-          "fwd_pe": 18.04,
+          "fwd_pe": 18.02,
           "gross_margin": 73.72,
           "insider": {
             "buy_value": 0.0,
@@ -4572,7 +4572,7 @@
           },
           "name": "AbbVie Inc.",
           "operating_margin": 36.63,
-          "pe": 50.28,
+          "pe": 50.71,
           "profit_margin": 15.67,
           "r_and_d_cagr": 11.8,
           "r_and_d_pct": 14.87,
@@ -4606,7 +4606,7 @@
           "dividend_yield": 2.53,
           "esg_note": null,
           "fundamental_score": 52.8,
-          "fwd_pe": 15.58,
+          "fwd_pe": 15.49,
           "gross_margin": 75.2,
           "insider": {
             "buy_value": 0.0,
@@ -4693,7 +4693,7 @@
           },
           "name": "Merck & Co., Inc.",
           "operating_margin": 35.16,
-          "pe": 140.26,
+          "pe": 138.86,
           "profit_margin": 3.64,
           "r_and_d_cagr": 5.23,
           "r_and_d_pct": 24.29,
@@ -5090,9 +5090,9 @@
         "count": 19,
         "de_median": 71.0,
         "div_yield_median": 2.48,
-        "fwd_pe_median": 18.04,
+        "fwd_pe_median": 18.02,
         "operating_margin_median": 32.37,
-        "pe_median": 38.41,
+        "pe_median": 38.71,
         "rev_cagr_median": 5.21,
         "roic_median": 13.66
       },
@@ -5385,7 +5385,7 @@
           },
           "name": "RTX Corporation",
           "operating_margin": 13.11,
-          "pe": 34.37,
+          "pe": 33.5,
           "profit_margin": 8.75,
           "r_and_d_cagr": 1.17,
           "r_and_d_pct": 3.17,
@@ -5720,7 +5720,7 @@
           },
           "name": "Union Pacific Corporation",
           "operating_margin": 40.75,
-          "pe": 22.95,
+          "pe": 22.54,
           "profit_margin": 28.9,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -6274,7 +6274,7 @@
           },
           "name": "Simon Property Group, Inc.",
           "operating_margin": 45.87,
-          "pe": 16.15,
+          "pe": 16.0,
           "profit_margin": 63.09,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -6513,7 +6513,7 @@
           "dividend_yield": 0.84,
           "esg_note": null,
           "fundamental_score": 86.0,
-          "fwd_pe": 19.28,
+          "fwd_pe": 19.26,
           "gross_margin": 67.66,
           "insider": {
             "buy_value": 0.0,
@@ -6871,12 +6871,12 @@
           "ticker": "AVGO"
         },
         {
-          "beta": null,
-          "dividend_yield": null,
+          "beta": 1.24,
+          "dividend_yield": 1.16,
           "esg_note": null,
           "fundamental_score": 88.2,
-          "fwd_pe": null,
-          "gross_margin": null,
+          "fwd_pe": 14.86,
+          "gross_margin": 65.85,
           "insider": {
             "buy_value": 809819.0,
             "buys": 4,
@@ -6928,22 +6928,24 @@
           "moat": {
             "evidence": [
               "ROIC 26.7%",
+              "Gross margin 66%",
+              "Market cap $1,805B",
               "Revenue-growth volatility 17.6pp"
             ],
             "rating": "Strong",
-            "score": 85.3
+            "score": 93.4
           },
           "moat_pillars": {
-            "brand": 0,
-            "cost": 0,
+            "brand": 100,
+            "cost": 100,
             "network": 90.0,
             "note": "Computed proxies from margins, scale and growth - not an analyst moat score",
-            "switching": 0
+            "switching": 94.0
           },
           "name": "Taiwan Semiconductor Manufacturing Company Limited",
-          "operating_margin": null,
-          "pe": null,
-          "profit_margin": null,
+          "operating_margin": 57.96,
+          "pe": 22.56,
+          "profit_margin": 51.12,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
           "revenue": null,
@@ -6959,7 +6961,7 @@
           "dividend_yield": null,
           "esg_note": null,
           "fundamental_score": 79.9,
-          "fwd_pe": 27.27,
+          "fwd_pe": 27.33,
           "gross_margin": 56.0,
           "insider": {
             "buy_value": 0.0,
@@ -7201,9 +7203,9 @@
         "count": 39,
         "de_median": 42.3,
         "div_yield_median": 1.12,
-        "fwd_pe_median": 19.28,
-        "operating_margin_median": 27.17,
-        "pe_median": 37.15,
+        "fwd_pe_median": 19.26,
+        "operating_margin_median": 27.97,
+        "pe_median": 35.43,
         "rev_cagr_median": 15.46,
         "roic_median": 17.23
       },
@@ -7325,7 +7327,7 @@
           },
           "name": "NextEra Energy, Inc.",
           "operating_margin": 30.03,
-          "pe": 15.21,
+          "pe": 15.13,
           "profit_margin": 40.37,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -7365,8 +7367,17 @@
             "buy_value": 0.0,
             "buys": 0,
             "net_value": -2189038.0,
-            "other": 1,
+            "other": 2,
             "recent": [
+              {
+                "date": "2026-12-21",
+                "insider": "KERR JAMES Y. II",
+                "kind": "other",
+                "position": "President",
+                "shares": 13165.0,
+                "text": "Stock Gift at price 0.00 per share.",
+                "value": 0.0
+              },
               {
                 "date": "2026-12-18",
                 "insider": "KERR JAMES Y. II",
@@ -7411,15 +7422,6 @@
                 "shares": 100.0,
                 "text": "Sale at price 93.39 per share.",
                 "value": 9339.0
-              },
-              {
-                "date": "2026-10-01",
-                "insider": "KIM MATTHEW M.",
-                "kind": "sell",
-                "position": "Officer",
-                "shares": 100.0,
-                "text": "Sale at price 82.73 per share.",
-                "value": 8273.0
               }
             ],
             "sell_value": 2189038.0,
@@ -7446,7 +7448,7 @@
           },
           "name": "The Southern Company",
           "operating_margin": 27.38,
-          "pe": 21.55,
+          "pe": 21.75,
           "profit_margin": 16.0,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -7549,7 +7551,7 @@
           },
           "name": "Duke Energy Corporation",
           "operating_margin": 27.77,
-          "pe": 18.94,
+          "pe": 18.91,
           "profit_margin": 16.16,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -7651,7 +7653,7 @@
         "div_yield_median": 3.36,
         "fwd_pe_median": 19.05,
         "operating_margin_median": 27.77,
-        "pe_median": 18.94,
+        "pe_median": 18.91,
         "rev_cagr_median": 8.34,
         "roic_median": 5.9
       },
@@ -7668,7 +7670,7 @@
           ],
           "strengths": [
             "Operating margin 30.0%",
-            "PEG 0.41 - growth is cheap relative to the multiple"
+            "PEG 0.42 - growth is cheap relative to the multiple"
           ],
           "threats": [
             "Concentrated: top 3 names are 89% of tracked sector market cap"

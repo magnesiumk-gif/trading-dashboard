@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:39:56.912164+00:00",
+  "generated": "2026-12-25T19:27:34.251020+00:00",
   "stocks": {
     "AAPL": {
       "analyst_count": 38,
@@ -134,12 +134,12 @@
           "stockTrend": 0.0269
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0696
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.048299998
         },
@@ -156,7 +156,7 @@
       ],
       "implied_move": {
         "call_strike": 345.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.7,
         "put_strike": 345.0,
@@ -196,7 +196,7 @@
           "date": "2026-01-29",
           "eps_estimate": 2.67,
           "eps_reported": 2.84,
-          "surprise_pct": 6.34,
+          "surprise_pct": 6.25,
           "ts": "2026-01-29T21:00:00Z"
         }
       ],
@@ -246,7 +246,7 @@
           "date": "2026-01-29",
           "day1_pct": 0.72,
           "day5_pct": 7.59,
-          "surprise_pct": 6.34
+          "surprise_pct": 6.25
         }
       ],
       "recommendation_key": "buy",
@@ -423,7 +423,7 @@
         }
       ],
       "fundamental_score": 59.7,
-      "fwd_pe": 18.04,
+      "fwd_pe": 18.02,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -431,12 +431,12 @@
           "stockTrend": 0.4328
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.3015
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.3986
         },
@@ -453,7 +453,7 @@
       ],
       "implied_move": {
         "call_strike": 290.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.88,
         "put_strike": 290.0,
@@ -728,12 +728,12 @@
           "stockTrend": 0.0929
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0691
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0715
         },
@@ -750,7 +750,7 @@
       ],
       "implied_move": {
         "call_strike": 108.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 8.08,
         "put_strike": 110.0,
@@ -1017,7 +1017,7 @@
         }
       ],
       "fundamental_score": 55.8,
-      "fwd_pe": 14.41,
+      "fwd_pe": 14.42,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -1025,12 +1025,12 @@
           "stockTrend": -0.0011999999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.026099999
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.031
         },
@@ -1047,7 +1047,7 @@
       ],
       "implied_move": {
         "call_strike": 230.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 16.32,
         "put_strike": 230.0,
@@ -1330,12 +1330,12 @@
           "stockTrend": 0.3309
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.120699994
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.143
         },
@@ -1352,7 +1352,7 @@
       ],
       "implied_move": {
         "call_strike": 210.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 15.97,
         "put_strike": 210.0,
@@ -1627,12 +1627,12 @@
           "stockTrend": 0.1361
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.08270001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2282
         },
@@ -1649,7 +1649,7 @@
       ],
       "implied_move": {
         "call_strike": 220.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 16.3,
         "put_strike": 220.0,
@@ -1924,12 +1924,12 @@
           "stockTrend": 0.042600002
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0651
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.15810001
         },
@@ -1946,7 +1946,7 @@
       ],
       "implied_move": {
         "call_strike": 77.5,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 7.36,
         "put_strike": 77.5,
@@ -2221,12 +2221,12 @@
           "stockTrend": 0.8354
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.6246
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.5036
         },
@@ -2243,7 +2243,7 @@
       ],
       "implied_move": {
         "call_strike": 300.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 18.67,
         "put_strike": 300.0,
@@ -2510,7 +2510,7 @@
         }
       ],
       "fundamental_score": 79.9,
-      "fwd_pe": 27.27,
+      "fwd_pe": 27.33,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -2518,12 +2518,12 @@
           "stockTrend": 0.92
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 1.4123
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.941
         },
@@ -2540,7 +2540,7 @@
       ],
       "implied_move": {
         "call_strike": 480.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 19.12,
         "put_strike": 480.0,
@@ -2815,12 +2815,12 @@
           "stockTrend": 0.0602
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.108100004
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0785
         },
@@ -2837,7 +2837,7 @@
       ],
       "implied_move": {
         "call_strike": 475.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.39,
         "put_strike": 475.0,
@@ -3112,12 +3112,12 @@
           "stockTrend": -0.063200004
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0616
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2868
         },
@@ -3134,7 +3134,7 @@
       ],
       "implied_move": {
         "call_strike": 200.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 9.42,
         "put_strike": 200.0,
@@ -3409,12 +3409,12 @@
           "stockTrend": 0.2775
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.4782
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.3393
         },
@@ -3431,7 +3431,7 @@
       ],
       "implied_move": {
         "call_strike": 275.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 11.1,
         "put_strike": 275.0,
@@ -3706,12 +3706,12 @@
           "stockTrend": 0.5701
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.5398
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.4686
         },
@@ -3728,7 +3728,7 @@
       ],
       "implied_move": {
         "call_strike": 230.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 16.94,
         "put_strike": 230.0,
@@ -3930,26 +3930,26 @@
           "yearAgoEps": 0.53
         },
         {
-          "avg": 2.83724,
+          "avg": 2.82636,
           "currency": "USD",
-          "growth": 0.6989,
-          "high": 2.87,
-          "low": 2.82,
+          "growth": 0.6924,
+          "high": 2.88,
+          "low": 2.577,
           "methodology": "normalized",
-          "numberOfAnalysts": 18,
+          "numberOfAnalysts": 20,
           "period": "0y",
           "yearAgoEps": 1.67
         },
         {
-          "avg": 3.68044,
+          "avg": 3.68557,
           "currency": "USD",
-          "growth": 0.2972,
+          "growth": 0.304,
           "high": 4.05,
-          "low": 3.32,
+          "low": 3.278,
           "methodology": "normalized",
-          "numberOfAnalysts": 19,
+          "numberOfAnalysts": 20,
           "period": "+1y",
-          "yearAgoEps": 2.83724
+          "yearAgoEps": 2.82636
         }
       ],
       "eps_trend": [
@@ -3974,22 +3974,22 @@
           "period": "+1q"
         },
         {
-          "30daysAgo": 2.83502,
+          "30daysAgo": 2.81984,
           "60daysAgo": 2.69013,
-          "7daysAgo": 2.83613,
+          "7daysAgo": 2.81661,
           "90daysAgo": 2.67198,
           "currency": "USD",
-          "current": 2.83724,
+          "current": 2.82636,
           "methodology": "normalized",
           "period": "0y"
         },
         {
-          "30daysAgo": 3.62465,
+          "30daysAgo": 3.60732,
           "60daysAgo": 3.33443,
-          "7daysAgo": 3.66465,
+          "7daysAgo": 3.64532,
           "90daysAgo": 3.27824,
           "currency": "USD",
-          "current": 3.68044,
+          "current": 3.68557,
           "methodology": "normalized",
           "period": "+1y"
         }
@@ -4003,19 +4003,19 @@
           "stockTrend": 0.71730006
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.5141
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 0.6989
+          "stockTrend": 0.6924
         },
         {
           "indexTrend": 0.1684,
           "period": "+1y",
-          "stockTrend": 0.2972
+          "stockTrend": 0.304
         },
         {
           "indexTrend": 0.122,
@@ -4025,7 +4025,7 @@
       ],
       "implied_move": {
         "call_strike": 78.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 11.79,
         "put_strike": 78.0,
@@ -4049,22 +4049,22 @@
         },
         {
           "date": "2026-07-29",
-          "eps_estimate": 0.6,
-          "eps_reported": 0.68,
+          "eps_estimate": 1.19,
+          "eps_reported": 1.35,
           "surprise_pct": 13.19,
           "ts": "2026-07-29T12:00:00Z"
         },
         {
           "date": "2026-04-29",
-          "eps_estimate": 0.47,
-          "eps_reported": 0.53,
+          "eps_estimate": 0.95,
+          "eps_reported": 1.06,
           "surprise_pct": 11.96,
           "ts": "2026-04-29T12:00:00Z"
         },
         {
           "date": "2026-01-28",
-          "eps_estimate": 0.47,
-          "eps_reported": 0.49,
+          "eps_estimate": 0.94,
+          "eps_reported": 0.97,
           "surprise_pct": 3.07,
           "ts": "2026-01-28T13:00:00Z"
         }
@@ -4142,66 +4142,47 @@
           "yearAgoRevenue": 7620100000
         },
         {
-          "avg": 37161012740,
+          "avg": 37152067590,
           "currency": "USD",
-          "growth": 0.6091,
+          "growth": 0.6087,
           "high": 37559417500,
-          "low": 37006900000,
-          "numberOfAnalysts": 17,
+          "low": 37000000000,
+          "numberOfAnalysts": 18,
           "period": "0y",
           "yearAgoRevenue": 23094700000
         },
         {
-          "avg": 46245664830,
+          "avg": 46245572340,
           "currency": "USD",
-          "growth": 0.24450001,
+          "growth": 0.2448,
           "high": 49682000000,
           "low": 42990279740,
-          "numberOfAnalysts": 17,
+          "numberOfAnalysts": 18,
           "period": "+1y",
-          "yearAgoRevenue": 37161012740
+          "yearAgoRevenue": 37152067590
         }
       ],
-      "target_high": 130.0,
+      "target_high": 170.0,
       "target_low": 85.0,
-      "target_mean": 105.21,
+      "target_mean": 109.68,
       "verdict_key": "buy_value"
     },
     "ASML": {
-      "analyst_count": null,
+      "analyst_count": 16,
       "earnings_history": null,
       "eps_estimate": null,
       "eps_trend": null,
       "fundamental_score": 93.7,
-      "fwd_pe": null,
-      "growth_estimates": [
-        {
-          "indexTrend": 0.3048,
-          "period": "0q",
-          "stockTrend": 1.0965
-        },
-        {
-          "indexTrend": 0.2699,
-          "period": "+1q",
-          "stockTrend": 0.8095
-        },
-        {
-          "indexTrend": 0.3342,
-          "period": "0y",
-          "stockTrend": 0.6778
-        },
-        {
-          "indexTrend": 0.1684,
-          "period": "+1y",
-          "stockTrend": 0.3755
-        },
-        {
-          "indexTrend": 0.122,
-          "period": "LTG",
-          "stockTrend": null
-        }
-      ],
-      "implied_move": null,
+      "fwd_pe": 20.99,
+      "growth_estimates": null,
+      "implied_move": {
+        "call_strike": 1345.0,
+        "dte": 35,
+        "expiration": "2027-01-29",
+        "implied_move_pct": 11.44,
+        "put_strike": 1345.0,
+        "straddle": 153.8
+      },
       "name": "ASML Holding N.V.",
       "next": {
         "date": "2027-01-27",
@@ -4240,7 +4221,7 @@
           "ts": "2026-01-28T00:00:00Z"
         }
       ],
-      "price": null,
+      "price": 1344.54,
       "quarterly_revenue": [],
       "reactions": [
         {
@@ -4268,12 +4249,12 @@
           "surprise_pct": -2.72
         }
       ],
-      "recommendation_key": null,
-      "recommendation_mean": null,
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.37,
       "revenue_estimate": null,
-      "target_high": null,
-      "target_low": null,
-      "target_mean": null,
+      "target_high": 2816.72,
+      "target_low": 829.02,
+      "target_mean": 1972.01,
       "verdict_key": "quality"
     },
     "AVGO": {
@@ -4390,7 +4371,7 @@
         {
           "30daysAgo": 19.39576,
           "60daysAgo": 19.39576,
-          "7daysAgo": 19.7481,
+          "7daysAgo": 19.7541,
           "90daysAgo": 19.35783,
           "currency": "USD",
           "current": 19.75174,
@@ -4400,7 +4381,7 @@
         {
           "30daysAgo": 30.50431,
           "60daysAgo": 30.36103,
-          "7daysAgo": 30.68677,
+          "7daysAgo": 30.68706,
           "90daysAgo": 30.29366,
           "currency": "USD",
           "current": 30.80855,
@@ -4417,12 +4398,12 @@
           "stockTrend": 0.9632
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 1.2553
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.6853
         },
@@ -4439,7 +4420,7 @@
       ],
       "implied_move": {
         "call_strike": 400.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 17.66,
         "put_strike": 400.0,
@@ -4462,13 +4443,6 @@
           "ts": "2026-12-09T21:00:00Z"
         },
         {
-          "date": "2026-09-02",
-          "eps_estimate": 3.24,
-          "eps_reported": 3.32,
-          "surprise_pct": 2.53,
-          "ts": "2026-09-02T20:00:00Z"
-        },
-        {
           "date": "2026-06-03",
           "eps_estimate": 2.4,
           "eps_reported": 2.44,
@@ -4481,6 +4455,13 @@
           "eps_reported": 2.05,
           "surprise_pct": 1.32,
           "ts": "2026-03-04T21:00:00Z"
+        },
+        {
+          "date": "2025-12-11",
+          "eps_estimate": 1.87,
+          "eps_reported": 1.95,
+          "surprise_pct": 4.38,
+          "ts": "2025-12-11T21:00:00Z"
         }
       ],
       "price": 398.38,
@@ -4514,12 +4495,6 @@
           "surprise_pct": 2.14
         },
         {
-          "date": "2026-09-02",
-          "day1_pct": -0.66,
-          "day5_pct": -2.39,
-          "surprise_pct": 2.53
-        },
-        {
           "date": "2026-06-03",
           "day1_pct": -0.49,
           "day5_pct": -22.73,
@@ -4530,10 +4505,16 @@
           "day1_pct": 1.18,
           "day5_pct": 8.84,
           "surprise_pct": 1.32
+        },
+        {
+          "date": "2025-12-11",
+          "day1_pct": -1.6,
+          "day5_pct": -20.12,
+          "surprise_pct": 4.38
         }
       ],
       "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.27,
+      "recommendation_mean": 1.29,
       "revenue_estimate": [
         {
           "avg": 38800472370,
@@ -4619,9 +4600,9 @@
       ],
       "eps_estimate": [
         {
-          "avg": 1.9518,
+          "avg": 1.95128,
           "currency": "USD",
-          "growth": -0.0922,
+          "growth": -0.0924,
           "high": 2.41,
           "low": 1.57,
           "methodology": "normalized",
@@ -4630,9 +4611,9 @@
           "yearAgoEps": 2.15
         },
         {
-          "avg": 1.96712,
+          "avg": 1.97124,
           "currency": "USD",
-          "growth": 0.2218,
+          "growth": 0.2244,
           "high": 2.54,
           "low": 1.53,
           "methodology": "normalized",
@@ -4641,7 +4622,7 @@
           "yearAgoEps": 1.61
         },
         {
-          "avg": 7.09412,
+          "avg": 7.09365,
           "currency": "USD",
           "growth": 0.0356,
           "high": 7.62,
@@ -4652,55 +4633,55 @@
           "yearAgoEps": 6.85
         },
         {
-          "avg": 9.33045,
+          "avg": 9.2976,
           "currency": "USD",
-          "growth": 0.3152,
+          "growth": 0.3107,
           "high": 10.96,
           "low": 7.81,
           "methodology": "normalized",
           "numberOfAnalysts": 21,
           "period": "+1y",
-          "yearAgoEps": 7.09412
+          "yearAgoEps": 7.09365
         }
       ],
       "eps_trend": [
         {
           "30daysAgo": 1.94849,
-          "60daysAgo": 2.27591,
-          "7daysAgo": 1.94849,
-          "90daysAgo": 2.27991,
+          "60daysAgo": 2.28313,
+          "7daysAgo": 1.9518,
+          "90daysAgo": 2.28047,
           "currency": "USD",
-          "current": 1.9518,
+          "current": 1.95128,
           "methodology": "normalized",
           "period": "0q"
         },
         {
           "30daysAgo": 1.93131,
-          "60daysAgo": 2.20393,
-          "7daysAgo": 1.93131,
+          "60daysAgo": 2.19727,
+          "7daysAgo": 1.96712,
           "90daysAgo": 2.20475,
           "currency": "USD",
-          "current": 1.96712,
+          "current": 1.97124,
           "methodology": "normalized",
           "period": "+1q"
         },
         {
           "30daysAgo": 7.1093,
-          "60daysAgo": 7.6478,
-          "7daysAgo": 7.08403,
+          "60daysAgo": 7.6413,
+          "7daysAgo": 7.09412,
           "90daysAgo": 7.66959,
           "currency": "USD",
-          "current": 7.09412,
+          "current": 7.09365,
           "methodology": "normalized",
           "period": "0y"
         },
         {
           "30daysAgo": 9.44448,
-          "60daysAgo": 10.54439,
-          "7daysAgo": 9.39298,
-          "90daysAgo": 10.57387,
+          "60daysAgo": 10.50989,
+          "7daysAgo": 9.33045,
+          "90daysAgo": 10.55187,
           "currency": "USD",
-          "current": 9.33045,
+          "current": 9.2976,
           "methodology": "normalized",
           "period": "+1y"
         }
@@ -4711,22 +4692,22 @@
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": -0.0922
+          "stockTrend": -0.0924
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
-          "stockTrend": 0.2218
+          "stockTrend": 0.2244
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0356
         },
         {
           "indexTrend": 0.1684,
           "period": "+1y",
-          "stockTrend": 0.3152
+          "stockTrend": 0.3107
         },
         {
           "indexTrend": 0.122,
@@ -4736,7 +4717,7 @@
       ],
       "implied_move": {
         "call_strike": 440.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 23.96,
         "put_strike": 440.0,
@@ -4833,19 +4814,19 @@
       "recommendation_mean": 1.73,
       "revenue_estimate": [
         {
-          "avg": 1005011370,
+          "avg": 1004490680,
           "currency": "USD",
-          "growth": 0.26139998,
-          "high": 1025017000,
+          "growth": 0.2608,
+          "high": 1023209730,
           "low": 992848000,
           "numberOfAnalysts": 16,
           "period": "0q",
           "yearAgoRevenue": 796724000
         },
         {
-          "avg": 1018594540,
+          "avg": 1017425460,
           "currency": "USD",
-          "growth": 0.2617,
+          "growth": 0.2602,
           "high": 1076886000,
           "low": 953131000,
           "numberOfAnalysts": 13,
@@ -4853,9 +4834,9 @@
           "yearAgoRevenue": 807345000
         },
         {
-          "avg": 3629669520,
+          "avg": 3629231040,
           "currency": "USD",
-          "growth": 0.3059,
+          "growth": 0.3057,
           "high": 3696740000,
           "low": 3613136000,
           "numberOfAnalysts": 19,
@@ -4863,19 +4844,19 @@
           "yearAgoRevenue": 2779536000
         },
         {
-          "avg": 4612536850,
+          "avg": 4595921220,
           "currency": "USD",
-          "growth": 0.2708,
-          "high": 4867148000,
+          "growth": 0.26639998,
+          "high": 4787270000,
           "low": 4408643000,
           "numberOfAnalysts": 19,
           "period": "+1y",
-          "yearAgoRevenue": 3629669520
+          "yearAgoRevenue": 3629231040
         }
       ],
       "target_high": 700.0,
       "target_low": 380.0,
-      "target_mean": 521.85,
+      "target_mean": 520.85,
       "verdict_key": "avoid"
     },
     "AXP": {
@@ -5011,12 +4992,12 @@
           "stockTrend": 0.21370001
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.105100006
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1607
         },
@@ -5033,7 +5014,7 @@
       ],
       "implied_move": {
         "call_strike": 305.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 6.86,
         "put_strike": 305.0,
@@ -5300,12 +5281,12 @@
           "stockTrend": 0.2726
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.088
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0932
         },
@@ -5322,7 +5303,7 @@
       ],
       "implied_move": {
         "call_strike": 3050.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 11.99,
         "put_strike": 3060.0,
@@ -5360,9 +5341,9 @@
         },
         {
           "date": "2026-03-03",
-          "eps_estimate": 27.29,
+          "eps_estimate": 27.41,
           "eps_reported": 27.63,
-          "surprise_pct": 1.24,
+          "surprise_pct": 0.81,
           "ts": "2026-03-03T11:00:00Z"
         }
       ],
@@ -5412,7 +5393,7 @@
           "date": "2026-03-03",
           "day1_pct": -6.32,
           "day5_pct": -4.03,
-          "surprise_pct": 1.24
+          "surprise_pct": 0.81
         }
       ],
       "recommendation_key": "buy",
@@ -5597,12 +5578,12 @@
           "stockTrend": -1.0778
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 1.5351
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -2.7222
         },
@@ -5619,7 +5600,7 @@
       ],
       "implied_move": {
         "call_strike": 160.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 9.12,
         "put_strike": 160.0,
@@ -5894,12 +5875,12 @@
           "stockTrend": 0.1279
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0833
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.17930001
         },
@@ -5916,7 +5897,7 @@
       ],
       "implied_move": {
         "call_strike": 47.0,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 6.06,
         "put_strike": 47.0,
@@ -5954,9 +5935,9 @@
         },
         {
           "date": "2026-01-14",
-          "eps_estimate": 0.95,
+          "eps_estimate": 0.96,
           "eps_reported": 0.98,
-          "surprise_pct": 2.69,
+          "surprise_pct": 2.23,
           "ts": "2026-01-14T11:00:00Z"
         }
       ],
@@ -6006,7 +5987,7 @@
           "date": "2026-01-14",
           "day1_pct": -3.78,
           "day5_pct": -3.83,
-          "surprise_pct": 2.69
+          "surprise_pct": 2.23
         }
       ],
       "recommendation_key": "buy",
@@ -6191,12 +6172,12 @@
           "stockTrend": 0.0859
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1698
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1417
         },
@@ -6213,7 +6194,7 @@
       ],
       "implied_move": {
         "call_strike": 152.8,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 14.54,
         "put_strike": 152.8,
@@ -6488,12 +6469,12 @@
           "stockTrend": 0.1611
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1844
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.19549999
         },
@@ -6510,7 +6491,7 @@
       ],
       "implied_move": {
         "call_strike": 1140.0,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 5.72,
         "put_strike": 1140.0,
@@ -6785,12 +6766,12 @@
           "stockTrend": 0.1839
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.048899997
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.052399997
         },
@@ -6805,7 +6786,14 @@
           "stockTrend": null
         }
       ],
-      "implied_move": null,
+      "implied_move": {
+        "call_strike": 57.5,
+        "dte": 56,
+        "expiration": "2027-02-19",
+        "implied_move_pct": 9.53,
+        "put_strike": 57.5,
+        "straddle": 5.39
+      },
       "name": "Bristol-Myers Squibb Company",
       "next": {
         "date": "2027-02-02",
@@ -7075,12 +7063,12 @@
           "stockTrend": 0.1503
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0381
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1021
         },
@@ -7097,7 +7085,7 @@
       ],
       "implied_move": {
         "call_strike": 590.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 6.79,
         "put_strike": 590.0,
@@ -7372,12 +7360,12 @@
           "stockTrend": 0.7906
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0414
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.5088
         },
@@ -7394,7 +7382,7 @@
       ],
       "implied_move": {
         "call_strike": 110.0,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 6.42,
         "put_strike": 110.0,
@@ -7669,12 +7657,12 @@
           "stockTrend": 0.2549
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.18120001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.41939998
         },
@@ -7691,7 +7679,7 @@
       ],
       "implied_move": {
         "call_strike": 580.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 12.68,
         "put_strike": 580.0,
@@ -7966,12 +7954,12 @@
           "stockTrend": 0.1201
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.14850001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.17959999
         },
@@ -7988,7 +7976,7 @@
       ],
       "implied_move": {
         "call_strike": 280.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 14.32,
         "put_strike": 280.0,
@@ -8082,7 +8070,7 @@
         }
       ],
       "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.32,
+      "recommendation_mean": 1.28,
       "revenue_estimate": [
         {
           "avg": 1715335040,
@@ -8255,7 +8243,7 @@
         }
       ],
       "fundamental_score": 38.0,
-      "fwd_pe": 4.03,
+      "fwd_pe": 4.04,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -8263,12 +8251,12 @@
           "stockTrend": -0.1267
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0731
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.363
         },
@@ -8285,7 +8273,7 @@
       ],
       "implied_move": {
         "call_strike": 187.5,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 15.45,
         "put_strike": 185.0,
@@ -8560,12 +8548,12 @@
           "stockTrend": 0.0286
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0064
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.062800005
         },
@@ -8582,7 +8570,7 @@
       ],
       "implied_move": {
         "call_strike": 97.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.87,
         "put_strike": 97.0,
@@ -8857,12 +8845,12 @@
           "stockTrend": -0.2697
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.020299999
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.18879999
         },
@@ -8879,7 +8867,7 @@
       ],
       "implied_move": {
         "call_strike": 27.5,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 7.6,
         "put_strike": 27.0,
@@ -9146,7 +9134,7 @@
         }
       ],
       "fundamental_score": 47.6,
-      "fwd_pe": 7.21,
+      "fwd_pe": 7.22,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -9154,12 +9142,12 @@
           "stockTrend": 0.25959998
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.28260002
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1087
         },
@@ -9176,7 +9164,7 @@
       ],
       "implied_move": {
         "call_strike": 170.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 8.09,
         "put_strike": 170.0,
@@ -9451,12 +9439,12 @@
           "stockTrend": 2.4726
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.6075
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.9348
         },
@@ -9473,7 +9461,7 @@
       ],
       "implied_move": {
         "call_strike": 135.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.43,
         "put_strike": 135.0,
@@ -9748,12 +9736,12 @@
           "stockTrend": 0.096099995
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0885
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.105299994
         },
@@ -9770,7 +9758,7 @@
       ],
       "implied_move": {
         "call_strike": 1050.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 8.2,
         "put_strike": 1050.0,
@@ -9801,16 +9789,16 @@
         },
         {
           "date": "2026-05-28",
-          "eps_estimate": 4.92,
+          "eps_estimate": 4.97,
           "eps_reported": 4.93,
-          "surprise_pct": 0.14,
+          "surprise_pct": -0.85,
           "ts": "2026-05-28T20:00:00Z"
         },
         {
           "date": "2026-03-05",
-          "eps_estimate": 4.54,
+          "eps_estimate": 4.55,
           "eps_reported": 4.58,
-          "surprise_pct": 0.78,
+          "surprise_pct": 0.71,
           "ts": "2026-03-05T21:00:00Z"
         }
       ],
@@ -9854,13 +9842,13 @@
           "date": "2026-05-28",
           "day1_pct": -0.85,
           "day5_pct": -3.12,
-          "surprise_pct": 0.14
+          "surprise_pct": -0.85
         },
         {
           "date": "2026-03-05",
           "day1_pct": -2.4,
           "day5_pct": -0.34,
-          "surprise_pct": 0.78
+          "surprise_pct": 0.71
         }
       ],
       "recommendation_key": "buy",
@@ -10045,12 +10033,12 @@
           "stockTrend": -0.0434
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0148
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.005
         },
@@ -10067,7 +10055,7 @@
       ],
       "implied_move": {
         "call_strike": 35.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 11.13,
         "put_strike": 35.0,
@@ -10210,7 +10198,7 @@
       "verdict_key": "watch"
     },
     "CRM": {
-      "analyst_count": 54,
+      "analyst_count": 53,
       "earnings_history": [
         {
           "epsActual": 3.81,
@@ -10313,9 +10301,9 @@
           "period": "+1q"
         },
         {
-          "30daysAgo": 16.75484,
-          "60daysAgo": 16.7558,
-          "7daysAgo": 17.27723,
+          "30daysAgo": 16.7555,
+          "60daysAgo": 16.75484,
+          "7daysAgo": 17.29109,
           "90daysAgo": 16.75532,
           "currency": "USD",
           "current": 17.29109,
@@ -10323,10 +10311,10 @@
           "period": "0y"
         },
         {
-          "30daysAgo": 16.01523,
-          "60daysAgo": 16.02297,
-          "7daysAgo": 16.09873,
-          "90daysAgo": 16.00495,
+          "30daysAgo": 16.03251,
+          "60daysAgo": 16.01523,
+          "7daysAgo": 16.10329,
+          "90daysAgo": 16.00674,
           "currency": "USD",
           "current": 16.10329,
           "methodology": "normalized",
@@ -10342,12 +10330,12 @@
           "stockTrend": -0.1001
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0194
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.3811
         },
@@ -10364,7 +10352,7 @@
       ],
       "implied_move": {
         "call_strike": 155.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 17.9,
         "put_strike": 155.0,
@@ -10458,7 +10446,7 @@
         }
       ],
       "recommendation_key": "buy",
-      "recommendation_mean": 1.69,
+      "recommendation_mean": 1.7,
       "revenue_estimate": [
         {
           "avg": 12231136960,
@@ -10501,9 +10489,9 @@
           "yearAgoRevenue": 46342463770
         }
       ],
-      "target_high": 475.0,
+      "target_high": 325.0,
       "target_low": 145.0,
-      "target_mean": 244.93,
+      "target_mean": 240.59,
       "verdict_key": "buy_value"
     },
     "CRWD": {
@@ -10639,12 +10627,12 @@
           "stockTrend": 0.2882
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.32029998
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.3763
         },
@@ -10661,7 +10649,7 @@
       ],
       "implied_move": {
         "call_strike": 260.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 22.55,
         "put_strike": 260.0,
@@ -10936,12 +10924,12 @@
           "stockTrend": 0.294
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2653
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.26459998
         },
@@ -10958,7 +10946,7 @@
       ],
       "implied_move": {
         "call_strike": 135.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 13.04,
         "put_strike": 135.0,
@@ -11233,12 +11221,12 @@
           "stockTrend": 0.090100005
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1367
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1354
         },
@@ -11288,7 +11276,7 @@
           "date": "2026-03-25",
           "eps_estimate": 1.24,
           "eps_reported": 1.24,
-          "surprise_pct": 0.4,
+          "surprise_pct": 0.06,
           "ts": "2026-03-25T12:00:00Z"
         }
       ],
@@ -11338,7 +11326,7 @@
           "date": "2026-03-25",
           "day1_pct": -0.72,
           "day5_pct": -3.42,
-          "surprise_pct": 0.4
+          "surprise_pct": 0.06
         }
       ],
       "recommendation_key": "buy",
@@ -11523,12 +11511,12 @@
           "stockTrend": -0.0505
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0669
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2274
         },
@@ -11545,7 +11533,7 @@
       ],
       "implied_move": {
         "call_strike": 80.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 10.6,
         "put_strike": 80.0,
@@ -11820,12 +11808,12 @@
           "stockTrend": 2.6195002
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 2.2603998
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 1.5058999
         },
@@ -11842,7 +11830,7 @@
       ],
       "implied_move": {
         "call_strike": 210.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 6.12,
         "put_strike": 210.0,
@@ -12117,12 +12105,12 @@
           "stockTrend": 0.18010001
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1447
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.3404
         },
@@ -12139,7 +12127,7 @@
       ],
       "implied_move": {
         "call_strike": 200.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 19.0,
         "put_strike": 195.0,
@@ -12414,12 +12402,12 @@
           "stockTrend": 0.1998
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0673
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0863
         },
@@ -12436,7 +12424,7 @@
       ],
       "implied_move": {
         "call_strike": 640.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.97,
         "put_strike": 640.0,
@@ -12467,9 +12455,9 @@
         },
         {
           "date": "2026-05-21",
-          "eps_estimate": 5.74,
+          "eps_estimate": 5.7,
           "eps_reported": 6.55,
-          "surprise_pct": 14.07,
+          "surprise_pct": 15.01,
           "ts": "2026-05-21T10:00:00Z"
         },
         {
@@ -12520,7 +12508,7 @@
           "date": "2026-05-21",
           "day1_pct": -5.19,
           "day5_pct": -3.26,
-          "surprise_pct": 14.07
+          "surprise_pct": 15.01
         },
         {
           "date": "2026-02-19",
@@ -12711,12 +12699,12 @@
           "stockTrend": 0.1107
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.089099996
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1015
         },
@@ -12733,7 +12721,7 @@
       ],
       "implied_move": {
         "call_strike": 240.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 4.43,
         "put_strike": 210.0,
@@ -13008,12 +12996,12 @@
           "stockTrend": 0.2755
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.16770001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0865
         },
@@ -13030,7 +13018,7 @@
       ],
       "implied_move": {
         "call_strike": 135.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.81,
         "put_strike": 135.0,
@@ -13297,7 +13285,7 @@
         }
       ],
       "fundamental_score": 25.7,
-      "fwd_pe": 14.7,
+      "fwd_pe": 14.29,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -13305,12 +13293,12 @@
           "stockTrend": 2.5536
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 4.0846
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 3.7195
         },
@@ -13327,7 +13315,7 @@
       ],
       "implied_move": {
         "call_strike": 26.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 9.31,
         "put_strike": 26.0,
@@ -13602,12 +13590,12 @@
           "stockTrend": -0.047399998
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0053
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0717
         },
@@ -13624,7 +13612,7 @@
       ],
       "implied_move": {
         "call_strike": 130.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 4.08,
         "put_strike": 125.0,
@@ -13675,6 +13663,10 @@
           "value": 9104000000.0
         },
         {
+          "period": "2026-06-30",
+          "value": 7592000000.0
+        },
+        {
           "period": "2026-03-31",
           "value": 9178000000.0
         },
@@ -13685,10 +13677,6 @@
         {
           "period": "2025-09-30",
           "value": 8542000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 7508000000.0
         }
       ],
       "reactions": [
@@ -13891,7 +13879,7 @@
         }
       ],
       "fundamental_score": 59.8,
-      "fwd_pe": 20.42,
+      "fwd_pe": 20.38,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -13899,12 +13887,12 @@
           "stockTrend": 0.108500004
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1268
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1073
         },
@@ -13921,7 +13909,7 @@
       ],
       "implied_move": {
         "call_strike": 170.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 4.24,
         "put_strike": 140.0,
@@ -13972,6 +13960,10 @@
           "value": 5201000000.0
         },
         {
+          "period": "2026-06-30",
+          "value": 4873000000.0
+        },
+        {
           "period": "2026-03-31",
           "value": 4562000000.0
         },
@@ -13982,10 +13974,6 @@
         {
           "period": "2025-09-30",
           "value": 4855000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 4553000000.0
         }
       ],
       "reactions": [
@@ -14196,12 +14184,12 @@
           "stockTrend": 0.24450001
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2688
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1416
         },
@@ -14218,7 +14206,7 @@
       ],
       "implied_move": {
         "call_strike": 340.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 13.18,
         "put_strike": 340.0,
@@ -14269,6 +14257,10 @@
           "value": 8947000000.0
         },
         {
+          "period": "2026-06-30",
+          "value": 8531000000.0
+        },
+        {
           "period": "2026-03-31",
           "value": 7451000000.0
         },
@@ -14279,10 +14271,6 @@
         {
           "period": "2025-09-30",
           "value": 6988000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 7028000000.0
         }
       ],
       "reactions": [
@@ -14493,12 +14481,12 @@
           "stockTrend": 0.1479
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0233
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0349
         },
@@ -14513,7 +14501,14 @@
           "stockTrend": null
         }
       ],
-      "implied_move": null,
+      "implied_move": {
+        "call_strike": 47.0,
+        "dte": 56,
+        "expiration": "2027-02-19",
+        "implied_move_pct": 1.48,
+        "put_strike": 40.0,
+        "straddle": 0.65
+      },
       "name": "Exelon Corporation",
       "next": {
         "date": "2027-02-11",
@@ -14775,7 +14770,7 @@
         }
       ],
       "fundamental_score": 17.2,
-      "fwd_pe": 6.89,
+      "fwd_pe": 6.83,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -14783,12 +14778,12 @@
           "stockTrend": 1.6494
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.3478
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.7268
         },
@@ -14805,7 +14800,7 @@
       ],
       "implied_move": {
         "call_strike": 13.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 11.57,
         "put_strike": 13.0,
@@ -15080,12 +15075,12 @@
           "stockTrend": null
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": null
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0091
         },
@@ -15269,9 +15264,9 @@
       ],
       "eps_estimate": [
         {
-          "avg": 9.58845,
+          "avg": 9.57198,
           "currency": "USD",
-          "growth": 0.3081,
+          "growth": 0.3059,
           "high": 10.76139,
           "low": 6.96,
           "methodology": "normalized",
@@ -15280,9 +15275,9 @@
           "yearAgoEps": 7.33
         },
         {
-          "avg": 11.76928,
+          "avg": 11.72303,
           "currency": "USD",
-          "growth": -0.0585,
+          "growth": -0.0622,
           "high": 13.2,
           "low": 8.76,
           "methodology": "normalized",
@@ -15291,9 +15286,9 @@
           "yearAgoEps": 12.5
         },
         {
-          "avg": 44.27349,
+          "avg": 44.15873,
           "currency": "USD",
-          "growth": 0.0299,
+          "growth": 0.0272,
           "high": 51.17,
           "low": 36.73,
           "methodology": "normalized",
@@ -15304,43 +15299,43 @@
         {
           "avg": 50.03339,
           "currency": "USD",
-          "growth": 0.1301,
+          "growth": 0.133,
           "high": 58.3,
           "low": 40.76,
           "methodology": "normalized",
           "numberOfAnalysts": 17,
           "period": "+1y",
-          "yearAgoEps": 44.27349
+          "yearAgoEps": 44.15873
         }
       ],
       "eps_trend": [
         {
           "30daysAgo": 9.55583,
-          "60daysAgo": 10.00794,
+          "60daysAgo": 9.97313,
           "7daysAgo": 9.58845,
-          "90daysAgo": 10.52176,
+          "90daysAgo": 10.52988,
           "currency": "USD",
-          "current": 9.58845,
+          "current": 9.57198,
           "methodology": "normalized",
           "period": "0q"
         },
         {
           "30daysAgo": 11.73623,
-          "60daysAgo": 13.37439,
+          "60daysAgo": 13.36706,
           "7daysAgo": 11.76928,
-          "90daysAgo": 14.48649,
+          "90daysAgo": 14.38382,
           "currency": "USD",
-          "current": 11.76928,
+          "current": 11.72303,
           "methodology": "normalized",
           "period": "+1q"
         },
         {
           "30daysAgo": 44.35849,
-          "60daysAgo": 49.1793,
+          "60daysAgo": 49.14168,
           "7daysAgo": 44.29167,
-          "90daysAgo": 53.11285,
+          "90daysAgo": 53.00952,
           "currency": "USD",
-          "current": 44.27349,
+          "current": 44.15873,
           "methodology": "normalized",
           "period": "0y"
         },
@@ -15356,27 +15351,27 @@
         }
       ],
       "fundamental_score": 93.7,
-      "fwd_pe": 12.47,
+      "fwd_pe": 12.69,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.3081
+          "stockTrend": 0.3059
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
-          "stockTrend": -0.0585
+          "stockTrend": -0.0622
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 0.0299
+          "stockTrend": 0.0272
         },
         {
           "indexTrend": 0.1684,
           "period": "+1y",
-          "stockTrend": 0.1301
+          "stockTrend": 0.133
         },
         {
           "indexTrend": 0.122,
@@ -15386,7 +15381,7 @@
       ],
       "implied_move": {
         "call_strike": 630.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 12.87,
         "put_strike": 620.0,
@@ -15483,9 +15478,9 @@
       "recommendation_mean": 2.48,
       "revenue_estimate": [
         {
-          "avg": 609567690,
+          "avg": 609090130,
           "currency": "USD",
-          "growth": 0.1907,
+          "growth": 0.18969999,
           "high": 636000000,
           "low": 531559610,
           "numberOfAnalysts": 16,
@@ -15493,9 +15488,9 @@
           "yearAgoRevenue": 511959000
         },
         {
-          "avg": 661669090,
+          "avg": 660237290,
           "currency": "USD",
-          "growth": -0.0434,
+          "growth": -0.045500003,
           "high": 730665000,
           "low": 553300000,
           "numberOfAnalysts": 15,
@@ -15503,9 +15498,9 @@
           "yearAgoRevenue": 691677000
         },
         {
-          "avg": 2589167230,
+          "avg": 2585744280,
           "currency": "USD",
-          "growth": 0.0214,
+          "growth": 0.0201,
           "high": 2861000000,
           "low": 2262000000,
           "numberOfAnalysts": 20,
@@ -15515,17 +15510,17 @@
         {
           "avg": 2728408640,
           "currency": "USD",
-          "growth": 0.0538,
+          "growth": 0.0552,
           "high": 3082468000,
           "low": 2047511810,
           "numberOfAnalysts": 17,
           "period": "+1y",
-          "yearAgoRevenue": 2589167230
+          "yearAgoRevenue": 2585744280
         }
       ],
       "target_high": 1000.0,
       "target_low": 481.0,
-      "target_mean": 784.07,
+      "target_mean": 779.33,
       "verdict_key": "buy_value"
     },
     "FTNT": {
@@ -15653,7 +15648,7 @@
         }
       ],
       "fundamental_score": 95.2,
-      "fwd_pe": 51.79,
+      "fwd_pe": 51.81,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -15661,12 +15656,12 @@
           "stockTrend": 0.16059999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0435
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2914
         },
@@ -15683,7 +15678,7 @@
       ],
       "implied_move": {
         "call_strike": 200.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 18.91,
         "put_strike": 200.0,
@@ -15958,12 +15953,12 @@
           "stockTrend": 0.0953
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0657
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1249
         },
@@ -15980,7 +15975,7 @@
       ],
       "implied_move": {
         "call_strike": 375.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.32,
         "put_strike": 370.0,
@@ -16013,14 +16008,14 @@
           "date": "2026-04-29",
           "eps_estimate": 3.69,
           "eps_reported": 4.1,
-          "surprise_pct": 11.02,
+          "surprise_pct": 11.06,
           "ts": "2026-04-29T11:00:00Z"
         },
         {
           "date": "2026-01-28",
-          "eps_estimate": 4.11,
+          "eps_estimate": 4.12,
           "eps_reported": 4.17,
-          "surprise_pct": 1.54,
+          "surprise_pct": 1.27,
           "ts": "2026-01-28T12:00:00Z"
         }
       ],
@@ -16064,13 +16059,13 @@
           "date": "2026-04-29",
           "day1_pct": 7.99,
           "day5_pct": 10.71,
-          "surprise_pct": 11.02
+          "surprise_pct": 11.06
         },
         {
           "date": "2026-01-28",
           "day1_pct": -2.71,
           "day5_pct": -3.61,
-          "surprise_pct": 1.54
+          "surprise_pct": 1.27
         }
       ],
       "recommendation_key": "buy",
@@ -16255,12 +16250,12 @@
           "stockTrend": 0.2926
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.126
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.27989998
         },
@@ -16277,7 +16272,7 @@
       ],
       "implied_move": {
         "call_strike": 360.0,
-        "dte": 29,
+        "dte": 28,
         "expiration": "2027-01-22",
         "implied_move_pct": 5.86,
         "put_strike": 350.0,
@@ -16552,12 +16547,12 @@
           "stockTrend": -0.4148
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0704
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -1.1219001
         },
@@ -16574,7 +16569,7 @@
       ],
       "implied_move": {
         "call_strike": 165.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.55,
         "put_strike": 165.0,
@@ -16841,7 +16836,7 @@
         }
       ],
       "fundamental_score": 30.6,
-      "fwd_pe": 6.16,
+      "fwd_pe": 6.2,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -16849,12 +16844,12 @@
           "stockTrend": -0.0070999996
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.1469
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2675
         },
@@ -16871,7 +16866,7 @@
       ],
       "implied_move": {
         "call_strike": 92.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 10.2,
         "put_strike": 93.0,
@@ -17146,12 +17141,12 @@
           "stockTrend": 0.152
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.22690001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.19049999
         },
@@ -17168,7 +17163,7 @@
       ],
       "implied_move": {
         "call_strike": 295.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 11.99,
         "put_strike": 295.0,
@@ -17348,13 +17343,13 @@
       ],
       "eps_estimate": [
         {
-          "avg": 15.32568,
+          "avg": 15.22475,
           "currency": "USD",
-          "growth": 0.0939,
+          "growth": 0.0867,
           "high": 16.39,
           "low": 13.25713,
           "methodology": "gaap",
-          "numberOfAnalysts": 16,
+          "numberOfAnalysts": 17,
           "period": "0q",
           "yearAgoEps": 14.01
         },
@@ -17399,7 +17394,7 @@
           "7daysAgo": 15.71711,
           "90daysAgo": 15.60988,
           "currency": "USD",
-          "current": 15.32568,
+          "current": 15.22475,
           "methodology": "gaap",
           "period": "0q"
         },
@@ -17435,20 +17430,20 @@
         }
       ],
       "fundamental_score": 80.3,
-      "fwd_pe": 11.04,
+      "fwd_pe": 11.02,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.0933
+          "stockTrend": 0.08939999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.060300004
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.38810003
         },
@@ -17465,7 +17460,7 @@
       ],
       "implied_move": {
         "call_strike": 820.0,
-        "dte": 29,
+        "dte": 28,
         "expiration": "2027-01-22",
         "implied_move_pct": 7.14,
         "put_strike": 820.0,
@@ -17516,6 +17511,10 @@
           "value": 18679000000.0
         },
         {
+          "period": "2026-06-30",
+          "value": 20338000000.0
+        },
+        {
           "period": "2026-03-31",
           "value": 17227000000.0
         },
@@ -17526,10 +17525,6 @@
         {
           "period": "2025-09-30",
           "value": 15184000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 14583000000.0
         }
       ],
       "reactions": [
@@ -17732,7 +17727,7 @@
         }
       ],
       "fundamental_score": 35.6,
-      "fwd_pe": 21.22,
+      "fwd_pe": 21.19,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -17740,12 +17735,12 @@
           "stockTrend": 0.017
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.051
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0194
         },
@@ -17762,7 +17757,7 @@
       ],
       "implied_move": {
         "call_strike": 330.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 10.32,
         "put_strike": 330.0,
@@ -18037,12 +18032,12 @@
           "stockTrend": -0.5269
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.5718
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.5696
         },
@@ -18059,7 +18054,7 @@
       ],
       "implied_move": {
         "call_strike": 230.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.9,
         "put_strike": 220.0,
@@ -18334,12 +18329,12 @@
           "stockTrend": 0.2507
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.3473
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.4038
         },
@@ -18356,7 +18351,7 @@
       ],
       "implied_move": {
         "call_strike": 160.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 21.0,
         "put_strike": 160.0,
@@ -18631,12 +18626,12 @@
           "stockTrend": 0.023
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1243
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0709
         },
@@ -18653,7 +18648,7 @@
       ],
       "implied_move": {
         "call_strike": 285.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 9.55,
         "put_strike": 285.0,
@@ -18920,7 +18915,7 @@
         }
       ],
       "fundamental_score": 76.9,
-      "fwd_pe": 43.34,
+      "fwd_pe": 43.37,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -18928,12 +18923,12 @@
           "stockTrend": 0.0765
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.148
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1492
         },
@@ -18950,7 +18945,7 @@
       ],
       "implied_move": {
         "call_strike": 740.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 10.16,
         "put_strike": 710.0,
@@ -19225,12 +19220,12 @@
           "stockTrend": 0.65949994
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.066700004
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 2.5374
         },
@@ -19247,7 +19242,7 @@
       ],
       "implied_move": {
         "call_strike": 57.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 16.91,
         "put_strike": 57.0,
@@ -19522,12 +19517,12 @@
           "stockTrend": -0.2293
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0499
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.0544
         },
@@ -19544,7 +19539,7 @@
       ],
       "implied_move": {
         "call_strike": 280.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 17.86,
         "put_strike": 280.0,
@@ -19688,40 +19683,7 @@
     },
     "ISRG": {
       "analyst_count": null,
-      "earnings_history": [
-        {
-          "epsActual": 2.53,
-          "epsDifference": 0.26,
-          "epsEstimate": 2.26767,
-          "methodology": "normalized",
-          "quarter": "2025-12-31",
-          "surprisePercent": 0.1157
-        },
-        {
-          "epsActual": 2.5,
-          "epsDifference": 0.39,
-          "epsEstimate": 2.10677,
-          "methodology": "normalized",
-          "quarter": "2026-03-31",
-          "surprisePercent": 0.1867
-        },
-        {
-          "epsActual": 2.8,
-          "epsDifference": 0.3,
-          "epsEstimate": 2.50303,
-          "methodology": "normalized",
-          "quarter": "2026-06-30",
-          "surprisePercent": 0.118599996
-        },
-        {
-          "epsActual": 3.0,
-          "epsDifference": 0.36,
-          "epsEstimate": 2.64065,
-          "methodology": "normalized",
-          "quarter": "2026-09-30",
-          "surprisePercent": 0.1361
-        }
-      ],
+      "earnings_history": null,
       "eps_estimate": null,
       "eps_trend": null,
       "fundamental_score": 77.9,
@@ -19733,12 +19695,12 @@
           "stockTrend": 0.1676
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1408
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2606
         },
@@ -19961,12 +19923,12 @@
           "stockTrend": 0.1011
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0399
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0955
         },
@@ -20009,14 +19971,14 @@
           "date": "2026-04-30",
           "eps_estimate": 2.56,
           "eps_reported": 2.66,
-          "surprise_pct": 3.71,
+          "surprise_pct": 3.76,
           "ts": "2026-04-30T12:00:00Z"
         },
         {
           "date": "2026-02-03",
           "eps_estimate": 2.69,
           "eps_reported": 2.72,
-          "surprise_pct": 1.24,
+          "surprise_pct": 1.05,
           "ts": "2026-02-03T13:00:00Z"
         }
       ],
@@ -20060,13 +20022,13 @@
           "date": "2026-04-30",
           "day1_pct": -2.88,
           "day5_pct": -3.82,
-          "surprise_pct": 3.71
+          "surprise_pct": 3.76
         },
         {
           "date": "2026-02-03",
           "day1_pct": 5.56,
           "day5_pct": 11.37,
-          "surprise_pct": 1.24
+          "surprise_pct": 1.05
         }
       ],
       "recommendation_key": "hold",
@@ -20251,12 +20213,12 @@
           "stockTrend": -0.040999997
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0139999995
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.0219
         },
@@ -20273,7 +20235,7 @@
       ],
       "implied_move": {
         "call_strike": 260.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.9,
         "put_strike": 260.0,
@@ -20548,12 +20510,12 @@
           "stockTrend": 0.2559
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0574
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2094
         },
@@ -20570,7 +20532,7 @@
       ],
       "implied_move": {
         "call_strike": 310.0,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 5.4,
         "put_strike": 310.0,
@@ -20845,12 +20807,12 @@
           "stockTrend": -0.3491
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.1415
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.19780001
         },
@@ -20867,7 +20829,7 @@
       ],
       "implied_move": {
         "call_strike": 25.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.16,
         "put_strike": 25.0,
@@ -21134,7 +21096,7 @@
         }
       ],
       "fundamental_score": 80.7,
-      "fwd_pe": 19.66,
+      "fwd_pe": 19.49,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -21142,12 +21104,12 @@
           "stockTrend": 0.6375
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.6142
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.5346
         },
@@ -21164,7 +21126,7 @@
       ],
       "implied_move": {
         "call_strike": 140.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 14.94,
         "put_strike": 140.0,
@@ -21439,12 +21401,12 @@
           "stockTrend": 0.0462
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.030299999
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1162
         },
@@ -21461,7 +21423,7 @@
       ],
       "implied_move": {
         "call_strike": 95.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 6.44,
         "put_strike": 95.0,
@@ -21736,12 +21698,12 @@
           "stockTrend": 0.0687
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0762
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0879
         },
@@ -21758,7 +21720,7 @@
       ],
       "implied_move": {
         "call_strike": 515.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 4.89,
         "put_strike": 495.0,
@@ -21767,7 +21729,7 @@
       "name": "Linde plc",
       "next": {
         "date": "2027-02-04",
-        "eps_estimate": 2.7,
+        "eps_estimate": 4.67,
         "eps_reported": null,
         "surprise_pct": null,
         "ts": "2027-02-04T13:00:00Z"
@@ -22033,12 +21995,12 @@
           "stockTrend": 0.4936
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2962
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.4718
         },
@@ -22055,7 +22017,7 @@
       ],
       "implied_move": {
         "call_strike": 1350.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 10.92,
         "put_strike": 1350.0,
@@ -22330,12 +22292,12 @@
           "stockTrend": 0.43490002
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1246
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.4271
         },
@@ -22352,7 +22314,7 @@
       ],
       "implied_move": {
         "call_strike": 620.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 7.42,
         "put_strike": 620.0,
@@ -22390,9 +22352,9 @@
         },
         {
           "date": "2026-01-29",
-          "eps_estimate": 5.96,
+          "eps_estimate": 5.75,
           "eps_reported": 5.8,
-          "surprise_pct": -2.71,
+          "surprise_pct": 0.94,
           "ts": "2026-01-29T12:00:00Z"
         }
       ],
@@ -22442,7 +22404,7 @@
           "date": "2026-01-29",
           "day1_pct": 4.23,
           "day5_pct": 1.99,
-          "surprise_pct": -2.71
+          "surprise_pct": 0.94
         }
       ],
       "recommendation_key": "buy",
@@ -22627,12 +22589,12 @@
           "stockTrend": -0.1267
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0058
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.0021
         },
@@ -22649,7 +22611,7 @@
       ],
       "implied_move": {
         "call_strike": 220.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 10.96,
         "put_strike": 220.0,
@@ -22916,7 +22878,7 @@
         }
       ],
       "fundamental_score": 79.5,
-      "fwd_pe": 14.59,
+      "fwd_pe": 14.62,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -22924,12 +22886,12 @@
           "stockTrend": 0.8499
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.6864
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.65879995
         },
@@ -22946,7 +22908,7 @@
       ],
       "implied_move": {
         "call_strike": 180.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 16.57,
         "put_strike": 180.0,
@@ -23221,12 +23183,12 @@
           "stockTrend": 0.0731
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.12529999
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.17889999
         },
@@ -23243,7 +23205,7 @@
       ],
       "implied_move": {
         "call_strike": 685.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.4,
         "put_strike": 685.0,
@@ -23518,12 +23480,12 @@
           "stockTrend": 0.0191
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0504
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.061
         },
@@ -23540,7 +23502,7 @@
       ],
       "implied_move": {
         "call_strike": 285.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 6.58,
         "put_strike": 285.0,
@@ -23807,7 +23769,7 @@
         }
       ],
       "fundamental_score": 80.0,
-      "fwd_pe": 26.14,
+      "fwd_pe": 26.11,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -23815,12 +23777,12 @@
           "stockTrend": -0.0178
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.081099994
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.121400006
         },
@@ -23837,7 +23799,7 @@
       ],
       "implied_move": {
         "call_strike": 490.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.04,
         "put_strike": 490.0,
@@ -24112,12 +24074,12 @@
           "stockTrend": 0.08
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2796
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.3448
         },
@@ -24134,7 +24096,7 @@
       ],
       "implied_move": {
         "call_strike": 280.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 23.75,
         "put_strike": 280.0,
@@ -24227,8 +24189,8 @@
           "surprise_pct": 12.08
         }
       ],
-      "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.49,
+      "recommendation_key": "buy",
+      "recommendation_mean": 1.51,
       "revenue_estimate": [
         {
           "avg": 819407500,
@@ -24409,12 +24371,12 @@
           "stockTrend": 0.2207
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1768
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.045
         },
@@ -24431,7 +24393,7 @@
       ],
       "implied_move": {
         "call_strike": 65.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 7.0,
         "put_strike": 65.0,
@@ -24698,7 +24660,7 @@
         }
       ],
       "fundamental_score": 59.9,
-      "fwd_pe": 14.94,
+      "fwd_pe": 14.95,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -24706,12 +24668,12 @@
           "stockTrend": 0.0358
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1418
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.078099996
         },
@@ -24728,7 +24690,7 @@
       ],
       "implied_move": {
         "call_strike": 95.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 9.04,
         "put_strike": 95.0,
@@ -24995,7 +24957,7 @@
         }
       ],
       "fundamental_score": 76.6,
-      "fwd_pe": 28.88,
+      "fwd_pe": 29.07,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -25003,12 +24965,12 @@
           "stockTrend": -0.091000006
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.16770001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.0694
         },
@@ -25025,7 +24987,7 @@
       ],
       "implied_move": {
         "call_strike": 1520.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 15.12,
         "put_strike": 1520.0,
@@ -25056,16 +25018,16 @@
         },
         {
           "date": "2026-05-07",
-          "eps_estimate": 8.2,
+          "eps_estimate": 8.47,
           "eps_reported": 8.23,
-          "surprise_pct": 0.35,
+          "surprise_pct": -2.88,
           "ts": "2026-05-07T20:00:00Z"
         },
         {
           "date": "2026-02-24",
-          "eps_estimate": 11.44,
+          "eps_estimate": 11.43,
           "eps_reported": 11.03,
-          "surprise_pct": -3.56,
+          "surprise_pct": -3.52,
           "ts": "2026-02-24T21:00:00Z"
         }
       ],
@@ -25109,13 +25071,13 @@
           "date": "2026-05-07",
           "day1_pct": 1.57,
           "day5_pct": -12.7,
-          "surprise_pct": 0.35
+          "surprise_pct": -2.88
         },
         {
           "date": "2026-02-24",
           "day1_pct": 3.12,
           "day5_pct": -8.07,
-          "surprise_pct": -3.56
+          "surprise_pct": -3.52
         }
       ],
       "recommendation_key": "buy",
@@ -25300,12 +25262,12 @@
           "stockTrend": 0.0521
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.070700005
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1618
         },
@@ -25322,7 +25284,7 @@
       ],
       "implied_move": {
         "call_strike": 92.5,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.46,
         "put_strike": 92.5,
@@ -25568,20 +25530,20 @@
           "period": "+1q"
         },
         {
-          "30daysAgo": 29.07348,
-          "60daysAgo": 29.23685,
+          "30daysAgo": 29.00854,
+          "60daysAgo": 29.19599,
           "7daysAgo": 28.99125,
-          "90daysAgo": 31.27144,
+          "90daysAgo": 31.21068,
           "currency": "USD",
           "current": 28.99875,
           "methodology": "gaap",
           "period": "0y"
         },
         {
-          "30daysAgo": 33.90065,
-          "60daysAgo": 33.88619,
-          "7daysAgo": 33.70949,
-          "90daysAgo": 33.83168,
+          "30daysAgo": 33.73591,
+          "60daysAgo": 33.95923,
+          "7daysAgo": 33.70931,
+          "90daysAgo": 33.99391,
           "currency": "USD",
           "current": 33.68615,
           "methodology": "gaap",
@@ -25597,12 +25559,12 @@
           "stockTrend": -0.0182
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.047399998
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.0108
         },
@@ -25619,7 +25581,7 @@
       ],
       "implied_move": {
         "call_strike": 735.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 10.05,
         "put_strike": 735.0,
@@ -25650,9 +25612,9 @@
         },
         {
           "date": "2026-04-29",
-          "eps_estimate": 6.66,
-          "eps_reported": 10.44,
-          "surprise_pct": 56.79,
+          "eps_estimate": 6.82,
+          "eps_reported": 7.31,
+          "surprise_pct": 7.2,
           "ts": "2026-04-29T20:00:00Z"
         },
         {
@@ -25703,7 +25665,7 @@
           "date": "2026-04-29",
           "day1_pct": -0.33,
           "day5_pct": -8.71,
-          "surprise_pct": 56.79
+          "surprise_pct": 7.2
         },
         {
           "date": "2026-01-28",
@@ -25736,24 +25698,24 @@
           "yearAgoRevenue": 56311000000
         },
         {
-          "avg": 256920629090,
+          "avg": 256861124270,
           "currency": "USD",
-          "growth": 0.2784,
+          "growth": 0.27809998,
           "high": 259775533310,
-          "low": 255646000000,
-          "numberOfAnalysts": 58,
+          "low": 253409845000,
+          "numberOfAnalysts": 59,
           "period": "0y",
           "yearAgoRevenue": 200966000000
         },
         {
           "avg": 313419044920,
           "currency": "USD",
-          "growth": 0.2199,
+          "growth": 0.2202,
           "high": 350349881920,
           "low": 298683000000,
           "numberOfAnalysts": 61,
           "period": "+1y",
-          "yearAgoRevenue": 256920629090
+          "yearAgoRevenue": 256861124270
         }
       ],
       "target_high": 1050.0,
@@ -25894,12 +25856,12 @@
           "stockTrend": 0.1094
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0714
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.13319999
         },
@@ -25916,7 +25878,7 @@
       ],
       "implied_move": {
         "call_strike": 185.0,
-        "dte": 29,
+        "dte": 28,
         "expiration": "2027-01-22",
         "implied_move_pct": 6.63,
         "put_strike": 185.0,
@@ -26191,12 +26153,12 @@
           "stockTrend": 0.0645
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0358
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0514
         },
@@ -26213,7 +26175,7 @@
       ],
       "implied_move": {
         "call_strike": 77.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 4.66,
         "put_strike": 75.0,
@@ -26480,7 +26442,7 @@
         }
       ],
       "fundamental_score": 52.8,
-      "fwd_pe": 15.58,
+      "fwd_pe": 15.49,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -26488,12 +26450,12 @@
           "stockTrend": -0.1444
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 2.6484
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.6892
         },
@@ -26510,7 +26472,7 @@
       ],
       "implied_move": {
         "call_strike": 140.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.61,
         "put_strike": 140.0,
@@ -26785,12 +26747,12 @@
           "stockTrend": 0.0438
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0145000005
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.2546
         },
@@ -26807,7 +26769,7 @@
       ],
       "implied_move": {
         "call_strike": 170.0,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 6.23,
         "put_strike": 170.0,
@@ -26840,7 +26802,7 @@
           "date": "2026-04-15",
           "eps_estimate": 3.02,
           "eps_reported": 3.43,
-          "surprise_pct": 13.66,
+          "surprise_pct": 13.61,
           "ts": "2026-04-15T11:00:00Z"
         },
         {
@@ -26891,7 +26853,7 @@
           "date": "2026-04-15",
           "day1_pct": 4.52,
           "day5_pct": 4.21,
-          "surprise_pct": 13.66
+          "surprise_pct": 13.61
         },
         {
           "date": "2026-01-15",
@@ -27074,7 +27036,7 @@
         }
       ],
       "fundamental_score": 80.7,
-      "fwd_pe": 29.17,
+      "fwd_pe": 29.18,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -27082,12 +27044,12 @@
           "stockTrend": 0.0932
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1595
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1389
         },
@@ -27104,7 +27066,7 @@
       ],
       "implied_move": {
         "call_strike": 650.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.84,
         "put_strike": 650.0,
@@ -27371,7 +27333,7 @@
         }
       ],
       "fundamental_score": 86.0,
-      "fwd_pe": 19.28,
+      "fwd_pe": 19.26,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -27379,12 +27341,12 @@
           "stockTrend": 0.1717
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1571
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.16219999
         },
@@ -27401,7 +27363,7 @@
       ],
       "implied_move": {
         "call_strike": 465.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 9.16,
         "put_strike": 465.0,
@@ -27676,12 +27638,12 @@
           "stockTrend": 0.0312
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0002
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.084300004
         },
@@ -27698,7 +27660,7 @@
       ],
       "implied_move": {
         "call_strike": 84.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 4.77,
         "put_strike": 83.0,
@@ -27973,12 +27935,12 @@
           "stockTrend": 0.20809999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.2472
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.4125
         },
@@ -27995,7 +27957,7 @@
       ],
       "implied_move": {
         "call_strike": 66.0,
-        "dte": 29,
+        "dte": 28,
         "expiration": "2027-01-22",
         "implied_move_pct": 10.71,
         "put_strike": 66.0,
@@ -28026,9 +27988,9 @@
         },
         {
           "date": "2026-04-16",
-          "eps_estimate": 1.25,
+          "eps_estimate": 1.32,
           "eps_reported": 1.23,
-          "surprise_pct": -1.4,
+          "surprise_pct": -6.93,
           "ts": "2026-04-16T20:00:00Z"
         },
         {
@@ -28079,7 +28041,7 @@
           "date": "2026-04-16",
           "day1_pct": 0.07,
           "day5_pct": -13.82,
-          "surprise_pct": -1.4
+          "surprise_pct": -6.93
         },
         {
           "date": "2026-01-20",
@@ -28262,7 +28224,7 @@
         }
       ],
       "fundamental_score": 26.0,
-      "fwd_pe": 26.88,
+      "fwd_pe": 25.97,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -28270,12 +28232,12 @@
           "stockTrend": -0.311
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.24780001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.2161
         },
@@ -28325,7 +28287,7 @@
           "date": "2026-03-31",
           "eps_estimate": 0.28,
           "eps_reported": 0.35,
-          "surprise_pct": 24.27,
+          "surprise_pct": 24.31,
           "ts": "2026-03-31T20:00:00Z"
         }
       ],
@@ -28375,7 +28337,7 @@
           "date": "2026-03-31",
           "day1_pct": 3.08,
           "day5_pct": -15.83,
-          "surprise_pct": 24.27
+          "surprise_pct": 24.31
         }
       ],
       "recommendation_key": "hold",
@@ -28428,7 +28390,7 @@
       "verdict_key": "value_trap"
     },
     "NOW": {
-      "analyst_count": 46,
+      "analyst_count": 45,
       "earnings_history": [
         {
           "epsActual": 0.92,
@@ -28552,7 +28514,7 @@
         }
       ],
       "fundamental_score": 77.2,
-      "fwd_pe": 16.7,
+      "fwd_pe": 16.77,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -28560,12 +28522,12 @@
           "stockTrend": 0.1579
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1418
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.126
         },
@@ -28582,7 +28544,7 @@
       ],
       "implied_move": {
         "call_strike": 80.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 15.85,
         "put_strike": 80.0,
@@ -28676,7 +28638,7 @@
         }
       ],
       "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.43,
+      "recommendation_mean": 1.44,
       "revenue_estimate": [
         {
           "avg": 4370528970,
@@ -28709,19 +28671,19 @@
           "yearAgoRevenue": 13278000000
         },
         {
-          "avg": 19247720410,
+          "avg": 19229047530,
           "currency": "USD",
-          "growth": 0.1863,
-          "high": 20088000000,
+          "growth": 0.1851,
+          "high": 20083195000,
           "low": 18995000000,
-          "numberOfAnalysts": 46,
+          "numberOfAnalysts": 45,
           "period": "+1y",
           "yearAgoRevenue": 16225477940
         }
       ],
       "target_high": 266.0,
       "target_low": 70.0,
-      "target_mean": 147.17,
+      "target_mean": 147.78,
       "verdict_key": "buy_value"
     },
     "NVDA": {
@@ -28762,88 +28724,88 @@
       ],
       "eps_estimate": [
         {
-          "avg": 2.86706,
+          "avg": 2.87212,
           "currency": "USD",
-          "growth": 0.7698,
+          "growth": 0.7729,
           "high": 3.11,
           "low": 2.54,
           "methodology": "normalized",
-          "numberOfAnalysts": 43,
+          "numberOfAnalysts": 44,
           "period": "0q",
           "yearAgoEps": 1.62
         },
         {
-          "avg": 3.29979,
+          "avg": 3.30564,
           "currency": "USD",
-          "growth": 0.7646,
+          "growth": 0.76769996,
           "high": 3.63,
           "low": 2.76,
           "methodology": "normalized",
-          "numberOfAnalysts": 40,
+          "numberOfAnalysts": 41,
           "period": "+1q",
           "yearAgoEps": 1.87
         },
         {
-          "avg": 9.64922,
+          "avg": 9.65313,
           "currency": "USD",
-          "growth": 1.0229,
+          "growth": 1.0237,
           "high": 10.1,
           "low": 9.31,
           "methodology": "normalized",
-          "numberOfAnalysts": 53,
+          "numberOfAnalysts": 54,
           "period": "0y",
           "yearAgoEps": 4.77
         },
         {
-          "avg": 16.62243,
+          "avg": 16.64063,
           "currency": "USD",
-          "growth": 0.72269994,
+          "growth": 0.7239,
           "high": 18.785,
           "low": 12.27,
           "methodology": "normalized",
-          "numberOfAnalysts": 56,
+          "numberOfAnalysts": 57,
           "period": "+1y",
-          "yearAgoEps": 9.64922
+          "yearAgoEps": 9.65313
         }
       ],
       "eps_trend": [
         {
-          "30daysAgo": 2.7613,
+          "30daysAgo": 2.88028,
           "60daysAgo": 2.74622,
-          "7daysAgo": 2.86961,
+          "7daysAgo": 2.86706,
           "90daysAgo": 2.74295,
           "currency": "USD",
-          "current": 2.86706,
+          "current": 2.87212,
           "methodology": "normalized",
           "period": "0q"
         },
         {
-          "30daysAgo": 3.20634,
+          "30daysAgo": 3.33106,
           "60daysAgo": 3.20003,
-          "7daysAgo": 3.30379,
+          "7daysAgo": 3.29979,
           "90daysAgo": 3.17003,
           "currency": "USD",
-          "current": 3.29979,
+          "current": 3.30564,
           "methodology": "normalized",
           "period": "+1q"
         },
         {
-          "30daysAgo": 9.34836,
+          "30daysAgo": 9.65289,
           "60daysAgo": 9.31242,
-          "7daysAgo": 9.65568,
+          "7daysAgo": 9.64922,
           "90daysAgo": 9.30713,
           "currency": "USD",
-          "current": 9.64922,
+          "current": 9.65313,
           "methodology": "normalized",
           "period": "0y"
         },
         {
-          "30daysAgo": 15.83513,
+          "30daysAgo": 16.68292,
           "60daysAgo": 15.9146,
-          "7daysAgo": 16.65307,
+          "7daysAgo": 16.62243,
           "90daysAgo": 15.68263,
           "currency": "USD",
-          "current": 16.62243,
+          "current": 16.64063,
           "methodology": "normalized",
           "period": "+1y"
         }
@@ -28854,22 +28816,22 @@
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.7698
+          "stockTrend": 0.7729
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
-          "stockTrend": 0.7646
+          "stockTrend": 0.76769996
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 1.0229
+          "stockTrend": 1.0237
         },
         {
           "indexTrend": 0.1684,
           "period": "+1y",
-          "stockTrend": 0.72269994
+          "stockTrend": 0.7239
         },
         {
           "indexTrend": 0.122,
@@ -28879,7 +28841,7 @@
       ],
       "implied_move": {
         "call_strike": 140.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 18.74,
         "put_strike": 140.0,
@@ -29154,12 +29116,12 @@
           "stockTrend": 0.15609999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0173
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.075
         },
@@ -29176,7 +29138,7 @@
       ],
       "implied_move": {
         "call_strike": 120.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 22.24,
         "put_strike": 120.0,
@@ -29451,12 +29413,12 @@
           "stockTrend": 0.091000006
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0915
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1157
         },
@@ -29473,7 +29435,7 @@
       ],
       "implied_move": {
         "call_strike": 90.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.36,
         "put_strike": 90.0,
@@ -29513,7 +29475,7 @@
           "date": "2026-02-04",
           "eps_estimate": 0.72,
           "eps_reported": 0.71,
-          "surprise_pct": -1.9,
+          "surprise_pct": -2.06,
           "ts": "2026-02-04T21:00:00Z"
         }
       ],
@@ -29563,7 +29525,7 @@
           "date": "2026-02-04",
           "day1_pct": -0.37,
           "day5_pct": -3.08,
-          "surprise_pct": -1.9
+          "surprise_pct": -2.06
         }
       ],
       "recommendation_key": "buy",
@@ -29699,9 +29661,9 @@
       ],
       "eps_trend": [
         {
-          "30daysAgo": 1.02741,
+          "30daysAgo": 1.02785,
           "60daysAgo": 1.00491,
-          "7daysAgo": 1.02785,
+          "7daysAgo": 1.02802,
           "90daysAgo": 1.00491,
           "currency": "USD",
           "current": 1.02785,
@@ -29719,7 +29681,7 @@
           "period": "+1q"
         },
         {
-          "30daysAgo": 4.28104,
+          "30daysAgo": 4.28006,
           "60daysAgo": 4.184,
           "7daysAgo": 4.28006,
           "90daysAgo": 4.184,
@@ -29748,12 +29710,12 @@
           "stockTrend": -0.0021
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.216
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.115200005
         },
@@ -29770,7 +29732,7 @@
       ],
       "implied_move": {
         "call_strike": 500.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 17.17,
         "put_strike": 500.0,
@@ -29877,7 +29839,7 @@
           "yearAgoRevenue": 2594000000
         },
         {
-          "avg": 3618862660,
+          "avg": 3618898380,
           "currency": "USD",
           "growth": 0.20549999,
           "high": 3874400000,
@@ -29887,7 +29849,7 @@
           "yearAgoRevenue": 3002000000
         },
         {
-          "avg": 14564359300,
+          "avg": 14564261260,
           "currency": "USD",
           "growth": 0.2687,
           "high": 14982000000,
@@ -29897,14 +29859,14 @@
           "yearAgoRevenue": 11480000000
         },
         {
-          "avg": 16775509870,
+          "avg": 16775515420,
           "currency": "USD",
           "growth": 0.1518,
           "high": 18248900000,
           "low": 16094000000,
           "numberOfAnalysts": 54,
           "period": "+1y",
-          "yearAgoRevenue": 14564359300
+          "yearAgoRevenue": 14564261260
         }
       ],
       "target_high": 560.0,
@@ -30045,12 +30007,12 @@
           "stockTrend": -0.0095999995
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0149
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.031400003
         },
@@ -30067,7 +30029,7 @@
       ],
       "implied_move": {
         "call_strike": 140.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 7.42,
         "put_strike": 140.0,
@@ -30334,8 +30296,34 @@
         }
       ],
       "fundamental_score": 34.2,
-      "fwd_pe": 9.28,
-      "growth_estimates": null,
+      "fwd_pe": 9.07,
+      "growth_estimates": [
+        {
+          "indexTrend": 0.3048,
+          "period": "0q",
+          "stockTrend": 0.0119
+        },
+        {
+          "indexTrend": 0.2701,
+          "period": "+1q",
+          "stockTrend": -0.072
+        },
+        {
+          "indexTrend": 0.3343,
+          "period": "0y",
+          "stockTrend": -0.054
+        },
+        {
+          "indexTrend": 0.1684,
+          "period": "+1y",
+          "stockTrend": -0.0656
+        },
+        {
+          "indexTrend": 0.122,
+          "period": "LTG",
+          "stockTrend": null
+        }
+      ],
       "implied_move": null,
       "name": "Pfizer Inc.",
       "next": {
@@ -30606,12 +30594,12 @@
           "stockTrend": -0.0378
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.028199999
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0154
         },
@@ -30628,7 +30616,7 @@
       ],
       "implied_move": {
         "call_strike": 177.5,
-        "dte": 29,
+        "dte": 28,
         "expiration": "2027-01-22",
         "implied_move_pct": 4.62,
         "put_strike": 177.5,
@@ -30903,12 +30891,12 @@
           "stockTrend": 0.1598
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.138
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1488
         },
@@ -30925,7 +30913,7 @@
       ],
       "implied_move": {
         "call_strike": 960.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.89,
         "put_strike": 960.0,
@@ -31192,7 +31180,7 @@
         }
       ],
       "fundamental_score": 92.4,
-      "fwd_pe": 81.12,
+      "fwd_pe": 81.79,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -31200,12 +31188,12 @@
           "stockTrend": 1.0916001
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.5798
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 1.2756
         },
@@ -31222,7 +31210,7 @@
       ],
       "implied_move": {
         "call_strike": 210.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 16.77,
         "put_strike": 210.0,
@@ -31497,12 +31485,12 @@
           "stockTrend": 0.0623
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0317
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.106800005
         },
@@ -31519,7 +31507,7 @@
       ],
       "implied_move": {
         "call_strike": 185.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.71,
         "put_strike": 185.0,
@@ -31794,12 +31782,12 @@
           "stockTrend": 0.16620001
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0699
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0515
         },
@@ -31816,7 +31804,7 @@
       ],
       "implied_move": {
         "call_strike": 57.5,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.92,
         "put_strike": 55.0,
@@ -32091,12 +32079,12 @@
           "stockTrend": -0.3525
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.14
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.083000004
         },
@@ -32113,7 +32101,7 @@
       ],
       "implied_move": {
         "call_strike": 165.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 15.48,
         "put_strike": 165.0,
@@ -32292,29 +32280,75 @@
         }
       ],
       "eps_estimate": null,
-      "eps_trend": null,
+      "eps_trend": [
+        {
+          "30daysAgo": 25.8027,
+          "60daysAgo": 20.44426,
+          "7daysAgo": 25.67452,
+          "90daysAgo": 15.52922,
+          "currency": "USD",
+          "current": 25.70179,
+          "methodology": "normalized",
+          "period": "0q"
+        },
+        {
+          "30daysAgo": 15.88889,
+          "60daysAgo": 13.01778,
+          "7daysAgo": 15.84889,
+          "90daysAgo": 13.12375,
+          "currency": "USD",
+          "current": 15.84889,
+          "methodology": "normalized",
+          "period": "+1q"
+        },
+        {
+          "30daysAgo": 69.01126,
+          "60daysAgo": 58.8462,
+          "7daysAgo": 68.87132,
+          "90daysAgo": 54.09863,
+          "currency": "USD",
+          "current": 68.89236,
+          "methodology": "normalized",
+          "period": "0y"
+        },
+        {
+          "30daysAgo": 62.12389,
+          "60daysAgo": 51.76574,
+          "7daysAgo": 62.25353,
+          "90daysAgo": 50.62527,
+          "currency": "USD",
+          "current": 63.21444,
+          "methodology": "normalized",
+          "period": "+1y"
+        }
+      ],
       "fundamental_score": 67.7,
       "fwd_pe": null,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
-          "period": "0q"
+          "period": "0q",
+          "stockTrend": 1.2466999
         },
         {
-          "indexTrend": 0.2699,
-          "period": "+1q"
+          "indexTrend": 0.2701,
+          "period": "+1q",
+          "stockTrend": 0.6736
         },
         {
-          "indexTrend": 0.3342,
-          "period": "0y"
+          "indexTrend": 0.3343,
+          "period": "0y",
+          "stockTrend": 0.5548
         },
         {
           "indexTrend": 0.1684,
-          "period": "+1y"
+          "period": "+1y",
+          "stockTrend": 0.060399998
         },
         {
           "indexTrend": 0.122,
-          "period": "LTG"
+          "period": "LTG",
+          "stockTrend": null
         }
       ],
       "implied_move": null,
@@ -32525,12 +32559,12 @@
           "stockTrend": 0.1817
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0202
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.22790001
         },
@@ -32547,7 +32581,7 @@
       ],
       "implied_move": {
         "call_strike": 210.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 6.92,
         "put_strike": 210.0,
@@ -32822,12 +32856,12 @@
           "stockTrend": 0.3424
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2619
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.17860001
         },
@@ -32844,7 +32878,7 @@
       ],
       "implied_move": {
         "call_strike": 105.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 8.93,
         "put_strike": 108.0,
@@ -33119,12 +33153,12 @@
           "stockTrend": 0.22479999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2319
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.3174
         },
@@ -33141,7 +33175,7 @@
       ],
       "implied_move": {
         "call_strike": 96.0,
-        "dte": 29,
+        "dte": 28,
         "expiration": "2027-01-22",
         "implied_move_pct": 6.51,
         "put_strike": 96.0,
@@ -33416,12 +33450,12 @@
           "stockTrend": 0.287
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2653
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.33130002
         },
@@ -33438,7 +33472,7 @@
       ],
       "implied_move": {
         "call_strike": 180.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 18.67,
         "put_strike": 180.0,
@@ -33532,7 +33566,7 @@
         }
       ],
       "recommendation_key": "buy",
-      "recommendation_mean": 1.7,
+      "recommendation_mean": 1.71,
       "revenue_estimate": [
         {
           "avg": 4818869810,
@@ -33721,12 +33755,12 @@
           "stockTrend": 0.42490003
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.4021
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.244
         },
@@ -33743,7 +33777,7 @@
       ],
       "implied_move": {
         "call_strike": 430.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 18.04,
         "put_strike": 430.0,
@@ -33837,7 +33871,7 @@
         }
       ],
       "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.31,
+      "recommendation_mean": 1.27,
       "revenue_estimate": [
         {
           "avg": 2563072130,
@@ -34018,12 +34052,12 @@
           "stockTrend": -0.3737
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0033000002
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0919
         },
@@ -34040,7 +34074,7 @@
       ],
       "implied_move": {
         "call_strike": 95.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 6.81,
         "put_strike": 95.0,
@@ -34315,12 +34349,12 @@
           "stockTrend": 0.8586
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.2493
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.041300002
         },
@@ -34337,7 +34371,7 @@
       ],
       "implied_move": {
         "call_strike": 220.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 7.07,
         "put_strike": 220.0,
@@ -34612,12 +34646,12 @@
           "stockTrend": -0.0776
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0187
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0047999998
         },
@@ -34634,7 +34668,7 @@
       ],
       "implied_move": {
         "call_strike": 470.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.25,
         "put_strike": 470.0,
@@ -34909,12 +34943,12 @@
           "stockTrend": 0.043899998
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0808
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.133
         },
@@ -34931,7 +34965,7 @@
       ],
       "implied_move": {
         "call_strike": 24.5,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.48,
         "put_strike": 24.0,
@@ -35206,12 +35240,12 @@
           "stockTrend": 0.1117
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.2859
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.0634
         },
@@ -35228,7 +35262,7 @@
       ],
       "implied_move": {
         "call_strike": 130.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 20.83,
         "put_strike": 130.0,
@@ -35503,12 +35537,12 @@
           "stockTrend": 0.0991
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.120699994
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.4682
         },
@@ -35525,7 +35559,7 @@
       ],
       "implied_move": {
         "call_strike": 160.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 13.94,
         "put_strike": 160.0,
@@ -35800,12 +35834,12 @@
           "stockTrend": 0.083900005
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.113199994
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.10520001
         },
@@ -35822,7 +35856,7 @@
       ],
       "implied_move": {
         "call_strike": 730.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 6.27,
         "put_strike": 720.0,
@@ -36089,7 +36123,7 @@
         }
       ],
       "fundamental_score": 67.7,
-      "fwd_pe": 12.16,
+      "fwd_pe": 12.03,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -36097,12 +36131,12 @@
           "stockTrend": 0.0704
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1716
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1526
         },
@@ -36119,7 +36153,7 @@
       ],
       "implied_move": {
         "call_strike": 175.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 10.24,
         "put_strike": 180.0,
@@ -36386,7 +36420,7 @@
         }
       ],
       "fundamental_score": 29.8,
-      "fwd_pe": 181.77,
+      "fwd_pe": 182.16,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -36394,12 +36428,12 @@
           "stockTrend": 0.0078
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.120299995
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.040700004
         },
@@ -36416,7 +36450,7 @@
       ],
       "implied_move": {
         "call_strike": 395.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 10.57,
         "put_strike": 395.0,
@@ -36559,12 +36593,12 @@
       "verdict_key": "avoid"
     },
     "TSM": {
-      "analyst_count": null,
+      "analyst_count": 20,
       "earnings_history": null,
       "eps_estimate": null,
       "eps_trend": null,
       "fundamental_score": 88.2,
-      "fwd_pe": null,
+      "fwd_pe": 14.86,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -36572,12 +36606,12 @@
           "stockTrend": 0.6446
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.4946
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.6436
         },
@@ -36592,7 +36626,14 @@
           "stockTrend": null
         }
       ],
-      "implied_move": null,
+      "implied_move": {
+        "call_strike": 350.0,
+        "dte": 21,
+        "expiration": "2027-01-15",
+        "implied_move_pct": 7.5,
+        "put_strike": 350.0,
+        "straddle": 26.12
+      },
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "next": {
         "date": "2027-01-14",
@@ -36631,7 +36672,7 @@
           "ts": "2026-01-15T06:00:00Z"
         }
       ],
-      "price": null,
+      "price": 348.11,
       "quarterly_revenue": [],
       "reactions": [
         {
@@ -36659,12 +36700,12 @@
           "surprise_pct": 5.53
         }
       ],
-      "recommendation_key": null,
-      "recommendation_mean": null,
+      "recommendation_key": "strong_buy",
+      "recommendation_mean": 1.38,
       "revenue_estimate": null,
-      "target_high": null,
-      "target_low": null,
-      "target_mean": null,
+      "target_high": 1000.0,
+      "target_low": 440.0,
+      "target_mean": 592.09,
       "verdict_key": "buy_value"
     },
     "TXN": {
@@ -36800,12 +36841,12 @@
           "stockTrend": 1.0358
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.544
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.6361
         },
@@ -36822,7 +36863,7 @@
       ],
       "implied_move": {
         "call_strike": 295.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 10.99,
         "put_strike": 295.0,
@@ -37097,12 +37138,12 @@
           "stockTrend": 0.36029997
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.36990002
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.37849998
         },
@@ -37119,7 +37160,7 @@
       ],
       "implied_move": {
         "call_strike": 62.5,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 12.36,
         "put_strike": 62.5,
@@ -37394,12 +37435,12 @@
           "stockTrend": 0.138
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1383
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.26680002
         },
@@ -37416,7 +37457,7 @@
       ],
       "implied_move": {
         "call_strike": 350.0,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 7.16,
         "put_strike": 350.0,
@@ -37691,12 +37732,12 @@
           "stockTrend": 0.1683
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1074
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1318
         },
@@ -37713,7 +37754,7 @@
       ],
       "implied_move": {
         "call_strike": 290.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.27,
         "put_strike": 285.0,
@@ -37988,12 +38029,12 @@
           "stockTrend": 0.16219999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.3536
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0176
         },
@@ -38010,7 +38051,7 @@
       ],
       "implied_move": {
         "call_strike": 115.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 7.99,
         "put_strike": 115.0,
@@ -38285,12 +38326,12 @@
           "stockTrend": 0.296
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.24120001
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.24290001
         },
@@ -38307,7 +38348,7 @@
       ],
       "implied_move": {
         "call_strike": 1140.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 7.98,
         "put_strike": 1050.0,
@@ -38582,12 +38623,12 @@
           "stockTrend": 0.115200005
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.089499995
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1554
         },
@@ -38604,7 +38645,7 @@
       ],
       "implied_move": {
         "call_strike": 52.5,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 5.05,
         "put_strike": 52.5,
@@ -38806,26 +38847,26 @@
           "yearAgoEps": 3.31
         },
         {
-          "avg": 15.02953,
+          "avg": 15.04428,
           "currency": "USD",
-          "growth": 0.13260001,
+          "growth": 0.1337,
           "high": 15.34216,
-          "low": 14.67,
+          "low": 14.84,
           "methodology": "normalized",
           "numberOfAnalysts": 40,
           "period": "0y",
           "yearAgoEps": 13.27
         },
         {
-          "avg": 17.15065,
+          "avg": 17.15174,
           "currency": "USD",
-          "growth": 0.14109999,
+          "growth": 0.1401,
           "high": 17.87,
           "low": 16.54,
           "methodology": "normalized",
-          "numberOfAnalysts": 35,
+          "numberOfAnalysts": 36,
           "period": "+1y",
-          "yearAgoEps": 15.02953
+          "yearAgoEps": 15.04428
         }
       ],
       "eps_trend": [
@@ -38851,27 +38892,27 @@
         },
         {
           "30daysAgo": 15.03424,
-          "60daysAgo": 15.00888,
+          "60daysAgo": 15.02338,
           "7daysAgo": 15.03028,
           "90daysAgo": 15.0043,
           "currency": "USD",
-          "current": 15.02953,
+          "current": 15.04428,
           "methodology": "normalized",
           "period": "0y"
         },
         {
           "30daysAgo": 17.1404,
-          "60daysAgo": 17.04311,
+          "60daysAgo": 17.04383,
           "7daysAgo": 17.14861,
           "90daysAgo": 17.03797,
           "currency": "USD",
-          "current": 17.15065,
+          "current": 17.15174,
           "methodology": "normalized",
           "period": "+1y"
         }
       ],
       "fundamental_score": 80.8,
-      "fwd_pe": 26.11,
+      "fwd_pe": 26.09,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -38879,19 +38920,19 @@
           "stockTrend": 0.1442
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0949
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 0.13260001
+          "stockTrend": 0.1337
         },
         {
           "indexTrend": 0.1684,
           "period": "+1y",
-          "stockTrend": 0.14109999
+          "stockTrend": 0.1401
         },
         {
           "indexTrend": 0.122,
@@ -38901,7 +38942,7 @@
       ],
       "implied_move": {
         "call_strike": 445.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.78,
         "put_strike": 445.0,
@@ -39018,67 +39059,34 @@
           "yearAgoRevenue": 11230000000
         },
         {
-          "avg": 51087921040,
+          "avg": 51103301550,
           "currency": "USD",
-          "growth": 0.113000005,
+          "growth": 0.113299996,
           "high": 51712560890,
           "low": 50606000000,
-          "numberOfAnalysts": 36,
+          "numberOfAnalysts": 37,
           "period": "0y",
           "yearAgoRevenue": 45903000000
         },
         {
-          "avg": 56774460770,
+          "avg": 56802064860,
           "currency": "USD",
-          "growth": 0.1113,
+          "growth": 0.111499995,
           "high": 58757000000,
           "low": 55546000000,
-          "numberOfAnalysts": 33,
+          "numberOfAnalysts": 34,
           "period": "+1y",
-          "yearAgoRevenue": 51087921040
+          "yearAgoRevenue": 51103301550
         }
       ],
       "target_high": 500.0,
       "target_low": 358.0,
-      "target_mean": 460.55,
+      "target_mean": 462.66,
       "verdict_key": "quality"
     },
     "VRTX": {
       "analyst_count": null,
-      "earnings_history": [
-        {
-          "epsActual": 5.03,
-          "epsDifference": -0.12,
-          "epsEstimate": 5.14841,
-          "methodology": "normalized",
-          "quarter": "2025-12-31",
-          "surprisePercent": -0.023
-        },
-        {
-          "epsActual": 4.47,
-          "epsDifference": 0.16,
-          "epsEstimate": 4.3059,
-          "methodology": "normalized",
-          "quarter": "2026-03-31",
-          "surprisePercent": 0.0381
-        },
-        {
-          "epsActual": 4.73,
-          "epsDifference": -0.02,
-          "epsEstimate": 4.74531,
-          "methodology": "normalized",
-          "quarter": "2026-06-30",
-          "surprisePercent": -0.0032
-        },
-        {
-          "epsActual": 4.76,
-          "epsDifference": -0.02,
-          "epsEstimate": 4.7841,
-          "methodology": "normalized",
-          "quarter": "2026-09-30",
-          "surprisePercent": -0.005
-        }
-      ],
+      "earnings_history": null,
       "eps_estimate": null,
       "eps_trend": null,
       "fundamental_score": 61.6,
@@ -39086,23 +39094,28 @@
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
-          "period": "0q"
+          "period": "0q",
+          "stockTrend": -0.1849
         },
         {
-          "indexTrend": 0.2699,
-          "period": "+1q"
+          "indexTrend": 0.2701,
+          "period": "+1q",
+          "stockTrend": 0.0467
         },
         {
-          "indexTrend": 0.3342,
-          "period": "0y"
+          "indexTrend": 0.3343,
+          "period": "0y",
+          "stockTrend": -0.0146
         },
         {
           "indexTrend": 0.1684,
-          "period": "+1y"
+          "period": "+1y",
+          "stockTrend": 0.0975
         },
         {
           "indexTrend": 0.122,
-          "period": "LTG"
+          "period": "LTG",
+          "stockTrend": null
         }
       ],
       "implied_move": null,
@@ -39305,7 +39318,7 @@
         }
       ],
       "fundamental_score": 39.6,
-      "fwd_pe": 9.65,
+      "fwd_pe": 9.66,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -39313,12 +39326,12 @@
           "stockTrend": 0.0608
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.0313
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0743
         },
@@ -39335,7 +39348,7 @@
       ],
       "implied_move": {
         "call_strike": 51.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 4.98,
         "put_strike": 50.0,
@@ -39610,12 +39623,12 @@
           "stockTrend": 0.1882
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1519
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.20879999
         },
@@ -39632,7 +39645,7 @@
       ],
       "implied_move": {
         "call_strike": 165.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 17.0,
         "put_strike": 165.0,
@@ -39907,12 +39920,12 @@
           "stockTrend": 0.0354
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.133
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.1397
         },
@@ -39929,7 +39942,7 @@
       ],
       "implied_move": {
         "call_strike": 80.0,
-        "dte": 22,
+        "dte": 21,
         "expiration": "2027-01-15",
         "implied_move_pct": 5.94,
         "put_strike": 80.0,
@@ -40196,7 +40209,7 @@
         }
       ],
       "fundamental_score": 42.9,
-      "fwd_pe": 38.65,
+      "fwd_pe": 38.63,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -40204,12 +40217,12 @@
           "stockTrend": 0.049099997
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.111499995
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.0946
         },
@@ -40226,7 +40239,7 @@
       ],
       "implied_move": {
         "call_strike": 125.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 8.7,
         "put_strike": 125.0,
@@ -40501,12 +40514,12 @@
           "stockTrend": 1.3185
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.6398
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.9303
         },
@@ -40523,7 +40536,7 @@
       ],
       "implied_move": {
         "call_strike": 160.0,
-        "dte": 36,
+        "dte": 35,
         "expiration": "2027-01-29",
         "implied_move_pct": 6.35,
         "put_strike": 160.0,
@@ -40769,8 +40782,8 @@
           "period": "+1q"
         },
         {
-          "30daysAgo": 4.90779,
-          "60daysAgo": 4.9082,
+          "30daysAgo": 4.90761,
+          "60daysAgo": 4.90779,
           "7daysAgo": 4.97033,
           "90daysAgo": 4.90819,
           "currency": "USD",
@@ -40779,8 +40792,8 @@
           "period": "0y"
         },
         {
-          "30daysAgo": 5.62282,
-          "60daysAgo": 5.62336,
+          "30daysAgo": 5.63236,
+          "60daysAgo": 5.62282,
           "7daysAgo": 5.68848,
           "90daysAgo": 5.602,
           "currency": "USD",
@@ -40790,7 +40803,7 @@
         }
       ],
       "fundamental_score": 65.3,
-      "fwd_pe": 50.87,
+      "fwd_pe": 50.88,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -40798,12 +40811,12 @@
           "stockTrend": 0.1868
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": 0.1475
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": 0.18120001
         },
@@ -40820,7 +40833,7 @@
       ],
       "implied_move": {
         "call_strike": 290.0,
-        "dte": 85,
+        "dte": 84,
         "expiration": "2027-03-19",
         "implied_move_pct": 23.19,
         "put_strike": 290.0,
@@ -40914,7 +40927,7 @@
         }
       ],
       "recommendation_key": "buy",
-      "recommendation_mean": 2.19,
+      "recommendation_mean": 2.21,
       "revenue_estimate": [
         {
           "avg": 961917800,
@@ -40937,7 +40950,7 @@
           "yearAgoRevenue": 850475000
         },
         {
-          "avg": 3946134680,
+          "avg": 3946134630,
           "currency": "USD",
           "growth": 0.17709999,
           "high": 4038203000,
@@ -40947,14 +40960,14 @@
           "yearAgoRevenue": 3352523000
         },
         {
-          "avg": 4595108890,
+          "avg": 4595103600,
           "currency": "USD",
           "growth": 0.16450001,
           "high": 4789140000,
           "low": 4474215000,
           "numberOfAnalysts": 42,
           "period": "+1y",
-          "yearAgoRevenue": 3946134680
+          "yearAgoRevenue": 3946134630
         }
       ],
       "target_high": 340.0,
@@ -41087,7 +41100,7 @@
         }
       ],
       "fundamental_score": 56.6,
-      "fwd_pe": 13.24,
+      "fwd_pe": 13.26,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -41095,12 +41108,12 @@
           "stockTrend": -0.19319999
         },
         {
-          "indexTrend": 0.2699,
+          "indexTrend": 0.2701,
           "period": "+1q",
           "stockTrend": -0.0395
         },
         {
-          "indexTrend": 0.3342,
+          "indexTrend": 0.3343,
           "period": "0y",
           "stockTrend": -0.0125
         },
@@ -41117,7 +41130,7 @@
       ],
       "implied_move": {
         "call_strike": 85.0,
-        "dte": 57,
+        "dte": 56,
         "expiration": "2027-02-19",
         "implied_move_pct": 12.39,
         "put_strike": 85.0,

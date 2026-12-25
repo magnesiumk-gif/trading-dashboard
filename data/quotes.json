@@ -1463,15 +1463,15 @@
       "quote_time": "2026-12-24T18:00:02+00:00"
     },
     "^VIX": {
-      "change": -0.86,
-      "change_pct": -5.48,
-      "day_high": 15.69,
-      "day_low": 14.69,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "day_high": 14.82,
+      "day_low": 14.82,
       "day_volume": 0,
-      "previous_close": 15.68,
+      "previous_close": 14.82,
       "price": 14.82,
       "quote_time": "2026-12-24T18:15:00+00:00"
     }
   },
-  "updated": "2026-12-24T23:51:36.983093+00:00"
+  "updated": "2026-12-25T19:23:38.338091+00:00"
 }
