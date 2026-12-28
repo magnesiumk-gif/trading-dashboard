@@ -47,12 +47,13 @@
   <section class="card rounded-xl p-5 sm:p-6 mb-6">
     <h1 class="text-2xl font-bold text-white mb-2">What this site is for</h1>
     <p class="text-sm text-gray-300 leading-relaxed mb-3">
-      This is a personal research dashboard for large US stocks. It does three jobs:
+      This is a personal research dashboard for large US stocks. It does four jobs:
     </p>
     <ul class="space-y-2 text-sm text-gray-300 leading-relaxed mb-4">
       <li><span class="text-white font-medium">1. Short-term signal screen.</span> It scores ~100 of the largest US stocks from <span class="mono">-5</span> (sell) to <span class="mono">+5</span> (buy) using only each stock's own price, volume and volatility history, and shows the exact reasons behind every point.</li>
       <li><span class="text-white font-medium">2. Long-term research.</span> It screens 142 companies on fundamentals for 5, 10 and 15-year ownership, values them with a simple DCF, and scores portfolio risk, dividends, sectors and market patterns.</li>
       <li><span class="text-white font-medium">3. A record of whether the calls work.</span> Every directional rating is logged with its target and compared against what the stock actually did, so the model has to show its hit rate rather than claim an edge.</li>
+      <li><span class="text-white font-medium">4. A $10k-a-month income replay.</span> The same stocks, a fresh $10,000 geared 2&times; each month, with every position's entry, exit, reason, volume check and net profit logged month by month for the year.</li>
     </ul>
     <p class="text-xs text-amber-300/90 leading-relaxed border-t border-[#1f2328] pt-3">
       Nothing here is financial advice, and no orders are ever placed. The options ideas are simulated fills. The long-term verdicts are screens, not recommendations. Treat the whole site as a way to research faster and to keep yourself honest, not as a signal service.
@@ -82,11 +83,12 @@
         <a href="#positions">3. My Positions</a>
         <a href="#charts">4. Charts</a>
         <a href="#growth">5. Long-Term Growth</a>
+        <a href="#income">6. $10k Monthly Income</a>
       </div>
       <div>
-        <a href="#track">6. Track Record</a>
-        <a href="#research">7. Research Lab (nine modules)</a>
-        <a href="#news">8. News &amp; Method</a>
+        <a href="#track">7. Track Record</a>
+        <a href="#research">8. Research Lab (nine modules)</a>
+        <a href="#news">9. News &amp; Method</a>
         <a href="#data">Data sources and refresh schedule</a>
         <a href="#limits">What the site does not do</a>
       </div>
@@ -245,9 +247,23 @@
     <p class="text-sm text-gray-300 leading-relaxed">Two sections below the stocks. <span class="text-white">Index funds</span> (S&amp;P 500, total market, growth, mid/small cap, international, emerging, dividend, bonds) are ranked on expense ratio, 10-year annualized return from month-end NAVs, 10-year volatility, max drawdown and Calmar ratio. <span class="text-white">Sector funds</span> are grouped by sector with the best 10-year performer in each sector marked &ldquo;#1 IN SECTOR&rdquo;. Bonds are judged on cost and stability, not against an equity return band, and sector funds are labelled as concentrated bets rather than core holdings.</p>
   </section>
 
+  <!-- MONTHLY INCOME -->
+  <section id="income" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
+    <h2 class="text-lg font-semibold text-white mb-1">6. $10k Monthly Income Simulator</h2>
+    <p class="text-xs text-gray-500 mb-4">A fresh $10,000 every month, geared 2&times;, with every trade logged and every exit explained.</p>
+    <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
+      <p><span class="text-white font-medium">What is simulated.</span> On the first trading session of each month, $10,000 of new capital is deployed at 2&times; leverage &mdash; $20,000 gross, at most four positions of $5,000 each, one per sector. Profit is withdrawn at month-end; the next month starts from $10,000 again, so nothing compounds. Three rule sets are simulated with identical costs and liquidity gates so they compare fairly: <span class="text-white">Pullback in an Uptrend</span> (default), <span class="text-white">Trend Momentum</span> and <span class="text-white">Relative Strength vs S&amp;P 500</span>. Use the buttons to switch strategy and the 2025 / 2026 buttons to switch year (2026 is year-to-date).</p>
+      <p><span class="text-white font-medium">No lookahead.</span> Every indicator is computed at the last close <em>before</em> the month begins. Entries fill at the first session's opening price. Exits are checked session by session against that day's actual high, low and close: &minus;5% stop, +8% target, a close below the 10-day average, a 15-session time limit, or month-end flatten. If the stop and target both touch in one session, the stop is assumed first.</p>
+      <p><span class="text-white font-medium">Volume gates &mdash; it has to be tradeable.</span> A stock only qualifies with price &ge; $25, 20-day average volume &ge; 1,000,000 shares and &ge; $40M traded a day, and a daily swing (ATR) &le; 5%. On entry day its volume must be at least 50% of its 20-day average; the order is capped at 2% of an average day's volume; the exit day's volume is measured and flagged if thin. Those checks are printed under every trade.</p>
+      <p><span class="text-white font-medium">Costs.</span> Slippage of 0.10% is charged on both the buy and the sell. Margin interest of 8% a year is charged on the borrowed half of each position for the calendar days held. Every trade shows gross P&amp;L, the slippage, the margin interest and the net: &ldquo;gross &minus; slip &minus; margin&rdquo;.</p>
+      <p><span class="text-white font-medium">Reading the tab.</span> The tiles across the top give the year: net P&amp;L on the $10k-a-month stake, average per month, trades and win rate, how many months were actually traded (the rest stayed in cash because no stock passed), total costs, and what simply buying SPY with each month's $10k would have done. The bar chart shows net P&amp;L per month &mdash; green profit, red loss, dashed amber outline for the month still in progress. Below the method card, each month opens to show every position: entry and exit dates and fills, size, stop and target, the plain-English reason for the trade, the indicator readings, the volume checks, and the net P&amp;L. Candidates that passed the screen but were not taken (sector limit, thin entry session) are listed as &ldquo;Not taken&rdquo;. A month with no trades says so and keeps the $10k in cash.</p>
+      <p><span class="text-white font-medium">What it is not.</span> This is a historical replay on real daily prices, not a forecast. The same rules lost money in 2025; the 2026 figures are year-to-date through the last completed session and the current month is marked-to-market. It ignores commissions (zero at most US brokers), taxes, dividends, borrow availability and after-hours fills. Past results do not predict future ones, and none of it is investment advice.</p>
+    </div>
+  </section>
+
   <!-- TRACK RECORD -->
   <section id="track" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
-    <h2 class="text-lg font-semibold text-white mb-1">6. Track Record</h2>
+    <h2 class="text-lg font-semibold text-white mb-1">7. Track Record</h2>
     <p class="text-xs text-gray-500 mb-4">What the site projected, and what the stock actually did.</p>
     <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
       <p><span class="text-white font-medium">What gets logged.</span> Once per trading day, every directional rating (STRONG BUY, ACCUMULATE, TRIM / SELL, AVOID) is recorded with its entry price, its direction, and the target the site published (entry &plusmn; 3&times;ATR, with the stop at &minus;2&times;ATR). NEUTRAL and WATCH are not logged because they make no directional claim.</p>
@@ -261,7 +277,7 @@
 
   <!-- RESEARCH LAB -->
   <section id="research" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
-    <h2 class="text-lg font-semibold text-white mb-1">7. Research Lab</h2>
+    <h2 class="text-lg font-semibold text-white mb-1">8. Research Lab</h2>
     <p class="text-xs text-gray-500 mb-4">Nine institutional-style analysis modules on the same 142-name universe. Your inputs are saved only in this browser and can be exported or imported as JSON.</p>
     <p class="text-sm text-gray-300 leading-relaxed mb-4">Pick a module from the button row at the top. Each module has a footer stating what is computed from free data and what is your assumption. <span class="text-white">Export inputs</span> downloads a JSON of everything you have entered; <span class="text-white">Import</span> restores it, which is also the easiest way to move your work between browsers.</p>
 
@@ -307,7 +323,7 @@
 
   <!-- NEWS -->
   <section id="news" class="section-anchor card rounded-xl p-5 sm:p-6 mb-6">
-    <h2 class="text-lg font-semibold text-white mb-1">8. News &amp; Method</h2>
+    <h2 class="text-lg font-semibold text-white mb-1">9. News &amp; Method</h2>
     <p class="text-xs text-gray-500 mb-4">Headlines, the rating method, and the options ledger summary in one place.</p>
     <div class="space-y-3 text-sm text-gray-300 leading-relaxed">
       <p><span class="text-white font-medium">Recent headlines.</span> The latest captured news with the ticker attached. Click a ticker chip to open its drawer; click a headline to read the story.</p>
