@@ -36,7 +36,7 @@ scripts/fetch_research.py       research snapshot: technical, earnings, dividend
 scripts/research/price_analysis.py   indicators, seasonality, event reactions, support/resistance
 scripts/research/events.py      FOMC + CPI calendar parser
 scripts/evaluate_accuracy.py    options ledger: mark-to-market + track record
-scripts/simulate_income.py      monthly $10k / 2x walk-forward income simulation -> data/income_sim.json
+scripts/simulate_income.py      monthly $10k (no leverage) stock + cash-secured-put simulation -> data/income_sim.json
 scripts/refresh_and_push.py     orchestrates all steps, validates, commits, pushes
 .github/workflows/update_data.yml
 data/*.json                     generated output
@@ -327,17 +327,33 @@ also be a lower bound (≥5) — anything below that is noise, not evidence.
 
 ## Monthly $10k income simulation
 
-The **$10k Income** tab replays a rules-based strategy that deploys a fresh $10,000 every calendar month at 2x leverage ($20,000 gross, up to 4 positions of $5,000, one per sector). Profits are withdrawn at month-end; nothing compounds. `scripts/simulate_income.py` writes `data/income_sim.json`; the tab renders it.
+The **$10k Income** tab replays a rules-based strategy that puts **one $10,000 bankroll** to work each calendar month — **no leverage, no margin, no borrowing**. Profit is withdrawn at month-end; nothing compounds. `scripts/simulate_income.py` writes `data/income_sim.json`; the tab renders it.
 
-**Walk-forward, no lookahead.** For each month the screen uses indicators as of the last close strictly before the month starts (price/SMA 20/50/200, 20-day momentum, RSI 14, 5-day vs 55-day volume, ATR%, 20-day average volume and dollar turnover). Entries fill at the first session's open of the new month. Exits are evaluated session by session against high/low/close: -5% stop, +8% target, close below the 10-day average, 15-session time exit, month-end flatten. If stop and target both touch in a session the stop fills first (conservative).
+**Stocks and/or options.** Three strategies share the same $10k and the same cost/liquidity assumptions:
 
-**Volume is a gate, not a footnote.** A name must clear price >= $25, 20-day average volume >= 1,000,000 shares and >= $40M/day, ATR% <= 5.0. On entry day, volume must be >= 50% of the 20-day average, otherwise the candidate is skipped and the reason recorded. The order is capped at 2% of average daily volume. Exit-day volume is measured and flagged when below the same 0.5x threshold. Every check is shown under the trade.
+| Strategy | What it does | Per month |
+|---|---|---|
+| `both` (default) | one dip-buy stock + one cash-secured put | $5,000 stock, one put securing up to $5,000 |
+| `stocks` | up to two dip-buys in an uptrend | 2 × $5,000 |
+| `options` | up to two cash-secured puts | strike × 100 ≤ $10,000 |
 
-**Costs.** 0.10% slippage on entry and exit; 8% p.a. margin interest on the borrowed half of each position for the calendar days held. Each trade stores `gross_pl`, `slippage_cost`, `margin_interest` and `net_pl`, with `net = gross - slippage - margin` asserted in the script.
+**Stock leg — "Buy the Dip".** Price above its 200-day average (long-term uptrend intact), 20-day change of −5% or worse, RSI(14) below 45. Target **+3%**, stop **−5%**, month-end exit if neither is hit. Ranked by the depth of the pullback. Two names, one per sector.
 
-**Three strategies, same costs.** `pullback` (default: dip in an uptrend), `momentum` (trend continuation) and `relstr` (outperformance vs SPY). The tab lets you switch strategy, switch between the prior year and the current year-to-date, and expand each month to see every position, its entry/exit, rule logic, indicator readings, volume checks, skipped candidates, and both the strategy's and SPY's monthly result. The current month is marked-to-market and labelled in progress.
+**Option leg — "Cash-Secured Puts".** Price above its 50-day, which is above its 200-day. Sell a 32-day put with a strike ~5% below the price, only where the modelled probability of profit is **≥ 70%**. Buy it back at **50% of the credit**; otherwise hold to expiry and mark the assigned shares at the month-end close. One contract ties up strike × 100 of the $10k — the cash really is there. Highest probability first, one per sector.
 
-**Freshness.** The output depends only on completed sessions, so the script exits immediately when `data/income_sim.json` is already built for the last completed US session (set `INCOME_SIM_FORCE=1` to rebuild). This is wired into `update_data.yml` after the options ledger.
+**Earnings blackout.** A candidate is skipped when the company reports inside the holding window — the main way a "safe" short put or a dip-buy turns into a large gap loss. Earnings dates are cached weekly in `data/earnings_calendar.json`.
+
+**Volume is a gate, not a footnote.** Price ≥ $20, 20-day average volume ≥ 1,000,000 shares and ≥ $40M/day, ATR% ≤ 5.0. Stock entries require entry-day volume ≥ 50% of the 20-day average and are capped at 2% of average daily volume; the volume checks are printed under every trade.
+
+**Costs.** Stocks: 0.10% slippage each side. Options: the modelled mid is haircut 15% on the sale and **priced 15% over** the mid on the buyback — both sides penalised, never a mid fill. Each trade stores `gross_pl`, `costs`, `net_pl` with `net = gross - costs` asserted in the script.
+
+**Option prices are modelled, not quoted.** Free data has no historical option chains, so put premiums are Black-Scholes values on `HV30 × 1.22` — the median live implied/realised volatility ratio across this universe's 30–40 day put chains when the feature was built — with the fill haircuts above. The tab labels this wherever options appear. Live chains exist only for today, so they cannot be used for a 2025/2026 replay.
+
+**Walk-forward, no lookahead.** Indicators use closes strictly before the month starts; entries fill at the first session's open of the month; exits are checked bar by bar against that session's high/low/close. If a stock's low touches the stop and its high touches the target in the same session, the stop fills first (conservative). The current month is marked-to-market and labelled in progress.
+
+**What history says (as of 2026-12-28, no leverage):** `both` earned **+$660** in 2026 with an 81% win rate but **−$165** in 2025; `stocks` +$1,065 in 2026 / −$934 in 2025; `options` −$52 in 2026 / −$29 in 2025. SPY bought with each $10k made +$945 (2026) and +$2,017 (2025). High win rate is not the same as profit: many small credits, occasional full-loss assignments. The tab shows the SPY comparison and these caveats on the tiles.
+
+**Freshness.** The output depends only on completed sessions, so the script exits immediately when `data/income_sim.json` is already built for the last completed US session (set `INCOME_SIM_FORCE=1` to rebuild).This is wired into `update_data.yml` after the options ledger.
 
 ---
 

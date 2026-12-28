@@ -2588,7 +2588,7 @@ function renderSectorFunds() {
   }).join('');
 }
 
-/* ---------- Monthly $10k Income Simulator ---------- */
+/* ---------- Monthly $10k Income Simulator (no leverage: stocks and/or options) ---------- */
 const incSel = { strategy: null, year: null };
 
 function incMoney(n, d = 2) {
@@ -2606,14 +2606,18 @@ function incPct(n, d = 2) {
   return `${n > 0 ? '+' : ''}${fmt(n, d)}%`;
 }
 function incBig(n) {
-  // 12,345 -> 12.3k ; 1,234 -> 1.2k
   const v = Math.abs(Number(n) || 0);
   if (v >= 1000) return (v / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
   return String(Math.round(v));
 }
-function incM(n) { // shares in millions
+function incM(n) {
   if (n === null || n === undefined) return '—';
   return (Number(n) / 1e6).toFixed(2) + 'M';
+}
+function incKindPill(kind) {
+  return kind === 'option'
+    ? '<span class="px-1.5 py-0.5 rounded bg-purple-500/15 text-purple-300 text-[9px] font-semibold">OPTION · CASH-SECURED PUT</span>'
+    : '<span class="px-1.5 py-0.5 rounded bg-blue-500/15 text-blue-300 text-[9px] font-semibold">STOCK</span>';
 }
 
 function incomeView() {
@@ -2630,15 +2634,15 @@ function incomeView() {
   return { d, key: incSel.strategy, strat: d.strategies[incSel.strategy], year: incSel.year, yd: d.strategies[incSel.strategy].years[incSel.year] };
 }
 
-function incCumulativeLine(months) {
-  let c = 0;
-  return months.map(m => (c += m.net_pl));
+function incMonthsLast(yd) {
+  const ms = yd.months || [];
+  return ms.length ? ms[ms.length - 1].cumulative_pl : 0;
 }
 
 function incChartSvg(yd) {
   const months = yd.months || [];
   if (!months.length) return '';
-  const W = 780, H = 210, padT = 24, padB = 38, padL = 4, padR = 4;
+  const W = 780, H = 200, padT = 24, padB = 30, padL = 4, padR = 4;
   const plotH = H - padT - padB;
   const vals = months.map(m => m.net_pl);
   const maxAbs = Math.max(100, ...vals.map(v => Math.abs(v)));
@@ -2646,7 +2650,6 @@ function incChartSvg(yd) {
   const scale = (plotH / 2) / maxAbs;
   const slot = (W - padL - padR) / months.length;
   const bw = Math.min(44, slot * 0.62);
-  const cum = incCumulativeLine(months);
   const bars = months.map((m, i) => {
     const v = m.net_pl;
     const cx = padL + slot * (i + 0.5);
@@ -2659,7 +2662,7 @@ function incChartSvg(yd) {
       ? `<rect x="${(cx - bw / 2).toFixed(1)}" y="${(y - 1).toFixed(1)}" width="${bw.toFixed(1)}" height="${(h + 2).toFixed(1)}" rx="2" fill="none" stroke="#f59e0b" stroke-dasharray="3 2" stroke-width="1"></rect>`
       : '';
     return `<g>
-      <title>${esc(m.label)}: net ${incMoney(m.net_pl)} · ${m.positions.length} trade${m.positions.length === 1 ? '' : 's'}</title>
+      <title>${esc(m.label)}: net ${incMoney(m.net_pl)} · ${m.positions.length} position${m.positions.length === 1 ? '' : 's'}</title>
       <rect x="${(cx - bw / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${fill}" opacity="${m.provisional ? 0.55 : 0.9}"></rect>
       ${overlay}
       <text x="${cx.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="middle" font-size="9" fill="#94a3b8">${txt}</text>
@@ -2670,49 +2673,72 @@ function incChartSvg(yd) {
     <line x1="${padL}" x2="${W - padR}" y1="${y0.toFixed(1)}" y2="${y0.toFixed(1)}" stroke="#1f2937" stroke-width="1"></line>
     ${bars}
     <line x1="${padL}" x2="${W - padR}" y1="${(padT + plotH).toFixed(1)}" y2="${(padT + plotH).toFixed(1)}" stroke="#111827" stroke-width="1"></line>
-    <text x="${padL + 2}" y="${H - 9}" font-size="10" fill="#475569">Dashed outline = month still in progress* · bars: net P&amp;L per month (green profit / red loss) · final cumulative ${incMoney(cum[cum.length - 1] || 0)}</text>
   </svg>`;
 }
 
-function incVolumeChecks(p) {
+function incVolChips(p) {
   const v = p.volume || {};
-  const parts = [];
-  parts.push(`20-day avg volume <span class="mono text-gray-300">${incM(v.adv20_shares)}</span> sh / <span class="mono text-gray-300">$${fmt((v.adv20_dollars || 0) / 1e6, 0)}M</span> a day — cleared the 1M share / $40M gates`);
-  parts.push(`entry-day volume <span class="mono text-gray-300">${incM(v.entry_day_volume)}</span> = <span class="mono ${v.entry_day_vol_ratio >= 0.5 ? 'text-gray-300' : 'text-amber-400'}">${fmt(v.entry_day_vol_ratio, 2)}x</span> the 20-day average (minimum 0.50x)`);
-  const part = v.participation_pct === null || v.participation_pct === undefined ? '—' : (v.participation_pct < 0.01 ? '&lt;0.01%' : fmt(v.participation_pct, 2) + '%');
-  parts.push(`order = <span class="mono text-gray-300">${part}</span> of one average day's volume (2% cap${v.participation_cap_binding ? ' — <span class="text-amber-400">binding</span>' : ' not binding'})`);
-  if (v.exit_day_volume !== null && v.exit_day_volume !== undefined) {
-    parts.push(`exit-day volume <span class="mono text-gray-300">${incM(v.exit_day_volume)}</span> = <span class="mono ${v.exit_volume_thin ? 'text-amber-400' : 'text-gray-300'}">${fmt(v.exit_day_vol_ratio, 2)}x</span>${v.exit_volume_thin ? ' <span class="text-amber-400">(thin session — flagged)</span>' : ''}`);
+  const out = [];
+  out.push(`<span class="text-gray-400">20-day avg</span> <span class="mono text-gray-200">${incM(v.adv20_shares)}</span> sh / <span class="mono text-gray-200">$${fmt((v.adv20_dollars || 0) / 1e6, 0)}M</span> a day`);
+  out.push(`<span class="text-gray-400">entry-day</span> <span class="mono ${v.entry_day_vol_ratio >= 0.5 ? 'text-gray-200' : 'text-amber-400'}">${fmt(v.entry_day_vol_ratio, 2)}x</span> avg`);
+  if (v.participation_pct !== undefined && v.participation_pct !== null) {
+    const part = v.participation_pct < 0.01 ? '&lt;0.01%' : fmt(v.participation_pct, 2) + '%';
+    out.push(`<span class="text-gray-400">order</span> <span class="mono text-gray-200">${part}</span> of a day's volume (2% cap${v.participation_cap_binding ? ' — binding' : ''})`);
   }
-  return parts.join(' · ');
+  if (v.exit_day_volume !== null && v.exit_day_volume !== undefined) {
+    out.push(`<span class="text-gray-400">exit-day</span> <span class="mono ${v.exit_volume_thin ? 'text-amber-400' : 'text-gray-200'}">${fmt(v.exit_day_vol_ratio, 2)}x</span>${v.exit_volume_thin ? ' <span class="text-amber-400">(thin)</span>' : ''}`);
+  }
+  return out.map(x => `<span class="whitespace-nowrap">${x}</span>`).join(' <span class="text-gray-700">·</span> ');
+}
+
+function incStockLogic(p) {
+  const s = p.signal || {};
+  return `Pulled back <span class="text-white">${fmt(Math.abs(s.mom20_pct), 1)}%</span> over 20 sessions while still above its 200-day average (<span class="mono">$${fmt(s.sma200)}</span>) — a dip inside an uptrend, not a breakdown. RSI <span class="text-white">${fmt(s.rsi, 1)}</span> is cooled off, below 45. Bought ${p.shares} shares at <span class="text-white mono">$${p.entry_price}</span> (${p.entry_date}) with a <span class="text-white">+3% target $${fmt(p.target_price)}</span> and a <span class="text-white">−5% stop $${fmt(p.stop_price)}</span>.`;
+}
+function incStockExit(p) {
+  return `Exited <span class="text-white mono">$${p.exit_price}</span> on ${p.exit_date} — <span class="text-white">${esc(p.exit_reason)}</span>. Held ${p.hold_sessions} session${p.hold_sessions === 1 ? '' : 's'}.`;
+}
+function incOptionLogic(p) {
+  const s = p.signal || {};
+  return `Sold one 32-day <span class="text-white">$${fmt(p.strike)} put</span> on ${p.entry_date} with the stock at <span class="mono">$${fmt(p.spot_entry)}</span> (above its 50-day $${fmt(s.sma50)} and 200-day $${fmt(s.sma200)}). Collected <span class="text-white mono">$${fmt(p.credit_per_share)}</span>/share (<span class="text-white">$${fmt(p.credit)}</span>) — modelled <span class="text-white">${fmt(p.pop_pct, 0)}% probability</span> the stock finishes above the strike. The <span class="mono">$${fmt(p.secured, 0)}</span> of cash behind the put is the collateral; no margin used.`;
+}
+function incOptionExit(p) {
+  return `Closed <span class="text-white">$${fmt(p.buyback)}</span> on ${p.exit_date} — <span class="text-white">${esc(p.exit_reason)}</span>. Held ${p.hold_sessions} session${p.hold_sessions === 1 ? '' : 's'}; stock was <span class="mono">$${fmt(p.exit_underlying)}</span>.`;
+}
+function incOptionChip(p) {
+  if (p.kind !== 'option') return '';
+  return `<div class="flex flex-wrap gap-1.5 mt-2 text-[10px]">
+    <span class="px-1.5 py-0.5 rounded bg-[#12161c] text-gray-400">strike <span class="mono text-gray-200">$${fmt(p.strike)}</span></span>
+    <span class="px-1.5 py-0.5 rounded bg-[#12161c] text-gray-400">expiry <span class="mono text-gray-200">${esc(p.expiry)}</span></span>
+    <span class="px-1.5 py-0.5 rounded bg-[#12161c] text-gray-400">credit <span class="mono text-gray-200">$${fmt(p.credit)}</span></span>
+    <span class="px-1.5 py-0.5 rounded bg-[#12161c] text-gray-400">PoP <span class="mono text-gray-200">${fmt(p.pop_pct, 0)}%</span></span>
+    <span class="px-1.5 py-0.5 rounded bg-[#12161c] text-gray-400">IV est <span class="mono text-gray-200">${fmt(p.iv_pct, 1)}%</span></span>
+    <span class="px-1.5 py-0.5 rounded bg-[#12161c] text-gray-400">cash secured <span class="mono text-gray-200">$${fmt(p.secured, 0)}</span></span>
+  </div>`;
 }
 
 function incPositionHtml(p) {
-  const s = p.signal || {};
-  const statusPill = p.status === 'open'
-    ? '<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 text-[9px] font-semibold">OPEN · MARKED TO MARKET</span>'
-    : '<span class="px-1.5 py-0.5 rounded bg-[#161a20] text-gray-400 text-[9px] font-semibold">EXITED</span>';
   const tone = incTone(p.net_pl);
-  const fillPct = (p.entry_underlying && p.entry_price) ? (p.entry_price / p.entry_underlying - 1) * 100 : 0;
-  const chips = [
-    ['RSI', fmt(s.rsi, 1)],
-    ['20d', incPct(s.mom20_pct, 1)],
-    ['vs SPY', (s.rel20_pp === null || s.rel20_pp === undefined) ? '—' : (s.rel20_pp > 0 ? '+' : '') + fmt(s.rel20_pp, 1) + 'pp'],
-    ['5d vol/avg', fmt(s.volume_ratio, 2) + 'x'],
-    ['ATR', fmt(s.atr_pct, 1) + '%'],
-  ].map(([k, v]) => `<span class="px-1.5 py-0.5 rounded bg-[#12161c] text-gray-400 text-[10px]"><span class="text-gray-500">${k}</span> <span class="mono text-gray-200">${v}</span></span>`).join('');
-
-  return `<div class="bg-[#0a0c0f] rounded-lg p-3 border border-[#1a1e24]" data-pos-card="${esc(p.ticker)}" data-net="${p.net_pl}">
+  const entryLine = p.kind === 'option'
+    ? `$${fmt(p.spot_entry)} spot` : `$${fmt(p.entry_underlying)} open → <span class="text-white">$${fmt(p.entry_price)}</span> fill`;
+  const exitLine = p.kind === 'option'
+    ? `stock $${fmt(p.exit_underlying)} · buyback <span class="text-white">$${fmt(p.buyback)}</span>` : `$${fmt(p.exit_underlying)} → <span class="text-white">$${fmt(p.exit_price)}</span> fill`;
+  const sizeLine = p.kind === 'option'
+    ? `1 contract · secures $${fmt(p.secured, 0)}`
+    : `${p.shares} sh · $${fmt(p.notional, 0)}`;
+  const logic = p.kind === 'option' ? incOptionLogic(p) : incStockLogic(p);
+  const exitTxt = p.kind === 'option' ? incOptionExit(p) : incStockExit(p);
+  return `<div class="bg-[#0a0c0f] rounded-lg p-3 border border-[#1a1e24]" data-pos-card="${esc(p.ticker)}" data-kind="${esc(p.kind)}" data-net="${p.net_pl}">
     <div class="flex items-start justify-between gap-3 flex-wrap">
       <div class="flex items-center gap-2 flex-wrap min-w-0">
         <button data-open="${esc(p.ticker)}" class="text-base font-bold text-white hover:text-blue-400 transition">${esc(p.ticker)}</button>
+        ${incKindPill(p.kind)}
         <span class="text-[10px] px-1.5 py-0.5 rounded bg-[#161a20] text-gray-400">${esc(p.sector || '—')}</span>
-        ${statusPill}
-        <span class="text-[10px] text-gray-500">rank #${p.rank} of ${p.candidates_total} candidates</span>
+        <span class="text-[10px] text-gray-500">${p.kind === 'option' ? 'cash-secured put' : 'dip buy'}</span>
       </div>
       <div class="text-right shrink-0">
         <div class="text-base font-bold mono ${tone}">${incMoney(p.net_pl)}</div>
-        <div class="text-[10px] mono text-gray-500">${incPct(p.return_on_equity_pct, 2)} on $${fmt(p.notional, 0)} notional</div>
+        <div class="text-[10px] mono text-gray-500">${incPct(p.return_on_position_pct, 2)} on ${p.kind === 'option' ? '$' + fmt(p.secured, 0) + ' secured' : '$' + fmt(p.notional, 0) + ' position'}</div>
       </div>
     </div>
 
@@ -2720,93 +2746,76 @@ function incPositionHtml(p) {
       <div class="bg-[#0f1218] rounded p-2">
         <div class="text-[9px] uppercase tracking-wide text-gray-500">Entry</div>
         <div class="text-[11px] mono text-gray-200">${esc(p.entry_date)}</div>
-        <div class="text-[11px] mono text-gray-300">$${fmt(p.entry_underlying)} <span class="text-gray-500">open</span> → <span class="text-white">$${fmt(p.entry_price)}</span> fill</div>
-        <div class="text-[9px] text-gray-500">slippage +${fmt(Math.max(0, fillPct), 2)}%</div>
+        <div class="text-[11px] mono text-gray-300">${entryLine}</div>
       </div>
       <div class="bg-[#0f1218] rounded p-2">
         <div class="text-[9px] uppercase tracking-wide text-gray-500">Exit</div>
         <div class="text-[11px] mono text-gray-200">${esc(p.exit_date)}</div>
-        <div class="text-[11px] mono text-gray-300">$${fmt(p.exit_underlying)} → <span class="text-white">$${fmt(p.exit_price)}</span> fill</div>
-        <div class="text-[9px] text-gray-500">${esc(p.exit_reason)}</div>
+        <div class="text-[11px] mono text-gray-300">${exitLine}</div>
       </div>
       <div class="bg-[#0f1218] rounded p-2">
         <div class="text-[9px] uppercase tracking-wide text-gray-500">Size</div>
-        <div class="text-[11px] mono text-gray-200">${p.shares} sh · $${fmt(p.notional, 0)}</div>
-        <div class="text-[11px] mono text-gray-400">stop $${fmt(p.stop_price)} · target $${fmt(p.target_price)}</div>
-        <div class="text-[9px] text-gray-500">held ${p.hold_sessions} session${p.hold_sessions === 1 ? '' : 's'} (${p.calendar_days} calendar days)</div>
+        <div class="text-[11px] mono text-gray-200">${sizeLine}</div>
+        <div class="text-[9px] text-gray-500">held ${p.hold_sessions} session${p.hold_sessions === 1 ? '' : 's'}</div>
       </div>
       <div class="bg-[#0f1218] rounded p-2">
         <div class="text-[9px] uppercase tracking-wide text-gray-500">P&amp;L</div>
         <div class="text-[11px] mono text-gray-200">gross ${incMoney(p.gross_pl)}</div>
-        <div class="text-[11px] mono text-gray-400">− slip $${fmt(p.slippage_cost)} · − margin $${fmt(p.margin_interest)}</div>
+        <div class="text-[11px] mono text-gray-400">− costs $${fmt(p.costs)}</div>
         <div class="text-[11px] mono ${tone} font-semibold">net ${incMoney(p.net_pl)}</div>
       </div>
     </div>
 
     <div class="mt-2.5">
       <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1">Why this trade</div>
-      <p class="text-[11px] sm:text-xs text-gray-300 leading-relaxed">${esc(p.logic)}</p>
+      <p class="text-[11px] sm:text-xs text-gray-300 leading-relaxed">${logic}</p>
+      <p class="text-[11px] sm:text-xs text-gray-400 leading-relaxed mt-1">${exitTxt}</p>
     </div>
-
-    <div class="flex flex-wrap gap-1.5 mt-2">${chips}</div>
+    ${incOptionChip(p)}
 
     <div class="mt-2 pt-2 border-t border-[#151a20] text-[10px] text-gray-500 leading-relaxed">
-      <span class="text-gray-400">Volume / liquidity check:</span> ${incVolumeChecks(p)}
+      <span class="text-gray-400">Volume / liquidity:</span> ${incVolChips(p)}
     </div>
+    <div class="text-[10px] text-gray-600 mt-1">${esc(p.cost_note || '')}</div>
   </div>`;
 }
 
-function incSkippedHtml(list) {
-  if (!list || !list.length) return '';
-  return `<div class="text-[10px] text-gray-500 leading-relaxed">
-    <span class="text-gray-400 uppercase tracking-wide text-[9px]">Not taken:</span>
-    ${list.map(s => `${s.ticker ? `<span class="mono text-gray-300">${esc(s.ticker)}</span> — ${esc(s.reason || '')}` : esc(s.reason || '')}`).join(' · ')}
-  </div>`;
-}
-
-function incMonthHtml(mo, yd) {
+function incMonthHtml(mo) {
   const hasPos = mo.positions && mo.positions.length > 0;
   const tone = incTone(mo.net_pl);
   const vsSpy = (mo.net_pl || 0) - (mo.spy_10k_pl || 0);
   const provPill = mo.provisional
     ? '<span class="px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 text-[9px] font-semibold" title="Month still in progress — marked to the latest completed close">IN PROGRESS</span>'
     : '';
+  const kinds = hasPos ? [...new Set(mo.positions.map(p => p.kind))] : [];
   const countPill = hasPos
-    ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-[#161a20] text-gray-300">${mo.positions.length} trade${mo.positions.length === 1 ? '' : 's'}</span>`
+    ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-[#161a20] text-gray-300">${mo.positions.filter(p => p.kind === 'stock').length ? mo.positions.filter(p => p.kind === 'stock').length + ' stock' + (mo.positions.filter(p => p.kind === 'stock').length > 1 ? 's' : '') : ''}${kinds.length > 1 ? ' + ' : ''}${mo.positions.filter(p => p.kind === 'option').length ? mo.positions.filter(p => p.kind === 'option').length + ' put' + (mo.positions.filter(p => p.kind === 'option').length > 1 ? 's' : '') : ''}</span>`
     : '<span class="text-[10px] px-1.5 py-0.5 rounded bg-[#161a20] text-gray-500">no trades</span>';
-
-  const body = `
-    <div class="inc-body px-3 pb-3 pt-3 space-y-2 border-t border-[#1f2328]">
+  const body = `<div class="inc-body px-3 pb-3 pt-3 space-y-2 border-t border-[#1f2328]">
       <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-[10px] text-gray-500">
-        <span>Screen run at the prior month-end close: <span class="text-gray-300 mono">${mo.candidate_count}</span> candidate${mo.candidate_count === 1 ? '' : 's'} passed every entry filter (${mo.liquidity_screen.passed_liquidity}/${mo.liquidity_screen.universe} stocks cleared the liquidity gates).</span>
-        <span>Gross deployed <span class="mono text-gray-300">$${fmt(mo.gross_deployed, 0)}</span> of $20,000 · cash unused <span class="mono text-gray-300">$${fmt(mo.cash_unused, 0)}</span></span>
+        <span>Cash at work <span class="mono text-gray-300">$${fmt(mo.capital_used, 0)}</span> of $10,000${mo.cash_idle > 1 ? ' · idle <span class="mono text-gray-300">$' + fmt(mo.cash_idle, 0) + '</span>' : ''}</span>
         <span>SPY with the same $10k: <span class="mono ${incTone(mo.spy_10k_pl)}">${incMoney(mo.spy_10k_pl)}</span> (${incPct(mo.spy_return_pct, 2)})</span>
         <span>This strategy vs SPY: <span class="mono ${incTone(vsSpy)}">${incMoney(vsSpy)}</span></span>
       </div>
-      ${hasPos ? mo.positions.map(incPositionHtml).join('') : `<div class="text-[11px] text-gray-500 leading-relaxed">${esc(mo.no_trade_reason || 'No trades this month.')} The $10k stays in cash — no position is invented to fill the month.</div>`}
-      ${incSkippedHtml(mo.skipped)}
+      ${hasPos ? mo.positions.map(incPositionHtml).join('') : `<div class="text-[11px] text-gray-500 leading-relaxed">${esc(mo.no_trade_reason || 'No trades this month.')}</div>`}
+      ${mo.skipped && mo.skipped.length ? `<div class="text-[10px] text-gray-500 leading-relaxed"><span class="text-gray-400 uppercase tracking-wide text-[9px]">Screened out:</span> ${mo.skipped.map(s => `<span class="mono text-gray-300">${esc(s.ticker)}</span> — ${esc(s.reason)}`).join(' · ')}</div>` : ''}
     </div>`;
-
-  // No-trade months start folded so the year stays scannable.
-  const bodyCls = hasPos ? 'inc-body' : 'inc-body hidden';
-  const toggleGlyph = hasPos ? '▾' : '▸';
-  const fullBody = hasPos ? body : body.replace('class="inc-body', 'class="' + bodyCls);
 
   return `<div class="card rounded-xl overflow-hidden" data-month-card="${esc(mo.month)}">
     <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-3 py-2.5">
       <div class="flex items-center gap-2 flex-wrap">
-        <button class="inc-toggle text-gray-400 hover:text-white text-sm w-5" aria-label="Toggle month details">${toggleGlyph}</button>
+        <button class="inc-toggle text-gray-400 hover:text-white text-sm w-5" aria-label="Toggle month details">▾</button>
         <span class="text-sm font-semibold text-white">${esc(mo.label)}</span>
         ${countPill}${provPill}
       </div>
       <div class="flex items-center gap-x-4 gap-y-1 flex-wrap">
-        <span class="text-[10px] mono text-gray-500">cum <span class="${incTone(mo.cumulative_pl)}">${incMoney(mo.cumulative_pl)}</span></span>
+        <span class="text-[10px] mono text-gray-500">running <span class="${incTone(mo.cumulative_pl)}">${incMoney(mo.cumulative_pl)}</span></span>
         <span class="text-[10px] mono text-gray-500">${incMoney(mo.spy_10k_pl)} in SPY</span>
         <span class="text-base font-bold mono ${tone}">${incMoney(mo.net_pl)}</span>
         <span class="text-[11px] mono ${tone} w-16 text-right">${incPct(mo.return_pct, 2)}</span>
       </div>
     </div>
-    ${fullBody}
+    ${body}
   </div>`;
 }
 
@@ -2824,17 +2833,16 @@ function renderIncome() {
   const years = d.years || Object.keys(strat.years);
   const prov = yd.provisional;
   const dataThrough = (yd.months && yd.months.length) ? yd.months[yd.months.length - 1].data_through : (d.as_of || '');
-  const monthNote = prov ? `* ${yd.months.filter(m => m.provisional).map(m => m.label).join(', ')} still in progress — marked to the last completed close (${dataThrough}).` : '';
+  const monthNote = prov ? `* ${yd.months.filter(m => m.provisional).map(m => m.label).join(', ')} in progress — marked to the last completed close (${dataThrough}).` : '';
 
-  /* ---- strategy / year controls ---- */
   const stratBtns = Object.keys(d.strategies).map(k => {
     const st = d.strategies[k];
     const sy = st.years[year] || Object.values(st.years)[0];
     const net = sy ? sy.summary.net_pl : null;
     const active = k === key;
-    return `<button data-inc-strategy="${esc(k)}" class="px-3 py-2 rounded-lg text-left border transition min-w-[150px] ${active ? 'bg-blue-600/15 border-blue-500/60 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">
+    return `<button data-inc-strategy="${esc(k)}" class="px-3 py-2 rounded-lg text-left border transition min-w-[170px] ${active ? 'bg-blue-600/15 border-blue-500/60 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">
       <div class="text-[11px] font-semibold">${esc(st.name)}</div>
-      <div class="text-[10px] mono ${incTone(net)}">${incMoney(net)} · ${sy ? sy.summary.winning_months : 0}/${sy ? sy.months_simulated : 0} up months</div>
+      <div class="text-[10px] mono ${incTone(net)}">${incMoney(net)} · ${sy ? sy.summary.win_rate_pct : 0}% win · ${sy ? sy.summary.winning_months : 0}/${sy ? sy.months_simulated : 0} up months</div>
     </button>`;
   }).join('');
 
@@ -2843,13 +2851,11 @@ function renderIncome() {
     return `<button data-inc-year="${esc(y)}" class="px-3 py-1.5 rounded-md text-[11px] font-semibold border transition ${active ? 'bg-blue-600 border-blue-500 text-white' : 'bg-[#15181d] border-[#262b33] text-gray-400 hover:text-gray-200'}">${esc(y)}${y === d.default_year ? ' <span class="text-[9px] opacity-70">YTD</span>' : ''}</button>`;
   }).join('');
 
-  /* ---- KPI tiles ---- */
-  const costs = (s.slippage_total || 0) + (s.margin_interest_total || 0);
   const kpis = [
     {
       label: `Net P&L · ${year}${prov ? ' (in progress)' : ''}`,
       value: incMoney(s.net_pl), tone: incTone(s.net_pl),
-      sub: `$${fmt(s.capital_deployed, 0)} deployed across ${s.months_simulated} months · ${incPct(s.return_on_deployed_pct, 2)} on money deployed`,
+      sub: `$${fmt(s.capital_deployed, 0)} bankroll rolled across ${s.months_simulated} months · ${incPct(s.return_on_deployed_pct, 2)} on money deployed`,
     },
     {
       label: 'Average per month',
@@ -2857,34 +2863,34 @@ function renderIncome() {
       sub: `Best ${s.best_month ? s.best_month.label.slice(0, 3) + ' ' + incMoney(s.best_month.net_pl) : '—'} · worst ${s.worst_month ? s.worst_month.label.slice(0, 3) + ' ' + incMoney(s.worst_month.net_pl) : '—'}`,
     },
     {
-      label: 'Trades closed',
-      value: `${s.closed_trades}`, tone: 'text-white',
-      sub: `${s.wins} win${s.wins === 1 ? '' : 's'} / ${s.losses} loss${s.losses === 1 ? '' : 'es'} · ${fmt(s.win_rate_pct, 1)}% win rate${s.open_trades ? ` · ${s.open_trades} open` : ''} · avg hold ${fmt(s.avg_holding_sessions, 1)} sessions`,
+      label: 'Trades',
+      value: `${s.trades}`, tone: 'text-white',
+      sub: `${s.stock_trades} stock · ${s.option_trades} put · ${s.wins} win${s.wins === 1 ? '' : 's'} / ${s.losses} loss${s.losses === 1 ? '' : 'es'} · ${fmt(s.win_rate_pct, 1)}% win rate · avg hold ${fmt(s.avg_holding_sessions, 1)} sessions`,
     },
     {
       label: 'Months in the market',
       value: `${s.months_traded} of ${s.months_simulated}`, tone: 'text-white',
-      sub: `${s.winning_months} up · ${s.losing_months} down · ${s.flat_months} no-trade (cash) months`,
+      sub: `${s.winning_months} up · ${s.losing_months} down · ${s.flat_months} all-cash months`,
     },
     {
       label: 'Costs charged',
-      value: `$${fmt(costs)}`, tone: 'text-gray-200',
-      sub: `slippage $${fmt(s.slippage_total)} (0.10%/side) · margin interest $${fmt(s.margin_interest_total)} (8% p.a.)`,
+      value: `$${fmt(s.costs_total)}`, tone: 'text-gray-200',
+      sub: `slippage on stocks (0.10%/side) and fill haircuts on options (15% from mid)`,
     },
     {
       label: 'Same $10k/mo in SPY',
       value: incMoney(s.spy_monthly_10k_pl), tone: incTone(s.spy_monthly_10k_pl),
-      sub: `buy-and-hold, no leverage, no gates · SPY ${year} total return ${incPct(s.spy_yearly_return_pct, 2)}`,
+      sub: `buy-and-hold, no effort · SPY ${year} total return ${incPct(s.spy_yearly_return_pct, 2)}`,
     },
     {
       label: 'Strategy minus SPY',
       value: incMoney(s.net_pl - s.spy_monthly_10k_pl), tone: incTone(s.net_pl - s.spy_monthly_10k_pl),
-      sub: `this 2x-leveraged rule set vs simply buying SPY with each $10k`,
+      sub: `this rule set vs simply buying SPY with each $10k`,
     },
     {
-      label: 'Filtered out by rules',
-      value: `${s.skipped_candidates}`, tone: 'text-white',
-      sub: `candidates skipped after passing the screen (sector cap, or too thin to fill)`,
+      label: 'Max at risk',
+      value: '$10,000', tone: 'text-white',
+      sub: `no leverage, no margin — the bankroll is the whole stake; cash not used sits idle`,
     },
   ].map(k => `<div class="card rounded-xl p-3">
       <div class="text-[9px] sm:text-[10px] uppercase tracking-wide text-gray-500">${k.label}</div>
@@ -2892,53 +2898,50 @@ function renderIncome() {
       <div class="text-[10px] text-gray-500 mt-1 leading-snug">${k.sub}</div>
     </div>`).join('');
 
-  /* ---- rules ---- */
   const rulesHtml = `<div class="card rounded-xl p-3 sm:p-4">
     <div class="flex flex-wrap items-start justify-between gap-2">
       <div>
         <h3 class="text-sm font-semibold text-white">Strategy: ${esc(strat.name)}</h3>
-        <p class="text-[11px] text-gray-500">${esc(strat.short)} · ranks candidates by ${esc(strat.rank)}.</p>
+        <p class="text-[11px] text-gray-500">${esc(strat.short)}${strat.budget_note ? ' · ' + esc(strat.budget_note) : ''}</p>
       </div>
       <button id="inc-rules-toggle" class="text-[11px] text-blue-400 hover:text-blue-300">Hide method</button>
     </div>
     <div id="inc-rules-body" class="mt-3 grid grid-cols-1 lg:grid-cols-2 gap-3">
       <div class="bg-[#0a0c0f] rounded-lg p-3">
-        <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">Entry screen — all must be true at the prior month-end close</div>
-        <ol class="text-[11px] text-gray-300 space-y-1 leading-relaxed list-decimal pl-4">
+        <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">Entry rules — checked at the prior month-end close</div>
+        <ul class="text-[11px] text-gray-300 space-y-1 leading-relaxed list-disc pl-4">
           ${strat.rules.map(r => `<li>${esc(r)}</li>`).join('')}
-          <li>Liquidity gates: price &ge; $${cfg.min_price}, 20-day average volume &ge; ${incM(cfg.min_adv_shares)} shares and &ge; $${fmt(cfg.min_adv_dollars / 1e6, 0)}M traded per day, daily swing (ATR) &le; ${cfg.max_atr_pct}%.</li>
-          <li>At most ${cfg.max_sector_positions} position per sector; at most ${cfg.max_positions} positions, each $${fmt(cfg.position_notional, 0)}.</li>
-        </ol>
+        </ul>
       </div>
       <div class="bg-[#0a0c0f] rounded-lg p-3">
-        <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">Exit rules — checked on every session's high / low / close after entry</div>
+        <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">Exit rules — checked on every session after entry</div>
         <ul class="text-[11px] text-gray-300 space-y-1 leading-relaxed list-disc pl-4">
           ${(d.exit_rules || []).map(r => `<li>${esc(r)}</li>`).join('')}
         </ul>
       </div>
       <div class="bg-[#0a0c0f] rounded-lg p-3 lg:col-span-2">
-        <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">Capital, leverage and fill assumptions</div>
+        <div class="text-[10px] uppercase tracking-wide text-gray-500 mb-1.5">The $10,000 rules</div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 text-[11px] text-gray-300 leading-relaxed">
-          <div>• A fresh <span class="text-white mono">$${fmt(cfg.monthly_capital, 0)}</span> is deployed each calendar month; profits are withdrawn at month-end and <span class="text-white">do not compound</span>.</div>
-          <div>• Leverage <span class="text-white mono">${fmt(cfg.leverage, 1)}x</span> → <span class="mono">$${fmt(cfg.gross_exposure, 0)}</span> gross, ${cfg.max_positions} × $${fmt(cfg.position_notional, 0)}. Borrowed half costs <span class="mono">${fmt(cfg.margin_rate_pct, 1)}% p.a.</span> for the days held.</div>
-          <div>• Fills: entry at the first session's open, exit at the trigger (stop/target), close (trend break / time / month-end). Slippage <span class="mono">${fmt(cfg.slippage_pct, 2)}%</span> charged on both sides.</div>
-          <div>• Volume reality check: entry-day volume must be &ge; ${fmt(cfg.entry_day_min_vol_ratio, 2)}x its 20-day average, and the order is capped at ${fmt(cfg.max_participation_pct, 0)}% of average daily volume — a stock you could actually get in and out of.</div>
-          <div>• No lookahead: the signal is computed only from bars strictly before the month starts; one position per ticker per month; $50–$0 of the $5,000 ticket stays in cash if the share price does not divide evenly.</div>
-          <div>• Not modelled: commissions (most US brokers charge $0 on equities), taxes, borrow availability, dividends, and after-hours fills.</div>
+          <div>• One <span class="text-white mono">$${fmt(cfg.monthly_capital, 0)}</span> bankroll per month, <span class="text-white">cash only</span> — no margin, no borrowing, no leverage. The $10k is the maximum at risk.</div>
+          <div>• Stocks: at most 2 × $${fmt(cfg.stock_ticket, 0)}. Options: cash-secured puts — one contract ties up strike × 100 of the $10k until it closes.</div>
+          <div>• Earnings blackout: a trade is skipped when the company reports inside the holding window (the main way a 'safe' short-put turns into a big loss).</div>
+          <div>• Liquidity: price ≥ $${fmt(cfg.min_price, 0)}, 20-day volume ≥ ${incM(cfg.min_adv_shares)} shares and ≥ $${fmt(cfg.min_adv_dollars / 1e6, 0)}M/day, ATR ≤ ${fmt(cfg.max_atr_pct, 0)}%; entry-day volume ≥ ${fmt(cfg.entry_day_min_vol_ratio, 2)}x average; order capped at ${fmt(cfg.max_participation_pct, 0)}% of average daily volume.</div>
+          <div>• Not modelled: commissions (most US brokers charge $0 on equities/options), taxes, dividends, after-hours fills.</div>
+          <div>• Option premiums are modelled, not quoted: Black-Scholes on HV30 × ${fmt(cfg.option_iv_mult, 2)} (the median live implied/realised ratio across this universe's put chains), with a 15% haircut on the sale and the buyback. Free data has no historical option prices.</div>
         </div>
       </div>
     </div>
   </div>`;
 
-  const monthsHtml = (yd.months || []).map(mo => incMonthHtml(mo, yd)).join('');
+  const monthsHtml = (yd.months || []).map(mo => incMonthHtml(mo)).join('');
 
   host.innerHTML = `
     <div class="card rounded-xl p-3 sm:p-4 mb-3">
       <div class="flex flex-wrap items-start justify-between gap-3">
         <div class="min-w-0">
-          <h2 class="text-lg font-semibold text-white">Monthly $10k Income Simulator</h2>
+          <h2 class="text-lg font-semibold text-white">$10k Monthly Income — stocks &amp; options, no leverage</h2>
           <p class="text-xs text-gray-500 leading-relaxed mt-0.5 max-w-3xl">
-            A rules-based replay: every month a fresh <span class="text-gray-300">$10,000</span> is geared ${fmt(cfg.leverage, 1)}x and deployed into up to ${cfg.max_positions} stocks, one per sector, sized only where volume says the trade could really be filled. Profits are taken out monthly — nothing compounds. Every position shows its entry, exit, rule logic, volume checks and net P&amp;L after costs. Data through <span class="text-gray-300 mono">${esc(dataThrough)}</span>.
+            The <span class="text-gray-300">same $10,000</span> is put to work each month — never borrowed against, never doubled. The month's budget can go into stocks, into cash-secured puts, or half to each. Every trade is a high-probability setup: a dip-buy in an uptrend (+3% target, −5% stop) or a put sold ~5% out of the money with ≥70% modelled odds. Profit is taken out monthly — nothing compounds. Data through <span class="text-gray-300 mono">${esc(dataThrough)}</span>.
           </p>
         </div>
         <div class="flex flex-col items-end gap-1.5 shrink-0">
@@ -2953,10 +2956,11 @@ function renderIncome() {
 
     <div class="card rounded-xl p-3 sm:p-4 mb-3">
       <div class="flex items-center justify-between gap-2 mb-1">
-        <h3 class="text-sm font-semibold text-white">Monthly net profit &amp; loss · ${esc(strat.name)} · ${esc(year)}</h3>
+        <h3 class="text-sm font-semibold text-white">Month-by-month $10k result · ${esc(strat.name)} · ${esc(year)}</h3>
         <span class="text-[10px] text-gray-500">green = profit · red = loss${prov ? ' · dashed amber = in progress' : ''}</span>
       </div>
       ${incChartSvg(yd)}
+      <div class="text-[10px] text-gray-500 mt-1">Bars: net P&amp;L per month · running total <span class="mono ${incTone(incMonthsLast(yd))}">${incMoney(incMonthsLast(yd))}</span> · dashed outline = month still in progress${prov ? '*' : ''}</div>
       ${monthNote ? `<div class="text-[10px] text-amber-400/90 mt-1">${esc(monthNote)}</div>` : ''}
     </div>
 
@@ -2965,7 +2969,7 @@ function renderIncome() {
     <div class="flex flex-wrap items-center justify-between gap-2 mt-4 mb-2">
       <div>
         <h3 class="text-sm font-semibold text-white">Month-by-month track record · ${esc(year)}</h3>
-        <p class="text-[10px] text-gray-500">Each month: the screen that ran, the positions opened and closed, why, and what they made or lost. Click a month header to fold it.</p>
+        <p class="text-[10px] text-gray-500">Each month: cash deployed, every position opened and closed, the rule that chose it, the volume checks and the net P&amp;L. Click a month header to fold it.</p>
       </div>
       <div class="flex gap-1.5">
         <button id="inc-expand-all" class="px-2.5 py-1.5 rounded-md text-[11px] bg-[#15181d] border border-[#262b33] text-gray-300 hover:text-white">Expand all</button>
@@ -2976,12 +2980,11 @@ function renderIncome() {
 
     <div class="mt-5 text-[10px] text-gray-500 leading-relaxed border-t border-[#1f2328] pt-3">
       <span class="text-gray-400">Not a forecast.</span> ${esc(d.disclaimer || '')}
-      <br>Source: ${esc(d.data_source || '')} Universe: ${esc(d.universe_source || '')} (${d.universe_size} tickers).
-      Simulated on ${esc(yd.months_simulated || 0)} months of data. All figures before tax.
+      <br>Source: ${esc(d.data_source || '')} Universe: ${esc(d.universe_source || '')} (${d.universe_size} tickers). ${esc(d.option_pricing_note || '')}
+      <br>Simulated on ${esc(yd.months_simulated || 0)} months of data. All figures before tax.
     </div>
   `;
 
-  /* ---- handlers ---- */
   host.querySelectorAll('[data-inc-strategy]').forEach(b => {
     b.onclick = () => { incSel.strategy = b.dataset.incStrategy; renderIncome(); };
   });
@@ -2990,23 +2993,20 @@ function renderIncome() {
   });
 
   const monthsHost = document.getElementById('income-months');
-  function wireMonthToggles() {
-    monthsHost.querySelectorAll('[data-month-card]').forEach(card => {
-      const btn = card.querySelector('.inc-toggle');
-      if (!btn) return;
-      btn.onclick = () => {
-        const body = card.querySelector('.inc-body');
-        if (!body) return;
-        const nowHidden = body.classList.toggle('hidden');
-        btn.textContent = nowHidden ? '▸' : '▾';
-      };
-    });
-  }
-  wireMonthToggles();
+  monthsHost.querySelectorAll('[data-month-card]').forEach(card => {
+    const btn = card.querySelector('.inc-toggle');
+    if (!btn) return;
+    btn.onclick = () => {
+      const body = card.querySelector('.inc-body');
+      if (!body) return;
+      const nowHidden = body.classList.toggle('hidden');
+      btn.textContent = nowHidden ? '▸' : '▾';
+    };
+  });
   const collapseAll = (collapse) => monthsHost.querySelectorAll('[data-month-card]').forEach(card => {
     const body = card.querySelector('.inc-body');
     const btn = card.querySelector('.inc-toggle');
-    if (body && btn && btn.textContent !== '·') {
+    if (body && btn) {
       body.classList.toggle('hidden', collapse);
       btn.textContent = collapse ? '▸' : '▾';
     }
