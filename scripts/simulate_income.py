@@ -747,6 +747,20 @@ def main() -> int:
     now_et = datetime.now(tz)
     last_data = last_completed_date(now_et)
 
+    # The simulation only uses completed sessions, so its output can change at
+    # most once a day (after the close). The pipeline runs every 30 minutes; if
+    # today's file is already built for the last completed session, keep it and
+    # skip the 100-ticker download.
+    force = os.environ.get("INCOME_SIM_FORCE") == "1"
+    if not force and os.path.exists(OUT_PATH):
+        try:
+            prev = json.load(open(OUT_PATH, "r", encoding="utf-8"))
+            if prev.get("as_of") == str(last_data) and prev.get("config") == CFG:
+                log(f"income_sim.json already current as of {last_data}; skipping (set INCOME_SIM_FORCE=1 to rebuild)")
+                return 0
+        except Exception as e:
+            log(f"existing income_sim.json unreadable ({e}); rebuilding")
+
     universe = load_universe()
     if BENCHMARK not in universe:
         universe = universe + [BENCHMARK]
