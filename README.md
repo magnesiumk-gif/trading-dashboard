@@ -18,7 +18,7 @@ A static dashboard that scores the 100 largest US stocks from −5 (sell) to +5 
 
 ## How to use the site
 
-`guide.html` is the user-facing walkthrough: what the site is for, a suggested reading order, and a section per tab (Buy / Sell Ratings, Options Ideas, My Positions, Charts, Long-Term Growth, Track Record, Research Lab, News & Method) plus the data sources, refresh schedule and honest limitations. It is linked from the header of `index.html` (the **How to use** button next to refresh) and links back, so it works as a standalone page on GitHub Pages.
+`guide.html` is the user-facing walkthrough: what the site is for, a suggested reading order, and a section per tab (Buy / Sell Ratings, Options Ideas, My Positions, Charts, Long-Term Growth, $10k Monthly Income, Track Record, Research Lab, News & Method) plus the data sources, refresh schedule and honest limitations. It is linked from the header of `index.html` (the **How to use** button next to refresh) and links back, so it works as a standalone page on GitHub Pages.
 
 To update the guide when a tab changes, edit `guide.html` directly; it has no build step and no shared includes.
 
@@ -36,6 +36,7 @@ scripts/fetch_research.py       research snapshot: technical, earnings, dividend
 scripts/research/price_analysis.py   indicators, seasonality, event reactions, support/resistance
 scripts/research/events.py      FOMC + CPI calendar parser
 scripts/evaluate_accuracy.py    options ledger: mark-to-market + track record
+scripts/simulate_income.py      monthly $10k / 2x walk-forward income simulation -> data/income_sim.json
 scripts/refresh_and_push.py     orchestrates all steps, validates, commits, pushes
 .github/workflows/update_data.yml
 data/*.json                     generated output
@@ -323,6 +324,22 @@ also be a lower bound (≥5) — anything below that is noise, not evidence.
 
 `accuracy.json` is co-owned: `evaluate_accuracy.py` writes `options_performance`,
 `fetch_market_data.py` writes `equity`. Both load-merge, so neither stomps the other.
+
+## Monthly $10k income simulation
+
+The **$10k Income** tab replays a rules-based strategy that deploys a fresh $10,000 every calendar month at 2x leverage ($20,000 gross, up to 4 positions of $5,000, one per sector). Profits are withdrawn at month-end; nothing compounds. `scripts/simulate_income.py` writes `data/income_sim.json`; the tab renders it.
+
+**Walk-forward, no lookahead.** For each month the screen uses indicators as of the last close strictly before the month starts (price/SMA 20/50/200, 20-day momentum, RSI 14, 5-day vs 55-day volume, ATR%, 20-day average volume and dollar turnover). Entries fill at the first session's open of the new month. Exits are evaluated session by session against high/low/close: -5% stop, +8% target, close below the 10-day average, 15-session time exit, month-end flatten. If stop and target both touch in a session the stop fills first (conservative).
+
+**Volume is a gate, not a footnote.** A name must clear price >= $25, 20-day average volume >= 1,000,000 shares and >= $40M/day, ATR% <= 5.0. On entry day, volume must be >= 50% of the 20-day average, otherwise the candidate is skipped and the reason recorded. The order is capped at 2% of average daily volume. Exit-day volume is measured and flagged when below the same 0.5x threshold. Every check is shown under the trade.
+
+**Costs.** 0.10% slippage on entry and exit; 8% p.a. margin interest on the borrowed half of each position for the calendar days held. Each trade stores `gross_pl`, `slippage_cost`, `margin_interest` and `net_pl`, with `net = gross - slippage - margin` asserted in the script.
+
+**Three strategies, same costs.** `pullback` (default: dip in an uptrend), `momentum` (trend continuation) and `relstr` (outperformance vs SPY). The tab lets you switch strategy, switch between the prior year and the current year-to-date, and expand each month to see every position, its entry/exit, rule logic, indicator readings, volume checks, skipped candidates, and both the strategy's and SPY's monthly result. The current month is marked-to-market and labelled in progress.
+
+**Freshness.** The output depends only on completed sessions, so the script exits immediately when `data/income_sim.json` is already built for the last completed US session (set `INCOME_SIM_FORCE=1` to rebuild). This is wired into `update_data.yml` after the options ledger.
+
+---
 
 ## Configuration
 
