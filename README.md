@@ -36,7 +36,7 @@ scripts/fetch_research.py       research snapshot: technical, earnings, dividend
 scripts/research/price_analysis.py   indicators, seasonality, event reactions, support/resistance
 scripts/research/events.py      FOMC + CPI calendar parser
 scripts/evaluate_accuracy.py    options ledger: mark-to-market + track record
-scripts/simulate_income.py      monthly $10k (no leverage) stock + cash-secured-put simulation -> data/income_sim.json
+scripts/plan_income.py         12-month $10k plan: dip stocks + cash-secured puts from today's screen -> data/income_plan.json
 scripts/refresh_and_push.py     orchestrates all steps, validates, commits, pushes
 .github/workflows/update_data.yml
 data/*.json                     generated output
@@ -325,35 +325,29 @@ also be a lower bound (≥5) — anything below that is noise, not evidence.
 `accuracy.json` is co-owned: `evaluate_accuracy.py` writes `options_performance`,
 `fetch_market_data.py` writes `equity`. Both load-merge, so neither stomps the other.
 
-## Monthly $10k income simulation
+## $10k monthly income plan (12 months, no leverage)
 
-The **$10k Income** tab replays a rules-based strategy that puts **one $10,000 bankroll** to work each calendar month — **no leverage, no margin, no borrowing**. Profit is withdrawn at month-end; nothing compounds. `scripts/simulate_income.py` writes `data/income_sim.json`; the tab renders it.
+The **$10k Income** tab lays out the next twelve monthly cycles for the same **$10,000 bankroll** — no margin, no borrowing, profit not compounded. Each month the $10k is put to work in two $5,000 legs, and at month-end the position is closed and the next month starts again from $10,000. `scripts/plan_income.py` writes `data/income_plan.json`; the tab renders it.
 
-**Stocks and/or options.** Three strategies share the same $10k and the same cost/liquidity assumptions:
+| Strategy | What gets traded each month |
+|---|---|
+| `both` (default) | one $5,000 dip-buy stock + one $5,000 cash-secured put |
+| `stocks` | up to two $5,000 dip-buys |
+| `options` | one or two cash-secured puts, strike × 100 ≤ $5,250 each |
 
-| Strategy | What it does | Per month |
-|---|---|---|
-| `both` (default) | one dip-buy stock + one cash-secured put | $5,000 stock, one put securing up to $5,000 |
-| `stocks` | up to two dip-buys in an uptrend | 2 × $5,000 |
-| `options` | up to two cash-secured puts | strike × 100 ≤ $10,000 |
+**The stock leg — Buy the Dip.** Price above its 200-day average, 20-session change of −5% or worse, RSI(14) below 50. Target **+3%**, stop **−4%**, month-end exit if neither is hit. Two names, one per sector, $5,000 each. No earnings inside the month.
 
-**Stock leg — "Buy the Dip".** Price above its 200-day average (long-term uptrend intact), 20-day change of −5% or worse, RSI(14) below 45. Target **+3%**, stop **−5%**, month-end exit if neither is hit. Ranked by the depth of the pullback. Two names, one per sector.
+**The option leg — Cash-Secured Put.** Price above its 50-day, which is above its 200-day. Sell the ~32-day put whose strike is about 5% below the price, strike × 100 inside $5,000, only when the probability of profit from the option's own implied vol is **≥ 68%**. Take profit at 50% of the credit; if assigned, own the shares at the strike less the credit. One contract per month.
 
-**Option leg — "Cash-Secured Puts".** Price above its 50-day, which is above its 200-day. Sell a 32-day put with a strike ~5% below the price, only where the modelled probability of profit is **≥ 70%**. Buy it back at **50% of the credit**; otherwise hold to expiry and mark the assigned shares at the month-end close. One contract ties up strike × 100 of the $10k — the cash really is there. Highest probability first, one per sector.
+**Real quotes, today.** Stock entry prices are the last close + 0.10% slippage. Put premiums and PoP come from **today's real option chain** (mid of bid/ask where quoted, else the last trade; implied vol solved by bisection from that price) for the nearest expiry to 31-32 days. The JSON records bid, ask, last, IV, open interest and volume for every put, plus the exact source of the price used (`mid` or `last`).
 
-**Earnings blackout.** A candidate is skipped when the company reports inside the holding window — the main way a "safe" short put or a dip-buy turns into a large gap loss. Earnings dates are cached weekly in `data/earnings_calendar.json`.
+**Where "expected" comes from.** Each trade carries an eligibility-based expectation: `expected = hit rate × profit at target + (1 − hit rate) × loss at stop`. Hit rates are **measured** on 2024–2026 daily bars using the identical rule, filters, targets and stops (`measured.dip`: 61.4% on 35/57 trades; `measured.put`: 80.0% on 24/30 — put hit rate is the modelled PoP). Every month shows three numbers: **best** (every target hit), **expected** (hit-rate weighted), **worst** (every stop hit) — plus a 12-row table and a running total. No claim that the expected number is a promise.
 
-**Volume is a gate, not a footnote.** Price ≥ $20, 20-day average volume ≥ 1,000,000 shares and ≥ $40M/day, ATR% ≤ 5.0. Stock entries require entry-day volume ≥ 50% of the 20-day average and are capped at 2% of average daily volume; the volume checks are printed under every trade.
+**Honest totals at 2026-12-28 (12 cycles from today's screen):** `both` expected **−$62** (best +$1,999 / worst −$3,857), `stocks` expected **+$231** (best +$3,395 / worst −$4,802), `options` expected **−$299** (best +$590 / worst −$2,625). The screen's measured edge on the dips is small; the puts win often but an assignment costs more than several credits. The tab prints those numbers as-is.
 
-**Costs.** Stocks: 0.10% slippage each side. Options: the modelled mid is haircut 15% on the sale and **priced 15% over** the mid on the buyback — both sides penalised, never a mid fill. Each trade stores `gross_pl`, `costs`, `net_pl` with `net = gross - costs` asserted in the script.
+**Queues.** 9 stocks pass the dip screen today (MET, HD, LOW, PFE, ACN, JNJ, MSFT, TGT, MDLZ) and 3 put candidates have a live quote with PoP ≥ 68% (KHC, VZ, CMCSA). The plan rotates these through the year and skips any whose earnings fall inside the month. In practice the screen is re-run at each month-end; the plan's names will change.
 
-**Option prices are modelled, not quoted.** Free data has no historical option chains, so put premiums are Black-Scholes values on `HV30 × 1.22` — the median live implied/realised volatility ratio across this universe's 30–40 day put chains when the feature was built — with the fill haircuts above. The tab labels this wherever options appear. Live chains exist only for today, so they cannot be used for a 2025/2026 replay.
-
-**Walk-forward, no lookahead.** Indicators use closes strictly before the month starts; entries fill at the first session's open of the month; exits are checked bar by bar against that session's high/low/close. If a stock's low touches the stop and its high touches the target in the same session, the stop fills first (conservative). The current month is marked-to-market and labelled in progress.
-
-**What history says (as of 2026-12-28, no leverage):** `both` earned **+$660** in 2026 with an 81% win rate but **−$165** in 2025; `stocks` +$1,065 in 2026 / −$934 in 2025; `options` −$52 in 2026 / −$29 in 2025. SPY bought with each $10k made +$945 (2026) and +$2,017 (2025). High win rate is not the same as profit: many small credits, occasional full-loss assignments. The tab shows the SPY comparison and these caveats on the tiles.
-
-**Freshness.** The output depends only on completed sessions, so the script exits immediately when `data/income_sim.json` is already built for the last completed US session (set `INCOME_SIM_FORCE=1` to rebuild).This is wired into `update_data.yml` after the options ledger.
+**Freshness.** `plan_income.py` re-runs when the last completed session changes (set `INCOME_PLAN_FORCE=1` to force). Wired into `update_data.yml` after the options ledger, replacing the old backtest step.
 
 ---
 

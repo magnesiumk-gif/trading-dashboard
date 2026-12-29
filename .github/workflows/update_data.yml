@@ -75,14 +75,14 @@ jobs:
       run: |
         python -u scripts/evaluate_accuracy.py
 
-    - name: Simulate the monthly $10k income strategy
+    - name: Build the 12-month $10k income plan
       env:
         PYTHONUNBUFFERED: 1
       timeout-minutes: 15
-      # Non-fatal: a simulation hiccup must never stop the dashboard updating.
+      # Non-fatal: a planning hiccup must never stop the dashboard updating.
       continue-on-error: true
       run: |
-        python -u scripts/simulate_income.py
+        python -u scripts/plan_income.py
 
     - name: Refresh research data
       env:
