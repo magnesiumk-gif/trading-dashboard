@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:21:08.990770+00:00",
+  "generated": "2026-12-31T20:41:08.451825+00:00",
   "stocks": {
     "AAPL": {
       "analyst_count": 38,
@@ -126,7 +126,7 @@
         }
       ],
       "fundamental_score": 72.4,
-      "fwd_pe": 32.06,
+      "fwd_pe": 31.9,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -155,12 +155,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 340.0,
-        "dte": 30,
+        "call_strike": 335.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.73,
-        "put_strike": 340.0,
-        "straddle": 19.43
+        "implied_move_pct": 5.74,
+        "put_strike": 335.0,
+        "straddle": 19.35
       },
       "name": "Apple Inc.",
       "next": {
@@ -196,11 +196,11 @@
           "date": "2026-01-29",
           "eps_estimate": 2.67,
           "eps_reported": 2.84,
-          "surprise_pct": 6.34,
+          "surprise_pct": 6.25,
           "ts": "2026-01-29T21:00:00Z"
         }
       ],
-      "price": 338.96,
+      "price": 337.24,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -246,7 +246,7 @@
           "date": "2026-01-29",
           "day1_pct": 0.72,
           "day5_pct": 7.59,
-          "surprise_pct": 6.34
+          "surprise_pct": 6.25
         }
       ],
       "recommendation_key": "buy",
@@ -423,7 +423,7 @@
         }
       ],
       "fundamental_score": 59.7,
-      "fwd_pe": 18.01,
+      "fwd_pe": 17.89,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -453,11 +453,11 @@
       ],
       "implied_move": {
         "call_strike": 290.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 5.51,
+        "implied_move_pct": 5.27,
         "put_strike": 275.0,
-        "straddle": 16.1
+        "straddle": 15.3
       },
       "name": "AbbVie Inc.",
       "next": {
@@ -497,7 +497,7 @@
           "ts": "2026-02-04T12:00:00Z"
         }
       ],
-      "price": 292.42,
+      "price": 290.38,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -720,7 +720,7 @@
         }
       ],
       "fundamental_score": 45.6,
-      "fwd_pe": 18.69,
+      "fwd_pe": 18.56,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -749,12 +749,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 111.0,
-        "dte": 30,
+        "call_strike": 110.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.45,
+        "implied_move_pct": 6.54,
         "put_strike": 110.0,
-        "straddle": 7.15
+        "straddle": 7.2
       },
       "name": "Abbott Laboratories",
       "next": {
@@ -794,7 +794,7 @@
           "ts": "2026-01-22T12:00:00Z"
         }
       ],
-      "price": 110.87,
+      "price": 110.11,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -1017,7 +1017,7 @@
         }
       ],
       "fundamental_score": 55.8,
-      "fwd_pe": 14.68,
+      "fwd_pe": 14.95,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -1047,11 +1047,11 @@
       ],
       "implied_move": {
         "call_strike": 230.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 16.64,
+        "implied_move_pct": 16.51,
         "put_strike": 230.0,
-        "straddle": 38.25
+        "straddle": 38.65
       },
       "name": "Accenture plc",
       "next": {
@@ -1091,7 +1091,7 @@
           "ts": "2026-03-19T10:00:00Z"
         }
       ],
-      "price": 229.84,
+      "price": 234.06,
       "quarterly_revenue": [
         {
           "period": "2026-08-31",
@@ -1322,7 +1322,7 @@
         }
       ],
       "fundamental_score": 79.5,
-      "fwd_pe": 6.54,
+      "fwd_pe": 6.58,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -1352,11 +1352,11 @@
       ],
       "implied_move": {
         "call_strike": 200.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 16.18,
+        "implied_move_pct": 16.1,
         "put_strike": 200.0,
-        "straddle": 32.6
+        "straddle": 32.65
       },
       "name": "Adobe Inc.",
       "next": {
@@ -1396,7 +1396,7 @@
           "ts": "2026-03-12T20:00:00Z"
         }
       ],
-      "price": 201.48,
+      "price": 202.75,
       "quarterly_revenue": [
         {
           "period": "2026-08-31",
@@ -1619,7 +1619,7 @@
         }
       ],
       "fundamental_score": 86.4,
-      "fwd_pe": 15.15,
+      "fwd_pe": 15.28,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -1649,11 +1649,11 @@
       ],
       "implied_move": {
         "call_strike": 220.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 15.87,
+        "implied_move_pct": 15.69,
         "put_strike": 220.0,
-        "straddle": 34.3
+        "straddle": 34.2
       },
       "name": "Autodesk, Inc.",
       "next": {
@@ -1693,7 +1693,7 @@
           "ts": "2026-02-26T21:00:00Z"
         }
       ],
-      "price": 216.09,
+      "price": 218.01,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -1829,9 +1829,9 @@
       ],
       "eps_estimate": [
         {
-          "avg": 2.04344,
+          "avg": 2.04103,
           "currency": "USD",
-          "growth": 0.042600002,
+          "growth": 0.041300002,
           "high": 2.37,
           "low": 1.84384,
           "methodology": "normalized",
@@ -1851,9 +1851,9 @@
           "yearAgoEps": 2.11
         },
         {
-          "avg": 8.21065,
+          "avg": 8.2086,
           "currency": "USD",
-          "growth": 0.15810001,
+          "growth": 0.1578,
           "high": 8.39199,
           "low": 8.02309,
           "methodology": "normalized",
@@ -1864,31 +1864,31 @@
         {
           "avg": 8.75936,
           "currency": "USD",
-          "growth": 0.0668,
+          "growth": 0.0671,
           "high": 9.1,
           "low": 8.08,
           "methodology": "normalized",
           "numberOfAnalysts": 22,
           "period": "+1y",
-          "yearAgoEps": 8.21065
+          "yearAgoEps": 8.2086
         }
       ],
       "eps_trend": [
         {
           "30daysAgo": 2.07926,
           "60daysAgo": 2.10672,
-          "7daysAgo": 2.07347,
-          "90daysAgo": 2.10174,
+          "7daysAgo": 2.04344,
+          "90daysAgo": 2.10795,
           "currency": "USD",
-          "current": 2.04344,
+          "current": 2.04103,
           "methodology": "normalized",
           "period": "0q"
         },
         {
           "30daysAgo": 2.24837,
           "60daysAgo": 2.25635,
-          "7daysAgo": 2.24611,
-          "90daysAgo": 2.26428,
+          "7daysAgo": 2.24737,
+          "90daysAgo": 2.26455,
           "currency": "USD",
           "current": 2.24737,
           "methodology": "normalized",
@@ -1897,18 +1897,18 @@
         {
           "30daysAgo": 8.22893,
           "60daysAgo": 8.10092,
-          "7daysAgo": 8.22989,
-          "90daysAgo": 8.0418,
+          "7daysAgo": 8.21065,
+          "90daysAgo": 8.06498,
           "currency": "USD",
-          "current": 8.21065,
+          "current": 8.2086,
           "methodology": "normalized",
           "period": "0y"
         },
         {
           "30daysAgo": 8.75114,
           "60daysAgo": 8.81306,
-          "7daysAgo": 8.74906,
-          "90daysAgo": 8.77833,
+          "7daysAgo": 8.75936,
+          "90daysAgo": 8.80105,
           "currency": "USD",
           "current": 8.75936,
           "methodology": "normalized",
@@ -1916,12 +1916,12 @@
         }
       ],
       "fundamental_score": 41.2,
-      "fwd_pe": 8.81,
+      "fwd_pe": 8.77,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.042600002
+          "stockTrend": 0.041300002
         },
         {
           "indexTrend": 0.2702,
@@ -1931,12 +1931,12 @@
         {
           "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 0.15810001
+          "stockTrend": 0.1578
         },
         {
           "indexTrend": 0.1685,
           "period": "+1y",
-          "stockTrend": 0.0668
+          "stockTrend": 0.0671
         },
         {
           "indexTrend": 0.122,
@@ -1946,11 +1946,11 @@
       ],
       "implied_move": {
         "call_strike": 77.5,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 7.32,
+        "implied_move_pct": 7.19,
         "put_strike": 77.5,
-        "straddle": 5.65
+        "straddle": 5.53
       },
       "name": "American International Group, Inc.",
       "next": {
@@ -1990,7 +1990,7 @@
           "ts": "2026-02-10T21:00:00Z"
         }
       ],
-      "price": 77.2,
+      "price": 76.81,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -2090,130 +2090,11 @@
     },
     "AMAT": {
       "analyst_count": 35,
-      "earnings_history": [
-        {
-          "epsActual": 2.38,
-          "epsDifference": 0.17,
-          "epsEstimate": 2.206,
-          "methodology": "normalized",
-          "quarter": "2026-01-31",
-          "surprisePercent": 0.0789
-        },
-        {
-          "epsActual": 2.86,
-          "epsDifference": 0.17,
-          "epsEstimate": 2.68545,
-          "methodology": "normalized",
-          "quarter": "2026-04-30",
-          "surprisePercent": 0.065
-        },
-        {
-          "epsActual": 3.5,
-          "epsDifference": 0.11,
-          "epsEstimate": 3.3944,
-          "methodology": "normalized",
-          "quarter": "2026-07-31",
-          "surprisePercent": 0.0311
-        },
-        {
-          "epsActual": 4.16,
-          "epsDifference": 0.11,
-          "epsEstimate": 4.0544,
-          "methodology": "normalized",
-          "quarter": "2026-10-31",
-          "surprisePercent": 0.025999999
-        }
-      ],
-      "eps_estimate": [
-        {
-          "avg": 4.36824,
-          "currency": "USD",
-          "growth": 0.8354,
-          "high": 4.52,
-          "low": 4.24,
-          "methodology": "normalized",
-          "numberOfAnalysts": 28,
-          "period": "0q",
-          "yearAgoEps": 2.38
-        },
-        {
-          "avg": 4.64637,
-          "currency": "USD",
-          "growth": 0.6246,
-          "high": 4.89,
-          "low": 4.43,
-          "methodology": "normalized",
-          "numberOfAnalysts": 28,
-          "period": "+1q",
-          "yearAgoEps": 2.86
-        },
-        {
-          "avg": 19.3817,
-          "currency": "USD",
-          "growth": 0.5036,
-          "high": 23.93,
-          "low": 18.3,
-          "methodology": "normalized",
-          "numberOfAnalysts": 36,
-          "period": "0y",
-          "yearAgoEps": 12.89
-        },
-        {
-          "avg": 24.79535,
-          "currency": "USD",
-          "growth": 0.2793,
-          "high": 30.84,
-          "low": 20.4,
-          "methodology": "normalized",
-          "numberOfAnalysts": 30,
-          "period": "+1y",
-          "yearAgoEps": 19.3817
-        }
-      ],
-      "eps_trend": [
-        {
-          "30daysAgo": 4.36928,
-          "60daysAgo": 4.22406,
-          "7daysAgo": 4.36824,
-          "90daysAgo": 4.19781,
-          "currency": "USD",
-          "current": 4.36824,
-          "methodology": "normalized",
-          "period": "0q"
-        },
-        {
-          "30daysAgo": 4.6503,
-          "60daysAgo": 4.51731,
-          "7daysAgo": 4.64637,
-          "90daysAgo": 4.49356,
-          "currency": "USD",
-          "current": 4.64637,
-          "methodology": "normalized",
-          "period": "+1q"
-        },
-        {
-          "30daysAgo": 19.26499,
-          "60daysAgo": 18.58837,
-          "7daysAgo": 19.40226,
-          "90daysAgo": 18.52857,
-          "currency": "USD",
-          "current": 19.3817,
-          "methodology": "normalized",
-          "period": "0y"
-        },
-        {
-          "30daysAgo": 24.87681,
-          "60daysAgo": 23.87376,
-          "7daysAgo": 24.93668,
-          "90daysAgo": 23.59645,
-          "currency": "USD",
-          "current": 24.79535,
-          "methodology": "normalized",
-          "period": "+1y"
-        }
-      ],
+      "earnings_history": null,
+      "eps_estimate": null,
+      "eps_trend": null,
       "fundamental_score": 77.6,
-      "fwd_pe": 11.71,
+      "fwd_pe": 11.53,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -2243,11 +2124,11 @@
       ],
       "implied_move": {
         "call_strike": 290.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
         "implied_move_pct": 19.12,
         "put_strike": 290.0,
-        "straddle": 55.5
+        "straddle": 54.67
       },
       "name": "Applied Materials, Inc.",
       "next": {
@@ -2287,29 +2168,8 @@
           "ts": "2026-02-12T21:00:00Z"
         }
       ],
-      "price": 290.23,
-      "quarterly_revenue": [
-        {
-          "period": "2026-07-31",
-          "value": 9115000000.0
-        },
-        {
-          "period": "2026-04-30",
-          "value": 7910000000.0
-        },
-        {
-          "period": "2026-01-31",
-          "value": 7012000000.0
-        },
-        {
-          "period": "2025-10-31",
-          "value": 6800000000.0
-        },
-        {
-          "period": "2025-07-31",
-          "value": 7302000000.0
-        }
-      ],
+      "price": 285.89,
+      "quarterly_revenue": [],
       "reactions": [
         {
           "date": "2026-11-12",
@@ -2338,48 +2198,7 @@
       ],
       "recommendation_key": "strong_buy",
       "recommendation_mean": 1.45,
-      "revenue_estimate": [
-        {
-          "avg": 11121643790,
-          "currency": "USD",
-          "growth": 0.5861,
-          "high": 11470834000,
-          "low": 10671000000,
-          "numberOfAnalysts": 27,
-          "period": "0q",
-          "yearAgoRevenue": 7012000000
-        },
-        {
-          "avg": 11650964060,
-          "currency": "USD",
-          "growth": 0.4729,
-          "high": 12187347000,
-          "low": 11125000000,
-          "numberOfAnalysts": 27,
-          "period": "+1q",
-          "yearAgoRevenue": 7910000000
-        },
-        {
-          "avg": 48169594650,
-          "currency": "USD",
-          "growth": 0.3984,
-          "high": 55723000000,
-          "low": 45843820000,
-          "numberOfAnalysts": 35,
-          "period": "0y",
-          "yearAgoRevenue": 34446000000
-        },
-        {
-          "avg": 58152460990,
-          "currency": "USD",
-          "growth": 0.20719999,
-          "high": 68136000000,
-          "low": 48900000000,
-          "numberOfAnalysts": 31,
-          "period": "+1y",
-          "yearAgoRevenue": 48169594650
-        }
-      ],
+      "revenue_estimate": null,
       "target_high": 800.0,
       "target_low": 370.0,
       "target_mean": 539.69,
@@ -2510,7 +2329,7 @@
         }
       ],
       "fundamental_score": 79.9,
-      "fwd_pe": 26.8,
+      "fwd_pe": 26.3,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -2539,12 +2358,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 475.0,
-        "dte": 37,
+        "call_strike": 465.0,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 17.05,
-        "put_strike": 475.0,
-        "straddle": 80.6
+        "implied_move_pct": 17.32,
+        "put_strike": 465.0,
+        "straddle": 80.4
       },
       "name": "Advanced Micro Devices, Inc.",
       "next": {
@@ -2584,7 +2403,7 @@
           "ts": "2026-02-03T21:00:00Z"
         }
       ],
-      "price": 472.8,
+      "price": 464.26,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -2807,7 +2626,7 @@
         }
       ],
       "fundamental_score": 65.1,
-      "fwd_pe": 18.77,
+      "fwd_pe": 18.66,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -2874,7 +2693,7 @@
           "ts": "2026-02-03T21:00:00Z"
         }
       ],
-      "price": 472.61,
+      "price": 469.82,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -3097,7 +2916,7 @@
         }
       ],
       "fundamental_score": 61.6,
-      "fwd_pe": 28.23,
+      "fwd_pe": 27.93,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -3127,11 +2946,11 @@
       ],
       "implied_move": {
         "call_strike": 195.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 9.47,
+        "implied_move_pct": 9.52,
         "put_strike": 195.0,
-        "straddle": 18.7
+        "straddle": 18.6
       },
       "name": "American Tower Corporation",
       "next": {
@@ -3171,7 +2990,7 @@
           "ts": "2026-02-24T12:00:00Z"
         }
       ],
-      "price": 197.49,
+      "price": 195.43,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -3394,7 +3213,7 @@
         }
       ],
       "fundamental_score": 52.0,
-      "fwd_pe": 24.81,
+      "fwd_pe": 24.7,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -3424,11 +3243,11 @@
       ],
       "implied_move": {
         "call_strike": 270.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
         "implied_move_pct": 9.89,
         "put_strike": 270.0,
-        "straddle": 26.83
+        "straddle": 26.7
       },
       "name": "Amazon.com, Inc.",
       "next": {
@@ -3468,7 +3287,7 @@
           "ts": "2026-02-05T21:00:00Z"
         }
       ],
-      "price": 271.2,
+      "price": 269.96,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -3567,7 +3386,7 @@
       "verdict_key": "watch"
     },
     "ANET": {
-      "analyst_count": 29,
+      "analyst_count": null,
       "earnings_history": [
         {
           "epsActual": 0.82,
@@ -3602,131 +3421,33 @@
           "surprisePercent": 0.1099
         }
       ],
-      "eps_estimate": [
-        {
-          "avg": 1.28751,
-          "currency": "USD",
-          "growth": 0.5701,
-          "high": 1.37,
-          "low": 1.26,
-          "methodology": "normalized",
-          "numberOfAnalysts": 25,
-          "period": "0q",
-          "yearAgoEps": 0.82
-        },
-        {
-          "avg": 1.33959,
-          "currency": "USD",
-          "growth": 0.5398,
-          "high": 1.42,
-          "low": 1.24,
-          "methodology": "normalized",
-          "numberOfAnalysts": 21,
-          "period": "+1q",
-          "yearAgoEps": 0.87
-        },
-        {
-          "avg": 4.37637,
-          "currency": "USD",
-          "growth": 0.4686,
-          "high": 4.45,
-          "low": 4.34,
-          "methodology": "normalized",
-          "numberOfAnalysts": 29,
-          "period": "0y",
-          "yearAgoEps": 2.98
-        },
-        {
-          "avg": 6.06573,
-          "currency": "USD",
-          "growth": 0.38599998,
-          "high": 6.45,
-          "low": 5.63,
-          "methodology": "normalized",
-          "numberOfAnalysts": 30,
-          "period": "+1y",
-          "yearAgoEps": 4.37637
-        }
-      ],
-      "eps_trend": [
-        {
-          "30daysAgo": 1.28747,
-          "60daysAgo": 1.15049,
-          "7daysAgo": 1.28747,
-          "90daysAgo": 1.14792,
-          "currency": "USD",
-          "current": 1.28751,
-          "methodology": "normalized",
-          "period": "0q"
-        },
-        {
-          "30daysAgo": 1.33959,
-          "60daysAgo": 1.16183,
-          "7daysAgo": 1.33959,
-          "90daysAgo": 1.16133,
-          "currency": "USD",
-          "current": 1.33959,
-          "methodology": "normalized",
-          "period": "+1q"
-        },
-        {
-          "30daysAgo": 4.37688,
-          "60daysAgo": 4.11699,
-          "7daysAgo": 4.37695,
-          "90daysAgo": 4.11225,
-          "currency": "USD",
-          "current": 4.37637,
-          "methodology": "normalized",
-          "period": "0y"
-        },
-        {
-          "30daysAgo": 6.037,
-          "60daysAgo": 5.22238,
-          "7daysAgo": 6.03706,
-          "90daysAgo": 5.18742,
-          "currency": "USD",
-          "current": 6.06573,
-          "methodology": "normalized",
-          "period": "+1y"
-        }
-      ],
+      "eps_estimate": null,
+      "eps_trend": null,
       "fundamental_score": 96.0,
-      "fwd_pe": 38.39,
+      "fwd_pe": null,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
-          "period": "0q",
-          "stockTrend": 0.5701
+          "period": "0q"
         },
         {
           "indexTrend": 0.2702,
-          "period": "+1q",
-          "stockTrend": 0.5398
+          "period": "+1q"
         },
         {
           "indexTrend": 0.3343,
-          "period": "0y",
-          "stockTrend": 0.4686
+          "period": "0y"
         },
         {
           "indexTrend": 0.1685,
-          "period": "+1y",
-          "stockTrend": 0.38599998
+          "period": "+1y"
         },
         {
           "indexTrend": 0.122,
-          "period": "LTG",
-          "stockTrend": null
+          "period": "LTG"
         }
       ],
-      "implied_move": {
-        "call_strike": 230.0,
-        "dte": 51,
-        "expiration": "2027-02-19",
-        "implied_move_pct": 17.18,
-        "put_strike": 230.0,
-        "straddle": 40.0
-      },
+      "implied_move": null,
       "name": "Arista Networks, Inc.",
       "next": {
         "date": "2027-02-09",
@@ -3765,29 +3486,8 @@
           "ts": "2026-02-12T21:00:00Z"
         }
       ],
-      "price": 232.84,
-      "quarterly_revenue": [
-        {
-          "period": "2026-09-30",
-          "value": 3657600000.0
-        },
-        {
-          "period": "2026-06-30",
-          "value": 3035700000.0
-        },
-        {
-          "period": "2026-03-31",
-          "value": 2709000000.0
-        },
-        {
-          "period": "2025-12-31",
-          "value": 2487800000.0
-        },
-        {
-          "period": "2025-09-30",
-          "value": 2308300000.0
-        }
-      ],
+      "price": null,
+      "quarterly_revenue": [],
       "reactions": [
         {
           "date": "2026-11-03",
@@ -3814,53 +3514,12 @@
           "surprise_pct": 8.17
         }
       ],
-      "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.3,
-      "revenue_estimate": [
-        {
-          "avg": 3973358900,
-          "currency": "USD",
-          "growth": 0.5971,
-          "high": 4130708000,
-          "low": 3914000000,
-          "numberOfAnalysts": 23,
-          "period": "0q",
-          "yearAgoRevenue": 2487800000
-        },
-        {
-          "avg": 4146582480,
-          "currency": "USD",
-          "growth": 0.53069997,
-          "high": 4283700000,
-          "low": 3960000000,
-          "numberOfAnalysts": 17,
-          "period": "+1q",
-          "yearAgoRevenue": 2709000000
-        },
-        {
-          "avg": 13381935280,
-          "currency": "USD",
-          "growth": 0.4859,
-          "high": 13537000000,
-          "low": 13308372900,
-          "numberOfAnalysts": 28,
-          "period": "0y",
-          "yearAgoRevenue": 9005700000
-        },
-        {
-          "avg": 18738388680,
-          "currency": "USD",
-          "growth": 0.4003,
-          "high": 19474000000,
-          "low": 18472736840,
-          "numberOfAnalysts": 28,
-          "period": "+1y",
-          "yearAgoRevenue": 13381935280
-        }
-      ],
-      "target_high": 305.0,
-      "target_low": 201.73,
-      "target_mean": 249.65,
+      "recommendation_key": null,
+      "recommendation_mean": null,
+      "revenue_estimate": null,
+      "target_high": null,
+      "target_low": null,
+      "target_mean": null,
       "verdict_key": "quality"
     },
     "APH": {
@@ -3987,8 +3646,8 @@
           "period": "+1y"
         }
       ],
-      "fundamental_score": 82.2,
-      "fwd_pe": 20.91,
+      "fundamental_score": 82.1,
+      "fwd_pe": 20.53,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -4017,12 +3676,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 78.0,
-        "dte": 30,
+        "call_strike": 76.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 11.67,
-        "put_strike": 78.0,
-        "straddle": 9.05
+        "implied_move_pct": 11.5,
+        "put_strike": 76.0,
+        "straddle": 8.75
       },
       "name": "Amphenol Corporation",
       "next": {
@@ -4042,27 +3701,27 @@
         },
         {
           "date": "2026-07-29",
-          "eps_estimate": 0.6,
-          "eps_reported": 0.68,
+          "eps_estimate": 1.19,
+          "eps_reported": 1.35,
           "surprise_pct": 13.19,
           "ts": "2026-07-29T12:00:00Z"
         },
         {
           "date": "2026-04-29",
-          "eps_estimate": 0.47,
-          "eps_reported": 0.53,
+          "eps_estimate": 0.95,
+          "eps_reported": 1.06,
           "surprise_pct": 11.96,
           "ts": "2026-04-29T12:00:00Z"
         },
         {
           "date": "2026-01-28",
-          "eps_estimate": 0.47,
-          "eps_reported": 0.49,
+          "eps_estimate": 0.94,
+          "eps_reported": 0.97,
           "surprise_pct": 3.07,
           "ts": "2026-01-28T13:00:00Z"
         }
       ],
-      "price": 77.53,
+      "price": 76.12,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -4285,7 +3944,7 @@
         }
       ],
       "fundamental_score": 93.7,
-      "fwd_pe": 21.35,
+      "fwd_pe": 21.11,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -4314,12 +3973,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 1370.0,
-        "dte": 30,
+        "call_strike": 1350.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 11.2,
-        "put_strike": 1370.0,
-        "straddle": 153.25
+        "implied_move_pct": 11.37,
+        "put_strike": 1355.0,
+        "straddle": 153.85
       },
       "name": "ASML Holding N.V.",
       "next": {
@@ -4359,7 +4018,7 @@
           "ts": "2026-01-28T00:00:00Z"
         }
       ],
-      "price": 1368.09,
+      "price": 1352.6,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -4452,9 +4111,9 @@
           "yearAgoRevenue": 44457787610
         }
       ],
-      "target_high": 2787.15,
-      "target_low": 820.32,
-      "target_mean": 1948.79,
+      "target_high": 2771.29,
+      "target_low": 815.65,
+      "target_mean": 1937.7,
       "verdict_key": "quality"
     },
     "AVGO": {
@@ -4590,7 +4249,7 @@
         }
       ],
       "fundamental_score": 93.2,
-      "fwd_pe": 12.76,
+      "fwd_pe": 12.6,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -4620,11 +4279,11 @@
       ],
       "implied_move": {
         "call_strike": 390.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
         "implied_move_pct": 18.08,
         "put_strike": 390.0,
-        "straddle": 71.07
+        "straddle": 70.18
       },
       "name": "Broadcom Inc.",
       "next": {
@@ -4643,13 +4302,6 @@
           "ts": "2026-12-09T21:00:00Z"
         },
         {
-          "date": "2026-09-02",
-          "eps_estimate": 3.24,
-          "eps_reported": 3.32,
-          "surprise_pct": 2.53,
-          "ts": "2026-09-02T20:00:00Z"
-        },
-        {
           "date": "2026-06-03",
           "eps_estimate": 2.4,
           "eps_reported": 2.44,
@@ -4662,9 +4314,16 @@
           "eps_reported": 2.05,
           "surprise_pct": 1.32,
           "ts": "2026-03-04T21:00:00Z"
+        },
+        {
+          "date": "2025-12-11",
+          "eps_estimate": 1.87,
+          "eps_reported": 1.95,
+          "surprise_pct": 4.38,
+          "ts": "2025-12-11T21:00:00Z"
         }
       ],
-      "price": 393.2,
+      "price": 388.13,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -4695,12 +4354,6 @@
           "surprise_pct": 2.14
         },
         {
-          "date": "2026-09-02",
-          "day1_pct": -0.66,
-          "day5_pct": -2.39,
-          "surprise_pct": 2.53
-        },
-        {
           "date": "2026-06-03",
           "day1_pct": -0.49,
           "day5_pct": -22.73,
@@ -4711,6 +4364,12 @@
           "day1_pct": 1.18,
           "day5_pct": 8.84,
           "surprise_pct": 1.32
+        },
+        {
+          "date": "2025-12-11",
+          "day1_pct": -1.6,
+          "day5_pct": -20.12,
+          "surprise_pct": 4.38
         }
       ],
       "recommendation_key": "strong_buy",
@@ -4887,7 +4546,7 @@
         }
       ],
       "fundamental_score": 44.9,
-      "fwd_pe": 46.62,
+      "fwd_pe": 45.28,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -4916,12 +4575,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 430.0,
-        "dte": 79,
+        "call_strike": 420.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 24.48,
-        "put_strike": 430.0,
-        "straddle": 106.1
+        "implied_move_pct": 24.1,
+        "put_strike": 420.0,
+        "straddle": 101.45
       },
       "name": "Axon Enterprise, Inc.",
       "next": {
@@ -4961,7 +4620,7 @@
           "ts": "2026-02-24T21:00:00Z"
         }
       ],
-      "price": 433.49,
+      "price": 421.01,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -5097,20 +4756,20 @@
       ],
       "eps_estimate": [
         {
-          "avg": 4.29165,
+          "avg": 4.29557,
           "currency": "USD",
-          "growth": 0.2158,
+          "growth": 0.2169,
           "high": 4.44,
-          "low": 4.16834,
+          "low": 4.18,
           "methodology": "gaap",
           "numberOfAnalysts": 19,
           "period": "0q",
           "yearAgoEps": 3.53
         },
         {
-          "avg": 4.76645,
+          "avg": 4.76432,
           "currency": "USD",
-          "growth": 0.1137,
+          "growth": 0.113199994,
           "high": 5.1,
           "low": 4.48,
           "methodology": "gaap",
@@ -5119,9 +4778,9 @@
           "yearAgoEps": 4.28
         },
         {
-          "avg": 18.39794,
+          "avg": 18.40011,
           "currency": "USD",
-          "growth": 0.19620001,
+          "growth": 0.19639999,
           "high": 18.66,
           "low": 17.729,
           "methodology": "gaap",
@@ -5132,51 +4791,51 @@
         {
           "avg": 20.16214,
           "currency": "USD",
-          "growth": 0.0959,
+          "growth": 0.0958,
           "high": 20.75,
           "low": 19.3,
           "methodology": "gaap",
           "numberOfAnalysts": 25,
           "period": "+1y",
-          "yearAgoEps": 18.39794
+          "yearAgoEps": 18.40011
         }
       ],
       "eps_trend": [
         {
           "30daysAgo": 4.28993,
-          "60daysAgo": 4.29914,
-          "7daysAgo": 4.29007,
-          "90daysAgo": 4.28506,
+          "60daysAgo": 4.29011,
+          "7daysAgo": 4.29165,
+          "90daysAgo": 4.28595,
           "currency": "USD",
-          "current": 4.29165,
+          "current": 4.29557,
           "methodology": "gaap",
           "period": "0q"
         },
         {
           "30daysAgo": 4.74431,
-          "60daysAgo": 4.70662,
-          "7daysAgo": 4.74503,
-          "90daysAgo": 4.73763,
+          "60daysAgo": 4.76464,
+          "7daysAgo": 4.76645,
+          "90daysAgo": 4.73596,
           "currency": "USD",
-          "current": 4.76645,
+          "current": 4.76432,
           "methodology": "gaap",
           "period": "+1q"
         },
         {
-          "30daysAgo": 18.39107,
-          "60daysAgo": 17.64056,
-          "7daysAgo": 18.3962,
-          "90daysAgo": 17.68032,
+          "30daysAgo": 18.36018,
+          "60daysAgo": 18.37299,
+          "7daysAgo": 18.39794,
+          "90daysAgo": 17.68011,
           "currency": "USD",
-          "current": 18.39794,
+          "current": 18.40011,
           "methodology": "gaap",
           "period": "0y"
         },
         {
-          "30daysAgo": 20.16747,
-          "60daysAgo": 20.12594,
-          "7daysAgo": 20.15614,
-          "90daysAgo": 20.14886,
+          "30daysAgo": 20.17559,
+          "60daysAgo": 20.16805,
+          "7daysAgo": 20.16214,
+          "90daysAgo": 20.14671,
           "currency": "USD",
           "current": 20.16214,
           "methodology": "gaap",
@@ -5184,7 +4843,7 @@
         }
       ],
       "fundamental_score": 70.5,
-      "fwd_pe": 14.93,
+      "fwd_pe": 14.8,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -5214,16 +4873,16 @@
       ],
       "implied_move": {
         "call_strike": 300.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.88,
+        "implied_move_pct": 6.9,
         "put_strike": 300.0,
-        "straddle": 20.75
+        "straddle": 20.62
       },
       "name": "American Express Company",
       "next": {
         "date": "2027-01-29",
-        "eps_estimate": 4.29,
+        "eps_estimate": 4.3,
         "eps_reported": null,
         "surprise_pct": null,
         "ts": "2027-01-29T13:00:00Z"
@@ -5258,7 +4917,7 @@
           "ts": "2026-01-30T12:00:00Z"
         }
       ],
-      "price": 301.74,
+      "price": 299.02,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -5311,7 +4970,7 @@
       "recommendation_mean": 2.14,
       "revenue_estimate": [
         {
-          "avg": 20817691690,
+          "avg": 20818180810,
           "currency": "USD",
           "growth": 0.0968,
           "high": 21051800000,
@@ -5321,9 +4980,9 @@
           "yearAgoRevenue": 18980000000
         },
         {
-          "avg": 20587199950,
+          "avg": 20582718090,
           "currency": "USD",
-          "growth": 0.0889,
+          "growth": 0.088599995,
           "high": 20798000000,
           "low": 20269000000,
           "numberOfAnalysts": 10,
@@ -5331,7 +4990,7 @@
           "yearAgoRevenue": 18907000000
         },
         {
-          "avg": 79386483760,
+          "avg": 79386866550,
           "currency": "USD",
           "growth": 0.0991,
           "high": 79718374690,
@@ -5341,19 +5000,19 @@
           "yearAgoRevenue": 72229000000
         },
         {
-          "avg": 86573493140,
+          "avg": 86561944360,
           "currency": "USD",
-          "growth": 0.090500005,
+          "growth": 0.0904,
           "high": 87526100000,
           "low": 85270000000,
           "numberOfAnalysts": 23,
           "period": "+1y",
-          "yearAgoRevenue": 79386483760
+          "yearAgoRevenue": 79386866550
         }
       ],
       "target_high": 425.0,
       "target_low": 329.0,
-      "target_mean": 364.29,
+      "target_mean": 364.5,
       "verdict_key": "buy_value"
     },
     "AZO": {
@@ -5473,7 +5132,7 @@
         }
       ],
       "fundamental_score": 49.5,
-      "fwd_pe": 16.2,
+      "fwd_pe": 16.01,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -5502,12 +5161,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 3050.0,
-        "dte": 79,
+        "call_strike": 3020.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 11.56,
-        "put_strike": 3060.0,
-        "straddle": 353.35
+        "implied_move_pct": 11.58,
+        "put_strike": 3020.0,
+        "straddle": 349.6
       },
       "name": "AutoZone, Inc.",
       "next": {
@@ -5541,13 +5200,13 @@
         },
         {
           "date": "2026-03-03",
-          "eps_estimate": 27.29,
+          "eps_estimate": 27.41,
           "eps_reported": 27.63,
-          "surprise_pct": 1.24,
+          "surprise_pct": 0.81,
           "ts": "2026-03-03T11:00:00Z"
         }
       ],
-      "price": 3056.22,
+      "price": 3019.86,
       "quarterly_revenue": [
         {
           "period": "2026-08-31",
@@ -5593,7 +5252,7 @@
           "date": "2026-03-03",
           "day1_pct": -6.32,
           "day5_pct": -4.03,
-          "surprise_pct": 1.24
+          "surprise_pct": 0.81
         }
       ],
       "recommendation_key": "buy",
@@ -5770,7 +5429,7 @@
         }
       ],
       "fundamental_score": 25.7,
-      "fwd_pe": 77.72,
+      "fwd_pe": 76.77,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -5800,11 +5459,11 @@
       ],
       "implied_move": {
         "call_strike": 160.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 9.54,
+        "implied_move_pct": 9.6,
         "put_strike": 160.0,
-        "straddle": 15.35
+        "straddle": 15.25
       },
       "name": "The Boeing Company",
       "next": {
@@ -5844,7 +5503,7 @@
           "ts": "2026-01-27T12:00:00Z"
         }
       ],
-      "price": 160.86,
+      "price": 158.88,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -6067,27 +5726,27 @@
         }
       ],
       "fundamental_score": 44.3,
-      "fwd_pe": 9.07,
+      "fwd_pe": 9.01,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.1279
+          "stockTrend": 0.1237
         },
         {
           "indexTrend": 0.2702,
           "period": "+1q",
-          "stockTrend": 0.0833
+          "stockTrend": 0.0829
         },
         {
           "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 0.17930001
+          "stockTrend": 0.17870001
         },
         {
           "indexTrend": 0.1685,
           "period": "+1y",
-          "stockTrend": 0.1464
+          "stockTrend": 0.1471
         },
         {
           "indexTrend": 0.122,
@@ -6097,11 +5756,11 @@
       ],
       "implied_move": {
         "call_strike": 46.5,
-        "dte": 16,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 5.99,
+        "implied_move_pct": 5.93,
         "put_strike": 46.5,
-        "straddle": 2.8
+        "straddle": 2.75
       },
       "name": "Bank of America Corporation",
       "next": {
@@ -6135,13 +5794,13 @@
         },
         {
           "date": "2026-01-14",
-          "eps_estimate": 0.95,
+          "eps_estimate": 0.96,
           "eps_reported": 0.98,
-          "surprise_pct": 2.69,
+          "surprise_pct": 2.23,
           "ts": "2026-01-14T11:00:00Z"
         }
       ],
-      "price": 46.72,
+      "price": 46.43,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -6187,7 +5846,7 @@
           "date": "2026-01-14",
           "day1_pct": -3.78,
           "day5_pct": -3.83,
-          "surprise_pct": 2.69
+          "surprise_pct": 2.23
         }
       ],
       "recommendation_key": "buy",
@@ -6236,7 +5895,7 @@
       ],
       "target_high": 71.0,
       "target_low": 54.0,
-      "target_mean": 61.2,
+      "target_mean": 61.07,
       "verdict_key": "value_trap"
     },
     "BKNG": {
@@ -6277,9 +5936,9 @@
       ],
       "eps_estimate": [
         {
-          "avg": 2.1197,
+          "avg": 2.12014,
           "currency": "USD",
-          "growth": 0.0859,
+          "growth": 0.0861,
           "high": 2.38,
           "low": 1.92,
           "methodology": "normalized",
@@ -6288,9 +5947,9 @@
           "yearAgoEps": 1.952
         },
         {
-          "avg": 1.33361,
+          "avg": 1.33674,
           "currency": "USD",
-          "growth": 0.1698,
+          "growth": 0.1726,
           "high": 1.4,
           "low": 1.26,
           "methodology": "normalized",
@@ -6299,9 +5958,9 @@
           "yearAgoEps": 1.14
         },
         {
-          "avg": 10.41541,
+          "avg": 10.41576,
           "currency": "USD",
-          "growth": 0.1417,
+          "growth": 0.1418,
           "high": 10.8,
           "low": 10.04,
           "methodology": "normalized",
@@ -6310,81 +5969,81 @@
           "yearAgoEps": 9.1224
         },
         {
-          "avg": 12.2317,
+          "avg": 12.23537,
           "currency": "USD",
-          "growth": 0.1744,
+          "growth": 0.17469999,
           "high": 13.40007,
           "low": 11.33,
           "methodology": "normalized",
           "numberOfAnalysts": 30,
           "period": "+1y",
-          "yearAgoEps": 10.41541
+          "yearAgoEps": 10.41576
         }
       ],
       "eps_trend": [
         {
           "30daysAgo": 2.12241,
-          "60daysAgo": 2.30467,
-          "7daysAgo": 2.12144,
-          "90daysAgo": 2.30958,
+          "60daysAgo": 2.3039,
+          "7daysAgo": 2.1197,
+          "90daysAgo": 2.30881,
           "currency": "USD",
-          "current": 2.1197,
+          "current": 2.12014,
           "methodology": "normalized",
           "period": "0q"
         },
         {
           "30daysAgo": 1.33111,
           "60daysAgo": 1.38176,
-          "7daysAgo": 1.33987,
-          "90daysAgo": 1.39791,
+          "7daysAgo": 1.33361,
+          "90daysAgo": 1.38806,
           "currency": "USD",
-          "current": 1.33361,
+          "current": 1.33674,
           "methodology": "normalized",
           "period": "+1q"
         },
         {
           "30daysAgo": 10.41507,
-          "60daysAgo": 10.45477,
-          "7daysAgo": 10.41645,
+          "60daysAgo": 10.45977,
+          "7daysAgo": 10.41541,
           "90daysAgo": 10.44592,
           "currency": "USD",
-          "current": 10.41541,
+          "current": 10.41576,
           "methodology": "normalized",
           "period": "0y"
         },
         {
           "30daysAgo": 12.23486,
-          "60daysAgo": 12.3712,
-          "7daysAgo": 12.2517,
-          "90daysAgo": 12.37468,
+          "60daysAgo": 12.37401,
+          "7daysAgo": 12.2317,
+          "90daysAgo": 12.36711,
           "currency": "USD",
-          "current": 12.2317,
+          "current": 12.23537,
           "methodology": "normalized",
           "period": "+1y"
         }
       ],
       "fundamental_score": 79.1,
-      "fwd_pe": 11.99,
+      "fwd_pe": 11.95,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.0859
+          "stockTrend": 0.0861
         },
         {
           "indexTrend": 0.2702,
           "period": "+1q",
-          "stockTrend": 0.1698
+          "stockTrend": 0.1726
         },
         {
           "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 0.1417
+          "stockTrend": 0.1418
         },
         {
           "indexTrend": 0.1685,
           "period": "+1y",
-          "stockTrend": 0.1744
+          "stockTrend": 0.17469999
         },
         {
           "indexTrend": 0.122,
@@ -6393,12 +6052,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 148.0,
-        "dte": 79,
+        "call_strike": 145.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 15.23,
-        "put_strike": 148.0,
-        "straddle": 22.35
+        "implied_move_pct": 14.19,
+        "put_strike": 145.0,
+        "straddle": 20.75
       },
       "name": "Booking Holdings Inc.",
       "next": {
@@ -6438,7 +6097,7 @@
           "ts": "2026-02-18T21:00:00Z"
         }
       ],
-      "price": 146.73,
+      "price": 146.21,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -6491,9 +6150,9 @@
       "recommendation_mean": 1.54,
       "revenue_estimate": [
         {
-          "avg": 6488400190,
+          "avg": 6486320190,
           "currency": "USD",
-          "growth": 0.022,
+          "growth": 0.0216,
           "high": 6900000000,
           "low": 6377000000,
           "numberOfAnalysts": 30,
@@ -6501,9 +6160,9 @@
           "yearAgoRevenue": 6349000000
         },
         {
-          "avg": 5818697070,
+          "avg": 5815492070,
           "currency": "USD",
-          "growth": 0.051799998,
+          "growth": 0.0512,
           "high": 6059592000,
           "low": 5565600000,
           "numberOfAnalysts": 20,
@@ -6511,9 +6170,9 @@
           "yearAgoRevenue": 5532000000
         },
         {
-          "avg": 28448660410,
+          "avg": 28446260410,
           "currency": "USD",
-          "growth": 0.056900002,
+          "growth": 0.056799997,
           "high": 29393000000,
           "low": 28193200000,
           "numberOfAnalysts": 26,
@@ -6521,19 +6180,19 @@
           "yearAgoRevenue": 26917000000
         },
         {
-          "avg": 31472984190,
+          "avg": 31466995610,
           "currency": "USD",
-          "growth": 0.106300004,
+          "growth": 0.1062,
           "high": 32878967129,
           "low": 30332000000,
           "numberOfAnalysts": 35,
           "period": "+1y",
-          "yearAgoRevenue": 28448660410
+          "yearAgoRevenue": 28446260410
         }
       ],
       "target_high": 267.0,
       "target_low": 150.0,
-      "target_mean": 213.43,
+      "target_mean": 212.57,
       "verdict_key": "buy_value"
     },
     "BLK": {
@@ -6660,8 +6319,8 @@
           "period": "+1y"
         }
       ],
-      "fundamental_score": 58.1,
-      "fwd_pe": 17.45,
+      "fundamental_score": 58.2,
+      "fwd_pe": 17.19,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -6690,12 +6349,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 1120.0,
-        "dte": 16,
+        "call_strike": 1105.0,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 5.9,
-        "put_strike": 1120.0,
-        "straddle": 66.15
+        "implied_move_pct": 5.97,
+        "put_strike": 1105.0,
+        "straddle": 66.0
       },
       "name": "BlackRock, Inc.",
       "next": {
@@ -6735,7 +6394,7 @@
           "ts": "2026-01-15T11:00:00Z"
         }
       ],
-      "price": 1121.2,
+      "price": 1104.78,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -6958,7 +6617,7 @@
         }
       ],
       "fundamental_score": 56.0,
-      "fwd_pe": 8.39,
+      "fwd_pe": 8.28,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -6987,12 +6646,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 56.0,
-        "dte": 37,
+        "call_strike": 55.0,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 9.86,
+        "implied_move_pct": 11.1,
         "put_strike": 58.0,
-        "straddle": 5.53
+        "straddle": 6.13
       },
       "name": "Bristol-Myers Squibb Company",
       "next": {
@@ -7032,7 +6691,7 @@
           "ts": "2026-02-05T12:00:00Z"
         }
       ],
-      "price": 56.05,
+      "price": 55.29,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -7255,7 +6914,7 @@
         }
       ],
       "fundamental_score": 44.3,
-      "fwd_pe": 25.93,
+      "fwd_pe": 25.71,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -7284,12 +6943,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 590.0,
-        "dte": 79,
+        "call_strike": 585.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 6.8,
-        "put_strike": 590.0,
-        "straddle": 40.22
+        "implied_move_pct": 6.85,
+        "put_strike": 585.0,
+        "straddle": 40.2
       },
       "name": "Berkshire Hathaway Inc.",
       "next": {
@@ -7329,7 +6988,7 @@
           "ts": "2026-02-28T13:00:00Z"
         }
       ],
-      "price": 591.55,
+      "price": 586.61,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -7552,7 +7211,7 @@
         }
       ],
       "fundamental_score": 49.8,
-      "fwd_pe": 8.42,
+      "fwd_pe": 8.35,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -7581,12 +7240,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 111.0,
-        "dte": 16,
+        "call_strike": 110.0,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 6.01,
-        "put_strike": 111.0,
-        "straddle": 6.65
+        "implied_move_pct": 6.04,
+        "put_strike": 110.0,
+        "straddle": 6.62
       },
       "name": "Citigroup Inc.",
       "next": {
@@ -7626,7 +7285,7 @@
           "ts": "2026-01-14T13:00:00Z"
         }
       ],
-      "price": 110.62,
+      "price": 109.64,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -7849,7 +7508,7 @@
         }
       ],
       "fundamental_score": 57.4,
-      "fwd_pe": 17.81,
+      "fwd_pe": 17.62,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -7879,11 +7538,11 @@
       ],
       "implied_move": {
         "call_strike": 575.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 11.57,
-        "put_strike": 580.0,
-        "straddle": 66.3
+        "implied_move_pct": 10.42,
+        "put_strike": 565.0,
+        "straddle": 59.12
       },
       "name": "Caterpillar Inc.",
       "next": {
@@ -7923,7 +7582,7 @@
           "ts": "2026-01-29T11:00:00Z"
         }
       ],
-      "price": 573.27,
+      "price": 567.22,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -8146,7 +7805,7 @@
         }
       ],
       "fundamental_score": 76.3,
-      "fwd_pe": 27.56,
+      "fwd_pe": 27.17,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -8176,11 +7835,11 @@
       ],
       "implied_move": {
         "call_strike": 270.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 14.21,
+        "implied_move_pct": 14.28,
         "put_strike": 270.0,
-        "straddle": 38.6
+        "straddle": 38.25
       },
       "name": "Cadence Design Systems, Inc.",
       "next": {
@@ -8220,7 +7879,7 @@
           "ts": "2026-02-17T21:00:00Z"
         }
       ],
-      "price": 271.73,
+      "price": 267.85,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -8443,7 +8102,7 @@
         }
       ],
       "fundamental_score": 38.0,
-      "fwd_pe": 3.96,
+      "fwd_pe": 3.88,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -8472,12 +8131,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 180.0,
-        "dte": 30,
+        "call_strike": 177.5,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 15.85,
-        "put_strike": 180.0,
-        "straddle": 28.75
+        "implied_move_pct": 15.6,
+        "put_strike": 177.5,
+        "straddle": 27.6
       },
       "name": "Charter Communications, Inc.",
       "next": {
@@ -8517,7 +8176,7 @@
           "ts": "2026-01-30T12:00:00Z"
         }
       ],
-      "price": 181.41,
+      "price": 176.97,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -8740,7 +8399,7 @@
         }
       ],
       "fundamental_score": 57.6,
-      "fwd_pe": 23.12,
+      "fwd_pe": 22.97,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -8770,11 +8429,11 @@
       ],
       "implied_move": {
         "call_strike": 93.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 7.38,
-        "put_strike": 95.0,
-        "straddle": 6.97
+        "implied_move_pct": 5.83,
+        "put_strike": 93.0,
+        "straddle": 5.47
       },
       "name": "Colgate-Palmolive Company",
       "next": {
@@ -8814,7 +8473,7 @@
           "ts": "2026-01-30T11:00:00Z"
         }
       ],
-      "price": 94.5,
+      "price": 93.89,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -9037,7 +8696,7 @@
         }
       ],
       "fundamental_score": 53.1,
-      "fwd_pe": 7.74,
+      "fwd_pe": 7.72,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -9067,11 +8726,11 @@
       ],
       "implied_move": {
         "call_strike": 27.5,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 8.48,
+        "implied_move_pct": 8.67,
         "put_strike": 27.5,
-        "straddle": 2.32
+        "straddle": 2.37
       },
       "name": "Comcast Corporation",
       "next": {
@@ -9111,7 +8770,7 @@
           "ts": "2026-01-29T12:00:00Z"
         }
       ],
-      "price": 27.36,
+      "price": 27.28,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -9334,7 +8993,7 @@
         }
       ],
       "fundamental_score": 47.6,
-      "fwd_pe": 7.02,
+      "fwd_pe": 7.0,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -9364,11 +9023,11 @@
       ],
       "implied_move": {
         "call_strike": 165.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 8.13,
+        "implied_move_pct": 8.25,
         "put_strike": 165.0,
-        "straddle": 13.6
+        "straddle": 13.75
       },
       "name": "Capital One Financial Corporation",
       "next": {
@@ -9408,7 +9067,7 @@
           "ts": "2026-01-22T21:00:00Z"
         }
       ],
-      "price": 167.29,
+      "price": 166.62,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -9555,13 +9214,13 @@
           "yearAgoEps": 1.02
         },
         {
-          "avg": 3.03816,
+          "avg": 3.05125,
           "currency": "USD",
-          "growth": 0.6075,
+          "growth": 0.61439997,
           "high": 4.1,
           "low": 1.99,
           "methodology": "normalized",
-          "numberOfAnalysts": 19,
+          "numberOfAnalysts": 20,
           "period": "+1q",
           "yearAgoEps": 1.89
         },
@@ -9605,7 +9264,7 @@
           "7daysAgo": 3.08594,
           "90daysAgo": 2.42294,
           "currency": "USD",
-          "current": 3.03816,
+          "current": 3.05125,
           "methodology": "normalized",
           "period": "+1q"
         },
@@ -9631,7 +9290,7 @@
         }
       ],
       "fundamental_score": 53.9,
-      "fwd_pe": 12.53,
+      "fwd_pe": 12.56,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -9641,7 +9300,7 @@
         {
           "indexTrend": 0.2702,
           "period": "+1q",
-          "stockTrend": 0.6075
+          "stockTrend": 0.61439997
         },
         {
           "indexTrend": 0.3343,
@@ -9661,11 +9320,11 @@
       ],
       "implied_move": {
         "call_strike": 142.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 5.52,
+        "implied_move_pct": 5.63,
         "put_strike": 135.0,
-        "straddle": 7.65
+        "straddle": 7.83
       },
       "name": "ConocoPhillips",
       "next": {
@@ -9705,7 +9364,7 @@
           "ts": "2026-02-05T12:00:00Z"
         }
       ],
-      "price": 138.68,
+      "price": 139.04,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -9928,7 +9587,7 @@
         }
       ],
       "fundamental_score": 58.0,
-      "fwd_pe": 41.96,
+      "fwd_pe": 41.91,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -9958,11 +9617,11 @@
       ],
       "implied_move": {
         "call_strike": 1050.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 8.34,
+        "implied_move_pct": 8.39,
         "put_strike": 1050.0,
-        "straddle": 87.75
+        "straddle": 88.17
       },
       "name": "Costco Wholesale Corporation",
       "next": {
@@ -9989,20 +9648,20 @@
         },
         {
           "date": "2026-05-28",
-          "eps_estimate": 4.92,
+          "eps_estimate": 4.97,
           "eps_reported": 4.93,
-          "surprise_pct": 0.14,
+          "surprise_pct": -0.85,
           "ts": "2026-05-28T20:00:00Z"
         },
         {
           "date": "2026-03-05",
-          "eps_estimate": 4.54,
+          "eps_estimate": 4.55,
           "eps_reported": 4.58,
-          "surprise_pct": 0.78,
+          "surprise_pct": 0.71,
           "ts": "2026-03-05T21:00:00Z"
         }
       ],
-      "price": 1051.66,
+      "price": 1050.55,
       "quarterly_revenue": [
         {
           "period": "2026-08-31",
@@ -10042,13 +9701,13 @@
           "date": "2026-05-28",
           "day1_pct": -0.85,
           "day5_pct": -3.12,
-          "surprise_pct": 0.14
+          "surprise_pct": -0.85
         },
         {
           "date": "2026-03-05",
           "day1_pct": -2.4,
           "day5_pct": -0.34,
-          "surprise_pct": 0.78
+          "surprise_pct": 0.71
         }
       ],
       "recommendation_key": "buy",
@@ -10225,7 +9884,7 @@
         }
       ],
       "fundamental_score": 51.5,
-      "fwd_pe": 19.23,
+      "fwd_pe": 19.29,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -10255,11 +9914,11 @@
       ],
       "implied_move": {
         "call_strike": 35.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 10.36,
+        "implied_move_pct": 10.55,
         "put_strike": 35.0,
-        "straddle": 3.5
+        "straddle": 3.57
       },
       "name": "Copart, Inc.",
       "next": {
@@ -10299,7 +9958,7 @@
           "ts": "2026-02-19T21:00:00Z"
         }
       ],
-      "price": 33.77,
+      "price": 33.88,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -10522,7 +10181,7 @@
         }
       ],
       "fundamental_score": 77.0,
-      "fwd_pe": 9.51,
+      "fwd_pe": 9.5,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -10552,11 +10211,11 @@
       ],
       "implied_move": {
         "call_strike": 155.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 17.97,
+        "implied_move_pct": 18.26,
         "put_strike": 155.0,
-        "straddle": 27.52
+        "straddle": 27.92
       },
       "name": "Salesforce, Inc.",
       "next": {
@@ -10596,7 +10255,7 @@
           "ts": "2026-02-25T21:00:00Z"
         }
       ],
-      "price": 153.19,
+      "price": 152.91,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -10819,7 +10478,7 @@
         }
       ],
       "fundamental_score": 71.6,
-      "fwd_pe": 164.01,
+      "fwd_pe": 162.98,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -10848,12 +10507,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 272.5,
-        "dte": 79,
+        "call_strike": 270.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 23.57,
-        "put_strike": 272.5,
-        "straddle": 64.15
+        "implied_move_pct": 24.01,
+        "put_strike": 270.0,
+        "straddle": 64.95
       },
       "name": "CrowdStrike Holdings, Inc.",
       "next": {
@@ -10893,7 +10552,7 @@
           "ts": "2026-03-03T21:00:00Z"
         }
       ],
-      "price": 272.2,
+      "price": 270.49,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -11116,7 +10775,7 @@
         }
       ],
       "fundamental_score": 68.5,
-      "fwd_pe": 22.63,
+      "fwd_pe": 22.23,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -11146,11 +10805,11 @@
       ],
       "implied_move": {
         "call_strike": 135.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 13.68,
+        "implied_move_pct": 13.57,
         "put_strike": 135.0,
-        "straddle": 18.73
+        "straddle": 18.25
       },
       "name": "Cisco Systems, Inc.",
       "next": {
@@ -11190,7 +10849,7 @@
           "ts": "2026-02-11T21:00:00Z"
         }
       ],
-      "price": 136.89,
+      "price": 134.5,
       "quarterly_revenue": [
         {
           "period": "2026-10-31",
@@ -11412,8 +11071,8 @@
           "period": "+1y"
         }
       ],
-      "fundamental_score": 68.5,
-      "fwd_pe": 36.63,
+      "fundamental_score": 68.4,
+      "fwd_pe": 36.09,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -11476,11 +11135,11 @@
           "date": "2026-03-25",
           "eps_estimate": 1.24,
           "eps_reported": 1.24,
-          "surprise_pct": 0.4,
+          "surprise_pct": 0.06,
           "ts": "2026-03-25T12:00:00Z"
         }
       ],
-      "price": 229.06,
+      "price": 225.72,
       "quarterly_revenue": [
         {
           "period": "2026-08-31",
@@ -11526,7 +11185,7 @@
           "date": "2026-03-25",
           "day1_pct": -0.72,
           "day5_pct": -3.42,
-          "surprise_pct": 0.4
+          "surprise_pct": 0.06
         }
       ],
       "recommendation_key": "buy",
@@ -11703,7 +11362,7 @@
         }
       ],
       "fundamental_score": 32.1,
-      "fwd_pe": 9.13,
+      "fwd_pe": 9.09,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -11733,11 +11392,11 @@
       ],
       "implied_move": {
         "call_strike": 80.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 10.73,
+        "implied_move_pct": 10.88,
         "put_strike": 80.0,
-        "straddle": 8.55
+        "straddle": 8.62
       },
       "name": "CVS Health Corporation",
       "next": {
@@ -11777,7 +11436,7 @@
           "ts": "2026-02-10T11:00:00Z"
         }
       ],
-      "price": 79.67,
+      "price": 79.31,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -12000,7 +11659,7 @@
         }
       ],
       "fundamental_score": 52.7,
-      "fwd_pe": 13.12,
+      "fwd_pe": 13.22,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -12030,11 +11689,11 @@
       ],
       "implied_move": {
         "call_strike": 215.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.13,
+        "implied_move_pct": 6.12,
         "put_strike": 215.0,
-        "straddle": 13.07
+        "straddle": 13.15
       },
       "name": "Chevron Corporation",
       "next": {
@@ -12074,7 +11733,7 @@
           "ts": "2026-01-30T11:00:00Z"
         }
       ],
-      "price": 213.29,
+      "price": 214.88,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -12297,7 +11956,7 @@
         }
       ],
       "fundamental_score": 80.3,
-      "fwd_pe": 63.06,
+      "fwd_pe": 62.92,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -12327,11 +11986,11 @@
       ],
       "implied_move": {
         "call_strike": 200.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 21.36,
+        "implied_move_pct": 21.15,
         "put_strike": 200.0,
-        "straddle": 43.08
+        "straddle": 42.55
       },
       "name": "Datadog, Inc.",
       "next": {
@@ -12371,7 +12030,7 @@
           "ts": "2026-02-10T12:00:00Z"
         }
       ],
-      "price": 201.68,
+      "price": 201.22,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -12594,7 +12253,7 @@
         }
       ],
       "fundamental_score": 28.0,
-      "fwd_pe": 23.86,
+      "fwd_pe": 23.37,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -12623,12 +12282,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 630.0,
-        "dte": 51,
+        "call_strike": 620.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 9.89,
-        "put_strike": 630.0,
-        "straddle": 62.15
+        "implied_move_pct": 10.19,
+        "put_strike": 620.0,
+        "straddle": 62.7
       },
       "name": "Deere & Company",
       "next": {
@@ -12655,9 +12314,9 @@
         },
         {
           "date": "2026-05-21",
-          "eps_estimate": 5.74,
+          "eps_estimate": 5.7,
           "eps_reported": 6.55,
-          "surprise_pct": 14.07,
+          "surprise_pct": 15.01,
           "ts": "2026-05-21T10:00:00Z"
         },
         {
@@ -12668,7 +12327,7 @@
           "ts": "2026-02-19T11:00:00Z"
         }
       ],
-      "price": 628.55,
+      "price": 615.6,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -12708,7 +12367,7 @@
           "date": "2026-05-21",
           "day1_pct": -5.19,
           "day5_pct": -3.26,
-          "surprise_pct": 14.07
+          "surprise_pct": 15.01
         },
         {
           "date": "2026-02-19",
@@ -12891,7 +12550,7 @@
         }
       ],
       "fundamental_score": 52.7,
-      "fwd_pe": 25.39,
+      "fwd_pe": 25.29,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -12921,11 +12580,11 @@
       ],
       "implied_move": {
         "call_strike": 235.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.16,
+        "implied_move_pct": 5.9,
         "put_strike": 220.0,
-        "straddle": 14.57
+        "straddle": 13.9
       },
       "name": "Danaher Corporation",
       "next": {
@@ -12965,7 +12624,7 @@
           "ts": "2026-01-28T11:00:00Z"
         }
       ],
-      "price": 236.42,
+      "price": 235.65,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -13064,7 +12723,7 @@
       "verdict_key": "watch"
     },
     "DIS": {
-      "analyst_count": 32,
+      "analyst_count": 33,
       "earnings_history": [
         {
           "epsActual": 1.63,
@@ -13188,7 +12847,7 @@
         }
       ],
       "fundamental_score": 64.8,
-      "fwd_pe": 15.68,
+      "fwd_pe": 15.45,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -13217,12 +12876,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 135.0,
-        "dte": 37,
+        "call_strike": 133.0,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 6.97,
-        "put_strike": 135.0,
-        "straddle": 9.4
+        "implied_move_pct": 6.85,
+        "put_strike": 132.0,
+        "straddle": 9.1
       },
       "name": "The Walt Disney Company",
       "next": {
@@ -13262,7 +12921,7 @@
           "ts": "2026-02-02T11:00:00Z"
         }
       ],
-      "price": 134.85,
+      "price": 132.85,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -13335,29 +12994,29 @@
           "yearAgoRevenue": 25168000000
         },
         {
-          "avg": 107016900510,
+          "avg": 106989355340,
           "currency": "USD",
-          "growth": 0.045700002,
+          "growth": 0.0454,
           "high": 112800000000,
           "low": 104489000000,
-          "numberOfAnalysts": 30,
+          "numberOfAnalysts": 31,
           "period": "0y",
           "yearAgoRevenue": 102344000000
         },
         {
-          "avg": 111750000930,
+          "avg": 111728242280,
           "currency": "USD",
-          "growth": 0.0442,
+          "growth": 0.044299997,
           "high": 118023000000,
           "low": 109050387720,
-          "numberOfAnalysts": 28,
+          "numberOfAnalysts": 29,
           "period": "+1y",
-          "yearAgoRevenue": 107016900510
+          "yearAgoRevenue": 106989355340
         }
       ],
       "target_high": 195.0,
       "target_low": 86.0,
-      "target_mean": 139.9,
+      "target_mean": 140.26,
       "verdict_key": "watch"
     },
     "DOW": {
@@ -13485,7 +13144,7 @@
         }
       ],
       "fundamental_score": 25.7,
-      "fwd_pe": 14.78,
+      "fwd_pe": 14.91,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -13515,11 +13174,11 @@
       ],
       "implied_move": {
         "call_strike": 26.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 9.54,
+        "implied_move_pct": 9.35,
         "put_strike": 26.0,
-        "straddle": 2.5
+        "straddle": 2.47
       },
       "name": "Dow Inc.",
       "next": {
@@ -13559,7 +13218,7 @@
           "ts": "2026-01-29T11:00:00Z"
         }
       ],
-      "price": 26.2,
+      "price": 26.42,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -13782,7 +13441,7 @@
         }
       ],
       "fundamental_score": 50.4,
-      "fwd_pe": 17.82,
+      "fwd_pe": 17.67,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -13811,12 +13470,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 130.0,
-        "dte": 51,
+        "call_strike": 125.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 5.59,
-        "put_strike": 130.0,
-        "straddle": 7.15
+        "implied_move_pct": 5.95,
+        "put_strike": 125.0,
+        "straddle": 7.55
       },
       "name": "Duke Energy Corporation",
       "next": {
@@ -13856,11 +13515,15 @@
           "ts": "2026-02-10T11:00:00Z"
         }
       ],
-      "price": 127.9,
+      "price": 126.84,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
           "value": 9104000000.0
+        },
+        {
+          "period": "2026-06-30",
+          "value": 7592000000.0
         },
         {
           "period": "2026-03-31",
@@ -13873,10 +13536,6 @@
         {
           "period": "2025-09-30",
           "value": 8542000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 7508000000.0
         }
       ],
       "reactions": [
@@ -14079,7 +13738,7 @@
         }
       ],
       "fundamental_score": 59.8,
-      "fwd_pe": 20.16,
+      "fwd_pe": 19.71,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -14146,11 +13805,15 @@
           "ts": "2026-02-03T21:00:00Z"
         }
       ],
-      "price": 162.24,
+      "price": 158.98,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
           "value": 5201000000.0
+        },
+        {
+          "period": "2026-06-30",
+          "value": 4873000000.0
         },
         {
           "period": "2026-03-31",
@@ -14163,10 +13826,6 @@
         {
           "period": "2025-09-30",
           "value": 4855000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 4553000000.0
         }
       ],
       "reactions": [
@@ -14369,7 +14028,7 @@
         }
       ],
       "fundamental_score": 64.5,
-      "fwd_pe": 20.2,
+      "fwd_pe": 19.81,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -14399,11 +14058,11 @@
       ],
       "implied_move": {
         "call_strike": 350.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 4.48,
+        "implied_move_pct": 4.37,
         "put_strike": 290.0,
-        "straddle": 14.8
+        "straddle": 14.15
       },
       "name": "Eaton Corporation plc",
       "next": {
@@ -14443,11 +14102,15 @@
           "ts": "2026-02-03T11:00:00Z"
         }
       ],
-      "price": 330.42,
+      "price": 324.04,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
           "value": 8947000000.0
+        },
+        {
+          "period": "2026-06-30",
+          "value": 8531000000.0
         },
         {
           "period": "2026-03-31",
@@ -14460,10 +14123,6 @@
         {
           "period": "2025-09-30",
           "value": 6988000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 7028000000.0
         }
       ],
       "reactions": [
@@ -14666,7 +14325,7 @@
         }
       ],
       "fundamental_score": 39.5,
-      "fwd_pe": 14.4,
+      "fwd_pe": 14.27,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -14695,11 +14354,11 @@
         }
       ],
       "implied_move": {
-        "call_strike": 44.0,
-        "dte": 51,
+        "call_strike": 43.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 6.26,
-        "put_strike": 44.0,
+        "implied_move_pct": 6.32,
+        "put_strike": 43.0,
         "straddle": 2.72
       },
       "name": "Exelon Corporation",
@@ -14740,7 +14399,7 @@
           "ts": "2026-02-12T11:00:00Z"
         }
       ],
-      "price": 43.52,
+      "price": 43.12,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -14963,7 +14622,7 @@
         }
       ],
       "fundamental_score": 17.2,
-      "fwd_pe": 6.73,
+      "fwd_pe": 6.66,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -14993,11 +14652,11 @@
       ],
       "implied_move": {
         "call_strike": 12.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 11.85,
+        "implied_move_pct": 11.99,
         "put_strike": 12.0,
-        "straddle": 1.48
+        "straddle": 1.49
       },
       "name": "Ford Motor Company",
       "next": {
@@ -15037,7 +14696,7 @@
           "ts": "2026-02-10T21:00:00Z"
         }
       ],
-      "price": 12.45,
+      "price": 12.43,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -15086,8 +14745,8 @@
           "surprise_pct": -32.87
         }
       ],
-      "recommendation_key": "buy",
-      "recommendation_mean": 2.24,
+      "recommendation_key": "none",
+      "recommendation_mean": null,
       "revenue_estimate": [
         {
           "avg": 45913079290,
@@ -15260,7 +14919,7 @@
         }
       ],
       "fundamental_score": 34.8,
-      "fwd_pe": 14.8,
+      "fwd_pe": 14.71,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -15321,7 +14980,7 @@
           "ts": "2025-09-18T20:00:00Z"
         }
       ],
-      "price": 310.4,
+      "price": 308.5,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -15544,7 +15203,7 @@
         }
       ],
       "fundamental_score": 93.6,
-      "fwd_pe": 11.98,
+      "fwd_pe": 11.97,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -15573,12 +15232,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 630.0,
-        "dte": 30,
+        "call_strike": 580.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 12.19,
-        "put_strike": 620.0,
-        "straddle": 74.35
+        "implied_move_pct": 15.12,
+        "put_strike": 600.0,
+        "straddle": 90.55
       },
       "name": "Fair Isaac Corporation",
       "next": {
@@ -15618,7 +15277,7 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 610.16,
+      "price": 598.76,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -15841,7 +15500,7 @@
         }
       ],
       "fundamental_score": 95.2,
-      "fwd_pe": 54.75,
+      "fwd_pe": 54.99,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -15871,11 +15530,11 @@
       ],
       "implied_move": {
         "call_strike": 215.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 16.31,
+        "implied_move_pct": 16.12,
         "put_strike": 210.0,
-        "straddle": 34.85
+        "straddle": 34.58
       },
       "name": "Fortinet, Inc.",
       "next": {
@@ -15915,7 +15574,7 @@
           "ts": "2026-02-05T21:00:00Z"
         }
       ],
-      "price": 213.69,
+      "price": 214.52,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -16138,7 +15797,7 @@
         }
       ],
       "fundamental_score": 51.5,
-      "fwd_pe": 20.07,
+      "fwd_pe": 19.97,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -16168,11 +15827,11 @@
       ],
       "implied_move": {
         "call_strike": 380.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.47,
+        "implied_move_pct": 5.57,
         "put_strike": 380.0,
-        "straddle": 20.85
+        "straddle": 21.1
       },
       "name": "General Dynamics Corporation",
       "next": {
@@ -16201,18 +15860,18 @@
           "date": "2026-04-29",
           "eps_estimate": 3.69,
           "eps_reported": 4.1,
-          "surprise_pct": 11.02,
+          "surprise_pct": 11.06,
           "ts": "2026-04-29T11:00:00Z"
         },
         {
           "date": "2026-01-28",
-          "eps_estimate": 4.11,
+          "eps_estimate": 4.12,
           "eps_reported": 4.17,
-          "surprise_pct": 1.54,
+          "surprise_pct": 1.27,
           "ts": "2026-01-28T12:00:00Z"
         }
       ],
-      "price": 381.09,
+      "price": 379.09,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -16252,13 +15911,13 @@
           "date": "2026-04-29",
           "day1_pct": 7.99,
           "day5_pct": 10.71,
-          "surprise_pct": 11.02
+          "surprise_pct": 11.06
         },
         {
           "date": "2026-01-28",
           "day1_pct": -2.71,
           "day5_pct": -3.61,
-          "surprise_pct": 1.54
+          "surprise_pct": 1.27
         }
       ],
       "recommendation_key": "buy",
@@ -16435,7 +16094,7 @@
         }
       ],
       "fundamental_score": 70.1,
-      "fwd_pe": 37.52,
+      "fwd_pe": 36.42,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -16464,12 +16123,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 350.0,
-        "dte": 23,
+        "call_strike": 340.0,
+        "dte": 22,
         "expiration": "2027-01-22",
-        "implied_move_pct": 7.54,
-        "put_strike": 350.0,
-        "straddle": 26.43
+        "implied_move_pct": 7.64,
+        "put_strike": 340.0,
+        "straddle": 26.0
       },
       "name": "GE Aerospace",
       "next": {
@@ -16509,7 +16168,7 @@
           "ts": "2026-01-22T11:00:00Z"
         }
       ],
-      "price": 350.62,
+      "price": 340.31,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -16732,7 +16391,7 @@
         }
       ],
       "fundamental_score": 68.3,
-      "fwd_pe": 16.26,
+      "fwd_pe": 16.17,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -16762,11 +16421,11 @@
       ],
       "implied_move": {
         "call_strike": 165.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 9.22,
+        "implied_move_pct": 9.45,
         "put_strike": 165.0,
-        "straddle": 15.18
+        "straddle": 15.47
       },
       "name": "Gilead Sciences, Inc.",
       "next": {
@@ -16806,7 +16465,7 @@
           "ts": "2026-02-10T21:00:00Z"
         }
       ],
-      "price": 164.6,
+      "price": 163.72,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -16856,7 +16515,7 @@
         }
       ],
       "recommendation_key": "buy",
-      "recommendation_mean": 1.69,
+      "recommendation_mean": 1.72,
       "revenue_estimate": [
         {
           "avg": 8334706099,
@@ -17029,7 +16688,7 @@
         }
       ],
       "fundamental_score": 30.6,
-      "fwd_pe": 6.08,
+      "fwd_pe": 6.13,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -17059,11 +16718,11 @@
       ],
       "implied_move": {
         "call_strike": 91.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 9.14,
+        "implied_move_pct": 9.24,
         "put_strike": 91.0,
-        "straddle": 8.28
+        "straddle": 8.38
       },
       "name": "General Motors Company",
       "next": {
@@ -17103,7 +16762,7 @@
           "ts": "2026-01-27T11:00:00Z"
         }
       ],
-      "price": 90.55,
+      "price": 90.63,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -17326,7 +16985,7 @@
         }
       ],
       "fundamental_score": 75.7,
-      "fwd_pe": 18.22,
+      "fwd_pe": 18.15,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -17356,11 +17015,11 @@
       ],
       "implied_move": {
         "call_strike": 280.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 10.53,
+        "implied_move_pct": 10.62,
         "put_strike": 280.0,
-        "straddle": 29.68
+        "straddle": 29.8
       },
       "name": "Alphabet Inc.",
       "next": {
@@ -17400,7 +17059,7 @@
           "ts": "2026-02-04T21:00:00Z"
         }
       ],
-      "price": 281.74,
+      "price": 280.73,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -17623,7 +17282,7 @@
         }
       ],
       "fundamental_score": 80.4,
-      "fwd_pe": 10.81,
+      "fwd_pe": 10.76,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -17652,12 +17311,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 800.0,
-        "dte": 23,
+        "call_strike": 795.0,
+        "dte": 22,
         "expiration": "2027-01-22",
-        "implied_move_pct": 7.41,
-        "put_strike": 800.0,
-        "straddle": 59.4
+        "implied_move_pct": 7.39,
+        "put_strike": 795.0,
+        "straddle": 58.9
       },
       "name": "The Goldman Sachs Group, Inc.",
       "next": {
@@ -17697,11 +17356,15 @@
           "ts": "2026-01-15T12:00:00Z"
         }
       ],
-      "price": 801.88,
+      "price": 797.31,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
           "value": 18679000000.0
+        },
+        {
+          "period": "2026-06-30",
+          "value": 20338000000.0
         },
         {
           "period": "2026-03-31",
@@ -17714,10 +17377,6 @@
         {
           "period": "2025-09-30",
           "value": 15184000000.0
-        },
-        {
-          "period": "2025-06-30",
-          "value": 14583000000.0
         }
       ],
       "reactions": [
@@ -17920,7 +17579,7 @@
         }
       ],
       "fundamental_score": 35.6,
-      "fwd_pe": 20.77,
+      "fwd_pe": 20.37,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -17949,12 +17608,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 330.0,
-        "dte": 79,
+        "call_strike": 320.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 10.43,
-        "put_strike": 330.0,
-        "straddle": 33.92
+        "implied_move_pct": 10.69,
+        "put_strike": 320.0,
+        "straddle": 34.15
       },
       "name": "The Home Depot, Inc.",
       "next": {
@@ -17994,7 +17653,7 @@
           "ts": "2026-02-24T11:00:00Z"
         }
       ],
-      "price": 325.34,
+      "price": 319.54,
       "quarterly_revenue": [
         {
           "period": "2026-10-31",
@@ -18217,7 +17876,7 @@
         }
       ],
       "fundamental_score": 35.1,
-      "fwd_pe": 23.6,
+      "fwd_pe": 23.05,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -18247,11 +17906,11 @@
       ],
       "implied_move": {
         "call_strike": 230.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.4,
+        "implied_move_pct": 5.06,
         "put_strike": 220.0,
-        "straddle": 12.57
+        "straddle": 11.53
       },
       "name": "Honeywell International Inc.",
       "next": {
@@ -18291,7 +17950,7 @@
           "ts": "2026-01-29T11:00:00Z"
         }
       ],
-      "price": 233.0,
+      "price": 227.6,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -18514,7 +18173,7 @@
         }
       ],
       "fundamental_score": 73.1,
-      "fwd_pe": 9.47,
+      "fwd_pe": 9.49,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -18544,11 +18203,11 @@
       ],
       "implied_move": {
         "call_strike": 160.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 20.6,
+        "implied_move_pct": 20.46,
         "put_strike": 160.0,
-        "straddle": 32.6
+        "straddle": 32.45
       },
       "name": "HubSpot, Inc.",
       "next": {
@@ -18588,7 +18247,7 @@
           "ts": "2026-02-11T21:00:00Z"
         }
       ],
-      "price": 158.22,
+      "price": 158.62,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -18811,7 +18470,7 @@
         }
       ],
       "fundamental_score": 61.8,
-      "fwd_pe": 21.4,
+      "fwd_pe": 21.08,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -18840,12 +18499,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 285.0,
-        "dte": 30,
+        "call_strike": 280.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 9.53,
-        "put_strike": 285.0,
-        "straddle": 27.05
+        "implied_move_pct": 9.65,
+        "put_strike": 280.0,
+        "straddle": 26.98
       },
       "name": "International Business Machines Corporation",
       "next": {
@@ -18885,7 +18544,7 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 283.75,
+      "price": 279.51,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -19108,7 +18767,7 @@
         }
       ],
       "fundamental_score": 76.9,
-      "fwd_pe": 42.89,
+      "fwd_pe": 42.71,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -19138,11 +18797,11 @@
       ],
       "implied_move": {
         "call_strike": 720.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 11.48,
+        "implied_move_pct": 11.5,
         "put_strike": 720.0,
-        "straddle": 83.15
+        "straddle": 82.95
       },
       "name": "IDEXX Laboratories, Inc.",
       "next": {
@@ -19182,7 +18841,7 @@
           "ts": "2026-02-02T11:00:00Z"
         }
       ],
-      "price": 724.48,
+      "price": 721.06,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -19404,8 +19063,8 @@
           "period": "+1y"
         }
       ],
-      "fundamental_score": 25.6,
-      "fwd_pe": 31.58,
+      "fundamental_score": 25.5,
+      "fwd_pe": 30.82,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -19434,12 +19093,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 57.0,
-        "dte": 30,
+        "call_strike": 55.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 17.25,
-        "put_strike": 57.0,
-        "straddle": 9.78
+        "implied_move_pct": 17.9,
+        "put_strike": 55.0,
+        "straddle": 9.9
       },
       "name": "Intel Corporation",
       "next": {
@@ -19479,7 +19138,7 @@
           "ts": "2026-01-22T21:00:00Z"
         }
       ],
-      "price": 56.66,
+      "price": 55.3,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -19702,7 +19361,7 @@
         }
       ],
       "fundamental_score": 90.0,
-      "fwd_pe": 10.67,
+      "fwd_pe": 10.63,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -19732,11 +19391,11 @@
       ],
       "implied_move": {
         "call_strike": 280.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 18.68,
+        "implied_move_pct": 18.51,
         "put_strike": 280.0,
-        "straddle": 51.6
+        "straddle": 50.95
       },
       "name": "Intuit Inc.",
       "next": {
@@ -19776,7 +19435,7 @@
           "ts": "2026-02-26T21:00:00Z"
         }
       ],
-      "price": 276.16,
+      "price": 275.29,
       "quarterly_revenue": [
         {
           "period": "2026-10-31",
@@ -19999,7 +19658,7 @@
         }
       ],
       "fundamental_score": 77.9,
-      "fwd_pe": 34.4,
+      "fwd_pe": 34.25,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -20027,14 +19686,7 @@
           "stockTrend": null
         }
       ],
-      "implied_move": {
-        "call_strike": 430.0,
-        "dte": 23,
-        "expiration": "2027-01-22",
-        "implied_move_pct": 9.87,
-        "put_strike": 430.0,
-        "straddle": 42.35
-      },
+      "implied_move": null,
       "name": "Intuitive Surgical, Inc.",
       "next": {
         "date": "2027-01-21",
@@ -20073,7 +19725,7 @@
           "ts": "2026-01-22T21:00:00Z"
         }
       ],
-      "price": 428.96,
+      "price": 427.36,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -20296,7 +19948,7 @@
         }
       ],
       "fundamental_score": 47.8,
-      "fwd_pe": 22.48,
+      "fwd_pe": 22.06,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -20325,12 +19977,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 280.0,
-        "dte": 51,
+        "call_strike": 270.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 7.12,
-        "put_strike": 280.0,
-        "straddle": 19.75
+        "implied_move_pct": 7.64,
+        "put_strike": 270.0,
+        "straddle": 20.8
       },
       "name": "Illinois Tool Works Inc.",
       "next": {
@@ -20359,18 +20011,18 @@
           "date": "2026-04-30",
           "eps_estimate": 2.56,
           "eps_reported": 2.66,
-          "surprise_pct": 3.71,
+          "surprise_pct": 3.76,
           "ts": "2026-04-30T12:00:00Z"
         },
         {
           "date": "2026-02-03",
           "eps_estimate": 2.69,
           "eps_reported": 2.72,
-          "surprise_pct": 1.24,
+          "surprise_pct": 1.05,
           "ts": "2026-02-03T13:00:00Z"
         }
       ],
-      "price": 277.34,
+      "price": 272.13,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -20410,13 +20062,13 @@
           "date": "2026-04-30",
           "day1_pct": -2.88,
           "day5_pct": -3.82,
-          "surprise_pct": 3.71
+          "surprise_pct": 3.76
         },
         {
           "date": "2026-02-03",
           "day1_pct": 5.56,
           "day5_pct": 11.37,
-          "surprise_pct": 1.24
+          "surprise_pct": 1.05
         }
       ],
       "recommendation_key": "hold",
@@ -20593,7 +20245,7 @@
         }
       ],
       "fundamental_score": 60.7,
-      "fwd_pe": 22.95,
+      "fwd_pe": 22.83,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -20622,12 +20274,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 260.0,
-        "dte": 30,
+        "call_strike": 255.0,
+        "dte": 29,
         "expiration": "2027-01-29",
         "implied_move_pct": 5.91,
-        "put_strike": 260.0,
-        "straddle": 15.25
+        "put_strike": 255.0,
+        "straddle": 15.17
       },
       "name": "Johnson & Johnson",
       "next": {
@@ -20667,7 +20319,7 @@
           "ts": "2026-01-21T11:00:00Z"
         }
       ],
-      "price": 258.09,
+      "price": 256.69,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -20890,7 +20542,7 @@
         }
       ],
       "fundamental_score": 65.2,
-      "fwd_pe": 12.04,
+      "fwd_pe": 11.92,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -20919,12 +20571,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 307.5,
-        "dte": 16,
+        "call_strike": 305.0,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 5.06,
-        "put_strike": 307.5,
-        "straddle": 15.6
+        "implied_move_pct": 5.03,
+        "put_strike": 305.0,
+        "straddle": 15.35
       },
       "name": "JPMorgan Chase & Co.",
       "next": {
@@ -20964,7 +20616,7 @@
           "ts": "2026-01-13T11:00:00Z"
         }
       ],
-      "price": 308.21,
+      "price": 305.09,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -21187,7 +20839,7 @@
         }
       ],
       "fundamental_score": 26.9,
-      "fwd_pe": 11.86,
+      "fwd_pe": 11.81,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -21217,11 +20869,11 @@
       ],
       "implied_move": {
         "call_strike": 25.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
         "implied_move_pct": 9.24,
         "put_strike": 25.0,
-        "straddle": 2.23
+        "straddle": 2.22
       },
       "name": "The Kraft Heinz Company",
       "next": {
@@ -21261,7 +20913,7 @@
           "ts": "2026-02-11T12:00:00Z"
         }
       ],
-      "price": 24.14,
+      "price": 24.03,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -21310,8 +20962,8 @@
           "surprise_pct": 9.12
         }
       ],
-      "recommendation_key": "hold",
-      "recommendation_mean": 3.05,
+      "recommendation_key": "none",
+      "recommendation_mean": null,
       "revenue_estimate": [
         {
           "avg": 6269577570,
@@ -21360,7 +21012,7 @@
       "verdict_key": "avoid"
     },
     "KLAC": {
-      "analyst_count": 26,
+      "analyst_count": null,
       "earnings_history": [
         {
           "epsActual": 0.885,
@@ -21395,52 +21047,7 @@
           "surprisePercent": 0.0355
         }
       ],
-      "eps_estimate": [
-        {
-          "avg": 1.4492,
-          "currency": "USD",
-          "growth": 0.6375,
-          "high": 1.49,
-          "low": 1.38,
-          "methodology": "normalized",
-          "numberOfAnalysts": 22,
-          "period": "0q",
-          "yearAgoEps": 0.885
-        },
-        {
-          "avg": 1.51739,
-          "currency": "USD",
-          "growth": 0.6142,
-          "high": 1.57,
-          "low": 1.45,
-          "methodology": "normalized",
-          "numberOfAnalysts": 22,
-          "period": "+1q",
-          "yearAgoEps": 0.94
-        },
-        {
-          "avg": 5.77002,
-          "currency": "USD",
-          "growth": 0.5346,
-          "high": 5.95,
-          "low": 5.47,
-          "methodology": "normalized",
-          "numberOfAnalysts": 26,
-          "period": "0y",
-          "yearAgoEps": 3.76
-        },
-        {
-          "avg": 7.04866,
-          "currency": "USD",
-          "growth": 0.2216,
-          "high": 7.9,
-          "low": 6.42,
-          "methodology": "normalized",
-          "numberOfAnalysts": 23,
-          "period": "+1y",
-          "yearAgoEps": 5.77002
-        }
-      ],
+      "eps_estimate": null,
       "eps_trend": [
         {
           "30daysAgo": 1.44921,
@@ -21484,7 +21091,7 @@
         }
       ],
       "fundamental_score": 80.7,
-      "fwd_pe": 19.39,
+      "fwd_pe": null,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -21512,14 +21119,7 @@
           "stockTrend": null
         }
       ],
-      "implied_move": {
-        "call_strike": 135.0,
-        "dte": 30,
-        "expiration": "2027-01-29",
-        "implied_move_pct": 14.52,
-        "put_strike": 135.0,
-        "straddle": 19.85
-      },
+      "implied_move": null,
       "name": "KLA Corporation",
       "next": {
         "date": "2027-01-28",
@@ -21558,29 +21158,8 @@
           "ts": "2026-01-29T21:00:00Z"
         }
       ],
-      "price": 136.69,
-      "quarterly_revenue": [
-        {
-          "period": "2026-09-30",
-          "value": 4136015000.0
-        },
-        {
-          "period": "2026-06-30",
-          "value": 3657556000.0
-        },
-        {
-          "period": "2026-03-31",
-          "value": 3415078000.0
-        },
-        {
-          "period": "2025-12-31",
-          "value": 3297146000.0
-        },
-        {
-          "period": "2025-09-30",
-          "value": 3209696000.0
-        }
-      ],
+      "price": null,
+      "quarterly_revenue": [],
       "reactions": [
         {
           "date": "2026-10-28",
@@ -21607,53 +21186,12 @@
           "surprise_pct": 0.59
         }
       ],
-      "recommendation_key": "buy",
-      "recommendation_mean": 1.76,
-      "revenue_estimate": [
-        {
-          "avg": 4720182520,
-          "currency": "USD",
-          "growth": 0.4316,
-          "high": 4813300000,
-          "low": 4500000000,
-          "numberOfAnalysts": 20,
-          "period": "0q",
-          "yearAgoRevenue": 3297146000
-        },
-        {
-          "avg": 4905811870,
-          "currency": "USD",
-          "growth": 0.4365,
-          "high": 5050000000,
-          "low": 4700000000,
-          "numberOfAnalysts": 20,
-          "period": "+1q",
-          "yearAgoRevenue": 3415078000
-        },
-        {
-          "avg": 18881991720,
-          "currency": "USD",
-          "growth": 0.39049998,
-          "high": 19386000000,
-          "low": 18100000000,
-          "numberOfAnalysts": 25,
-          "period": "0y",
-          "yearAgoRevenue": 13579476000
-        },
-        {
-          "avg": 22464970040,
-          "currency": "USD",
-          "growth": 0.1898,
-          "high": 23580057760,
-          "low": 21150000000,
-          "numberOfAnalysts": 22,
-          "period": "+1y",
-          "yearAgoRevenue": 18881991720
-        }
-      ],
-      "target_high": 260.0,
-      "target_low": 145.0,
-      "target_mean": 206.81,
+      "recommendation_key": null,
+      "recommendation_mean": null,
+      "revenue_estimate": null,
+      "target_high": null,
+      "target_low": null,
+      "target_mean": null,
       "verdict_key": "quality"
     },
     "KO": {
@@ -21694,20 +21232,20 @@
       ],
       "eps_estimate": [
         {
-          "avg": 0.60613,
+          "avg": 0.60632,
           "currency": "USD",
-          "growth": 0.045100003,
+          "growth": 0.0454,
           "high": 0.74,
           "low": 0.58663,
           "methodology": "normalized",
-          "numberOfAnalysts": 19,
+          "numberOfAnalysts": 20,
           "period": "0q",
           "yearAgoEps": 0.58
         },
         {
-          "avg": 0.8861,
+          "avg": 0.88533,
           "currency": "USD",
-          "growth": 0.030299999,
+          "growth": 0.0295,
           "high": 0.9,
           "low": 0.86,
           "methodology": "normalized",
@@ -21716,36 +21254,36 @@
           "yearAgoEps": 0.86
         },
         {
-          "avg": 3.34801,
+          "avg": 3.34808,
           "currency": "USD",
           "growth": 0.116000004,
           "high": 3.48,
           "low": 3.32763,
           "methodology": "normalized",
-          "numberOfAnalysts": 26,
+          "numberOfAnalysts": 27,
           "period": "0y",
           "yearAgoEps": 3.0
         },
         {
-          "avg": 3.52558,
+          "avg": 3.52574,
           "currency": "USD",
-          "growth": 0.053000003,
+          "growth": 0.0531,
           "high": 3.60897,
           "low": 3.45342,
           "methodology": "normalized",
-          "numberOfAnalysts": 26,
+          "numberOfAnalysts": 27,
           "period": "+1y",
-          "yearAgoEps": 3.34801
+          "yearAgoEps": 3.34808
         }
       ],
       "eps_trend": [
         {
           "30daysAgo": 0.60807,
           "60daysAgo": 0.60091,
-          "7daysAgo": 0.60692,
+          "7daysAgo": 0.60682,
           "90daysAgo": 0.59561,
           "currency": "USD",
-          "current": 0.60613,
+          "current": 0.60632,
           "methodology": "normalized",
           "period": "0q"
         },
@@ -21755,43 +21293,43 @@
           "7daysAgo": 0.8861,
           "90daysAgo": 0.89551,
           "currency": "USD",
-          "current": 0.8861,
+          "current": 0.88533,
           "methodology": "normalized",
           "period": "+1q"
         },
         {
           "30daysAgo": 3.34942,
-          "60daysAgo": 3.337,
-          "7daysAgo": 3.34853,
+          "60daysAgo": 3.34029,
+          "7daysAgo": 3.34845,
           "90daysAgo": 3.30149,
           "currency": "USD",
-          "current": 3.34801,
+          "current": 3.34808,
           "methodology": "normalized",
           "period": "0y"
         },
         {
           "30daysAgo": 3.53483,
-          "60daysAgo": 3.52418,
-          "7daysAgo": 3.52767,
+          "60daysAgo": 3.52782,
+          "7daysAgo": 3.52611,
           "90daysAgo": 3.52639,
           "currency": "USD",
-          "current": 3.52558,
+          "current": 3.52574,
           "methodology": "normalized",
           "period": "+1y"
         }
       ],
       "fundamental_score": 54.9,
-      "fwd_pe": 26.65,
+      "fwd_pe": 26.4,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.045100003
+          "stockTrend": 0.0454
         },
         {
           "indexTrend": 0.2702,
           "period": "+1q",
-          "stockTrend": 0.030299999
+          "stockTrend": 0.0295
         },
         {
           "indexTrend": 0.3343,
@@ -21801,7 +21339,7 @@
         {
           "indexTrend": 0.1685,
           "period": "+1y",
-          "stockTrend": 0.053000003
+          "stockTrend": 0.0531
         },
         {
           "indexTrend": 0.122,
@@ -21810,12 +21348,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 95.0,
-        "dte": 51,
+        "call_strike": 92.5,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 6.41,
-        "put_strike": 95.0,
-        "straddle": 6.04
+        "implied_move_pct": 6.58,
+        "put_strike": 92.5,
+        "straddle": 6.14
       },
       "name": "The Coca-Cola Company",
       "next": {
@@ -21855,7 +21393,7 @@
           "ts": "2026-02-10T11:00:00Z"
         }
       ],
-      "price": 94.16,
+      "price": 93.28,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -21928,7 +21466,7 @@
           "yearAgoRevenue": 12471000000
         },
         {
-          "avg": 50436008990,
+          "avg": 50437628040,
           "currency": "USD",
           "growth": 0.0494,
           "high": 50675000000,
@@ -21945,7 +21483,7 @@
           "low": 47507712070,
           "numberOfAnalysts": 21,
           "period": "+1y",
-          "yearAgoRevenue": 50436008990
+          "yearAgoRevenue": 50437628040
         }
       ],
       "target_high": 112.0,
@@ -22078,7 +21616,7 @@
         }
       ],
       "fundamental_score": 51.7,
-      "fwd_pe": 25.9,
+      "fwd_pe": 25.52,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -22107,17 +21645,17 @@
         }
       ],
       "implied_move": {
-        "call_strike": 505.0,
-        "dte": 51,
+        "call_strike": 500.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 6.47,
-        "put_strike": 505.0,
-        "straddle": 32.75
+        "implied_move_pct": 6.6,
+        "put_strike": 500.0,
+        "straddle": 32.95
       },
       "name": "Linde plc",
       "next": {
         "date": "2027-02-04",
-        "eps_estimate": 4.49,
+        "eps_estimate": 4.67,
         "eps_reported": null,
         "surprise_pct": null,
         "ts": "2027-02-04T13:00:00Z"
@@ -22152,7 +21690,7 @@
           "ts": "2026-02-05T11:00:00Z"
         }
       ],
-      "price": 506.39,
+      "price": 499.05,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -22375,7 +21913,7 @@
         }
       ],
       "fundamental_score": 78.2,
-      "fwd_pe": 26.33,
+      "fwd_pe": 26.04,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -22405,11 +21943,11 @@
       ],
       "implied_move": {
         "call_strike": 1340.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 9.3,
-        "put_strike": 1340.0,
-        "straddle": 124.67
+        "implied_move_pct": 8.89,
+        "put_strike": 1330.0,
+        "straddle": 117.85
       },
       "name": "Eli Lilly and Company",
       "next": {
@@ -22449,7 +21987,7 @@
           "ts": "2026-02-04T11:00:00Z"
         }
       ],
-      "price": 1339.94,
+      "price": 1325.08,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -22672,7 +22210,7 @@
         }
       ],
       "fundamental_score": 47.7,
-      "fwd_pe": 18.96,
+      "fwd_pe": 18.86,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -22702,11 +22240,11 @@
       ],
       "implied_move": {
         "call_strike": 630.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 7.04,
+        "implied_move_pct": 7.3,
         "put_strike": 630.0,
-        "straddle": 44.5
+        "straddle": 45.85
       },
       "name": "Lockheed Martin Corporation",
       "next": {
@@ -22740,13 +22278,13 @@
         },
         {
           "date": "2026-01-29",
-          "eps_estimate": 5.96,
+          "eps_estimate": 5.75,
           "eps_reported": 5.8,
-          "surprise_pct": -2.71,
+          "surprise_pct": 0.94,
           "ts": "2026-01-29T12:00:00Z"
         }
       ],
-      "price": 631.74,
+      "price": 628.35,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -22792,7 +22330,7 @@
           "date": "2026-01-29",
           "day1_pct": 4.23,
           "day5_pct": 1.99,
-          "surprise_pct": -2.71
+          "surprise_pct": 0.94
         }
       ],
       "recommendation_key": "buy",
@@ -22969,7 +22507,7 @@
         }
       ],
       "fundamental_score": 39.1,
-      "fwd_pe": 17.16,
+      "fwd_pe": 16.86,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -22998,12 +22536,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 220.0,
-        "dte": 79,
+        "call_strike": 210.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 11.28,
-        "put_strike": 220.0,
-        "straddle": 24.4
+        "implied_move_pct": 11.29,
+        "put_strike": 210.0,
+        "straddle": 24.0
       },
       "name": "Lowe's Companies, Inc.",
       "next": {
@@ -23043,7 +22581,7 @@
           "ts": "2026-02-25T11:00:00Z"
         }
       ],
-      "price": 216.31,
+      "price": 212.5,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -23142,131 +22680,12 @@
       "verdict_key": "avoid"
     },
     "LRCX": {
-      "analyst_count": 30,
-      "earnings_history": [
-        {
-          "epsActual": 1.27,
-          "epsDifference": 0.1,
-          "epsEstimate": 1.16837,
-          "methodology": "normalized",
-          "quarter": "2025-12-31",
-          "surprisePercent": 0.087
-        },
-        {
-          "epsActual": 1.47,
-          "epsDifference": 0.11,
-          "epsEstimate": 1.3628,
-          "methodology": "normalized",
-          "quarter": "2026-03-31",
-          "surprisePercent": 0.0787
-        },
-        {
-          "epsActual": 1.82,
-          "epsDifference": 0.14,
-          "epsEstimate": 1.68363,
-          "methodology": "normalized",
-          "quarter": "2026-06-30",
-          "surprisePercent": 0.081
-        },
-        {
-          "epsActual": 2.2,
-          "epsDifference": 0.02,
-          "epsEstimate": 2.17953,
-          "methodology": "normalized",
-          "quarter": "2026-09-30",
-          "surprisePercent": 0.0094
-        }
-      ],
-      "eps_estimate": [
-        {
-          "avg": 2.34941,
-          "currency": "USD",
-          "growth": 0.8499,
-          "high": 2.55,
-          "low": 2.326,
-          "methodology": "normalized",
-          "numberOfAnalysts": 26,
-          "period": "0q",
-          "yearAgoEps": 1.27
-        },
-        {
-          "avg": 2.47898,
-          "currency": "USD",
-          "growth": 0.6864,
-          "high": 2.84,
-          "low": 2.35,
-          "methodology": "normalized",
-          "numberOfAnalysts": 26,
-          "period": "+1q",
-          "yearAgoEps": 1.47
-        },
-        {
-          "avg": 9.65396,
-          "currency": "USD",
-          "growth": 0.65879995,
-          "high": 10.29543,
-          "low": 9.2,
-          "methodology": "normalized",
-          "numberOfAnalysts": 31,
-          "period": "0y",
-          "yearAgoEps": 5.82
-        },
-        {
-          "avg": 12.16183,
-          "currency": "USD",
-          "growth": 0.2598,
-          "high": 15.12,
-          "low": 9.62,
-          "methodology": "normalized",
-          "numberOfAnalysts": 28,
-          "period": "+1y",
-          "yearAgoEps": 9.65396
-        }
-      ],
-      "eps_trend": [
-        {
-          "30daysAgo": 2.34922,
-          "60daysAgo": 2.34922,
-          "7daysAgo": 2.34941,
-          "90daysAgo": 2.30683,
-          "currency": "USD",
-          "current": 2.34941,
-          "methodology": "normalized",
-          "period": "0q"
-        },
-        {
-          "30daysAgo": 2.47929,
-          "60daysAgo": 2.47891,
-          "7daysAgo": 2.47898,
-          "90daysAgo": 2.41856,
-          "currency": "USD",
-          "current": 2.47898,
-          "methodology": "normalized",
-          "period": "+1q"
-        },
-        {
-          "30daysAgo": 9.65443,
-          "60daysAgo": 9.62614,
-          "7daysAgo": 9.65622,
-          "90daysAgo": 9.46781,
-          "currency": "USD",
-          "current": 9.65396,
-          "methodology": "normalized",
-          "period": "0y"
-        },
-        {
-          "30daysAgo": 12.2724,
-          "60daysAgo": 12.11525,
-          "7daysAgo": 12.21254,
-          "90daysAgo": 11.73954,
-          "currency": "USD",
-          "current": 12.16183,
-          "methodology": "normalized",
-          "period": "+1y"
-        }
-      ],
+      "analyst_count": null,
+      "earnings_history": null,
+      "eps_estimate": null,
+      "eps_trend": null,
       "fundamental_score": 79.5,
-      "fwd_pe": 14.33,
+      "fwd_pe": null,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -23294,14 +22713,7 @@
           "stockTrend": null
         }
       ],
-      "implied_move": {
-        "call_strike": 175.0,
-        "dte": 30,
-        "expiration": "2027-01-29",
-        "implied_move_pct": 16.25,
-        "put_strike": 175.0,
-        "straddle": 28.58
-      },
+      "implied_move": null,
       "name": "Lam Research Corporation",
       "next": {
         "date": "2027-01-27",
@@ -23340,29 +22752,8 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 175.88,
-      "quarterly_revenue": [
-        {
-          "period": "2026-09-30",
-          "value": 8219418000.0
-        },
-        {
-          "period": "2026-06-30",
-          "value": 6722238000.0
-        },
-        {
-          "period": "2026-03-31",
-          "value": 5841488000.0
-        },
-        {
-          "period": "2025-12-31",
-          "value": 5344791000.0
-        },
-        {
-          "period": "2025-09-30",
-          "value": 5324173000.0
-        }
-      ],
+      "price": null,
+      "quarterly_revenue": [],
       "reactions": [
         {
           "date": "2026-10-21",
@@ -23389,53 +22780,12 @@
           "surprise_pct": 8.7
         }
       ],
-      "recommendation_key": "strong_buy",
-      "recommendation_mean": 1.38,
-      "revenue_estimate": [
-        {
-          "avg": 8643520980,
-          "currency": "USD",
-          "growth": 0.6172,
-          "high": 8890000000,
-          "low": 8599336530,
-          "numberOfAnalysts": 24,
-          "period": "0q",
-          "yearAgoRevenue": 5344791000
-        },
-        {
-          "avg": 9010988820,
-          "currency": "USD",
-          "growth": 0.5426,
-          "high": 9400000000,
-          "low": 8714903410,
-          "numberOfAnalysts": 24,
-          "period": "+1q",
-          "yearAgoRevenue": 5841488000
-        },
-        {
-          "avg": 35388416810,
-          "currency": "USD",
-          "growth": 0.5232,
-          "high": 36691000000,
-          "low": 34545000000,
-          "numberOfAnalysts": 31,
-          "period": "0y",
-          "yearAgoRevenue": 23232690000
-        },
-        {
-          "avg": 42362373410,
-          "currency": "USD",
-          "growth": 0.19709998,
-          "high": 47400000000,
-          "low": 34900000000,
-          "numberOfAnalysts": 28,
-          "period": "+1y",
-          "yearAgoRevenue": 35388416810
-        }
-      ],
-      "target_high": 435.0,
-      "target_low": 204.0,
-      "target_mean": 327.23,
+      "recommendation_key": null,
+      "recommendation_mean": null,
+      "revenue_estimate": null,
+      "target_high": null,
+      "target_low": null,
+      "target_mean": null,
       "verdict_key": "buy_value"
     },
     "MA": {
@@ -23563,7 +22913,7 @@
         }
       ],
       "fundamental_score": 85.6,
-      "fwd_pe": 29.2,
+      "fwd_pe": 28.69,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -23592,12 +22942,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 680.0,
-        "dte": 30,
+        "call_strike": 665.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.07,
-        "put_strike": 675.0,
-        "straddle": 34.35
+        "implied_move_pct": 5.65,
+        "put_strike": 665.0,
+        "straddle": 37.6
       },
       "name": "Mastercard Incorporated",
       "next": {
@@ -23637,7 +22987,7 @@
           "ts": "2026-01-29T13:00:00Z"
         }
       ],
-      "price": 676.87,
+      "price": 665.32,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -23860,7 +23210,7 @@
         }
       ],
       "fundamental_score": 60.4,
-      "fwd_pe": 21.19,
+      "fwd_pe": 21.14,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -23890,11 +23240,11 @@
       ],
       "implied_move": {
         "call_strike": 290.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 6.68,
+        "implied_move_pct": 6.73,
         "put_strike": 290.0,
-        "straddle": 19.27
+        "straddle": 19.38
       },
       "name": "McDonald's Corporation",
       "next": {
@@ -23934,7 +23284,7 @@
           "ts": "2026-02-11T21:00:00Z"
         }
       ],
-      "price": 288.65,
+      "price": 288.06,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -24157,7 +23507,7 @@
         }
       ],
       "fundamental_score": 79.9,
-      "fwd_pe": 25.79,
+      "fwd_pe": 25.49,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -24186,12 +23536,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 480.0,
-        "dte": 51,
+        "call_strike": 470.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 8.31,
-        "put_strike": 480.0,
-        "straddle": 39.8
+        "implied_move_pct": 8.46,
+        "put_strike": 470.0,
+        "straddle": 40.1
       },
       "name": "Moody's Corporation",
       "next": {
@@ -24231,7 +23581,7 @@
           "ts": "2026-02-18T11:00:00Z"
         }
       ],
-      "price": 478.98,
+      "price": 473.99,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -24280,8 +23630,8 @@
           "surprise_pct": 5.96
         }
       ],
-      "recommendation_key": "buy",
-      "recommendation_mean": 1.68,
+      "recommendation_key": "none",
+      "recommendation_mean": null,
       "revenue_estimate": [
         {
           "avg": 1926876360,
@@ -24454,7 +23804,7 @@
         }
       ],
       "fundamental_score": 68.1,
-      "fwd_pe": 34.6,
+      "fwd_pe": 34.49,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -24484,11 +23834,11 @@
       ],
       "implied_move": {
         "call_strike": 280.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 23.84,
+        "implied_move_pct": 24.17,
         "put_strike": 280.0,
-        "straddle": 67.4
+        "straddle": 68.12
       },
       "name": "MongoDB, Inc.",
       "next": {
@@ -24528,7 +23878,7 @@
           "ts": "2026-03-02T21:00:00Z"
         }
       ],
-      "price": 282.76,
+      "price": 281.88,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -24751,7 +24101,7 @@
         }
       ],
       "fundamental_score": 45.4,
-      "fwd_pe": 18.81,
+      "fwd_pe": 18.7,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -24818,7 +24168,7 @@
           "ts": "2026-02-03T21:00:00Z"
         }
       ],
-      "price": 63.24,
+      "price": 62.83,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -25041,7 +24391,7 @@
         }
       ],
       "fundamental_score": 59.9,
-      "fwd_pe": 14.73,
+      "fwd_pe": 14.65,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -25071,11 +24421,11 @@
       ],
       "implied_move": {
         "call_strike": 92.5,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 9.49,
+        "implied_move_pct": 9.17,
         "put_strike": 92.5,
-        "straddle": 8.83
+        "straddle": 8.47
       },
       "name": "Medtronic plc",
       "next": {
@@ -25115,7 +24465,7 @@
           "ts": "2026-02-17T11:00:00Z"
         }
       ],
-      "price": 92.97,
+      "price": 92.38,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -25338,7 +24688,7 @@
         }
       ],
       "fundamental_score": 76.6,
-      "fwd_pe": 27.63,
+      "fwd_pe": 28.01,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -25367,12 +24717,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 1460.0,
-        "dte": 79,
+        "call_strike": 1480.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 15.25,
-        "put_strike": 1460.0,
-        "straddle": 223.15
+        "implied_move_pct": 15.03,
+        "put_strike": 1480.0,
+        "straddle": 221.55
       },
       "name": "MercadoLibre, Inc.",
       "next": {
@@ -25399,20 +24749,20 @@
         },
         {
           "date": "2026-05-07",
-          "eps_estimate": 8.2,
+          "eps_estimate": 8.47,
           "eps_reported": 8.23,
-          "surprise_pct": 0.35,
+          "surprise_pct": -2.88,
           "ts": "2026-05-07T20:00:00Z"
         },
         {
           "date": "2026-02-24",
-          "eps_estimate": 11.44,
+          "eps_estimate": 11.43,
           "eps_reported": 11.03,
-          "surprise_pct": -3.56,
+          "surprise_pct": -3.52,
           "ts": "2026-02-24T21:00:00Z"
         }
       ],
-      "price": 1463.66,
+      "price": 1473.83,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -25452,13 +24802,13 @@
           "date": "2026-05-07",
           "day1_pct": 1.57,
           "day5_pct": -12.7,
-          "surprise_pct": 0.35
+          "surprise_pct": -2.88
         },
         {
           "date": "2026-02-24",
           "day1_pct": 3.12,
           "day5_pct": -8.07,
-          "surprise_pct": -3.56
+          "surprise_pct": -3.52
         }
       ],
       "recommendation_key": "buy",
@@ -25548,9 +24898,9 @@
       ],
       "eps_estimate": [
         {
-          "avg": 2.61978,
+          "avg": 2.62179,
           "currency": "USD",
-          "growth": 0.0521,
+          "growth": 0.0529,
           "high": 2.73,
           "low": 2.412,
           "methodology": "normalized",
@@ -25559,9 +24909,9 @@
           "yearAgoEps": 2.49
         },
         {
-          "avg": 2.591,
+          "avg": 2.59549,
           "currency": "USD",
-          "growth": 0.070700005,
+          "growth": 0.0725,
           "high": 2.777,
           "low": 2.4,
           "methodology": "normalized",
@@ -25570,9 +24920,9 @@
           "yearAgoEps": 2.42
         },
         {
-          "avg": 10.25852,
+          "avg": 10.26029,
           "currency": "USD",
-          "growth": 0.1618,
+          "growth": 0.162,
           "high": 10.36,
           "low": 10.042,
           "methodology": "normalized",
@@ -25581,81 +24931,81 @@
           "yearAgoEps": 8.83
         },
         {
-          "avg": 11.2096,
+          "avg": 11.21721,
           "currency": "USD",
-          "growth": 0.092700005,
+          "growth": 0.0933,
           "high": 11.59791,
           "low": 10.9,
           "methodology": "normalized",
           "numberOfAnalysts": 18,
           "period": "+1y",
-          "yearAgoEps": 10.25852
+          "yearAgoEps": 10.26029
         }
       ],
       "eps_trend": [
         {
-          "30daysAgo": 2.63546,
+          "30daysAgo": 2.63643,
           "60daysAgo": 2.62005,
-          "7daysAgo": 2.63603,
-          "90daysAgo": 2.61692,
+          "7daysAgo": 2.61978,
+          "90daysAgo": 2.61049,
           "currency": "USD",
-          "current": 2.61978,
+          "current": 2.62179,
           "methodology": "normalized",
           "period": "0q"
         },
         {
-          "30daysAgo": 2.5839,
+          "30daysAgo": 2.58775,
           "60daysAgo": 2.57975,
-          "7daysAgo": 2.58869,
-          "90daysAgo": 2.56929,
+          "7daysAgo": 2.591,
+          "90daysAgo": 2.57429,
           "currency": "USD",
-          "current": 2.591,
+          "current": 2.59549,
           "methodology": "normalized",
           "period": "+1q"
         },
         {
-          "30daysAgo": 10.24961,
+          "30daysAgo": 10.25686,
           "60daysAgo": 10.21961,
-          "7daysAgo": 10.27297,
-          "90daysAgo": 10.02004,
+          "7daysAgo": 10.25852,
+          "90daysAgo": 10.08757,
           "currency": "USD",
-          "current": 10.25852,
+          "current": 10.26029,
           "methodology": "normalized",
           "period": "0y"
         },
         {
-          "30daysAgo": 11.17664,
+          "30daysAgo": 11.19238,
           "60daysAgo": 11.16356,
-          "7daysAgo": 11.20683,
-          "90daysAgo": 11.14708,
+          "7daysAgo": 11.2096,
+          "90daysAgo": 11.12253,
           "currency": "USD",
-          "current": 11.2096,
+          "current": 11.21721,
           "methodology": "normalized",
           "period": "+1y"
         }
       ],
       "fundamental_score": 44.1,
-      "fwd_pe": 8.24,
+      "fwd_pe": 8.22,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
           "period": "0q",
-          "stockTrend": 0.0521
+          "stockTrend": 0.0529
         },
         {
           "indexTrend": 0.2702,
           "period": "+1q",
-          "stockTrend": 0.070700005
+          "stockTrend": 0.0725
         },
         {
           "indexTrend": 0.3343,
           "period": "0y",
-          "stockTrend": 0.1618
+          "stockTrend": 0.162
         },
         {
           "indexTrend": 0.1685,
           "period": "+1y",
-          "stockTrend": 0.092700005
+          "stockTrend": 0.0933
         },
         {
           "indexTrend": 0.122,
@@ -25665,11 +25015,11 @@
       ],
       "implied_move": {
         "call_strike": 92.5,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 8.35,
+        "implied_move_pct": 8.32,
         "put_strike": 92.5,
-        "straddle": 7.7
+        "straddle": 7.65
       },
       "name": "MetLife, Inc.",
       "next": {
@@ -25709,7 +25059,7 @@
           "ts": "2026-02-04T21:00:00Z"
         }
       ],
-      "price": 92.19,
+      "price": 91.92,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -25932,7 +25282,7 @@
         }
       ],
       "fundamental_score": 90.7,
-      "fwd_pe": 19.74,
+      "fwd_pe": 19.66,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -25962,11 +25312,11 @@
       ],
       "implied_move": {
         "call_strike": 700.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 10.48,
+        "implied_move_pct": 10.65,
         "put_strike": 700.0,
-        "straddle": 73.6
+        "straddle": 74.42
       },
       "name": "Meta Platforms, Inc.",
       "next": {
@@ -25993,9 +25343,9 @@
         },
         {
           "date": "2026-04-29",
-          "eps_estimate": 6.66,
-          "eps_reported": 10.44,
-          "surprise_pct": 56.79,
+          "eps_estimate": 6.82,
+          "eps_reported": 7.31,
+          "surprise_pct": 7.2,
           "ts": "2026-04-29T20:00:00Z"
         },
         {
@@ -26006,7 +25356,7 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 702.05,
+      "price": 699.12,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -26046,7 +25396,7 @@
           "date": "2026-04-29",
           "day1_pct": -0.33,
           "day5_pct": -8.71,
-          "surprise_pct": 56.79
+          "surprise_pct": 7.2
         },
         {
           "date": "2026-01-28",
@@ -26229,7 +25579,7 @@
         }
       ],
       "fundamental_score": 40.2,
-      "fwd_pe": 19.05,
+      "fwd_pe": 18.74,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -26258,12 +25608,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 190.0,
-        "dte": 23,
+        "call_strike": 185.0,
+        "dte": 22,
         "expiration": "2027-01-22",
-        "implied_move_pct": 6.7,
-        "put_strike": 190.0,
-        "straddle": 12.65
+        "implied_move_pct": 6.42,
+        "put_strike": 185.0,
+        "straddle": 11.93
       },
       "name": "3M Company",
       "next": {
@@ -26303,7 +25653,7 @@
           "ts": "2026-01-20T11:00:00Z"
         }
       ],
-      "price": 188.78,
+      "price": 185.74,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -26526,7 +25876,7 @@
         }
       ],
       "fundamental_score": 63.3,
-      "fwd_pe": 13.0,
+      "fwd_pe": 12.87,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -26556,11 +25906,11 @@
       ],
       "implied_move": {
         "call_strike": 77.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.75,
+        "implied_move_pct": 5.63,
         "put_strike": 77.0,
-        "straddle": 4.45
+        "straddle": 4.31
       },
       "name": "Altria Group, Inc.",
       "next": {
@@ -26600,7 +25950,7 @@
           "ts": "2026-01-29T12:00:00Z"
         }
       ],
-      "price": 77.32,
+      "price": 76.55,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -26823,7 +26173,7 @@
         }
       ],
       "fundamental_score": 52.8,
-      "fwd_pe": 15.49,
+      "fwd_pe": 15.28,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -26853,11 +26203,11 @@
       ],
       "implied_move": {
         "call_strike": 147.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 3.58,
+        "implied_move_pct": 3.51,
         "put_strike": 130.0,
-        "straddle": 4.92
+        "straddle": 4.8
       },
       "name": "Merck & Co., Inc.",
       "next": {
@@ -26897,7 +26247,7 @@
           "ts": "2026-02-03T11:00:00Z"
         }
       ],
-      "price": 137.34,
+      "price": 136.96,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -27120,7 +26470,7 @@
         }
       ],
       "fundamental_score": 67.0,
-      "fwd_pe": 12.12,
+      "fwd_pe": 12.01,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -27150,11 +26500,11 @@
       ],
       "implied_move": {
         "call_strike": 165.0,
-        "dte": 16,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 6.16,
-        "put_strike": 165.0,
-        "straddle": 10.15
+        "implied_move_pct": 5.31,
+        "put_strike": 162.5,
+        "straddle": 8.68
       },
       "name": "Morgan Stanley",
       "next": {
@@ -27183,7 +26533,7 @@
           "date": "2026-04-15",
           "eps_estimate": 3.02,
           "eps_reported": 3.43,
-          "surprise_pct": 13.66,
+          "surprise_pct": 13.61,
           "ts": "2026-04-15T11:00:00Z"
         },
         {
@@ -27194,7 +26544,7 @@
           "ts": "2026-01-15T12:00:00Z"
         }
       ],
-      "price": 164.74,
+      "price": 163.25,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -27234,7 +26584,7 @@
           "date": "2026-04-15",
           "day1_pct": 4.52,
           "day5_pct": 4.21,
-          "surprise_pct": 13.66
+          "surprise_pct": 13.61
         },
         {
           "date": "2026-01-15",
@@ -27417,7 +26767,7 @@
         }
       ],
       "fundamental_score": 80.7,
-      "fwd_pe": 29.05,
+      "fwd_pe": 28.84,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -27447,11 +26797,11 @@
       ],
       "implied_move": {
         "call_strike": 650.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 8.93,
+        "implied_move_pct": 8.4,
         "put_strike": 650.0,
-        "straddle": 58.2
+        "straddle": 54.3
       },
       "name": "MSCI Inc.",
       "next": {
@@ -27491,7 +26841,7 @@
           "ts": "2026-01-28T11:00:00Z"
         }
       ],
-      "price": 651.39,
+      "price": 646.29,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -27714,7 +27064,7 @@
         }
       ],
       "fundamental_score": 86.0,
-      "fwd_pe": 18.95,
+      "fwd_pe": 18.87,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -27743,12 +27093,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 460.0,
-        "dte": 30,
+        "call_strike": 455.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 9.26,
-        "put_strike": 460.0,
-        "straddle": 42.58
+        "implied_move_pct": 9.49,
+        "put_strike": 455.0,
+        "straddle": 43.4
       },
       "name": "Microsoft Corporation",
       "next": {
@@ -27788,7 +27138,7 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 459.96,
+      "price": 457.19,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -28011,7 +27361,7 @@
         }
       ],
       "fundamental_score": 53.4,
-      "fwd_pe": 19.01,
+      "fwd_pe": 18.83,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -28040,12 +27390,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 83.0,
-        "dte": 30,
+        "call_strike": 82.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.15,
-        "put_strike": 83.0,
-        "straddle": 4.28
+        "implied_move_pct": 5.13,
+        "put_strike": 82.0,
+        "straddle": 4.22
       },
       "name": "NextEra Energy, Inc.",
       "next": {
@@ -28085,7 +27435,7 @@
           "ts": "2026-01-27T12:00:00Z"
         }
       ],
-      "price": 83.08,
+      "price": 82.28,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -28308,7 +27658,7 @@
         }
       ],
       "fundamental_score": 82.2,
-      "fwd_pe": 16.59,
+      "fwd_pe": 16.55,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -28338,11 +27688,11 @@
       ],
       "implied_move": {
         "call_strike": 62.0,
-        "dte": 23,
+        "dte": 22,
         "expiration": "2027-01-22",
-        "implied_move_pct": 11.22,
+        "implied_move_pct": 11.33,
         "put_strike": 62.0,
-        "straddle": 7.0
+        "straddle": 7.05
       },
       "name": "Netflix, Inc.",
       "next": {
@@ -28369,9 +27719,9 @@
         },
         {
           "date": "2026-04-16",
-          "eps_estimate": 1.25,
+          "eps_estimate": 1.32,
           "eps_reported": 1.23,
-          "surprise_pct": -1.4,
+          "surprise_pct": -6.93,
           "ts": "2026-04-16T20:00:00Z"
         },
         {
@@ -28382,7 +27732,7 @@
           "ts": "2026-01-20T21:00:00Z"
         }
       ],
-      "price": 62.36,
+      "price": 62.2,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -28422,7 +27772,7 @@
           "date": "2026-04-16",
           "day1_pct": 0.07,
           "day5_pct": -13.82,
-          "surprise_pct": -1.4
+          "surprise_pct": -6.93
         },
         {
           "date": "2026-01-20",
@@ -28564,10 +27914,10 @@
       ],
       "eps_trend": [
         {
-          "30daysAgo": 0.25569,
-          "60daysAgo": 0.25494,
-          "7daysAgo": 0.24864,
-          "90daysAgo": 0.42088,
+          "30daysAgo": 0.25458,
+          "60daysAgo": 0.25283,
+          "7daysAgo": 0.23351,
+          "90daysAgo": 0.365,
           "currency": "USD",
           "current": 0.23351,
           "methodology": "gaap",
@@ -28575,9 +27925,9 @@
         },
         {
           "30daysAgo": 0.15607,
-          "60daysAgo": 0.15231,
-          "7daysAgo": 0.15286,
-          "90daysAgo": 0.26364,
+          "60daysAgo": 0.15111,
+          "7daysAgo": 0.14101,
+          "90daysAgo": 0.25,
           "currency": "USD",
           "current": 0.14101,
           "methodology": "gaap",
@@ -28587,7 +27937,7 @@
           "30daysAgo": 1.25498,
           "60daysAgo": 1.25066,
           "7daysAgo": 1.21282,
-          "90daysAgo": 1.66263,
+          "90daysAgo": 1.425,
           "currency": "USD",
           "current": 1.21282,
           "methodology": "gaap",
@@ -28597,7 +27947,7 @@
           "30daysAgo": 1.34441,
           "60daysAgo": 1.52629,
           "7daysAgo": 1.22315,
-          "90daysAgo": 2.10291,
+          "90daysAgo": 2.08434,
           "currency": "USD",
           "current": 1.21583,
           "methodology": "gaap",
@@ -28605,7 +27955,7 @@
         }
       ],
       "fundamental_score": 26.0,
-      "fwd_pe": 26.37,
+      "fwd_pe": 25.26,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -28668,11 +28018,11 @@
           "date": "2026-03-31",
           "eps_estimate": 0.28,
           "eps_reported": 0.35,
-          "surprise_pct": 24.27,
+          "surprise_pct": 24.31,
           "ts": "2026-03-31T20:00:00Z"
         }
       ],
-      "price": 32.66,
+      "price": 32.38,
       "quarterly_revenue": [
         {
           "period": "2026-08-31",
@@ -28718,7 +28068,7 @@
           "date": "2026-03-31",
           "day1_pct": 3.08,
           "day5_pct": -15.83,
-          "surprise_pct": 24.27
+          "surprise_pct": 24.31
         }
       ],
       "recommendation_key": "hold",
@@ -28895,7 +28245,7 @@
         }
       ],
       "fundamental_score": 77.2,
-      "fwd_pe": 16.91,
+      "fwd_pe": 17.02,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -28925,11 +28275,11 @@
       ],
       "implied_move": {
         "call_strike": 81.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 15.85,
+        "implied_move_pct": 15.72,
         "put_strike": 81.0,
-        "straddle": 12.82
+        "straddle": 12.8
       },
       "name": "ServiceNow, Inc.",
       "next": {
@@ -28969,7 +28319,7 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 80.92,
+      "price": 81.45,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -29192,7 +28542,7 @@
         }
       ],
       "fundamental_score": 91.9,
-      "fwd_pe": 8.18,
+      "fwd_pe": 8.1,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -29222,11 +28572,11 @@
       ],
       "implied_move": {
         "call_strike": 135.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 19.31,
+        "implied_move_pct": 19.53,
         "put_strike": 135.0,
-        "straddle": 26.3
+        "straddle": 26.32
       },
       "name": "NVIDIA Corporation",
       "next": {
@@ -29266,7 +28616,7 @@
           "ts": "2026-02-25T21:00:00Z"
         }
       ],
-      "price": 136.18,
+      "price": 134.77,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -29449,8 +28799,8 @@
       "eps_trend": [
         {
           "30daysAgo": 2.02056,
-          "60daysAgo": 2.02247,
-          "7daysAgo": 2.02098,
+          "60daysAgo": 2.02443,
+          "7daysAgo": 2.06946,
           "90daysAgo": 2.02198,
           "currency": "USD",
           "current": 2.06946,
@@ -29459,8 +28809,8 @@
         },
         {
           "30daysAgo": 2.30643,
-          "60daysAgo": 2.30209,
-          "7daysAgo": 2.3003,
+          "60daysAgo": 2.30288,
+          "7daysAgo": 2.14642,
           "90daysAgo": 2.30012,
           "currency": "USD",
           "current": 2.14642,
@@ -29469,8 +28819,8 @@
         },
         {
           "30daysAgo": 8.15047,
-          "60daysAgo": 8.14069,
-          "7daysAgo": 8.15156,
+          "60daysAgo": 8.13996,
+          "7daysAgo": 8.20201,
           "90daysAgo": 8.1414,
           "currency": "USD",
           "current": 8.20201,
@@ -29479,8 +28829,8 @@
         },
         {
           "30daysAgo": 11.05881,
-          "60daysAgo": 10.99551,
-          "7daysAgo": 11.03991,
+          "60daysAgo": 11.03826,
+          "7daysAgo": 10.86842,
           "90daysAgo": 10.99719,
           "currency": "USD",
           "current": 10.86842,
@@ -29489,7 +28839,7 @@
         }
       ],
       "fundamental_score": 62.1,
-      "fwd_pe": 10.41,
+      "fwd_pe": 10.21,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -29518,12 +28868,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 115.0,
-        "dte": 79,
+        "call_strike": 110.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 22.97,
-        "put_strike": 115.0,
-        "straddle": 25.98
+        "implied_move_pct": 23.09,
+        "put_strike": 110.0,
+        "straddle": 25.62
       },
       "name": "Oracle Corporation",
       "next": {
@@ -29563,7 +28913,7 @@
           "ts": "2026-03-10T20:00:00Z"
         }
       ],
-      "price": 113.1,
+      "price": 110.97,
       "quarterly_revenue": [
         {
           "period": "2026-08-31",
@@ -29636,7 +28986,7 @@
           "yearAgoRevenue": 19184000000
         },
         {
-          "avg": 91133982930,
+          "avg": 91133967540,
           "currency": "USD",
           "growth": 0.353,
           "high": 92782000000,
@@ -29646,14 +28996,14 @@
           "yearAgoRevenue": 67357000000
         },
         {
-          "avg": 132110008700,
+          "avg": 132110021520,
           "currency": "USD",
           "growth": 0.44959998,
           "high": 143826000000,
           "low": 124309000000,
           "numberOfAnalysts": 39,
           "period": "+1y",
-          "yearAgoRevenue": 91133982930
+          "yearAgoRevenue": 91133967540
         }
       ],
       "target_high": 400.0,
@@ -29786,7 +29136,7 @@
         }
       ],
       "fundamental_score": 53.5,
-      "fwd_pe": 24.49,
+      "fwd_pe": 24.15,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -29815,11 +29165,11 @@
         }
       ],
       "implied_move": {
-        "call_strike": 90.0,
-        "dte": 51,
+        "call_strike": 87.5,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 8.58,
-        "put_strike": 90.0,
+        "implied_move_pct": 8.7,
+        "put_strike": 87.5,
         "straddle": 7.7
       },
       "name": "O'Reilly Automotive, Inc.",
@@ -29856,11 +29206,11 @@
           "date": "2026-02-04",
           "eps_estimate": 0.72,
           "eps_reported": 0.71,
-          "surprise_pct": -1.9,
+          "surprise_pct": -2.06,
           "ts": "2026-02-04T21:00:00Z"
         }
       ],
-      "price": 89.77,
+      "price": 88.53,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -29906,7 +29256,7 @@
           "date": "2026-02-04",
           "day1_pct": -0.37,
           "day5_pct": -3.08,
-          "surprise_pct": -1.9
+          "surprise_pct": -2.06
         }
       ],
       "recommendation_key": "buy",
@@ -29959,7 +29309,7 @@
       "verdict_key": "watch"
     },
     "PANW": {
-      "analyst_count": 53,
+      "analyst_count": null,
       "earnings_history": [
         {
           "epsActual": 1.03,
@@ -29994,131 +29344,33 @@
           "surprisePercent": 0.082100004
         }
       ],
-      "eps_estimate": [
-        {
-          "avg": 1.02785,
-          "currency": "USD",
-          "growth": -0.0021,
-          "high": 1.11,
-          "low": 1.0,
-          "methodology": "normalized",
-          "numberOfAnalysts": 46,
-          "period": "0q",
-          "yearAgoEps": 1.03
-        },
-        {
-          "avg": 0.2925,
-          "currency": "USD",
-          "growth": 2.3295,
-          "high": 0.57,
-          "low": 0.07,
-          "methodology": "normalized",
-          "numberOfAnalysts": 16,
-          "period": "+1q",
-          "yearAgoEps": -0.22
-        },
-        {
-          "avg": 4.28224,
-          "currency": "USD",
-          "growth": 0.115200005,
-          "high": 4.41,
-          "low": 4.22,
-          "methodology": "normalized",
-          "numberOfAnalysts": 55,
-          "period": "0y",
-          "yearAgoEps": 3.84
-        },
-        {
-          "avg": 2.16096,
-          "currency": "USD",
-          "growth": 0.34939998,
-          "high": 3.91,
-          "low": 1.45962,
-          "methodology": "normalized",
-          "numberOfAnalysts": 20,
-          "period": "+1y",
-          "yearAgoEps": 1.6014
-        }
-      ],
-      "eps_trend": [
-        {
-          "30daysAgo": 1.02785,
-          "60daysAgo": 1.00491,
-          "7daysAgo": 1.02785,
-          "90daysAgo": 1.00491,
-          "currency": "USD",
-          "current": 1.02785,
-          "methodology": "normalized",
-          "period": "0q"
-        },
-        {
-          "30daysAgo": 0.35625,
-          "60daysAgo": 0.36995,
-          "7daysAgo": 0.29066,
-          "90daysAgo": 0.36995,
-          "currency": "USD",
-          "current": 0.2925,
-          "methodology": "normalized",
-          "period": "+1q"
-        },
-        {
-          "30daysAgo": 4.28006,
-          "60daysAgo": 4.17925,
-          "7daysAgo": 4.28224,
-          "90daysAgo": 4.184,
-          "currency": "USD",
-          "current": 4.28224,
-          "methodology": "normalized",
-          "period": "0y"
-        },
-        {
-          "30daysAgo": 2.12612,
-          "60daysAgo": 2.21057,
-          "7daysAgo": 2.15896,
-          "90daysAgo": 2.21057,
-          "currency": "USD",
-          "current": 2.16096,
-          "methodology": "normalized",
-          "period": "+1y"
-        }
-      ],
+      "eps_estimate": null,
+      "eps_trend": null,
       "fundamental_score": 65.7,
-      "fwd_pe": 105.89,
+      "fwd_pe": null,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
-          "period": "0q",
-          "stockTrend": -0.0021
+          "period": "0q"
         },
         {
           "indexTrend": 0.2702,
-          "period": "+1q",
-          "stockTrend": 0.216
+          "period": "+1q"
         },
         {
           "indexTrend": 0.3343,
-          "period": "0y",
-          "stockTrend": 0.115200005
+          "period": "0y"
         },
         {
           "indexTrend": 0.1685,
-          "period": "+1y",
-          "stockTrend": 0.1509
+          "period": "+1y"
         },
         {
           "indexTrend": 0.122,
-          "period": "LTG",
-          "stockTrend": null
+          "period": "LTG"
         }
       ],
-      "implied_move": {
-        "call_strike": 520.0,
-        "dte": 51,
-        "expiration": "2027-02-19",
-        "implied_move_pct": 17.56,
-        "put_strike": 520.0,
-        "straddle": 91.65
-      },
+      "implied_move": null,
       "name": "Palo Alto Networks, Inc.",
       "next": {
         "date": "2027-02-16",
@@ -30157,29 +29409,8 @@
           "ts": "2026-02-17T21:00:00Z"
         }
       ],
-      "price": 521.83,
-      "quarterly_revenue": [
-        {
-          "period": "2026-10-31",
-          "value": 3445000000.0
-        },
-        {
-          "period": "2026-07-31",
-          "value": 3410000000.0
-        },
-        {
-          "period": "2026-04-30",
-          "value": 3002000000.0
-        },
-        {
-          "period": "2026-01-31",
-          "value": 2594000000.0
-        },
-        {
-          "period": "2025-10-31",
-          "value": 2474000000.0
-        }
-      ],
+      "price": null,
+      "quarterly_revenue": [],
       "reactions": [
         {
           "date": "2026-11-18",
@@ -30206,53 +29437,12 @@
           "surprise_pct": 9.88
         }
       ],
-      "recommendation_key": "buy",
-      "recommendation_mean": 1.65,
-      "revenue_estimate": [
-        {
-          "avg": 3546277760,
-          "currency": "USD",
-          "growth": 0.3671,
-          "high": 3646300000,
-          "low": 3532600000,
-          "numberOfAnalysts": 43,
-          "period": "0q",
-          "yearAgoRevenue": 2594000000
-        },
-        {
-          "avg": 3618898380,
-          "currency": "USD",
-          "growth": 0.20549999,
-          "high": 3874400000,
-          "low": 3540000000,
-          "numberOfAnalysts": 42,
-          "period": "+1q",
-          "yearAgoRevenue": 3002000000
-        },
-        {
-          "avg": 14564261260,
-          "currency": "USD",
-          "growth": 0.2687,
-          "high": 14982000000,
-          "low": 14488000000,
-          "numberOfAnalysts": 51,
-          "period": "0y",
-          "yearAgoRevenue": 11480000000
-        },
-        {
-          "avg": 16775515420,
-          "currency": "USD",
-          "growth": 0.1518,
-          "high": 18248900000,
-          "low": 16094000000,
-          "numberOfAnalysts": 54,
-          "period": "+1y",
-          "yearAgoRevenue": 14564261260
-        }
-      ],
-      "target_high": 560.0,
-      "target_low": 190.0,
-      "target_mean": 436.87,
+      "recommendation_key": null,
+      "recommendation_mean": null,
+      "revenue_estimate": null,
+      "target_high": null,
+      "target_low": null,
+      "target_mean": null,
       "verdict_key": "quality"
     },
     "PEP": {
@@ -30380,7 +29570,7 @@
         }
       ],
       "fundamental_score": 44.4,
-      "fwd_pe": 16.3,
+      "fwd_pe": 16.27,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -30410,11 +29600,11 @@
       ],
       "implied_move": {
         "call_strike": 140.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 7.37,
+        "implied_move_pct": 7.51,
         "put_strike": 140.0,
-        "straddle": 10.28
+        "straddle": 10.45
       },
       "name": "PepsiCo, Inc.",
       "next": {
@@ -30454,7 +29644,7 @@
           "ts": "2026-02-03T11:00:00Z"
         }
       ],
-      "price": 139.44,
+      "price": 139.19,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -30677,7 +29867,7 @@
         }
       ],
       "fundamental_score": 34.2,
-      "fwd_pe": 9.21,
+      "fwd_pe": 8.94,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -30706,12 +29896,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 27.0,
-        "dte": 37,
+        "call_strike": 26.0,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 6.65,
-        "put_strike": 27.0,
-        "straddle": 1.76
+        "implied_move_pct": 6.23,
+        "put_strike": 26.0,
+        "straddle": 1.64
       },
       "name": "Pfizer Inc.",
       "next": {
@@ -30751,7 +29941,7 @@
           "ts": "2026-02-03T11:00:00Z"
         }
       ],
-      "price": 26.53,
+      "price": 26.32,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -30974,7 +30164,7 @@
         }
       ],
       "fundamental_score": 48.8,
-      "fwd_pe": 23.39,
+      "fwd_pe": 23.18,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -31003,12 +30193,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 175.0,
-        "dte": 23,
+        "call_strike": 172.5,
+        "dte": 22,
         "expiration": "2027-01-22",
-        "implied_move_pct": 4.42,
-        "put_strike": 175.0,
-        "straddle": 7.7
+        "implied_move_pct": 4.45,
+        "put_strike": 172.5,
+        "straddle": 7.67
       },
       "name": "The Procter & Gamble Company",
       "next": {
@@ -31048,7 +30238,7 @@
           "ts": "2026-01-22T12:00:00Z"
         }
       ],
-      "price": 174.02,
+      "price": 172.43,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -31271,7 +30461,7 @@
         }
       ],
       "fundamental_score": 65.8,
-      "fwd_pe": 22.92,
+      "fwd_pe": 22.52,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -31300,12 +30490,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 950.0,
-        "dte": 51,
+        "call_strike": 930.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 9.38,
-        "put_strike": 950.0,
-        "straddle": 88.85
+        "implied_move_pct": 9.52,
+        "put_strike": 930.0,
+        "straddle": 88.65
       },
       "name": "Parker-Hannifin Corporation",
       "next": {
@@ -31345,7 +30535,7 @@
           "ts": "2026-01-29T12:00:00Z"
         }
       ],
-      "price": 947.69,
+      "price": 931.29,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -31528,8 +30718,8 @@
       "eps_trend": [
         {
           "30daysAgo": 0.52037,
-          "60daysAgo": 0.4634,
-          "7daysAgo": 0.52294,
+          "60daysAgo": 0.45953,
+          "7daysAgo": 0.52291,
           "90daysAgo": 0.46381,
           "currency": "USD",
           "current": 0.52291,
@@ -31547,20 +30737,20 @@
           "period": "+1q"
         },
         {
-          "30daysAgo": 1.70207,
-          "60daysAgo": 1.6219,
-          "7daysAgo": 1.7068,
-          "90daysAgo": 1.60736,
+          "30daysAgo": 1.70498,
+          "60daysAgo": 1.61448,
+          "7daysAgo": 1.70671,
+          "90daysAgo": 1.62012,
           "currency": "USD",
           "current": 1.70671,
           "methodology": "normalized",
           "period": "0y"
         },
         {
-          "30daysAgo": 2.54341,
-          "60daysAgo": 2.3505,
-          "7daysAgo": 2.56615,
-          "90daysAgo": 2.32299,
+          "30daysAgo": 2.54935,
+          "60daysAgo": 2.3503,
+          "7daysAgo": 2.5674,
+          "90daysAgo": 2.34416,
           "currency": "USD",
           "current": 2.5674,
           "methodology": "normalized",
@@ -31568,7 +30758,7 @@
         }
       ],
       "fundamental_score": 92.4,
-      "fwd_pe": 82.24,
+      "fwd_pe": 82.3,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -31598,11 +30788,11 @@
       ],
       "implied_move": {
         "call_strike": 210.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 15.2,
+        "implied_move_pct": 15.49,
         "put_strike": 210.0,
-        "straddle": 32.08
+        "straddle": 32.72
       },
       "name": "Palantir Technologies Inc.",
       "next": {
@@ -31642,7 +30832,7 @@
           "ts": "2026-02-02T21:00:00Z"
         }
       ],
-      "price": 211.03,
+      "price": 211.28,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -31865,7 +31055,7 @@
         }
       ],
       "fundamental_score": 57.1,
-      "fwd_pe": 20.49,
+      "fwd_pe": 20.39,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -31932,7 +31122,7 @@
           "ts": "2026-02-06T12:00:00Z"
         }
       ],
-      "price": 184.49,
+      "price": 183.64,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -32154,8 +31344,8 @@
           "period": "+1y"
         }
       ],
-      "fundamental_score": 51.8,
-      "fwd_pe": 9.42,
+      "fundamental_score": 51.9,
+      "fwd_pe": 9.21,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -32184,12 +31374,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 57.0,
-        "dte": 37,
+        "call_strike": 54.0,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 8.24,
-        "put_strike": 55.0,
-        "straddle": 4.58
+        "implied_move_pct": 10.03,
+        "put_strike": 54.0,
+        "straddle": 5.45
       },
       "name": "PayPal Holdings, Inc.",
       "next": {
@@ -32229,7 +31419,7 @@
           "ts": "2026-02-03T12:00:00Z"
         }
       ],
-      "price": 55.57,
+      "price": 54.34,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -32452,7 +31642,7 @@
         }
       ],
       "fundamental_score": 58.2,
-      "fwd_pe": 13.14,
+      "fwd_pe": 12.99,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -32482,11 +31672,11 @@
       ],
       "implied_move": {
         "call_strike": 170.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 10.93,
+        "implied_move_pct": 11.17,
         "put_strike": 160.0,
-        "straddle": 17.52
+        "straddle": 17.62
       },
       "name": "QUALCOMM Incorporated",
       "next": {
@@ -32526,7 +31716,7 @@
           "ts": "2026-02-04T21:00:00Z"
         }
       ],
-      "price": 160.38,
+      "price": 157.73,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -32749,7 +31939,7 @@
         }
       ],
       "fundamental_score": 67.7,
-      "fwd_pe": 14.27,
+      "fwd_pe": 14.1,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -32777,14 +31967,7 @@
           "stockTrend": null
         }
       ],
-      "implied_move": {
-        "call_strike": 1040.0,
-        "dte": 30,
-        "expiration": "2027-01-29",
-        "implied_move_pct": 8.69,
-        "put_strike": 1040.0,
-        "straddle": 90.15
-      },
+      "implied_move": null,
       "name": "Regeneron Pharmaceuticals, Inc.",
       "next": {
         "date": "2027-01-29",
@@ -32823,7 +32006,7 @@
           "ts": "2026-01-30T11:00:00Z"
         }
       ],
-      "price": 1037.4,
+      "price": 1027.85,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -33046,7 +32229,7 @@
         }
       ],
       "fundamental_score": 55.2,
-      "fwd_pe": 25.75,
+      "fwd_pe": 25.63,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -33075,12 +32258,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 210.0,
-        "dte": 30,
+        "call_strike": 205.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.88,
-        "put_strike": 210.0,
-        "straddle": 14.32
+        "implied_move_pct": 7.11,
+        "put_strike": 205.0,
+        "straddle": 14.73
       },
       "name": "RTX Corporation",
       "next": {
@@ -33120,7 +32303,7 @@
           "ts": "2026-01-27T11:00:00Z"
         }
       ],
-      "price": 208.1,
+      "price": 207.2,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -33343,7 +32526,7 @@
         }
       ],
       "fundamental_score": 47.0,
-      "fwd_pe": 28.82,
+      "fwd_pe": 28.32,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -33372,12 +32555,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 107.0,
-        "dte": 30,
+        "call_strike": 106.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 7.35,
-        "put_strike": 107.0,
-        "straddle": 7.9
+        "implied_move_pct": 7.86,
+        "put_strike": 106.0,
+        "straddle": 8.3
       },
       "name": "Starbucks Corporation",
       "next": {
@@ -33417,7 +32600,7 @@
           "ts": "2026-01-28T12:00:00Z"
         }
       ],
-      "price": 107.37,
+      "price": 105.54,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -33640,7 +32823,7 @@
         }
       ],
       "fundamental_score": 73.1,
-      "fwd_pe": 12.11,
+      "fwd_pe": 11.96,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -33669,12 +32852,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 94.0,
-        "dte": 23,
+        "call_strike": 92.0,
+        "dte": 22,
         "expiration": "2027-01-22",
-        "implied_move_pct": 6.63,
-        "put_strike": 94.0,
-        "straddle": 6.21
+        "implied_move_pct": 6.61,
+        "put_strike": 92.0,
+        "straddle": 6.11
       },
       "name": "The Charles Schwab Corporation",
       "next": {
@@ -33714,7 +32897,7 @@
           "ts": "2026-01-21T12:00:00Z"
         }
       ],
-      "price": 93.6,
+      "price": 92.42,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -33937,7 +33120,7 @@
         }
       ],
       "fundamental_score": 83.8,
-      "fwd_pe": 71.15,
+      "fwd_pe": 70.13,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -33967,11 +33150,11 @@
       ],
       "implied_move": {
         "call_strike": 175.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 18.12,
+        "implied_move_pct": 18.4,
         "put_strike": 175.0,
-        "straddle": 31.77
+        "straddle": 31.8
       },
       "name": "Shopify Inc.",
       "next": {
@@ -34011,7 +33194,7 @@
           "ts": "2026-02-11T12:00:00Z"
         }
       ],
-      "price": 175.32,
+      "price": 172.8,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -34242,7 +33425,7 @@
         }
       ],
       "fundamental_score": 51.2,
-      "fwd_pe": 17.37,
+      "fwd_pe": 17.29,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -34272,11 +33455,11 @@
       ],
       "implied_move": {
         "call_strike": 410.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 18.31,
+        "implied_move_pct": 18.16,
         "put_strike": 410.0,
-        "straddle": 74.8
+        "straddle": 73.85
       },
       "name": "Synopsys, Inc.",
       "next": {
@@ -34316,7 +33499,7 @@
           "ts": "2026-02-25T21:00:00Z"
         }
       ],
-      "price": 408.63,
+      "price": 406.57,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -34539,7 +33722,7 @@
         }
       ],
       "fundamental_score": 40.1,
-      "fwd_pe": 18.82,
+      "fwd_pe": 18.68,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -34569,11 +33752,11 @@
       ],
       "implied_move": {
         "call_strike": 92.5,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 7.13,
+        "implied_move_pct": 7.08,
         "put_strike": 92.5,
-        "straddle": 6.65
+        "straddle": 6.55
       },
       "name": "The Southern Company",
       "next": {
@@ -34613,7 +33796,7 @@
           "ts": "2026-02-19T12:00:00Z"
         }
       ],
-      "price": 93.22,
+      "price": 92.52,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -34662,8 +33845,8 @@
           "surprise_pct": -1.37
         }
       ],
-      "recommendation_key": "hold",
-      "recommendation_mean": 2.57,
+      "recommendation_key": "none",
+      "recommendation_mean": null,
       "revenue_estimate": [
         {
           "avg": 7025533140,
@@ -34835,8 +34018,8 @@
           "period": "+1y"
         }
       ],
-      "fundamental_score": 66.6,
-      "fwd_pe": 32.02,
+      "fundamental_score": 66.5,
+      "fwd_pe": 31.45,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -34866,11 +34049,11 @@
       ],
       "implied_move": {
         "call_strike": 220.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 6.82,
+        "implied_move_pct": 6.69,
         "put_strike": 220.0,
-        "straddle": 15.2
+        "straddle": 14.65
       },
       "name": "Simon Property Group, Inc.",
       "next": {
@@ -34910,7 +34093,7 @@
           "ts": "2026-02-02T21:00:00Z"
         }
       ],
-      "price": 222.84,
+      "price": 218.9,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -35133,7 +34316,7 @@
         }
       ],
       "fundamental_score": 67.0,
-      "fwd_pe": 23.36,
+      "fwd_pe": 23.11,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -35163,11 +34346,11 @@
       ],
       "implied_move": {
         "call_strike": 470.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 7.89,
+        "implied_move_pct": 8.04,
         "put_strike": 470.0,
-        "straddle": 37.0
+        "straddle": 37.5
       },
       "name": "S&P Global Inc.",
       "next": {
@@ -35207,7 +34390,7 @@
           "ts": "2026-02-10T12:00:00Z"
         }
       ],
-      "price": 468.91,
+      "price": 466.21,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -35430,7 +34613,7 @@
         }
       ],
       "fundamental_score": 50.6,
-      "fwd_pe": 9.31,
+      "fwd_pe": 9.33,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -35460,11 +34643,11 @@
       ],
       "implied_move": {
         "call_strike": 24.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.77,
+        "implied_move_pct": 6.3,
         "put_strike": 24.0,
-        "straddle": 1.63
+        "straddle": 1.52
       },
       "name": "AT&T Inc.",
       "next": {
@@ -35504,7 +34687,7 @@
           "ts": "2026-01-28T11:00:00Z"
         }
       ],
-      "price": 24.16,
+      "price": 24.21,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -35557,12 +34740,12 @@
       "recommendation_mean": 2.09,
       "revenue_estimate": [
         {
-          "avg": 34678645010,
+          "avg": 34689136480,
           "currency": "USD",
-          "growth": 0.036199998,
+          "growth": 0.0365,
           "high": 35349973000,
           "low": 34331000000,
-          "numberOfAnalysts": 16,
+          "numberOfAnalysts": 17,
           "period": "0q",
           "yearAgoRevenue": 33466000000
         },
@@ -35727,7 +34910,7 @@
         }
       ],
       "fundamental_score": 71.7,
-      "fwd_pe": 19.03,
+      "fwd_pe": 19.12,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -35757,11 +34940,11 @@
       ],
       "implied_move": {
         "call_strike": 135.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 14.83,
-        "put_strike": 125.0,
-        "straddle": 18.9
+        "implied_move_pct": 16.4,
+        "put_strike": 130.0,
+        "straddle": 21.0
       },
       "name": "Atlassian Corporation",
       "next": {
@@ -35801,7 +34984,7 @@
           "ts": "2026-02-05T21:00:00Z"
         }
       ],
-      "price": 127.44,
+      "price": 128.04,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -36024,7 +35207,7 @@
         }
       ],
       "fundamental_score": 43.0,
-      "fwd_pe": 16.25,
+      "fwd_pe": 16.08,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -36053,12 +35236,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 160.0,
-        "dte": 79,
+        "call_strike": 155.0,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 13.58,
-        "put_strike": 160.0,
-        "straddle": 21.57
+        "implied_move_pct": 14.07,
+        "put_strike": 155.0,
+        "straddle": 22.1
       },
       "name": "Target Corporation",
       "next": {
@@ -36098,7 +35281,7 @@
           "ts": "2026-03-03T11:00:00Z"
         }
       ],
-      "price": 158.91,
+      "price": 157.07,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -36321,7 +35504,7 @@
         }
       ],
       "fundamental_score": 38.7,
-      "fwd_pe": 26.01,
+      "fwd_pe": 25.81,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -36351,11 +35534,11 @@
       ],
       "implied_move": {
         "call_strike": 730.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.03,
+        "implied_move_pct": 5.95,
         "put_strike": 720.0,
-        "straddle": 43.6
+        "straddle": 42.7
       },
       "name": "Thermo Fisher Scientific Inc.",
       "next": {
@@ -36395,7 +35578,7 @@
           "ts": "2026-01-29T11:00:00Z"
         }
       ],
-      "price": 722.77,
+      "price": 717.09,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -36618,7 +35801,7 @@
         }
       ],
       "fundamental_score": 67.7,
-      "fwd_pe": 11.83,
+      "fwd_pe": 11.86,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -36648,11 +35831,11 @@
       ],
       "implied_move": {
         "call_strike": 170.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 8.11,
+        "implied_move_pct": 7.97,
         "put_strike": 170.0,
-        "straddle": 13.65
+        "straddle": 13.45
       },
       "name": "T-Mobile US, Inc.",
       "next": {
@@ -36692,7 +35875,7 @@
           "ts": "2026-02-11T12:00:00Z"
         }
       ],
-      "price": 168.22,
+      "price": 168.85,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -36915,7 +36098,7 @@
         }
       ],
       "fundamental_score": 29.8,
-      "fwd_pe": 178.18,
+      "fwd_pe": 181.4,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -36944,12 +36127,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 385.0,
-        "dte": 30,
+        "call_strike": 390.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 11.1,
-        "put_strike": 385.0,
-        "straddle": 42.83
+        "implied_move_pct": 11.39,
+        "put_strike": 390.0,
+        "straddle": 44.62
       },
       "name": "Tesla, Inc.",
       "next": {
@@ -36989,7 +36172,7 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 385.75,
+      "price": 391.88,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -37212,7 +36395,7 @@
         }
       ],
       "fundamental_score": 88.2,
-      "fwd_pe": 14.58,
+      "fwd_pe": 14.5,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -37240,14 +36423,7 @@
           "stockTrend": null
         }
       ],
-      "implied_move": {
-        "call_strike": 342.5,
-        "dte": 16,
-        "expiration": "2027-01-15",
-        "implied_move_pct": 7.59,
-        "put_strike": 342.5,
-        "straddle": 25.9
-      },
+      "implied_move": null,
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "next": {
         "date": "2027-01-14",
@@ -37286,7 +36462,7 @@
           "ts": "2026-01-15T06:00:00Z"
         }
       ],
-      "price": 341.42,
+      "price": 339.66,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -37509,7 +36685,7 @@
         }
       ],
       "fundamental_score": 56.6,
-      "fwd_pe": 24.29,
+      "fwd_pe": 24.13,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -37529,7 +36705,7 @@
         {
           "indexTrend": 0.1685,
           "period": "+1y",
-          "stockTrend": 0.2873
+          "stockTrend": 0.28149998
         },
         {
           "indexTrend": 0.122,
@@ -37539,11 +36715,11 @@
       ],
       "implied_move": {
         "call_strike": 285.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 10.96,
+        "implied_move_pct": 11.15,
         "put_strike": 285.0,
-        "straddle": 31.32
+        "straddle": 31.52
       },
       "name": "Texas Instruments Incorporated",
       "next": {
@@ -37583,7 +36759,7 @@
           "ts": "2026-01-27T21:00:00Z"
         }
       ],
-      "price": 285.93,
+      "price": 282.8,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -37666,12 +36842,12 @@
           "yearAgoRevenue": 17682000000
         },
         {
-          "avg": 26382940550,
+          "avg": 26310253050,
           "currency": "USD",
-          "growth": 0.1769,
+          "growth": 0.1737,
           "high": 28804000000,
           "low": 25041395570,
-          "numberOfAnalysts": 31,
+          "numberOfAnalysts": 30,
           "period": "+1y",
           "yearAgoRevenue": 22417148500
         }
@@ -37752,9 +36928,9 @@
           "yearAgoEps": 4.73
         },
         {
-          "avg": 4.37381,
+          "avg": 4.37487,
           "currency": "USD",
-          "growth": 0.7096,
+          "growth": 0.71,
           "high": 5.62,
           "low": 3.2,
           "methodology": "gaap",
@@ -37765,8 +36941,8 @@
       ],
       "eps_trend": [
         {
-          "30daysAgo": 1.00823,
-          "60daysAgo": 0.99798,
+          "30daysAgo": 1.00557,
+          "60daysAgo": 0.99927,
           "7daysAgo": 1.00152,
           "90daysAgo": 1.00906,
           "currency": "USD",
@@ -37775,32 +36951,32 @@
           "period": "0q"
         },
         {
-          "30daysAgo": 0.96064,
+          "30daysAgo": 0.95921,
           "60daysAgo": 0.98821,
-          "7daysAgo": 0.95928,
-          "90daysAgo": 0.99418,
+          "7daysAgo": 0.95015,
+          "90daysAgo": 1.00608,
           "currency": "USD",
           "current": 0.95015,
           "methodology": "gaap",
           "period": "+1q"
         },
         {
-          "30daysAgo": 2.58997,
-          "60daysAgo": 3.17527,
-          "7daysAgo": 2.5651,
-          "90daysAgo": 3.19433,
+          "30daysAgo": 2.56858,
+          "60daysAgo": 3.17606,
+          "7daysAgo": 2.55839,
+          "90daysAgo": 3.19237,
           "currency": "USD",
           "current": 2.55839,
           "methodology": "gaap",
           "period": "0y"
         },
         {
-          "30daysAgo": 4.39175,
-          "60daysAgo": 4.5282,
-          "7daysAgo": 4.38987,
-          "90daysAgo": 4.57127,
+          "30daysAgo": 4.38986,
+          "60daysAgo": 4.51869,
+          "7daysAgo": 4.37381,
+          "90daysAgo": 4.55688,
           "currency": "USD",
-          "current": 4.37381,
+          "current": 4.37487,
           "methodology": "gaap",
           "period": "+1y"
         }
@@ -37816,7 +36992,7 @@
         {
           "indexTrend": 0.2702,
           "period": "+1q",
-          "stockTrend": 0.36990002
+          "stockTrend": 0.37060001
         },
         {
           "indexTrend": 0.3343,
@@ -37826,7 +37002,7 @@
         {
           "indexTrend": 0.1685,
           "period": "+1y",
-          "stockTrend": 0.3009
+          "stockTrend": 0.3015
         },
         {
           "indexTrend": 0.122,
@@ -37836,11 +37012,11 @@
       ],
       "implied_move": {
         "call_strike": 60.0,
-        "dte": 37,
+        "dte": 36,
         "expiration": "2027-02-05",
-        "implied_move_pct": 7.65,
+        "implied_move_pct": 7.83,
         "put_strike": 57.0,
-        "straddle": 4.46
+        "straddle": 4.56
       },
       "name": "Uber Technologies, Inc.",
       "next": {
@@ -37880,7 +37056,7 @@
           "ts": "2026-02-04T11:00:00Z"
         }
       ],
-      "price": 58.24,
+      "price": 58.27,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -37975,7 +37151,7 @@
       ],
       "target_high": 150.0,
       "target_low": 46.0,
-      "target_mean": 94.67,
+      "target_mean": 94.56,
       "verdict_key": "watch"
     },
     "UNH": {
@@ -38103,7 +37279,7 @@
         }
       ],
       "fundamental_score": 44.1,
-      "fwd_pe": 14.81,
+      "fwd_pe": 14.76,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -38133,11 +37309,11 @@
       ],
       "implied_move": {
         "call_strike": 350.0,
-        "dte": 16,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 6.92,
+        "implied_move_pct": 6.98,
         "put_strike": 350.0,
-        "straddle": 24.23
+        "straddle": 24.35
       },
       "name": "UnitedHealth Group Incorporated",
       "next": {
@@ -38177,7 +37353,7 @@
           "ts": "2026-01-27T10:00:00Z"
         }
       ],
-      "price": 349.99,
+      "price": 348.93,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -38400,7 +37576,7 @@
         }
       ],
       "fundamental_score": 53.9,
-      "fwd_pe": 20.11,
+      "fwd_pe": 19.97,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -38430,19 +37606,19 @@
       ],
       "implied_move": {
         "call_strike": 290.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.1,
+        "implied_move_pct": 5.21,
         "put_strike": 285.0,
-        "straddle": 14.85
+        "straddle": 15.05
       },
       "name": "Union Pacific Corporation",
       "next": {
-        "date": "2027-01-26",
+        "date": "2027-01-28",
         "eps_estimate": 3.34,
         "eps_reported": null,
         "surprise_pct": null,
-        "ts": "2027-01-26T13:00:00Z"
+        "ts": "2027-01-28T13:00:00Z"
       },
       "past": [
         {
@@ -38474,7 +37650,7 @@
           "ts": "2026-01-27T12:00:00Z"
         }
       ],
-      "price": 291.12,
+      "price": 288.97,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -38697,7 +37873,7 @@
         }
       ],
       "fundamental_score": 26.5,
-      "fwd_pe": 14.14,
+      "fwd_pe": 14.1,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -38727,11 +37903,11 @@
       ],
       "implied_move": {
         "call_strike": 114.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 8.42,
-        "put_strike": 115.0,
-        "straddle": 9.62
+        "implied_move_pct": 7.61,
+        "put_strike": 113.0,
+        "straddle": 8.68
       },
       "name": "United Parcel Service, Inc.",
       "next": {
@@ -38771,7 +37947,7 @@
           "ts": "2026-01-27T11:00:00Z"
         }
       ],
-      "price": 114.25,
+      "price": 113.94,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -38994,7 +38170,7 @@
         }
       ],
       "fundamental_score": 55.0,
-      "fwd_pe": 17.93,
+      "fwd_pe": 17.44,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -39023,12 +38199,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 1130.0,
-        "dte": 30,
+        "call_strike": 1100.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 7.34,
+        "implied_move_pct": 8.98,
         "put_strike": 1050.0,
-        "straddle": 82.0
+        "straddle": 97.55
       },
       "name": "United Rentals, Inc.",
       "next": {
@@ -39068,7 +38244,7 @@
           "ts": "2026-01-28T21:00:00Z"
         }
       ],
-      "price": 1116.95,
+      "price": 1086.31,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -39291,7 +38467,7 @@
         }
       ],
       "fundamental_score": 51.3,
-      "fwd_pe": 8.98,
+      "fwd_pe": 8.8,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -39320,12 +38496,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 52.5,
-        "dte": 16,
+        "call_strike": 52.0,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 5.08,
-        "put_strike": 52.5,
-        "straddle": 2.67
+        "implied_move_pct": 5.13,
+        "put_strike": 52.0,
+        "straddle": 2.65
       },
       "name": "U.S. Bancorp",
       "next": {
@@ -39365,7 +38541,7 @@
           "ts": "2026-01-20T11:00:00Z"
         }
       ],
-      "price": 52.7,
+      "price": 51.69,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -39588,7 +38764,7 @@
         }
       ],
       "fundamental_score": 80.8,
-      "fwd_pe": 25.87,
+      "fwd_pe": 25.38,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -39617,12 +38793,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 445.0,
-        "dte": 30,
+        "call_strike": 435.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.64,
-        "put_strike": 445.0,
-        "straddle": 25.0
+        "implied_move_pct": 5.74,
+        "put_strike": 435.0,
+        "straddle": 24.98
       },
       "name": "Visa Inc.",
       "next": {
@@ -39662,7 +38838,7 @@
           "ts": "2026-01-29T21:00:00Z"
         }
       ],
-      "price": 443.15,
+      "price": 435.34,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -39885,7 +39061,7 @@
         }
       ],
       "fundamental_score": 61.6,
-      "fwd_pe": 25.82,
+      "fwd_pe": 25.71,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -39915,11 +39091,11 @@
       ],
       "implied_move": {
         "call_strike": 520.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 9.65,
+        "implied_move_pct": 9.34,
         "put_strike": 510.0,
-        "straddle": 49.65
+        "straddle": 47.8
       },
       "name": "Vertex Pharmaceuticals Incorporated",
       "next": {
@@ -39959,7 +39135,7 @@
           "ts": "2026-02-12T21:00:00Z"
         }
       ],
-      "price": 514.31,
+      "price": 511.99,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -40182,7 +39358,7 @@
         }
       ],
       "fundamental_score": 39.6,
-      "fwd_pe": 9.62,
+      "fwd_pe": 9.59,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -40212,11 +39388,11 @@
       ],
       "implied_move": {
         "call_strike": 51.0,
-        "dte": 30,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 5.84,
+        "implied_move_pct": 5.76,
         "put_strike": 51.0,
-        "straddle": 2.98
+        "straddle": 2.94
       },
       "name": "Verizon Communications Inc.",
       "next": {
@@ -40256,7 +39432,7 @@
           "ts": "2026-01-30T11:00:00Z"
         }
       ],
-      "price": 51.16,
+      "price": 51.03,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -40479,7 +39655,7 @@
         }
       ],
       "fundamental_score": 59.8,
-      "fwd_pe": 12.8,
+      "fwd_pe": 12.76,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -40509,11 +39685,11 @@
       ],
       "implied_move": {
         "call_strike": 170.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 16.84,
+        "implied_move_pct": 16.98,
         "put_strike": 170.0,
-        "straddle": 28.35
+        "straddle": 28.5
       },
       "name": "Workday, Inc.",
       "next": {
@@ -40553,7 +39729,7 @@
           "ts": "2026-02-24T21:00:00Z"
         }
       ],
-      "price": 168.37,
+      "price": 167.87,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -40776,7 +39952,7 @@
         }
       ],
       "fundamental_score": 51.7,
-      "fwd_pe": 9.82,
+      "fwd_pe": 9.76,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -40805,12 +39981,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 79.0,
-        "dte": 16,
+        "call_strike": 78.0,
+        "dte": 15,
         "expiration": "2027-01-15",
-        "implied_move_pct": 5.82,
-        "put_strike": 79.0,
-        "straddle": 4.57
+        "implied_move_pct": 5.7,
+        "put_strike": 78.0,
+        "straddle": 4.45
       },
       "name": "Wells Fargo & Company",
       "next": {
@@ -40850,7 +40026,7 @@
           "ts": "2026-01-14T11:00:00Z"
         }
       ],
-      "price": 78.57,
+      "price": 77.97,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -41073,7 +40249,7 @@
         }
       ],
       "fundamental_score": 42.9,
-      "fwd_pe": 38.23,
+      "fwd_pe": 38.18,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -41103,11 +40279,11 @@
       ],
       "implied_move": {
         "call_strike": 125.0,
-        "dte": 51,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 8.88,
+        "implied_move_pct": 8.81,
         "put_strike": 125.0,
-        "straddle": 10.95
+        "straddle": 10.85
       },
       "name": "Walmart Inc.",
       "next": {
@@ -41147,7 +40323,7 @@
           "ts": "2026-02-19T11:00:00Z"
         }
       ],
-      "price": 123.37,
+      "price": 123.2,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -41370,7 +40546,7 @@
         }
       ],
       "fundamental_score": 45.5,
-      "fwd_pe": 13.28,
+      "fwd_pe": 13.38,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -41399,12 +40575,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 160.0,
-        "dte": 30,
+        "call_strike": 165.0,
+        "dte": 29,
         "expiration": "2027-01-29",
-        "implied_move_pct": 6.29,
-        "put_strike": 160.0,
-        "straddle": 10.18
+        "implied_move_pct": 6.44,
+        "put_strike": 165.0,
+        "straddle": 10.5
       },
       "name": "ExxonMobil Holdings Corporation",
       "next": {
@@ -41444,7 +40620,7 @@
           "ts": "2026-01-30T11:00:00Z"
         }
       ],
-      "price": 161.72,
+      "price": 162.93,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",
@@ -41667,7 +40843,7 @@
         }
       ],
       "fundamental_score": 65.3,
-      "fwd_pe": 53.53,
+      "fwd_pe": 53.07,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -41697,11 +40873,11 @@
       ],
       "implied_move": {
         "call_strike": 300.0,
-        "dte": 79,
+        "dte": 78,
         "expiration": "2027-03-19",
-        "implied_move_pct": 24.07,
+        "implied_move_pct": 24.44,
         "put_strike": 300.0,
-        "straddle": 73.3
+        "straddle": 73.78
       },
       "name": "Zscaler, Inc.",
       "next": {
@@ -41741,7 +40917,7 @@
           "ts": "2026-02-26T21:00:00Z"
         }
       ],
-      "price": 304.56,
+      "price": 301.89,
       "quarterly_revenue": [
         {
           "period": "2026-07-31",
@@ -41964,7 +41140,7 @@
         }
       ],
       "fundamental_score": 56.6,
-      "fwd_pe": 13.0,
+      "fwd_pe": 12.86,
       "growth_estimates": [
         {
           "indexTrend": 0.3048,
@@ -41993,12 +41169,12 @@
         }
       ],
       "implied_move": {
-        "call_strike": 85.0,
-        "dte": 51,
+        "call_strike": 80.0,
+        "dte": 50,
         "expiration": "2027-02-19",
-        "implied_move_pct": 12.25,
-        "put_strike": 85.0,
-        "straddle": 10.15
+        "implied_move_pct": 12.29,
+        "put_strike": 80.0,
+        "straddle": 10.05
       },
       "name": "Zoetis Inc.",
       "next": {
@@ -42038,7 +41214,7 @@
           "ts": "2026-02-12T12:00:00Z"
         }
       ],
-      "price": 82.83,
+      "price": 81.81,
       "quarterly_revenue": [
         {
           "period": "2026-09-30",

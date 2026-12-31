@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:21:09.038165+00:00",
+  "generated": "2026-12-31T20:41:08.513105+00:00",
   "note": "Coverage is limited to the companies tracked in this dashboard's universe.",
   "sectors": {
     "Basic Materials": {
@@ -22,10 +22,10 @@
       "members": [
         {
           "beta": 0.66,
-          "dividend_yield": 1.26,
+          "dividend_yield": 1.28,
           "esg_note": null,
           "fundamental_score": 51.7,
-          "fwd_pe": 25.9,
+          "fwd_pe": 25.52,
           "gross_margin": 47.86,
           "insider": {
             "buy_value": 47912.0,
@@ -65,16 +65,16 @@
             "sells": 1,
             "window_days": 180
           },
-          "market_cap": 232475443200.0,
+          "market_cap": 229103468544.0,
           "moat": {
             "evidence": [
               "ROIC 11.1%",
               "Gross margin 48%",
-              "Market cap $232B",
+              "Market cap $229B",
               "Revenue-growth volatility 1.8pp"
             ],
             "rating": "Moderate",
-            "score": 65.3
+            "score": 65.2
           },
           "moat_pillars": {
             "brand": 66.0,
@@ -85,7 +85,7 @@
           },
           "name": "Linde plc",
           "operating_margin": 27.57,
-          "pe": 33.62,
+          "pe": 33.14,
           "profit_margin": 19.34,
           "r_and_d_cagr": 0.92,
           "r_and_d_pct": 0.43,
@@ -116,10 +116,10 @@
         },
         {
           "beta": 0.43,
-          "dividend_yield": 5.34,
+          "dividend_yield": 5.3,
           "esg_note": null,
           "fundamental_score": 25.7,
-          "fwd_pe": 14.78,
+          "fwd_pe": 14.91,
           "gross_margin": 11.01,
           "insider": {
             "buy_value": 0.0,
@@ -131,7 +131,7 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 18962085888.0,
+          "market_cap": 19124961280.0,
           "moat": {
             "evidence": [
               "ROIC -3.9%",
@@ -184,10 +184,10 @@
       "metrics": {
         "count": 2,
         "de_median": 107.6,
-        "div_yield_median": 5.34,
-        "fwd_pe_median": 25.9,
+        "div_yield_median": 5.3,
+        "fwd_pe_median": 25.52,
         "operating_margin_median": 27.57,
-        "pe_median": 33.62,
+        "pe_median": 33.14,
         "rev_cagr_median": 0.62,
         "roic_median": 11.14
       },
@@ -212,7 +212,7 @@
           "weaknesses": [
             "Longer-run revenue CAGR is only 0.6%",
             "Net debt 4.5x free cash flow",
-            "Expensive vs DCF: 79% above intrinsic value"
+            "Expensive vs DCF: 78% above intrinsic value"
           ]
         },
         {
@@ -220,7 +220,7 @@
             "Revenue CAGR -11.1% with 4% operating margin"
           ],
           "strengths": [
-            "Reasonable 14.8x forward earnings"
+            "Reasonable 14.9x forward earnings"
           ],
           "threats": [
             "Concentrated: top 3 names are 100% of tracked sector market cap",
@@ -266,7 +266,7 @@
           "dividend_yield": 0.31,
           "esg_note": null,
           "fundamental_score": 75.7,
-          "fwd_pe": 18.22,
+          "fwd_pe": 18.15,
           "gross_margin": 60.86,
           "insider": {
             "buy_value": 0.0,
@@ -315,12 +315,12 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 3463711293440.0,
+          "market_cap": 3451294580736.0,
           "moat": {
             "evidence": [
               "ROIC 28.8%",
               "Gross margin 61%",
-              "Market cap $3,464B",
+              "Market cap $3,451B",
               "Revenue-growth volatility 2.8pp"
             ],
             "rating": "Strong",
@@ -335,7 +335,7 @@
           },
           "name": "Alphabet Inc.",
           "operating_margin": 33.32,
-          "pe": 14.73,
+          "pe": 14.66,
           "profit_margin": 50.03,
           "r_and_d_cagr": 15.64,
           "r_and_d_pct": 15.16,
@@ -369,14 +369,23 @@
           "dividend_yield": 0.3,
           "esg_note": null,
           "fundamental_score": 90.7,
-          "fwd_pe": 19.74,
+          "fwd_pe": 19.66,
           "gross_margin": 81.03,
           "insider": {
             "buy_value": 0.0,
             "buys": 0,
-            "net_value": -143121968.0,
+            "net_value": -144185947.0,
             "other": 27,
             "recent": [
+              {
+                "date": "2026-12-28",
+                "insider": "OLIVAN JAVIER",
+                "kind": "sell",
+                "position": "Chief Operating Officer",
+                "shares": 1466.0,
+                "text": "Sale at price 725.77 per share.",
+                "value": 1063979.0
+              },
               {
                 "date": "2026-12-21",
                 "insider": "OLIVAN JAVIER",
@@ -421,27 +430,18 @@
                 "shares": 1466.0,
                 "text": "Sale at price 600.00 per share.",
                 "value": 879600.0
-              },
-              {
-                "date": "2026-11-17",
-                "insider": "MAHONEY CURTIS J",
-                "kind": "sell",
-                "position": "Officer",
-                "shares": 1559.0,
-                "text": "Sale at price 625.00 per share.",
-                "value": 974375.0
               }
             ],
-            "sell_value": 143121968.0,
-            "sells": 39,
+            "sell_value": 144185947.0,
+            "sells": 40,
             "window_days": 180
           },
-          "market_cap": 1794609119232.0,
+          "market_cap": 1786863681536.0,
           "moat": {
             "evidence": [
               "ROIC 22.2%",
               "Gross margin 81%",
-              "Market cap $1,795B",
+              "Market cap $1,787B",
               "Revenue-growth volatility 2.9pp"
             ],
             "rating": "Strong",
@@ -456,7 +456,7 @@
           },
           "name": "Meta Platforms, Inc.",
           "operating_margin": 37.78,
-          "pe": 23.95,
+          "pe": 23.85,
           "profit_margin": 31.14,
           "r_and_d_cagr": 17.53,
           "r_and_d_pct": 28.92,
@@ -490,7 +490,7 @@
           "dividend_yield": null,
           "esg_note": null,
           "fundamental_score": 82.2,
-          "fwd_pe": 16.59,
+          "fwd_pe": 16.55,
           "gross_margin": 50.69,
           "insider": {
             "buy_value": 0.0,
@@ -557,12 +557,12 @@
             "sells": 12,
             "window_days": 180
           },
-          "market_cap": 256085688320.0,
+          "market_cap": 255434014720.0,
           "moat": {
             "evidence": [
               "ROIC 28.4%",
               "Gross margin 51%",
-              "Market cap $256B",
+              "Market cap $255B",
               "Revenue-growth volatility 4.3pp"
             ],
             "rating": "Strong",
@@ -577,7 +577,7 @@
           },
           "name": "Netflix, Inc.",
           "operating_margin": 31.3,
-          "pe": 18.02,
+          "pe": 17.98,
           "profit_margin": 29.69,
           "r_and_d_cagr": 7.75,
           "r_and_d_pct": 7.51,
@@ -608,10 +608,10 @@
         },
         {
           "beta": 1.35,
-          "dividend_yield": 1.48,
+          "dividend_yield": 1.51,
           "esg_note": null,
           "fundamental_score": 64.8,
-          "fwd_pe": 15.68,
+          "fwd_pe": 15.45,
           "gross_margin": 38.02,
           "insider": {
             "buy_value": 0.0,
@@ -678,16 +678,16 @@
             "sells": 14,
             "window_days": 180
           },
-          "market_cap": 230327812096.0,
+          "market_cap": 226911748096.0,
           "moat": {
             "evidence": [
               "ROIC 7.7%",
               "Gross margin 38%",
-              "Market cap $230B",
+              "Market cap $227B",
               "Revenue-growth volatility 2.5pp"
             ],
             "rating": "Moderate",
-            "score": 50.5
+            "score": 50.4
           },
           "moat_pillars": {
             "brand": 46.0,
@@ -698,7 +698,7 @@
           },
           "name": "The Walt Disney Company",
           "operating_margin": 16.57,
-          "pe": 23.95,
+          "pe": 23.6,
           "profit_margin": 9.67,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -729,10 +729,10 @@
         },
         {
           "beta": 0.24,
-          "dividend_yield": 5.53,
+          "dividend_yield": 5.55,
           "esg_note": null,
           "fundamental_score": 39.6,
-          "fwd_pe": 9.62,
+          "fwd_pe": 9.59,
           "gross_margin": 59.78,
           "insider": {
             "buy_value": 0.0,
@@ -799,7 +799,7 @@
             "sells": 15,
             "window_days": 180
           },
-          "market_cap": 212016922624.0,
+          "market_cap": 211519569920.0,
           "moat": {
             "evidence": [
               "ROIC 8.7%",
@@ -819,7 +819,7 @@
           },
           "name": "Verizon Communications Inc.",
           "operating_margin": 23.36,
-          "pe": 13.05,
+          "pe": 13.02,
           "profit_margin": 11.78,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -850,10 +850,10 @@
         },
         {
           "beta": 0.35,
-          "dividend_yield": 2.78,
+          "dividend_yield": 2.77,
           "esg_note": null,
           "fundamental_score": 67.7,
-          "fwd_pe": 11.83,
+          "fwd_pe": 11.86,
           "gross_margin": 62.98,
           "insider": {
             "buy_value": 0.0,
@@ -920,27 +920,27 @@
             "sells": 2,
             "window_days": 180
           },
-          "market_cap": 178190827520.0,
+          "market_cap": 178794610688.0,
           "moat": {
             "evidence": [
               "ROIC 9.6%",
               "Gross margin 63%",
-              "Market cap $178B",
+              "Market cap $179B",
               "Revenue-growth volatility 4.0pp"
             ],
             "rating": "Moderate",
-            "score": 66.3
+            "score": 66.4
           },
           "moat_pillars": {
             "brand": 96.0,
             "cost": 62.0,
-            "network": 51.0,
+            "network": 52.0,
             "note": "Computed proxies from margins, scale and growth - not an analyst moat score",
             "switching": 73.0
           },
           "name": "T-Mobile US, Inc.",
           "operating_margin": 22.73,
-          "pe": 16.22,
+          "pe": 16.28,
           "profit_margin": 12.05,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -971,10 +971,10 @@
         },
         {
           "beta": 0.46,
-          "dividend_yield": 4.6,
+          "dividend_yield": 4.58,
           "esg_note": null,
           "fundamental_score": 50.6,
-          "fwd_pe": 9.31,
+          "fwd_pe": 9.33,
           "gross_margin": 59.74,
           "insider": {
             "buy_value": 0.0,
@@ -1041,7 +1041,7 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 162719531008.0,
+          "market_cap": 163123707904.0,
           "moat": {
             "evidence": [
               "ROIC 11.9%",
@@ -1061,7 +1061,7 @@
           },
           "name": "AT&T Inc.",
           "operating_margin": 22.59,
-          "pe": 12.92,
+          "pe": 12.95,
           "profit_margin": 10.19,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1094,10 +1094,10 @@
       "metrics": {
         "count": 9,
         "de_median": 94.3,
-        "div_yield_median": 2.78,
-        "fwd_pe_median": 11.83,
+        "div_yield_median": 2.77,
+        "fwd_pe_median": 11.86,
         "operating_margin_median": 23.36,
-        "pe_median": 16.05,
+        "pe_median": 16.28,
         "rev_cagr_median": 3.62,
         "roic_median": 11.76
       },
@@ -1127,7 +1127,7 @@
           "ticker": "GOOGL",
           "weaknesses": [
             "Cash conversion only 55% of net income",
-            "Expensive vs DCF: 50% above intrinsic value"
+            "Expensive vs DCF: 49% above intrinsic value"
           ]
         },
         {
@@ -1145,7 +1145,7 @@
           ],
           "ticker": "META",
           "weaknesses": [
-            "Expensive vs DCF: 32% above intrinsic value"
+            "Expensive vs DCF: 31% above intrinsic value"
           ]
         }
       ],
@@ -1181,7 +1181,7 @@
           "dividend_yield": null,
           "esg_note": null,
           "fundamental_score": 52.0,
-          "fwd_pe": 24.81,
+          "fwd_pe": 24.7,
           "gross_margin": 51.37,
           "insider": {
             "buy_value": 0.0,
@@ -1248,12 +1248,12 @@
             "sells": 21,
             "window_days": 180
           },
-          "market_cap": 2932521828352.0,
+          "market_cap": 2919061782528.0,
           "moat": {
             "evidence": [
               "ROIC 16.5%",
               "Gross margin 51%",
-              "Market cap $2,933B",
+              "Market cap $2,919B",
               "Revenue-growth volatility 0.6pp"
             ],
             "rating": "Strong",
@@ -1268,7 +1268,7 @@
           },
           "name": "Amazon.com, Inc.",
           "operating_margin": 13.09,
-          "pe": 21.91,
+          "pe": 21.82,
           "profit_margin": 16.9,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1302,7 +1302,7 @@
           "dividend_yield": null,
           "esg_note": null,
           "fundamental_score": 29.8,
-          "fwd_pe": 178.18,
+          "fwd_pe": 181.4,
           "gross_margin": 19.29,
           "insider": {
             "buy_value": 0.0,
@@ -1369,12 +1369,12 @@
             "sells": 3,
             "window_days": 180
           },
-          "market_cap": 1524776435712.0,
+          "market_cap": 1548987006976.0,
           "moat": {
             "evidence": [
               "ROIC 4.5%",
               "Gross margin 19%",
-              "Market cap $1,525B",
+              "Market cap $1,549B",
               "Revenue-growth volatility 9.5pp"
             ],
             "rating": "Weak",
@@ -1389,7 +1389,7 @@
           },
           "name": "Tesla, Inc.",
           "operating_margin": 3.4,
-          "pe": 428.61,
+          "pe": 430.63,
           "profit_margin": 3.11,
           "r_and_d_cagr": 27.75,
           "r_and_d_pct": 6.76,
@@ -1420,10 +1420,10 @@
         },
         {
           "beta": 0.91,
-          "dividend_yield": 2.86,
+          "dividend_yield": 2.92,
           "esg_note": null,
           "fundamental_score": 35.6,
-          "fwd_pe": 20.77,
+          "fwd_pe": 20.37,
           "gross_margin": 32.61,
           "insider": {
             "buy_value": 0.0,
@@ -1490,16 +1490,16 @@
             "sells": 7,
             "window_days": 180
           },
-          "market_cap": 324641226752.0,
+          "market_cap": 318848729088.0,
           "moat": {
             "evidence": [
               "ROIC 23.3%",
               "Gross margin 33%",
-              "Market cap $325B",
+              "Market cap $319B",
               "Revenue-growth volatility 3.3pp"
             ],
             "rating": "Strong",
-            "score": 70.3
+            "score": 70.2
           },
           "moat_pillars": {
             "brand": 35.0,
@@ -1510,7 +1510,7 @@
           },
           "name": "The Home Depot, Inc.",
           "operating_margin": 11.92,
-          "pe": 22.59,
+          "pe": 22.42,
           "profit_margin": 8.38,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1541,10 +1541,10 @@
         },
         {
           "beta": 0.4,
-          "dividend_yield": 2.67,
+          "dividend_yield": 2.68,
           "esg_note": null,
           "fundamental_score": 60.4,
-          "fwd_pe": 21.19,
+          "fwd_pe": 21.14,
           "gross_margin": 57.62,
           "insider": {
             "buy_value": 0.0,
@@ -1584,12 +1584,12 @@
             "sells": 2,
             "window_days": 180
           },
-          "market_cap": 203724767232.0,
+          "market_cap": 203308351488.0,
           "moat": {
             "evidence": [
               "ROIC 25.7%",
               "Gross margin 58%",
-              "Market cap $204B",
+              "Market cap $203B",
               "Revenue-growth volatility 3.9pp"
             ],
             "rating": "Strong",
@@ -1604,7 +1604,7 @@
           },
           "name": "McDonald's Corporation",
           "operating_margin": 46.08,
-          "pe": 22.84,
+          "pe": 22.79,
           "profit_margin": 32.38,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1635,10 +1635,10 @@
         },
         {
           "beta": 0.98,
-          "dividend_yield": 2.35,
+          "dividend_yield": 2.39,
           "esg_note": null,
           "fundamental_score": 47.0,
-          "fwd_pe": 28.82,
+          "fwd_pe": 28.32,
           "gross_margin": 22.56,
           "insider": {
             "buy_value": 0.0,
@@ -1705,12 +1705,12 @@
             "sells": 7,
             "window_days": 180
           },
-          "market_cap": 122412539904.0,
+          "market_cap": 120326152192.0,
           "moat": {
             "evidence": [
               "ROIC 51.3%",
               "Gross margin 23%",
-              "Market cap $122B",
+              "Market cap $120B",
               "Revenue-growth volatility 0.6pp"
             ],
             "rating": "Moderate",
@@ -1725,7 +1725,7 @@
           },
           "name": "Starbucks Corporation",
           "operating_margin": 10.95,
-          "pe": 48.58,
+          "pe": 47.76,
           "profit_margin": 6.67,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1756,10 +1756,10 @@
         },
         {
           "beta": 0.76,
-          "dividend_yield": 2.31,
+          "dividend_yield": 2.35,
           "esg_note": null,
           "fundamental_score": 39.1,
-          "fwd_pe": 17.16,
+          "fwd_pe": 16.86,
           "gross_margin": 32.44,
           "insider": {
             "buy_value": 0.0,
@@ -1773,15 +1773,6 @@
                 "kind": "other",
                 "position": "Officer",
                 "shares": 771.0,
-                "text": "Stock Award(Grant) at price 0.00 per share.",
-                "value": 0.0
-              },
-              {
-                "date": "2026-09-15",
-                "insider": "GODBOLE SEEMANTINI P",
-                "kind": "other",
-                "position": "Chief Technology Officer",
-                "shares": 396.0,
                 "text": "Stock Award(Grant) at price 0.00 per share.",
                 "value": 0.0
               },
@@ -1811,18 +1802,27 @@
                 "shares": 2891.0,
                 "text": "Stock Award(Grant) at price 0.00 per share.",
                 "value": 0.0
+              },
+              {
+                "date": "2026-09-15",
+                "insider": "GODBOLE SEEMANTINI P",
+                "kind": "other",
+                "position": "Chief Technology Officer",
+                "shares": 396.0,
+                "text": "Stock Award(Grant) at price 0.00 per share.",
+                "value": 0.0
               }
             ],
             "sell_value": 0.0,
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 121360277504.0,
+          "market_cap": 119225491456.0,
           "moat": {
             "evidence": [
               "ROIC 26.1%",
               "Gross margin 32%",
-              "Market cap $121B",
+              "Market cap $119B",
               "Revenue-growth volatility 5.7pp"
             ],
             "rating": "Moderate",
@@ -1837,7 +1837,7 @@
           },
           "name": "Lowe's Companies, Inc.",
           "operating_margin": 10.94,
-          "pe": 18.15,
+          "pe": 17.83,
           "profit_margin": 7.25,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1868,10 +1868,10 @@
         },
         {
           "beta": 1.14,
-          "dividend_yield": 1.14,
+          "dividend_yield": 1.15,
           "esg_note": null,
           "fundamental_score": 79.1,
-          "fwd_pe": 11.99,
+          "fwd_pe": 11.95,
           "gross_margin": 87.18,
           "insider": {
             "buy_value": 0.0,
@@ -1938,7 +1938,7 @@
             "sells": 12,
             "window_days": 180
           },
-          "market_cap": 109123280896.0,
+          "market_cap": 108732841984.0,
           "moat": {
             "evidence": [
               "ROIC 50.8%",
@@ -1947,7 +1947,7 @@
               "Revenue-growth volatility 6.1pp"
             ],
             "rating": "Strong",
-            "score": 92.4
+            "score": 92.3
           },
           "moat_pillars": {
             "brand": 100,
@@ -1958,7 +1958,7 @@
           },
           "name": "Booking Holdings Inc.",
           "operating_margin": 32.85,
-          "pe": 15.91,
+          "pe": 15.86,
           "profit_margin": 25.52,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -1991,10 +1991,10 @@
       "metrics": {
         "count": 13,
         "de_median": 197.4,
-        "div_yield_median": 2.67,
-        "fwd_pe_median": 21.19,
+        "div_yield_median": 2.68,
+        "fwd_pe_median": 21.14,
         "operating_margin_median": 10.95,
-        "pe_median": 22.59,
+        "pe_median": 22.42,
         "rev_cagr_median": 5.22,
         "roic_median": 23.32
       },
@@ -2015,7 +2015,7 @@
           "strengths": [
             "ROIC 16.5% - strong returns on invested capital",
             "Piotroski F-score 7/9",
-            "PEG 0.60 - growth is cheap relative to the multiple"
+            "PEG 0.59 - growth is cheap relative to the multiple"
           ],
           "threats": [
             "Concentrated: top 3 names are 90% of tracked sector market cap",
@@ -2041,7 +2041,7 @@
           "weaknesses": [
             "Revenue growth is slow at -0.2%",
             "ROIC is weak at 4.5%",
-            "Expensive vs DCF: 93% above intrinsic value"
+            "Expensive vs DCF: 94% above intrinsic value"
           ]
         }
       ],
@@ -2077,7 +2077,7 @@
           "dividend_yield": 0.8,
           "esg_note": null,
           "fundamental_score": 42.9,
-          "fwd_pe": 38.23,
+          "fwd_pe": 38.18,
           "gross_margin": 24.92,
           "insider": {
             "buy_value": 0.0,
@@ -2123,33 +2123,33 @@
               },
               {
                 "date": "2026-11-19",
-                "insider": "NICHOLAS CHRISTOPHER JAMES",
-                "kind": "sell",
-                "position": "Officer",
-                "shares": 2900.0,
-                "text": "Sale at price 123.45 - 125.19 per share.",
-                "value": 361720.0
-              },
-              {
-                "date": "2026-11-19",
                 "insider": "BARTLETT DANIEL J",
                 "kind": "sell",
                 "position": "Officer",
                 "shares": 18900.0,
                 "text": "Sale at price 127.36 per share.",
                 "value": 2407104.0
+              },
+              {
+                "date": "2026-11-19",
+                "insider": "NICHOLAS CHRISTOPHER JAMES",
+                "kind": "sell",
+                "position": "Officer",
+                "shares": 2900.0,
+                "text": "Sale at price 123.45 - 125.19 per share.",
+                "value": 361720.0
               }
             ],
             "sell_value": 37984572.0,
             "sells": 13,
             "window_days": 180
           },
-          "market_cap": 976901701632.0,
+          "market_cap": 975555526656.0,
           "moat": {
             "evidence": [
               "ROIC 16.9%",
               "Gross margin 25%",
-              "Market cap $977B",
+              "Market cap $976B",
               "Revenue-growth volatility 0.6pp"
             ],
             "rating": "Moderate",
@@ -2164,7 +2164,7 @@
           },
           "name": "Walmart Inc.",
           "operating_margin": 4.07,
-          "pe": 47.09,
+          "pe": 47.02,
           "profit_margin": 2.8,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2198,14 +2198,23 @@
           "dividend_yield": 0.56,
           "esg_note": null,
           "fundamental_score": 58.0,
-          "fwd_pe": 41.96,
+          "fwd_pe": 41.91,
           "gross_margin": 12.64,
           "insider": {
             "buy_value": 0.0,
             "buys": 0,
             "net_value": -15515255.0,
-            "other": 39,
+            "other": 40,
             "recent": [
+              {
+                "date": "2026-12-29",
+                "insider": "DENMAN KENNETH D",
+                "kind": "other",
+                "position": "Director",
+                "shares": 150.0,
+                "text": "Stock Gift at price 0.00 per share.",
+                "value": 0.0
+              },
               {
                 "date": "2026-12-22",
                 "insider": "RUBANENKO YORAM B.",
@@ -2250,27 +2259,18 @@
                 "shares": 1981.0,
                 "text": "Sale at price 1037.54 per share.",
                 "value": 2056092.0
-              },
-              {
-                "date": "2026-12-04",
-                "insider": "BARBRE TIFFANY MARIE",
-                "kind": "other",
-                "position": "Officer",
-                "shares": 134.0,
-                "text": "Stock Award(Grant) at price 0.00 per share.",
-                "value": 0.0
               }
             ],
             "sell_value": 15515255.0,
             "sells": 9,
             "window_days": 180
           },
-          "market_cap": 466698600448.0,
+          "market_cap": 466205999104.0,
           "moat": {
             "evidence": [
               "ROIC 22.2%",
               "Gross margin 13%",
-              "Market cap $467B",
+              "Market cap $466B",
               "Revenue-growth volatility 2.1pp"
             ],
             "rating": "Moderate",
@@ -2285,7 +2285,7 @@
           },
           "name": "Costco Wholesale Corporation",
           "operating_margin": 3.75,
-          "pe": 46.99,
+          "pe": 47.93,
           "profit_margin": 3.12,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2316,10 +2316,10 @@
         },
         {
           "beta": 0.26,
-          "dividend_yield": 2.25,
+          "dividend_yield": 2.27,
           "esg_note": null,
           "fundamental_score": 54.9,
-          "fwd_pe": 26.65,
+          "fwd_pe": 26.4,
           "gross_margin": 62.32,
           "insider": {
             "buy_value": 0.0,
@@ -2386,12 +2386,12 @@
             "sells": 11,
             "window_days": 180
           },
-          "market_cap": 405045608448.0,
+          "market_cap": 401282727936.0,
           "moat": {
             "evidence": [
               "ROIC 18.7%",
               "Gross margin 62%",
-              "Market cap $405B",
+              "Market cap $401B",
               "Revenue-growth volatility 1.9pp"
             ],
             "rating": "Strong",
@@ -2406,7 +2406,7 @@
           },
           "name": "The Coca-Cola Company",
           "operating_margin": 32.17,
-          "pe": 27.61,
+          "pe": 27.35,
           "profit_margin": 28.65,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2437,10 +2437,10 @@
         },
         {
           "beta": 0.33,
-          "dividend_yield": 2.5,
+          "dividend_yield": 2.52,
           "esg_note": null,
           "fundamental_score": 48.8,
-          "fwd_pe": 23.39,
+          "fwd_pe": 23.18,
           "gross_margin": 50.59,
           "insider": {
             "buy_value": 0.0,
@@ -2507,12 +2507,12 @@
             "sells": 25,
             "window_days": 180
           },
-          "market_cap": 403340623872.0,
+          "market_cap": 399655305216.0,
           "moat": {
             "evidence": [
               "ROIC 19.2%",
               "Gross margin 51%",
-              "Market cap $403B",
+              "Market cap $400B",
               "Revenue-growth volatility 1.3pp"
             ],
             "rating": "Strong",
@@ -2527,7 +2527,7 @@
           },
           "name": "The Procter & Gamble Company",
           "operating_margin": 24.88,
-          "pe": 26.21,
+          "pe": 25.97,
           "profit_margin": 18.23,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2558,10 +2558,10 @@
         },
         {
           "beta": 0.39,
-          "dividend_yield": 3.47,
+          "dividend_yield": 3.49,
           "esg_note": null,
           "fundamental_score": 57.1,
-          "fwd_pe": 20.49,
+          "fwd_pe": 20.39,
           "gross_margin": 67.7,
           "insider": {
             "buy_value": 0.0,
@@ -2573,12 +2573,12 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 287556370432.0,
+          "market_cap": 286231527424.0,
           "moat": {
             "evidence": [
               "ROIC 32.0%",
               "Gross margin 68%",
-              "Market cap $288B",
+              "Market cap $286B",
               "Revenue-growth volatility 0.4pp"
             ],
             "rating": "Strong",
@@ -2593,7 +2593,7 @@
           },
           "name": "Philip Morris International Inc.",
           "operating_margin": 41.87,
-          "pe": 26.93,
+          "pe": 26.81,
           "profit_margin": 24.83,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2627,7 +2627,7 @@
           "dividend_yield": 4.25,
           "esg_note": null,
           "fundamental_score": 44.4,
-          "fwd_pe": 16.3,
+          "fwd_pe": 16.27,
           "gross_margin": 54.33,
           "insider": {
             "buy_value": 0.0,
@@ -2694,7 +2694,7 @@
             "sells": 1,
             "window_days": 180
           },
-          "market_cap": 190020632576.0,
+          "market_cap": 189686759424.0,
           "moat": {
             "evidence": [
               "ROIC 13.2%",
@@ -2714,7 +2714,7 @@
           },
           "name": "PepsiCo, Inc.",
           "operating_margin": 16.05,
-          "pe": 17.54,
+          "pe": 17.51,
           "profit_margin": 11.09,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2745,10 +2745,10 @@
         },
         {
           "beta": 0.47,
-          "dividend_yield": 5.74,
+          "dividend_yield": 5.8,
           "esg_note": null,
           "fundamental_score": 63.3,
-          "fwd_pe": 13.0,
+          "fwd_pe": 12.87,
           "gross_margin": 72.43,
           "insider": {
             "buy_value": 0.0,
@@ -2760,12 +2760,12 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 128616939520.0,
+          "market_cap": 127336103936.0,
           "moat": {
             "evidence": [
               "ROIC 35.2%",
               "Gross margin 72%",
-              "Market cap $129B",
+              "Market cap $127B",
               "Revenue-growth volatility 0.5pp"
             ],
             "rating": "Strong",
@@ -2780,7 +2780,7 @@
           },
           "name": "Altria Group, Inc.",
           "operating_margin": 61.24,
-          "pe": 15.94,
+          "pe": 15.78,
           "profit_margin": 39.33,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -2813,10 +2813,10 @@
       "metrics": {
         "count": 11,
         "de_median": 83.8,
-        "div_yield_median": 2.92,
-        "fwd_pe_median": 20.49,
+        "div_yield_median": 2.95,
+        "fwd_pe_median": 20.39,
         "operating_margin_median": 17.68,
-        "pe_median": 26.93,
+        "pe_median": 26.81,
         "rev_cagr_median": 3.69,
         "roic_median": 18.66
       },
@@ -2894,10 +2894,10 @@
       "members": [
         {
           "beta": 0.19,
-          "dividend_yield": 2.65,
+          "dividend_yield": 2.63,
           "esg_note": null,
           "fundamental_score": 45.5,
-          "fwd_pe": 13.28,
+          "fwd_pe": 13.38,
           "gross_margin": 29.81,
           "insider": {
             "buy_value": 0.0,
@@ -2964,12 +2964,12 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 659691864064.0,
+          "market_cap": 664627707904.0,
           "moat": {
             "evidence": [
               "ROIC 10.2%",
               "Gross margin 30%",
-              "Market cap $660B",
+              "Market cap $665B",
               "Revenue-growth volatility 7.2pp"
             ],
             "rating": "Moderate",
@@ -2984,7 +2984,7 @@
           },
           "name": "ExxonMobil Holdings Corporation",
           "operating_margin": 12.88,
-          "pe": 16.64,
+          "pe": 16.76,
           "profit_margin": 10.46,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3015,10 +3015,10 @@
         },
         {
           "beta": 0.49,
-          "dividend_yield": 3.34,
+          "dividend_yield": 3.31,
           "esg_note": null,
           "fundamental_score": 52.7,
-          "fwd_pe": 13.12,
+          "fwd_pe": 13.22,
           "gross_margin": 44.2,
           "insider": {
             "buy_value": 0.0,
@@ -3028,10 +3028,28 @@
             "recent": [
               {
                 "date": "2026-12-17",
-                "insider": "BONNER EIMEAR P",
+                "insider": "GHAI AMIT R",
                 "kind": "other",
-                "position": "Chief Financial Officer",
-                "shares": 51.0,
+                "position": "Officer",
+                "shares": 5.0,
+                "text": "",
+                "value": 0.0
+              },
+              {
+                "date": "2026-12-17",
+                "insider": "NELSON MARK A.",
+                "kind": "other",
+                "position": "Officer",
+                "shares": 303.0,
+                "text": "",
+                "value": 0.0
+              },
+              {
+                "date": "2026-12-17",
+                "insider": "BOOTH THOMAS RYDER",
+                "kind": "other",
+                "position": "Chief Technology Officer",
+                "shares": 57.0,
                 "text": "",
                 "value": 0.0
               },
@@ -3055,28 +3073,10 @@
               },
               {
                 "date": "2026-12-17",
-                "insider": "GHAI AMIT R",
+                "insider": "BONNER EIMEAR P",
                 "kind": "other",
-                "position": "Officer",
-                "shares": 5.0,
-                "text": "",
-                "value": 0.0
-              },
-              {
-                "date": "2026-12-17",
-                "insider": "GUSTAVSON JEFF B.",
-                "kind": "other",
-                "position": "Officer",
-                "shares": 25.0,
-                "text": "",
-                "value": 0.0
-              },
-              {
-                "date": "2026-12-17",
-                "insider": "BOOTH THOMAS RYDER",
-                "kind": "other",
-                "position": "Chief Technology Officer",
-                "shares": 57.0,
+                "position": "Chief Financial Officer",
+                "shares": 51.0,
                 "text": "",
                 "value": 0.0
               }
@@ -3085,12 +3085,12 @@
             "sells": 11,
             "window_days": 180
           },
-          "market_cap": 416192626688.0,
+          "market_cap": 419285401600.0,
           "moat": {
             "evidence": [
               "ROIC 6.0%",
               "Gross margin 44%",
-              "Market cap $416B",
+              "Market cap $419B",
               "Revenue-growth volatility 6.4pp"
             ],
             "rating": "Moderate",
@@ -3105,7 +3105,7 @@
           },
           "name": "Chevron Corporation",
           "operating_margin": 15.04,
-          "pe": 15.66,
+          "pe": 15.47,
           "profit_margin": 11.87,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3139,7 +3139,7 @@
           "dividend_yield": 2.68,
           "esg_note": null,
           "fundamental_score": 53.9,
-          "fwd_pe": 12.53,
+          "fwd_pe": 12.56,
           "gross_margin": 49.01,
           "insider": {
             "buy_value": 0.0,
@@ -3179,7 +3179,7 @@
             "sells": 2,
             "window_days": 180
           },
-          "market_cap": 163966222336.0,
+          "market_cap": 164391862272.0,
           "moat": {
             "evidence": [
               "ROIC 10.4%",
@@ -3188,7 +3188,7 @@
               "Revenue-growth volatility 15.2pp"
             ],
             "rating": "Moderate",
-            "score": 57.2
+            "score": 57.3
           },
           "moat_pillars": {
             "brand": 68.0,
@@ -3199,7 +3199,7 @@
           },
           "name": "ConocoPhillips",
           "operating_margin": 25.88,
-          "pe": 14.61,
+          "pe": 14.33,
           "profit_margin": 16.76,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3233,9 +3233,9 @@
         "count": 3,
         "de_median": 16.8,
         "div_yield_median": 2.68,
-        "fwd_pe_median": 13.12,
+        "fwd_pe_median": 13.22,
         "operating_margin_median": 15.04,
-        "pe_median": 15.66,
+        "pe_median": 15.47,
         "rev_cagr_median": -7.85,
         "roic_median": 10.18
       },
@@ -3251,7 +3251,7 @@
           ],
           "strengths": [
             "Revenue up 32.6% year over year",
-            "Reasonable 13.3x forward earnings",
+            "Reasonable 13.4x forward earnings",
             "PEG 0.31 - growth is cheap relative to the multiple"
           ],
           "threats": [
@@ -3271,7 +3271,7 @@
           "strengths": [
             "Revenue up 34.8% year over year",
             "Share count shrinking 1.5%/yr - buybacks",
-            "Reasonable 13.1x forward earnings"
+            "Reasonable 13.2x forward earnings"
           ],
           "threats": [
             "Concentrated: top 3 names are 100% of tracked sector market cap",
@@ -3316,7 +3316,7 @@
           "dividend_yield": null,
           "esg_note": null,
           "fundamental_score": 44.3,
-          "fwd_pe": 25.93,
+          "fwd_pe": 25.71,
           "gross_margin": 26.6,
           "insider": {
             "buy_value": 500279.0,
@@ -3383,11 +3383,11 @@
             "sells": 1,
             "window_days": 180
           },
-          "market_cap": 1256759361536.0,
+          "market_cap": 1246264295424.0,
           "moat": {
             "evidence": [
               "Gross margin 27%",
-              "Market cap $1,257B",
+              "Market cap $1,246B",
               "Revenue-growth volatility 42.9pp"
             ],
             "rating": "Weak",
@@ -3402,7 +3402,7 @@
           },
           "name": "Berkshire Hathaway Inc.",
           "operating_margin": 26.6,
-          "pe": 16.56,
+          "pe": 16.42,
           "profit_margin": 19.5,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3433,10 +3433,10 @@
         },
         {
           "beta": 0.77,
-          "dividend_yield": 0.7,
+          "dividend_yield": 0.72,
           "esg_note": null,
           "fundamental_score": 80.8,
-          "fwd_pe": 25.87,
+          "fwd_pe": 25.38,
           "gross_margin": 97.68,
           "insider": {
             "buy_value": 0.0,
@@ -3503,11 +3503,11 @@
             "sells": 17,
             "window_days": 180
           },
-          "market_cap": 826164183040.0,
+          "market_cap": 811603984384.0,
           "moat": {
             "evidence": [
               "Gross margin 98%",
-              "Market cap $826B",
+              "Market cap $812B",
               "Revenue-growth volatility 1.5pp"
             ],
             "rating": "Strong",
@@ -3522,7 +3522,7 @@
           },
           "name": "Visa Inc.",
           "operating_margin": 66.31,
-          "pe": 35.97,
+          "pe": 34.97,
           "profit_margin": 51.2,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3553,10 +3553,10 @@
         },
         {
           "beta": 1.03,
-          "dividend_yield": 2.14,
+          "dividend_yield": 2.16,
           "esg_note": null,
           "fundamental_score": 65.2,
-          "fwd_pe": 12.04,
+          "fwd_pe": 11.92,
           "gross_margin": 0.0,
           "insider": {
             "buy_value": 0.0,
@@ -3605,11 +3605,11 @@
             "sells": 2,
             "window_days": 180
           },
-          "market_cap": 818485395456.0,
+          "market_cap": 810199941120.0,
           "moat": {
             "evidence": [
               "Gross margin 0%",
-              "Market cap $818B",
+              "Market cap $810B",
               "Revenue-growth volatility 6.2pp"
             ],
             "rating": "Moderate",
@@ -3624,7 +3624,7 @@
           },
           "name": "JPMorgan Chase & Co.",
           "operating_margin": 44.79,
-          "pe": 12.93,
+          "pe": 12.8,
           "profit_margin": 34.59,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3655,10 +3655,10 @@
         },
         {
           "beta": 0.75,
-          "dividend_yield": 0.59,
+          "dividend_yield": 0.6,
           "esg_note": null,
           "fundamental_score": 85.6,
-          "fwd_pe": 29.2,
+          "fwd_pe": 28.69,
           "gross_margin": 100.0,
           "insider": {
             "buy_value": 0.0,
@@ -3725,11 +3725,11 @@
             "sells": 14,
             "window_days": 180
           },
-          "market_cap": 589673005056.0,
+          "market_cap": 579610935296.0,
           "moat": {
             "evidence": [
               "Gross margin 100%",
-              "Market cap $590B",
+              "Market cap $580B",
               "Revenue-growth volatility 1.8pp"
             ],
             "rating": "Strong",
@@ -3744,7 +3744,7 @@
           },
           "name": "Mastercard Incorporated",
           "operating_margin": 60.07,
-          "pe": 35.42,
+          "pe": 34.82,
           "profit_margin": 46.73,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3775,10 +3775,10 @@
         },
         {
           "beta": 1.19,
-          "dividend_yield": 2.74,
+          "dividend_yield": 2.76,
           "esg_note": null,
           "fundamental_score": 44.3,
-          "fwd_pe": 9.07,
+          "fwd_pe": 9.01,
           "gross_margin": 0.0,
           "insider": {
             "buy_value": 0.0,
@@ -3845,15 +3845,15 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 322377777152.0,
+          "market_cap": 320377389056.0,
           "moat": {
             "evidence": [
               "Gross margin 0%",
-              "Market cap $322B",
+              "Market cap $320B",
               "Revenue-growth volatility 2.2pp"
             ],
             "rating": "Moderate",
-            "score": 61.9
+            "score": 61.8
           },
           "moat_pillars": {
             "brand": 0,
@@ -3864,7 +3864,7 @@
           },
           "name": "Bank of America Corporation",
           "operating_margin": 35.31,
-          "pe": 11.15,
+          "pe": 11.08,
           "profit_margin": 28.06,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -3895,10 +3895,10 @@
         },
         {
           "beta": 1.23,
-          "dividend_yield": 2.79,
+          "dividend_yield": 2.82,
           "esg_note": null,
           "fundamental_score": 67.0,
-          "fwd_pe": 12.12,
+          "fwd_pe": 12.01,
           "gross_margin": 87.31,
           "insider": {
             "buy_value": 0.0,
@@ -3965,15 +3965,15 @@
             "sells": 4,
             "window_days": 180
           },
-          "market_cap": 257488027648.0,
+          "market_cap": 255166906368.0,
           "moat": {
             "evidence": [
               "Gross margin 87%",
-              "Market cap $257B",
+              "Market cap $255B",
               "Revenue-growth volatility 6.2pp"
             ],
             "rating": "Strong",
-            "score": 94.1
+            "score": 94.0
           },
           "moat_pillars": {
             "brand": 100,
@@ -3984,7 +3984,7 @@
           },
           "name": "Morgan Stanley",
           "operating_margin": 40.2,
-          "pe": 13.06,
+          "pe": 12.95,
           "profit_margin": 25.63,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -4015,10 +4015,10 @@
         },
         {
           "beta": 0.92,
-          "dividend_yield": 2.55,
+          "dividend_yield": 2.57,
           "esg_note": null,
           "fundamental_score": 51.7,
-          "fwd_pe": 9.82,
+          "fwd_pe": 9.76,
           "gross_margin": 0.0,
           "insider": {
             "buy_value": 2506.0,
@@ -4085,11 +4085,11 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 235855085568.0,
+          "market_cap": 234054270976.0,
           "moat": {
             "evidence": [
               "Gross margin 0%",
-              "Market cap $236B",
+              "Market cap $234B",
               "Revenue-growth volatility 5.0pp"
             ],
             "rating": "Moderate",
@@ -4104,7 +4104,7 @@
           },
           "name": "Wells Fargo & Company",
           "operating_margin": 32.91,
-          "pe": 11.08,
+          "pe": 10.94,
           "profit_margin": 27.64,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -4137,10 +4137,10 @@
       "metrics": {
         "count": 20,
         "de_median": 150.8,
-        "div_yield_median": 2.04,
-        "fwd_pe_median": 12.11,
+        "div_yield_median": 2.07,
+        "fwd_pe_median": 11.96,
         "operating_margin_median": 39.27,
-        "pe_median": 13.06,
+        "pe_median": 12.95,
         "rev_cagr_median": 10.65,
         "roic_median": null
       },
@@ -4212,10 +4212,10 @@
       "members": [
         {
           "beta": 0.4,
-          "dividend_yield": 0.59,
+          "dividend_yield": 0.6,
           "esg_note": null,
           "fundamental_score": 78.2,
-          "fwd_pe": 26.33,
+          "fwd_pe": 26.04,
           "gross_margin": 83.63,
           "insider": {
             "buy_value": 0.0,
@@ -4231,15 +4231,6 @@
                 "shares": 3.0,
                 "text": "Stock Award(Grant) at price 1314.47 per share.",
                 "value": 4958.0
-              },
-              {
-                "date": "2026-12-21",
-                "insider": "FYRWALD J. ERIK",
-                "kind": "other",
-                "position": "Director",
-                "shares": 7.0,
-                "text": "Stock Award(Grant) at price 1314.47 per share.",
-                "value": 9917.0
               },
               {
                 "date": "2026-12-21",
@@ -4260,6 +4251,15 @@
                 "value": 12417.0
               },
               {
+                "date": "2026-12-21",
+                "insider": "FYRWALD J. ERIK",
+                "kind": "other",
+                "position": "Director",
+                "shares": 7.0,
+                "text": "Stock Award(Grant) at price 1314.47 per share.",
+                "value": 9917.0
+              },
+              {
                 "date": "2026-12-01",
                 "insider": "HO CAROLE",
                 "kind": "other",
@@ -4270,7 +4270,7 @@
               },
               {
                 "date": "2026-11-16",
-                "insider": "KAELIN WILLIAM G JR",
+                "insider": "JACKSON JAMERE",
                 "kind": "other",
                 "position": "Director",
                 "shares": 167.0,
@@ -4282,12 +4282,12 @@
             "sells": 4,
             "window_days": 180
           },
-          "market_cap": 1193544777728.0,
+          "market_cap": 1180308340736.0,
           "moat": {
             "evidence": [
               "ROIC 34.5%",
               "Gross margin 84%",
-              "Market cap $1,194B",
+              "Market cap $1,180B",
               "Revenue-growth volatility 10.3pp"
             ],
             "rating": "Strong",
@@ -4302,7 +4302,7 @@
           },
           "name": "Eli Lilly and Company",
           "operating_margin": 51.25,
-          "pe": 43.49,
+          "pe": 43.01,
           "profit_margin": 31.9,
           "r_and_d_cagr": 22.86,
           "r_and_d_pct": 20.46,
@@ -4333,10 +4333,10 @@
         },
         {
           "beta": 0.2,
-          "dividend_yield": 2.08,
+          "dividend_yield": 2.09,
           "esg_note": null,
           "fundamental_score": 60.7,
-          "fwd_pe": 22.95,
+          "fwd_pe": 22.83,
           "gross_margin": 67.77,
           "insider": {
             "buy_value": 0.0,
@@ -4403,12 +4403,12 @@
             "sells": 6,
             "window_days": 180
           },
-          "market_cap": 621302710272.0,
+          "market_cap": 617920462848.0,
           "moat": {
             "evidence": [
               "ROIC 21.3%",
               "Gross margin 68%",
-              "Market cap $621B",
+              "Market cap $618B",
               "Revenue-growth volatility 0.9pp"
             ],
             "rating": "Strong",
@@ -4423,7 +4423,7 @@
           },
           "name": "Johnson & Johnson",
           "operating_margin": 26.59,
-          "pe": 39.16,
+          "pe": 38.95,
           "profit_margin": 16.2,
           "r_and_d_cagr": 1.23,
           "r_and_d_pct": 15.57,
@@ -4454,10 +4454,10 @@
         },
         {
           "beta": 0.2,
-          "dividend_yield": 2.37,
+          "dividend_yield": 2.38,
           "esg_note": null,
           "fundamental_score": 59.7,
-          "fwd_pe": 18.01,
+          "fwd_pe": 17.89,
           "gross_margin": 73.72,
           "insider": {
             "buy_value": 0.0,
@@ -4524,12 +4524,12 @@
             "sells": 2,
             "window_days": 180
           },
-          "market_cap": 516886364160.0,
+          "market_cap": 513289256960.0,
           "moat": {
             "evidence": [
               "ROIC 9.6%",
               "Gross margin 74%",
-              "Market cap $517B",
+              "Market cap $513B",
               "Revenue-growth volatility 6.2pp"
             ],
             "rating": "Strong",
@@ -4538,13 +4538,13 @@
           "moat_pillars": {
             "brand": 100,
             "cost": 100,
-            "network": 61.0,
+            "network": 60.0,
             "note": "Computed proxies from margins, scale and growth - not an analyst moat score",
             "switching": 100
           },
           "name": "AbbVie Inc.",
           "operating_margin": 36.63,
-          "pe": 50.24,
+          "pe": 49.89,
           "profit_margin": 15.67,
           "r_and_d_cagr": 11.8,
           "r_and_d_pct": 14.87,
@@ -4575,10 +4575,10 @@
         },
         {
           "beta": 0.14,
-          "dividend_yield": 2.56,
+          "dividend_yield": 2.57,
           "esg_note": null,
           "fundamental_score": 52.8,
-          "fwd_pe": 15.49,
+          "fwd_pe": 15.28,
           "gross_margin": 75.2,
           "insider": {
             "buy_value": 0.0,
@@ -4645,12 +4645,12 @@
             "sells": 8,
             "window_days": 180
           },
-          "market_cap": 338576834560.0,
+          "market_cap": 337640062976.0,
           "moat": {
             "evidence": [
               "ROIC 19.1%",
               "Gross margin 75%",
-              "Market cap $339B",
+              "Market cap $338B",
               "Revenue-growth volatility 2.5pp"
             ],
             "rating": "Strong",
@@ -4665,7 +4665,7 @@
           },
           "name": "Merck & Co., Inc.",
           "operating_margin": 35.16,
-          "pe": 138.73,
+          "pe": 136.96,
           "profit_margin": 3.64,
           "r_and_d_cagr": 5.23,
           "r_and_d_pct": 24.29,
@@ -4696,10 +4696,10 @@
         },
         {
           "beta": 0.56,
-          "dividend_yield": 2.65,
+          "dividend_yield": 2.66,
           "esg_note": null,
           "fundamental_score": 44.1,
-          "fwd_pe": 14.81,
+          "fwd_pe": 14.76,
           "gross_margin": 20.05,
           "insider": {
             "buy_value": 0.0,
@@ -4754,10 +4754,10 @@
               },
               {
                 "date": "2026-10-01",
-                "insider": "GIL KRISTEN",
+                "insider": "BAKER CHARLES D",
                 "kind": "other",
                 "position": "Director",
-                "shares": 240.0,
+                "shares": 257.0,
                 "text": "Stock Award(Grant) at price 0.00 per share.",
                 "value": 0.0
               }
@@ -4766,12 +4766,12 @@
             "sells": 2,
             "window_days": 180
           },
-          "market_cap": 313598935040.0,
+          "market_cap": 312649154560.0,
           "moat": {
             "evidence": [
               "ROIC 9.4%",
               "Gross margin 20%",
-              "Market cap $314B",
+              "Market cap $313B",
               "Revenue-growth volatility 2.9pp"
             ],
             "rating": "Weak",
@@ -4786,7 +4786,7 @@
           },
           "name": "UnitedHealth Group Incorporated",
           "operating_margin": 5.85,
-          "pe": 19.98,
+          "pe": 19.92,
           "profit_margin": 3.53,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -4820,7 +4820,7 @@
           "dividend_yield": 0.26,
           "esg_note": null,
           "fundamental_score": 38.7,
-          "fwd_pe": 26.01,
+          "fwd_pe": 25.81,
           "gross_margin": 41.26,
           "insider": {
             "buy_value": 0.0,
@@ -4887,16 +4887,16 @@
             "sells": 15,
             "window_days": 180
           },
-          "market_cap": 267799625728.0,
+          "market_cap": 265693233152.0,
           "moat": {
             "evidence": [
               "ROIC 8.5%",
               "Gross margin 41%",
-              "Market cap $268B",
+              "Market cap $266B",
               "Revenue-growth volatility 3.5pp"
             ],
             "rating": "Moderate",
-            "score": 55.9
+            "score": 55.8
           },
           "moat_pillars": {
             "brand": 53.0,
@@ -4907,7 +4907,7 @@
           },
           "name": "Thermo Fisher Scientific Inc.",
           "operating_margin": 19.06,
-          "pe": 38.12,
+          "pe": 37.82,
           "profit_margin": 14.94,
           "r_and_d_cagr": -1.71,
           "r_and_d_pct": 3.14,
@@ -4938,10 +4938,10 @@
         },
         {
           "beta": 0.42,
-          "dividend_yield": 2.23,
+          "dividend_yield": 2.25,
           "esg_note": null,
           "fundamental_score": 65.1,
-          "fwd_pe": 18.77,
+          "fwd_pe": 18.66,
           "gross_margin": 72.46,
           "insider": {
             "buy_value": 0.0,
@@ -5008,12 +5008,12 @@
             "sells": 3,
             "window_days": 180
           },
-          "market_cap": 255640174592.0,
+          "market_cap": 254131044352.0,
           "moat": {
             "evidence": [
               "ROIC 15.9%",
               "Gross margin 72%",
-              "Market cap $256B",
+              "Market cap $254B",
               "Revenue-growth volatility 4.7pp"
             ],
             "rating": "Strong",
@@ -5028,7 +5028,7 @@
           },
           "name": "Amgen Inc.",
           "operating_margin": 34.12,
-          "pe": 27.4,
+          "pe": 27.24,
           "profit_margin": 24.14,
           "r_and_d_cagr": 17.93,
           "r_and_d_pct": 20.69,
@@ -5061,10 +5061,10 @@
       "metrics": {
         "count": 19,
         "de_median": 71.0,
-        "div_yield_median": 2.42,
-        "fwd_pe_median": 18.01,
+        "div_yield_median": 2.43,
+        "fwd_pe_median": 17.89,
         "operating_margin_median": 31.7,
-        "pe_median": 38.12,
+        "pe_median": 38.15,
         "rev_cagr_median": 5.21,
         "roic_median": 13.66
       },
@@ -5146,10 +5146,10 @@
       "members": [
         {
           "beta": 1.36,
-          "dividend_yield": 0.54,
+          "dividend_yield": 0.55,
           "esg_note": null,
           "fundamental_score": 70.1,
-          "fwd_pe": 37.52,
+          "fwd_pe": 36.42,
           "gross_margin": 30.06,
           "insider": {
             "buy_value": 0.0,
@@ -5216,27 +5216,27 @@
             "sells": 5,
             "window_days": 180
           },
-          "market_cap": 362308665344.0,
+          "market_cap": 351659982848.0,
           "moat": {
             "evidence": [
               "ROIC 23.8%",
               "Gross margin 30%",
-              "Market cap $362B",
+              "Market cap $352B",
               "Revenue-growth volatility 5.0pp"
             ],
             "rating": "Strong",
-            "score": 73.2
+            "score": 73.1
           },
           "moat_pillars": {
             "brand": 30.0,
             "cost": 52.0,
-            "network": 80.0,
+            "network": 79.0,
             "note": "Computed proxies from margins, scale and growth - not an analyst moat score",
             "switching": 26.0
           },
           "name": "GE Aerospace",
           "operating_margin": 19.68,
-          "pe": 40.07,
+          "pe": 39.43,
           "profit_margin": 17.31,
           "r_and_d_cagr": 25.05,
           "r_and_d_pct": 3.45,
@@ -5267,10 +5267,10 @@
         },
         {
           "beta": 0.29,
-          "dividend_yield": 1.4,
+          "dividend_yield": 1.41,
           "esg_note": null,
           "fundamental_score": 55.2,
-          "fwd_pe": 25.75,
+          "fwd_pe": 25.63,
           "gross_margin": 21.1,
           "insider": {
             "buy_value": 0.0,
@@ -5290,15 +5290,6 @@
               {
                 "date": "2026-10-30",
                 "insider": "WILLIAMS DANTAYA M",
-                "kind": "sell",
-                "position": "Officer",
-                "shares": 9071.0,
-                "text": "Sale at price 201.70 per share.",
-                "value": 1829576.0
-              },
-              {
-                "date": "2026-10-30",
-                "insider": "WILLIAMS DANTAYA M",
                 "kind": "other",
                 "position": "Officer",
                 "shares": 17000.0,
@@ -5306,13 +5297,13 @@
                 "value": 1598680.0
               },
               {
-                "date": "2026-10-01",
-                "insider": "DASILVA KEVIN G",
-                "kind": "other",
-                "position": "Officer and Treasurer",
-                "shares": 143.0,
-                "text": "",
-                "value": 0.0
+                "date": "2026-10-30",
+                "insider": "WILLIAMS DANTAYA M",
+                "kind": "sell",
+                "position": "Officer",
+                "shares": 9071.0,
+                "text": "Sale at price 201.70 per share.",
+                "value": 1829576.0
               },
               {
                 "date": "2026-10-01",
@@ -5324,25 +5315,34 @@
                 "value": 0.0
               },
               {
+                "date": "2026-10-01",
+                "insider": "DASILVA KEVIN G",
+                "kind": "other",
+                "position": "Officer and Treasurer",
+                "shares": 143.0,
+                "text": "",
+                "value": 0.0
+              },
+              {
                 "date": "2026-08-18",
                 "insider": "MAHARAJH RAMSARAN JR",
-                "kind": "sell",
+                "kind": "other",
                 "position": "General Counsel",
-                "shares": 13655.0,
-                "text": "Sale at price 223.92 per share.",
-                "value": 3057563.0
+                "shares": 20069.0,
+                "text": "Conversion of Exercise of derivative security at price 71.62 per share.",
+                "value": 1437342.0
               }
             ],
             "sell_value": 8691978.0,
             "sells": 5,
             "window_days": 180
           },
-          "market_cap": 280825298944.0,
+          "market_cap": 279604068352.0,
           "moat": {
             "evidence": [
               "ROIC 8.3%",
               "Gross margin 21%",
-              "Market cap $281B",
+              "Market cap $280B",
               "Revenue-growth volatility 5.9pp"
             ],
             "rating": "Weak",
@@ -5357,7 +5357,7 @@
           },
           "name": "RTX Corporation",
           "operating_margin": 13.11,
-          "pe": 33.84,
+          "pe": 33.69,
           "profit_margin": 8.75,
           "r_and_d_cagr": 1.17,
           "r_and_d_pct": 3.17,
@@ -5388,10 +5388,10 @@
         },
         {
           "beta": 1.65,
-          "dividend_yield": 1.14,
+          "dividend_yield": 1.15,
           "esg_note": null,
           "fundamental_score": 57.4,
-          "fwd_pe": 17.81,
+          "fwd_pe": 17.62,
           "gross_margin": 29.54,
           "insider": {
             "buy_value": 620390.0,
@@ -5431,16 +5431,16 @@
             "sells": 1,
             "window_days": 180
           },
-          "market_cap": 262325026816.0,
+          "market_cap": 259554295808.0,
           "moat": {
             "evidence": [
               "ROIC 14.2%",
               "Gross margin 30%",
-              "Market cap $262B",
+              "Market cap $260B",
               "Revenue-growth volatility 6.6pp"
             ],
             "rating": "Moderate",
-            "score": 56.4
+            "score": 56.3
           },
           "moat_pillars": {
             "brand": 29.0,
@@ -5451,7 +5451,7 @@
           },
           "name": "Caterpillar Inc.",
           "operating_margin": 18.76,
-          "pe": 22.5,
+          "pe": 22.26,
           "profit_margin": 15.21,
           "r_and_d_cagr": 5.8,
           "r_and_d_pct": 3.18,
@@ -5482,10 +5482,10 @@
         },
         {
           "beta": 0.84,
-          "dividend_yield": 1.95,
+          "dividend_yield": 1.97,
           "esg_note": null,
           "fundamental_score": 53.9,
-          "fwd_pe": 20.11,
+          "fwd_pe": 19.97,
           "gross_margin": 55.77,
           "insider": {
             "buy_value": 0.0,
@@ -5552,16 +5552,16 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 172995215360.0,
+          "market_cap": 171720540160.0,
           "moat": {
             "evidence": [
               "ROIC 16.2%",
               "Gross margin 56%",
-              "Market cap $173B",
+              "Market cap $172B",
               "Revenue-growth volatility 1.9pp"
             ],
             "rating": "Strong",
-            "score": 78.2
+            "score": 78.1
           },
           "moat_pillars": {
             "brand": 82.0,
@@ -5572,7 +5572,7 @@
           },
           "name": "Union Pacific Corporation",
           "operating_margin": 40.75,
-          "pe": 22.71,
+          "pe": 22.54,
           "profit_margin": 28.9,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -5603,10 +5603,10 @@
         },
         {
           "beta": 0.9,
-          "dividend_yield": 1.08,
+          "dividend_yield": 1.1,
           "esg_note": null,
           "fundamental_score": 28.0,
-          "fwd_pe": 23.86,
+          "fwd_pe": 23.37,
           "gross_margin": 31.27,
           "insider": {
             "buy_value": 0.0,
@@ -5673,15 +5673,15 @@
             "sells": 6,
             "window_days": 180
           },
-          "market_cap": 169467936768.0,
+          "market_cap": 165975228416.0,
           "moat": {
             "evidence": [
               "Gross margin 31%",
-              "Market cap $169B",
+              "Market cap $166B",
               "Revenue-growth volatility 14.9pp"
             ],
             "rating": "Moderate",
-            "score": 51.0
+            "score": 50.9
           },
           "moat_pillars": {
             "brand": 33.0,
@@ -5692,7 +5692,7 @@
           },
           "name": "Deere & Company",
           "operating_margin": 12.93,
-          "pe": 35.02,
+          "pe": 34.3,
           "profit_margin": 10.2,
           "r_and_d_cagr": 6.52,
           "r_and_d_pct": null,
@@ -5723,10 +5723,10 @@
         },
         {
           "beta": 0.1,
-          "dividend_yield": 2.28,
+          "dividend_yield": 2.29,
           "esg_note": null,
           "fundamental_score": 47.7,
-          "fwd_pe": 18.96,
+          "fwd_pe": 18.86,
           "gross_margin": 11.73,
           "insider": {
             "buy_value": 0.0,
@@ -5793,12 +5793,12 @@
             "sells": 3,
             "window_days": 180
           },
-          "market_cap": 145934974976.0,
+          "market_cap": 145151754240.0,
           "moat": {
             "evidence": [
               "ROIC 21.0%",
               "Gross margin 12%",
-              "Market cap $146B",
+              "Market cap $145B",
               "Revenue-growth volatility 1.4pp"
             ],
             "rating": "Moderate",
@@ -5813,7 +5813,7 @@
           },
           "name": "Lockheed Martin Corporation",
           "operating_margin": 10.83,
-          "pe": 22.43,
+          "pe": 22.31,
           "profit_margin": 8.23,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -5843,145 +5843,136 @@
           "ticker": "LMT"
         },
         {
-          "beta": 1.17,
-          "dividend_yield": 1.33,
+          "beta": 1.31,
+          "dividend_yield": null,
           "esg_note": null,
-          "fundamental_score": 64.5,
-          "fwd_pe": 20.2,
-          "gross_margin": 35.15,
+          "fundamental_score": 25.7,
+          "fwd_pe": 76.77,
+          "gross_margin": 9.45,
           "insider": {
-            "buy_value": 912641.0,
-            "buys": 6,
-            "net_value": -7579868.0,
-            "other": 4,
+            "buy_value": 2008915.0,
+            "buys": 3,
+            "net_value": 1485249.0,
+            "other": 1,
             "recent": [
               {
-                "date": "2026-11-25",
-                "insider": "TRABACCHIN ANDREA",
-                "kind": "buy",
-                "position": "Officer",
-                "shares": 1650.0,
-                "text": "Purchase at price 305.61 per share.",
-                "value": 504256.0
-              },
-              {
-                "date": "2026-11-20",
-                "insider": "FOSTER DAVID B",
-                "kind": "buy",
-                "position": "Officer",
-                "shares": 150.0,
-                "text": "Purchase at price 323.60 per share.",
-                "value": 48540.0
-              },
-              {
-                "date": "2026-11-20",
-                "insider": "RUIZ STERNADT PAULO",
-                "kind": "buy",
-                "position": "Officer and Director",
-                "shares": 300.0,
-                "text": "Purchase at price 322.63 per share.",
-                "value": 96789.0
-              },
-              {
-                "date": "2026-11-16",
-                "insider": "FOSTER DAVID B",
-                "kind": "buy",
-                "position": "Officer",
-                "shares": 200.0,
-                "text": "Purchase at price 346.24 per share.",
-                "value": 69248.0
-              },
-              {
-                "date": "2026-11-16",
-                "insider": "JOHNSON GERALD",
+                "date": "2026-11-17",
+                "insider": "JOHRI AKHIL",
                 "kind": "buy",
                 "position": "Director",
-                "shares": 300.0,
-                "text": "Purchase at price 338.82 per share.",
-                "value": 101646.0
+                "shares": 3000.0,
+                "text": "Purchase at price 166.69 per share.",
+                "value": 500067.0
               },
               {
-                "date": "2026-11-03",
-                "insider": "AWADA KALED",
+                "date": "2026-11-09",
+                "insider": "RAYMOND DAVID CHRISTOPHER",
+                "kind": "sell",
+                "position": "Officer",
+                "shares": 2994.0,
+                "text": "Sale at price 174.90 per share.",
+                "value": 523666.0
+              },
+              {
+                "date": "2026-10-30",
+                "insider": "MOLLENKOPF STEVEN M.",
+                "kind": "buy",
+                "position": "Director",
+                "shares": 2950.0,
+                "text": "Purchase at price 173.03 per share.",
+                "value": 510427.0
+              },
+              {
+                "date": "2026-10-30",
+                "insider": "BUCKLEY MORTIMER J.",
+                "kind": "buy",
+                "position": "Director",
+                "shares": 5820.0,
+                "text": "Purchase at price 171.55 per share.",
+                "value": 998421.0
+              },
+              {
+                "date": "2026-08-14",
+                "insider": "RAYMOND DAVID CHRISTOPHER",
                 "kind": "other",
                 "position": "Officer",
-                "shares": 2912.0,
-                "text": "",
+                "shares": 907.0,
+                "text": "Stock Gift at price 0.00 per share.",
                 "value": 0.0
               }
             ],
-            "sell_value": 8492509.0,
-            "sells": 2,
+            "sell_value": 523666.0,
+            "sells": 1,
             "window_days": 180
           },
-          "market_cap": 128368173056.0,
+          "market_cap": 125904445440.0,
           "moat": {
             "evidence": [
-              "ROIC 14.6%",
-              "Gross margin 35%",
-              "Market cap $128B",
-              "Revenue-growth volatility 1.9pp"
+              "ROIC 7.7%",
+              "Gross margin 9%",
+              "Market cap $126B",
+              "Revenue-growth volatility 20.3pp"
             ],
-            "rating": "Moderate",
-            "score": 57.6
+            "rating": "Weak",
+            "score": 30.6
           },
           "moat_pillars": {
-            "brand": 40.0,
-            "cost": 46.0,
+            "brand": 0,
+            "cost": 0,
             "network": 58.0,
             "note": "Computed proxies from margins, scale and growth - not an analyst moat score",
-            "switching": 31.0
+            "switching": 0
           },
-          "name": "Eaton Corporation plc",
-          "operating_margin": 17.72,
-          "pe": 33.01,
-          "profit_margin": 12.18,
-          "r_and_d_cagr": 6.22,
-          "r_and_d_pct": 2.9,
-          "revenue": 27448000000.0,
-          "revenue_cagr": 9.77,
-          "revenue_growth": 0.28,
+          "name": "The Boeing Company",
+          "operating_margin": -0.29,
+          "pe": 16.4,
+          "profit_margin": 8.07,
+          "r_and_d_cagr": 8.22,
+          "r_and_d_pct": 4.04,
+          "revenue": 89463000000.0,
+          "revenue_cagr": 10.33,
+          "revenue_growth": 0.04,
           "revenue_series": [
             {
               "period": "2025-12-31",
-              "value": 27448000000.0
+              "value": 89463000000.0
             },
             {
               "period": "2024-12-31",
-              "value": 24878000000.0
+              "value": 66517000000.0
             },
             {
               "period": "2023-12-31",
-              "value": 23196000000.0
+              "value": 77794000000.0
             },
             {
               "period": "2022-12-31",
-              "value": 20752000000.0
+              "value": 66608000000.0
             }
           ],
-          "roic_pct": 14.63,
-          "share_cagr_pct": -0.8,
-          "ticker": "ETN"
+          "roic_pct": 7.74,
+          "share_cagr_pct": 8.62,
+          "ticker": "BA"
         }
       ],
       "metrics": {
         "count": 20,
         "de_median": 116.0,
-        "div_yield_median": 1.4,
-        "fwd_pe_median": 20.2,
+        "div_yield_median": 1.41,
+        "fwd_pe_median": 19.97,
         "operating_margin_median": 19.68,
-        "pe_median": 24.74,
+        "pe_median": 24.28,
         "rev_cagr_median": 6.44,
         "roic_median": 14.63
       },
       "share_trend_pp": {
-        "CAT": -0.61,
-        "DE": -4.19,
-        "ETN": 0.82,
-        "GE": 3.12,
-        "LMT": -0.68,
-        "RTX": 2.62,
-        "UNP": -1.08
+        "BA": 2.23,
+        "CAT": -0.83,
+        "DE": -3.86,
+        "GE": 2.52,
+        "LMT": -0.92,
+        "RTX": 1.9,
+        "UNP": -1.04
       },
       "swot": [
         {
@@ -5999,7 +5990,7 @@
           ],
           "ticker": "GE",
           "weaknesses": [
-            "Expensive vs DCF: 66% above intrinsic value"
+            "Expensive vs DCF: 65% above intrinsic value"
           ]
         },
         {
@@ -6029,7 +6020,7 @@
     "Real Estate": {
       "best_pick": {
         "name": "Simon Property Group, Inc.",
-        "rationale": "Highest combined fundamental score (66.6) and moat proxy (Strong) in the tracked Real Estate universe.",
+        "rationale": "Highest combined fundamental score (66.5) and moat proxy (Strong) in the tracked Real Estate universe.",
         "ticker": "SPG"
       },
       "catalysts": [
@@ -6046,10 +6037,10 @@
       "members": [
         {
           "beta": 0.83,
-          "dividend_yield": 3.63,
+          "dividend_yield": 3.66,
           "esg_note": null,
           "fundamental_score": 61.6,
-          "fwd_pe": 28.23,
+          "fwd_pe": 27.93,
           "gross_margin": 73.52,
           "insider": {
             "buy_value": 500733.0,
@@ -6107,11 +6098,11 @@
             "sells": 3,
             "window_days": 180
           },
-          "market_cap": 91586347008.0,
+          "market_cap": 90633306112.0,
           "moat": {
             "evidence": [
               "Gross margin 74%",
-              "Market cap $92B",
+              "Market cap $91B",
               "Revenue-growth volatility 1.6pp"
             ],
             "rating": "Strong",
@@ -6126,7 +6117,7 @@
           },
           "name": "American Tower Corporation",
           "operating_margin": 45.49,
-          "pe": 27.81,
+          "pe": 27.53,
           "profit_margin": 30.1,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -6157,10 +6148,10 @@
         },
         {
           "beta": 1.27,
-          "dividend_yield": 4.13,
+          "dividend_yield": 4.2,
           "esg_note": null,
-          "fundamental_score": 66.6,
-          "fwd_pe": 32.02,
+          "fundamental_score": 66.5,
+          "fwd_pe": 31.45,
           "gross_margin": 81.31,
           "insider": {
             "buy_value": 0.0,
@@ -6172,15 +6163,15 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 84352557056.0,
+          "market_cap": 82859237376.0,
           "moat": {
             "evidence": [
               "Gross margin 81%",
-              "Market cap $84B",
+              "Market cap $83B",
               "Revenue-growth volatility 1.7pp"
             ],
             "rating": "Strong",
-            "score": 89.9
+            "score": 89.8
           },
           "moat_pillars": {
             "brand": 100,
@@ -6191,7 +6182,7 @@
           },
           "name": "Simon Property Group, Inc.",
           "operating_margin": 45.87,
-          "pe": 16.09,
+          "pe": 15.8,
           "profit_margin": 63.09,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -6224,10 +6215,10 @@
       "metrics": {
         "count": 2,
         "de_median": 540.1,
-        "div_yield_median": 4.13,
-        "fwd_pe_median": 32.02,
+        "div_yield_median": 4.2,
+        "fwd_pe_median": 31.45,
         "operating_margin_median": 45.87,
-        "pe_median": 27.81,
+        "pe_median": 27.53,
         "rev_cagr_median": 6.01,
         "roic_median": null
       },
@@ -6246,7 +6237,7 @@
             "Piotroski F-score 7/9"
           ],
           "threats": [
-            "Sector trades at 32x forward earnings - multiple compression is the main risk",
+            "Sector trades at 31x forward earnings - multiple compression is the main risk",
             "Concentrated: top 3 names are 100% of tracked sector market cap"
           ],
           "ticker": "AMT",
@@ -6266,7 +6257,7 @@
             "Operating margin 45.9%"
           ],
           "threats": [
-            "Sector trades at 32x forward earnings - multiple compression is the main risk",
+            "Sector trades at 31x forward earnings - multiple compression is the main risk",
             "Concentrated: top 3 names are 100% of tracked sector market cap"
           ],
           "ticker": "SPG",
@@ -6278,7 +6269,7 @@
         }
       ],
       "threats": [
-        "Sector trades at 32x forward earnings - multiple compression is the main risk",
+        "Sector trades at 31x forward earnings - multiple compression is the main risk",
         "Concentrated: top 3 names are 100% of tracked sector market cap"
       ]
     },
@@ -6309,14 +6300,23 @@
           "dividend_yield": 0.32,
           "esg_note": null,
           "fundamental_score": 72.4,
-          "fwd_pe": 32.06,
+          "fwd_pe": 31.9,
           "gross_margin": 48.79,
           "insider": {
             "buy_value": 0.0,
             "buys": 0,
-            "net_value": -171900848.0,
+            "net_value": -172754563.0,
             "other": 11,
             "recent": [
+              {
+                "date": "2026-12-29",
+                "insider": "NEWSTEAD JENNIFER",
+                "kind": "sell",
+                "position": "General Counsel",
+                "shares": 2480.0,
+                "text": "Sale at price 344.24 per share.",
+                "value": 853715.0
+              },
               {
                 "date": "2026-12-22",
                 "insider": "NEWSTEAD JENNIFER",
@@ -6361,27 +6361,18 @@
                 "shares": 239.0,
                 "text": "",
                 "value": 0.0
-              },
-              {
-                "date": "2026-12-08",
-                "insider": "NEWSTEAD JENNIFER",
-                "kind": "sell",
-                "position": "Officer",
-                "shares": 2398.0,
-                "text": "Sale at price 350.37 per share.",
-                "value": 840187.0
               }
             ],
-            "sell_value": 171900848.0,
-            "sells": 26,
+            "sell_value": 172754563.0,
+            "sells": 27,
             "window_days": 180
           },
-          "market_cap": 4925828366336.0,
+          "market_cap": 4900795187200.0,
           "moat": {
             "evidence": [
               "ROIC 68.3%",
               "Gross margin 49%",
-              "Market cap $4,926B",
+              "Market cap $4,901B",
               "Revenue-growth volatility 5.4pp"
             ],
             "rating": "Strong",
@@ -6396,7 +6387,7 @@
           },
           "name": "Apple Inc.",
           "operating_margin": 33.01,
-          "pe": 37.75,
+          "pe": 37.55,
           "profit_margin": 27.6,
           "r_and_d_cagr": 15.23,
           "r_and_d_pct": 9.56,
@@ -6427,10 +6418,10 @@
         },
         {
           "beta": 1.06,
-          "dividend_yield": 0.85,
+          "dividend_yield": 0.86,
           "esg_note": null,
           "fundamental_score": 86.0,
-          "fwd_pe": 18.95,
+          "fwd_pe": 18.87,
           "gross_margin": 67.66,
           "insider": {
             "buy_value": 0.0,
@@ -6497,12 +6488,12 @@
             "sells": 7,
             "window_days": 180
           },
-          "market_cap": 3415752310784.0,
+          "market_cap": 3395219095552.0,
           "moat": {
             "evidence": [
               "ROIC 28.2%",
               "Gross margin 68%",
-              "Market cap $3,416B",
+              "Market cap $3,395B",
               "Revenue-growth volatility 1.2pp"
             ],
             "rating": "Strong",
@@ -6517,7 +6508,7 @@
           },
           "name": "Microsoft Corporation",
           "operating_margin": 47.1,
-          "pe": 24.01,
+          "pe": 23.86,
           "profit_margin": 41.17,
           "r_and_d_cagr": 9.35,
           "r_and_d_pct": 10.72,
@@ -6548,10 +6539,10 @@
         },
         {
           "beta": 2.32,
-          "dividend_yield": 0.73,
+          "dividend_yield": 0.74,
           "esg_note": null,
           "fundamental_score": 91.9,
-          "fwd_pe": 8.18,
+          "fwd_pe": 8.1,
           "gross_margin": 74.92,
           "insider": {
             "buy_value": 0.0,
@@ -6618,12 +6609,12 @@
             "sells": 8,
             "window_days": 180
           },
-          "market_cap": 3268200103936.0,
+          "market_cap": 3234479996928.0,
           "moat": {
             "evidence": [
               "ROIC 72.6%",
               "Gross margin 75%",
-              "Market cap $3,268B",
+              "Market cap $3,234B",
               "Revenue-growth volatility 26.1pp"
             ],
             "rating": "Strong",
@@ -6638,7 +6629,7 @@
           },
           "name": "NVIDIA Corporation",
           "operating_margin": 66.08,
-          "pe": 14.63,
+          "pe": 14.48,
           "profit_margin": 62.53,
           "r_and_d_cagr": 36.09,
           "r_and_d_pct": 8.57,
@@ -6669,10 +6660,10 @@
         },
         {
           "beta": 1.5,
-          "dividend_yield": 0.73,
+          "dividend_yield": 0.74,
           "esg_note": null,
           "fundamental_score": 93.2,
-          "fwd_pe": 12.76,
+          "fwd_pe": 12.6,
           "gross_margin": 74.15,
           "insider": {
             "buy_value": 0.0,
@@ -6739,11 +6730,11 @@
             "sells": 9,
             "window_days": 180
           },
-          "market_cap": 1881059622912.0,
+          "market_cap": 1856422019072.0,
           "moat": {
             "evidence": [
               "Gross margin 74%",
-              "Market cap $1,881B",
+              "Market cap $1,856B",
               "Revenue-growth volatility 14.8pp"
             ],
             "rating": "Strong",
@@ -6758,7 +6749,7 @@
           },
           "name": "Broadcom Inc.",
           "operating_margin": 51.74,
-          "pe": 42.23,
+          "pe": 41.68,
           "profit_margin": 42.68,
           "r_and_d_cagr": 30.68,
           "r_and_d_pct": null,
@@ -6789,17 +6780,26 @@
         },
         {
           "beta": 1.24,
-          "dividend_yield": 1.18,
+          "dividend_yield": 1.19,
           "esg_note": null,
           "fundamental_score": 88.2,
-          "fwd_pe": 14.58,
+          "fwd_pe": 14.5,
           "gross_margin": 65.85,
           "insider": {
-            "buy_value": 809819.0,
-            "buys": 4,
-            "net_value": 809819.0,
+            "buy_value": 917519.0,
+            "buys": 5,
+            "net_value": 917519.0,
             "other": 0,
             "recent": [
+              {
+                "date": "2026-12-21",
+                "insider": "HSU KUO-CHIN",
+                "kind": "buy",
+                "position": "Officer",
+                "shares": 300.0,
+                "text": "Purchase at price 359.00 per share.",
+                "value": 107700.0
+              },
               {
                 "date": "2026-11-17",
                 "insider": "BURNS URSULA M",
@@ -6841,12 +6841,12 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 1770739728384.0,
+          "market_cap": 1761637433344.0,
           "moat": {
             "evidence": [
               "ROIC 26.7%",
               "Gross margin 66%",
-              "Market cap $1,771B",
+              "Market cap $1,762B",
               "Revenue-growth volatility 17.6pp"
             ],
             "rating": "Strong",
@@ -6861,29 +6861,29 @@
           },
           "name": "Taiwan Semiconductor Manufacturing Company Limited",
           "operating_margin": 57.96,
-          "pe": 22.13,
+          "pe": 22.01,
           "profit_margin": 51.12,
           "r_and_d_cagr": 14.71,
           "r_and_d_pct": 6.47,
-          "revenue": 115282659144.14,
+          "revenue": 115021566216.39,
           "revenue_cagr": 18.94,
           "revenue_growth": 0.51,
           "revenue_series": [
             {
               "period": "2025-12-31",
-              "value": 115282659144.14
+              "value": 115021566216.39
             },
             {
               "period": "2024-12-31",
-              "value": 87597461668.47
+              "value": 87399070358.79
             },
             {
               "period": "2023-12-31",
-              "value": 65425859481.99
+              "value": 65277682563.37
             },
             {
               "period": "2022-12-31",
-              "value": 68517639424.91
+              "value": 68362460222.65
             }
           ],
           "roic_pct": 26.7,
@@ -6895,7 +6895,7 @@
           "dividend_yield": null,
           "esg_note": null,
           "fundamental_score": 79.9,
-          "fwd_pe": 26.8,
+          "fwd_pe": 26.3,
           "gross_margin": 56.0,
           "insider": {
             "buy_value": 0.0,
@@ -6962,12 +6962,12 @@
             "sells": 18,
             "window_days": 180
           },
-          "market_cap": 782510718976.0,
+          "market_cap": 768389087232.0,
           "moat": {
             "evidence": [
               "ROIC 5.8%",
               "Gross margin 56%",
-              "Market cap $783B",
+              "Market cap $768B",
               "Revenue-growth volatility 15.6pp"
             ],
             "rating": "Moderate",
@@ -6982,7 +6982,7 @@
           },
           "name": "Advanced Micro Devices, Inc.",
           "operating_margin": 17.82,
-          "pe": 101.03,
+          "pe": 99.2,
           "profit_margin": 16.77,
           "r_and_d_cagr": 17.36,
           "r_and_d_pct": 23.36,
@@ -7013,10 +7013,10 @@
         },
         {
           "beta": 1.01,
-          "dividend_yield": 1.23,
+          "dividend_yield": 1.25,
           "esg_note": null,
           "fundamental_score": 68.5,
-          "fwd_pe": 22.63,
+          "fwd_pe": 22.23,
           "gross_margin": 64.07,
           "insider": {
             "buy_value": 0.0,
@@ -7083,12 +7083,12 @@
             "sells": 21,
             "window_days": 180
           },
-          "market_cap": 539681718272.0,
+          "market_cap": 530279006208.0,
           "moat": {
             "evidence": [
               "ROIC 18.1%",
               "Gross margin 64%",
-              "Market cap $540B",
+              "Market cap $530B",
               "Revenue-growth volatility 7.2pp"
             ],
             "rating": "Strong",
@@ -7103,7 +7103,7 @@
           },
           "name": "Cisco Systems, Inc.",
           "operating_margin": 27.17,
-          "pe": 36.41,
+          "pe": 35.77,
           "profit_margin": 22.34,
           "r_and_d_cagr": 8.19,
           "r_and_d_pct": 15.1,
@@ -7136,21 +7136,21 @@
       "metrics": {
         "count": 39,
         "de_median": 42.3,
-        "div_yield_median": 1.15,
-        "fwd_pe_median": 19.03,
-        "operating_margin_median": 27.97,
-        "pe_median": 35.09,
+        "div_yield_median": 1.19,
+        "fwd_pe_median": 18.87,
+        "operating_margin_median": 27.17,
+        "pe_median": 34.28,
         "rev_cagr_median": 15.46,
         "roic_median": 17.23
       },
       "share_trend_pp": {
-        "AAPL": -3.79,
-        "AMD": -15.68,
-        "AVGO": -20.68,
+        "AAPL": -3.8,
+        "AMD": -15.7,
+        "AVGO": -20.71,
         "CSCO": -1.29,
-        "MSFT": 4.06,
+        "MSFT": 4.05,
         "NVDA": 16.45,
-        "TSM": -44.18
+        "TSM": -44.15
       },
       "swot": [
         {
@@ -7185,7 +7185,7 @@
           "ticker": "MSFT",
           "weaknesses": [
             "Cash conversion only 50% of net income",
-            "Expensive vs DCF: 44% above intrinsic value"
+            "Expensive vs DCF: 43% above intrinsic value"
           ]
         }
       ],
@@ -7217,10 +7217,10 @@
       "members": [
         {
           "beta": 0.59,
-          "dividend_yield": 3.0,
+          "dividend_yield": 3.03,
           "esg_note": null,
           "fundamental_score": 53.4,
-          "fwd_pe": 19.01,
+          "fwd_pe": 18.83,
           "gross_margin": 60.17,
           "insider": {
             "buy_value": 0.0,
@@ -7242,12 +7242,12 @@
             "sells": 1,
             "window_days": 180
           },
-          "market_cap": 174243987456.0,
+          "market_cap": 172555862016.0,
           "moat": {
             "evidence": [
               "ROIC 5.5%",
               "Gross margin 60%",
-              "Market cap $174B",
+              "Market cap $173B",
               "Revenue-growth volatility 18.8pp"
             ],
             "rating": "Moderate",
@@ -7262,7 +7262,7 @@
           },
           "name": "NextEra Energy, Inc.",
           "operating_margin": 30.03,
-          "pe": 14.89,
+          "pe": 14.82,
           "profit_margin": 40.37,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -7293,10 +7293,10 @@
         },
         {
           "beta": 0.28,
-          "dividend_yield": 3.26,
+          "dividend_yield": 3.29,
           "esg_note": null,
           "fundamental_score": 40.1,
-          "fwd_pe": 18.82,
+          "fwd_pe": 18.68,
           "gross_margin": 48.55,
           "insider": {
             "buy_value": 0.0,
@@ -7363,12 +7363,12 @@
             "sells": 10,
             "window_days": 180
           },
-          "market_cap": 108532408320.0,
+          "market_cap": 107717419008.0,
           "moat": {
             "evidence": [
               "ROIC 6.3%",
               "Gross margin 49%",
-              "Market cap $109B",
+              "Market cap $108B",
               "Revenue-growth volatility 10.9pp"
             ],
             "rating": "Moderate",
@@ -7383,7 +7383,7 @@
           },
           "name": "The Southern Company",
           "operating_margin": 27.38,
-          "pe": 21.28,
+          "pe": 21.32,
           "profit_margin": 16.0,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -7414,10 +7414,10 @@
         },
         {
           "beta": 0.3,
-          "dividend_yield": 3.39,
+          "dividend_yield": 3.42,
           "esg_note": null,
           "fundamental_score": 50.4,
-          "fwd_pe": 17.82,
+          "fwd_pe": 17.67,
           "gross_margin": 52.58,
           "insider": {
             "buy_value": 0.0,
@@ -7466,12 +7466,12 @@
             "sells": 4,
             "window_days": 180
           },
-          "market_cap": 99724689408.0,
+          "market_cap": 98898198528.0,
           "moat": {
             "evidence": [
               "ROIC 5.9%",
               "Gross margin 53%",
-              "Market cap $100B",
+              "Market cap $99B",
               "Revenue-growth volatility 2.1pp"
             ],
             "rating": "Moderate",
@@ -7486,7 +7486,7 @@
           },
           "name": "Duke Energy Corporation",
           "operating_margin": 27.77,
-          "pe": 18.75,
+          "pe": 18.57,
           "profit_margin": 16.16,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -7517,10 +7517,10 @@
         },
         {
           "beta": 0.33,
-          "dividend_yield": 3.86,
+          "dividend_yield": 3.9,
           "esg_note": null,
           "fundamental_score": 39.5,
-          "fwd_pe": 14.4,
+          "fwd_pe": 14.27,
           "gross_margin": 41.5,
           "insider": {
             "buy_value": 0.0,
@@ -7532,7 +7532,7 @@
             "sells": 0,
             "window_days": 180
           },
-          "market_cap": 45043879936.0,
+          "market_cap": 44629921792.0,
           "moat": {
             "evidence": [
               "ROIC 5.8%",
@@ -7541,7 +7541,7 @@
               "Revenue-growth volatility 3.9pp"
             ],
             "rating": "Weak",
-            "score": 42.6
+            "score": 42.5
           },
           "moat_pillars": {
             "brand": 53.0,
@@ -7552,7 +7552,7 @@
           },
           "name": "Exelon Corporation",
           "operating_margin": 19.8,
-          "pe": 17.0,
+          "pe": 16.85,
           "profit_margin": 10.17,
           "r_and_d_cagr": null,
           "r_and_d_pct": null,
@@ -7585,10 +7585,10 @@
       "metrics": {
         "count": 4,
         "de_median": 168.5,
-        "div_yield_median": 3.39,
-        "fwd_pe_median": 18.82,
+        "div_yield_median": 3.42,
+        "fwd_pe_median": 18.68,
         "operating_margin_median": 27.77,
-        "pe_median": 18.75,
+        "pe_median": 18.57,
         "rev_cagr_median": 8.34,
         "roic_median": 5.9
       },

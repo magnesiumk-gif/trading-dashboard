@@ -2,7 +2,6 @@
   "etfs": [
     {
       "annual_returns": {
-        "2012": 16.45,
         "2013": 33.45,
         "2014": 12.55,
         "2015": 0.36,
@@ -16,23 +15,22 @@
         "2023": 26.05,
         "2024": 23.81,
         "2025": 17.1,
-        "2026": 8.37
+        "2026": 7.52
       },
       "best_year_pct": 33.45,
-      "cagr_10y": 13.79,
-      "cagr_15y": 14.07,
+      "cagr_10y": 13.7,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -35.0,
       "name": "US total market",
-      "price": 359.13,
+      "price": 356.33,
       "ticker": "VTI",
       "vol_pct": 16.92,
       "worst_year_pct": -19.52,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 15.99,
         "2013": 32.31,
         "2014": 13.46,
         "2015": 1.23,
@@ -46,53 +44,51 @@
         "2023": 26.18,
         "2024": 24.89,
         "2025": 17.72,
-        "2026": 8.08
+        "2026": 7.22
       },
       "best_year_pct": 32.31,
-      "cagr_10y": 14.31,
-      "cagr_15y": 14.4,
+      "cagr_10y": 14.21,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -33.7,
       "name": "S&P 500",
-      "price": 728.94,
+      "price": 723.1,
       "ticker": "SPY",
       "vol_pct": 16.62,
       "worst_year_pct": -18.18,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 15.99,
         "2013": 32.39,
         "2014": 12.93,
         "2015": 1.33,
         "2016": 12.17,
         "2017": 21.77,
         "2018": -4.5,
-        "2019": 31.36,
+        "2019": 31.37,
         "2020": 18.32,
         "2021": 28.79,
         "2022": -18.17,
         "2023": 26.32,
         "2024": 24.98,
         "2025": 17.82,
-        "2026": 8.12
+        "2026": 7.26
       },
       "best_year_pct": 32.39,
-      "cagr_10y": 14.38,
-      "cagr_15y": 14.43,
+      "cagr_10y": 14.28,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -34.0,
       "name": "S&P 500 (Vanguard)",
-      "price": 670.19,
+      "price": 664.85,
       "ticker": "VOO",
       "vol_pct": 16.67,
       "worst_year_pct": -18.17,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 18.11,
         "2013": 36.63,
         "2014": 19.18,
         "2015": 9.44,
@@ -106,23 +102,22 @@
         "2023": 54.86,
         "2024": 25.58,
         "2025": 20.77,
-        "2026": 9.38
+        "2026": 8.37
       },
       "best_year_pct": 54.86,
-      "cagr_10y": 19.69,
-      "cagr_15y": 19.0,
+      "cagr_10y": 19.57,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -35.1,
       "name": "Nasdaq-100",
-      "price": 668.51,
+      "price": 662.34,
       "ticker": "QQQ",
       "vol_pct": 20.79,
       "worst_year_pct": -32.58,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 16.7,
         "2013": 38.7,
         "2014": 5.04,
         "2015": -4.48,
@@ -136,23 +131,22 @@
         "2023": 16.83,
         "2024": 11.38,
         "2025": 12.66,
-        "2026": 7.56
+        "2026": 6.84
       },
       "best_year_pct": 38.7,
-      "cagr_10y": 8.21,
-      "cagr_15y": 10.29,
+      "cagr_10y": 8.14,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -41.1,
       "name": "US small cap",
-      "price": 261.93,
+      "price": 260.18,
       "ticker": "IWM",
       "vol_pct": 21.13,
       "worst_year_pct": -20.48,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 11.39,
         "2013": 32.88,
         "2014": 11.68,
         "2015": -0.3,
@@ -166,23 +160,22 @@
         "2023": 4.54,
         "2024": 11.66,
         "2025": 4.34,
-        "2026": 30.63
+        "2026": 30.02
       },
       "best_year_pct": 32.88,
-      "cagr_10y": 12.82,
-      "cagr_15y": 13.19,
+      "cagr_10y": 12.77,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -33.4,
       "name": "US dividend quality",
-      "price": 34.7,
+      "price": 34.53,
       "ticker": "SCHD",
       "vol_pct": 15.26,
       "worst_year_pct": -5.56,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 11.65,
         "2013": 28.87,
         "2014": 10.08,
         "2015": -1.94,
@@ -196,23 +189,22 @@
         "2023": 14.51,
         "2024": 16.99,
         "2025": 14.17,
-        "2026": 12.46
+        "2026": 11.49
       },
       "best_year_pct": 29.62,
-      "cagr_10y": 13.15,
-      "cagr_15y": 12.66,
+      "cagr_10y": 13.05,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -31.7,
       "name": "US dividend growth",
-      "price": 243.11,
+      "price": 241.03,
       "ticker": "VIG",
       "vol_pct": 14.83,
       "worst_year_pct": -9.8,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 12.69,
         "2013": 30.08,
         "2014": 13.54,
         "2015": 0.28,
@@ -220,29 +212,28 @@
         "2017": 16.42,
         "2018": -5.92,
         "2019": 24.06,
-        "2020": 1.15,
+        "2020": 1.14,
         "2021": 26.2,
         "2022": -0.43,
         "2023": 6.57,
         "2024": 17.6,
         "2025": 15.42,
-        "2026": 13.46
+        "2026": 12.61
       },
       "best_year_pct": 30.08,
-      "cagr_10y": 10.98,
-      "cagr_15y": 12.08,
+      "cagr_10y": 10.89,
+      "cagr_15y": null,
       "category": "US equity",
       "max_drawdown_pct": -35.2,
       "name": "US high dividend",
-      "price": 160.0,
+      "price": 158.8,
       "ticker": "VYM",
       "vol_pct": 15.02,
       "worst_year_pct": -5.92,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 18.61,
         "2013": 14.59,
         "2014": -4.74,
         "2015": -4.18,
@@ -256,23 +247,22 @@
         "2023": 15.86,
         "2024": 5.08,
         "2025": 32.35,
-        "2026": 5.66
+        "2026": 5.26
       },
       "best_year_pct": 32.35,
-      "cagr_10y": 8.63,
-      "cagr_15y": 7.54,
+      "cagr_10y": 8.59,
+      "cagr_15y": null,
       "category": "International",
       "max_drawdown_pct": -36.0,
       "name": "Total international",
-      "price": 77.59,
+      "price": 77.29,
       "ticker": "VXUS",
-      "vol_pct": 16.77,
+      "vol_pct": 16.75,
       "worst_year_pct": -16.08,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 18.56,
         "2013": 21.81,
         "2014": -5.97,
         "2015": -0.37,
@@ -286,23 +276,22 @@
         "2023": 17.93,
         "2024": 3.15,
         "2025": 35.17,
-        "2026": 6.13
+        "2026": 5.53
       },
       "best_year_pct": 35.17,
-      "cagr_10y": 9.11,
-      "cagr_15y": 8.33,
+      "cagr_10y": 9.05,
+      "cagr_15y": null,
       "category": "International",
       "max_drawdown_pct": -35.7,
       "name": "Developed markets",
-      "price": 65.68,
+      "price": 65.31,
       "ticker": "VEA",
-      "vol_pct": 16.89,
+      "vol_pct": 16.88,
       "worst_year_pct": -15.34,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 19.21,
         "2013": -4.94,
         "2014": -0.04,
         "2015": -15.82,
@@ -316,23 +305,22 @@
         "2023": 9.26,
         "2024": 10.59,
         "2025": 25.61,
-        "2026": -2.98
+        "2026": -2.86
       },
       "best_year_pct": 31.49,
-      "cagr_10y": 6.66,
-      "cagr_15y": 4.86,
+      "cagr_10y": 6.68,
+      "cagr_15y": null,
       "category": "International",
       "max_drawdown_pct": -36.4,
       "name": "Emerging markets",
-      "price": 51.99,
+      "price": 52.06,
       "ticker": "VWO",
-      "vol_pct": 19.32,
+      "vol_pct": 19.31,
       "worst_year_pct": -17.98,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 2.94,
         "2013": -2.11,
         "2014": 5.82,
         "2015": 0.56,
@@ -340,29 +328,28 @@
         "2017": 4.0,
         "2018": 0.12,
         "2019": 8.83,
-        "2020": 7.72,
+        "2020": 7.71,
         "2021": -1.86,
         "2022": -13.11,
         "2023": 5.65,
         "2024": 1.38,
         "2025": 7.08,
-        "2026": -0.98
+        "2026": -1.74
       },
       "best_year_pct": 8.83,
-      "cagr_10y": 1.69,
-      "cagr_15y": 1.76,
+      "cagr_10y": 1.61,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -18.6,
       "name": "US aggregate bonds",
-      "price": 70.65,
+      "price": 70.11,
       "ticker": "BND",
-      "vol_pct": 4.9,
+      "vol_pct": 4.91,
       "worst_year_pct": -13.11,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 3.75,
         "2013": -1.98,
         "2014": 6.0,
         "2015": 0.48,
@@ -376,23 +363,22 @@
         "2023": 5.66,
         "2024": 1.31,
         "2025": 7.19,
-        "2026": -0.63
+        "2026": -1.44
       },
       "best_year_pct": 8.46,
-      "cagr_10y": 1.67,
-      "cagr_15y": 1.81,
+      "cagr_10y": 1.58,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -18.4,
       "name": "US aggregate bonds (iShares)",
-      "price": 95.25,
+      "price": 94.47,
       "ticker": "AGG",
       "vol_pct": 4.82,
       "worst_year_pct": -13.02,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 2.41,
         "2013": -13.38,
         "2014": 27.3,
         "2015": -1.79,
@@ -406,23 +392,22 @@
         "2023": 2.77,
         "2024": -8.05,
         "2025": 4.25,
-        "2026": -4.78
+        "2026": -6.34
       },
       "best_year_pct": 27.3,
-      "cagr_10y": -1.14,
-      "cagr_15y": 0.0,
+      "cagr_10y": -1.31,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -48.4,
       "name": "US 20+ year treasuries",
-      "price": 79.22,
+      "price": 77.92,
       "ticker": "TLT",
       "vol_pct": 14.32,
       "worst_year_pct": -31.23,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 3.66,
         "2013": -6.09,
         "2014": 9.07,
         "2015": 1.51,
@@ -436,23 +421,22 @@
         "2023": 3.64,
         "2024": -0.63,
         "2025": 8.03,
-        "2026": -1.94
+        "2026": -2.88
       },
       "best_year_pct": 10.01,
-      "cagr_10y": 0.97,
-      "cagr_15y": 1.22,
+      "cagr_10y": 0.87,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -23.9,
       "name": "US 7-10 year treasuries",
-      "price": 90.57,
+      "price": 89.7,
       "ticker": "IEF",
-      "vol_pct": 6.35,
+      "vol_pct": 6.36,
       "worst_year_pct": -15.16,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 0.25,
         "2013": 0.21,
         "2014": 0.45,
         "2015": 0.43,
@@ -466,19 +450,19 @@
         "2023": 4.16,
         "2024": 3.91,
         "2025": 4.95,
-        "2026": 1.61
+        "2026": 1.41
       },
       "best_year_pct": 4.95,
-      "cagr_10y": 1.79,
-      "cagr_15y": 1.33,
+      "cagr_10y": 1.77,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -5.7,
       "name": "US 1-3 year treasuries",
-      "price": 81.18,
+      "price": 81.02,
       "ticker": "SHY",
       "vol_pct": 1.38,
       "worst_year_pct": -3.88,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
@@ -487,15 +471,15 @@
         "2023": 5.12,
         "2024": 5.28,
         "2025": 4.24,
-        "2026": 3.75
+        "2026": 3.79
       },
       "best_year_pct": 5.28,
-      "cagr_10y": 3.99,
+      "cagr_10y": 4.0,
       "cagr_15y": null,
       "category": "Cash",
       "max_drawdown_pct": -0.0,
       "name": "0-3 month T-bills",
-      "price": 100.41,
+      "price": 100.46,
       "ticker": "SGOV",
       "vol_pct": 0.23,
       "worst_year_pct": 0.04,
@@ -503,7 +487,6 @@
     },
     {
       "annual_returns": {
-        "2012": 11.06,
         "2013": 5.75,
         "2014": 1.89,
         "2015": -5.02,
@@ -517,28 +500,27 @@
         "2023": 11.54,
         "2024": 7.97,
         "2025": 8.59,
-        "2026": 0.21
+        "2026": -0.37
       },
       "best_year_pct": 14.09,
-      "cagr_10y": 4.13,
-      "cagr_15y": 4.49,
+      "cagr_10y": 4.07,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -22.0,
       "name": "US high yield credit",
-      "price": 76.07,
+      "price": 75.64,
       "ticker": "HYG",
-      "vol_pct": 7.67,
+      "vol_pct": 7.68,
       "worst_year_pct": -10.98,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 10.24,
         "2013": -2.0,
         "2014": 8.21,
         "2015": -1.26,
         "2016": 6.2,
-        "2017": 7.06,
+        "2017": 7.05,
         "2018": -3.79,
         "2019": 17.37,
         "2020": 10.97,
@@ -547,23 +529,22 @@
         "2023": 9.4,
         "2024": 0.86,
         "2025": 7.9,
-        "2026": -2.19
+        "2026": -3.28
       },
       "best_year_pct": 17.37,
-      "cagr_10y": 2.33,
-      "cagr_15y": 2.93,
+      "cagr_10y": 2.21,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -25.0,
       "name": "US investment grade credit",
-      "price": 102.75,
+      "price": 101.61,
       "ticker": "LQD",
-      "vol_pct": 7.71,
+      "vol_pct": 7.72,
       "worst_year_pct": -17.92,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 6.4,
         "2013": -8.49,
         "2014": 3.59,
         "2015": -1.75,
@@ -577,23 +558,22 @@
         "2023": 3.8,
         "2024": 1.65,
         "2025": 6.76,
-        "2026": -1.33
+        "2026": -1.85
       },
       "best_year_pct": 10.84,
-      "cagr_10y": 2.3,
-      "cagr_15y": 1.78,
+      "cagr_10y": 2.25,
+      "cagr_15y": null,
       "category": "Bonds",
       "max_drawdown_pct": -14.5,
       "name": "US TIPS",
-      "price": 103.96,
+      "price": 103.41,
       "ticker": "TIP",
       "vol_pct": 5.51,
       "worst_year_pct": -12.26,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 6.6,
         "2013": -28.33,
         "2014": -2.19,
         "2015": -10.67,
@@ -607,23 +587,22 @@
         "2023": 12.69,
         "2024": 26.66,
         "2025": 63.68,
-        "2026": -18.6
+        "2026": -17.44
       },
       "best_year_pct": 63.68,
-      "cagr_10y": 11.4,
-      "cagr_15y": 5.14,
+      "cagr_10y": 11.56,
+      "cagr_15y": null,
       "category": "Alternatives",
       "max_drawdown_pct": -42.1,
       "name": "Gold",
-      "price": 322.59,
+      "price": 327.2,
       "ticker": "GLD",
       "vol_pct": 16.73,
       "worst_year_pct": -28.33,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 3.5,
         "2013": -7.63,
         "2014": -28.1,
         "2015": -27.59,
@@ -637,23 +616,22 @@
         "2023": -6.19,
         "2024": 2.18,
         "2025": 8.1,
-        "2026": 22.85
+        "2026": 26.14
       },
       "best_year_pct": 41.36,
-      "cagr_10y": 7.45,
-      "cagr_15y": 1.28,
+      "cagr_10y": 7.73,
+      "cagr_15y": null,
       "category": "Alternatives",
       "max_drawdown_pct": -63.7,
       "name": "Broad commodities",
-      "price": 27.47,
+      "price": 28.2,
       "ticker": "DBC",
-      "vol_pct": 17.05,
+      "vol_pct": 17.04,
       "worst_year_pct": -28.1,
-      "years": 15
+      "years": 14
     },
     {
       "annual_returns": {
-        "2012": 17.63,
         "2013": 2.3,
         "2014": 30.4,
         "2015": 2.43,
@@ -667,22 +645,22 @@
         "2023": 11.85,
         "2024": 4.81,
         "2025": 3.25,
-        "2026": 12.8
+        "2026": 11.17
       },
       "best_year_pct": 40.54,
-      "cagr_10y": 5.54,
-      "cagr_15y": 7.58,
+      "cagr_10y": 5.39,
+      "cagr_15y": null,
       "category": "Alternatives",
       "max_drawdown_pct": -42.4,
       "name": "US real estate",
-      "price": 96.25,
+      "price": 94.86,
       "ticker": "VNQ",
       "vol_pct": 18.94,
       "worst_year_pct": -26.25,
-      "years": 15
+      "years": 14
     }
   ],
-  "generated": "2026-12-30T20:21:19.396912+00:00",
+  "generated": "2026-12-31T20:41:22.624566+00:00",
   "macro": {
     "complete": false,
     "cpi": [],
@@ -711,7 +689,7 @@
       "2025"
     ]
   },
-  "risk_free_rate_pct": 5.06,
+  "risk_free_rate_pct": 5.2,
   "sector_etfs": {
     "Basic Materials": "XLB",
     "Communication Services": "XLC",
