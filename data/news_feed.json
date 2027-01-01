@@ -1,25 +1,102 @@
 {
   "items": [
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/own-netflix-stock-watch-slowing-201506002.html",
-      "published": 1798748106,
-      "publisher": "Trefis",
-      "ticker": "CMCSA",
-      "title": "Own Netflix Stock? Watch Its Slowing Sales Growth"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-stocks-usually-kick-143249012.html",
-      "published": 1798727569,
+      "link": "https://finance.yahoo.com/real-estate/articles/3-cell-tower-dividend-stocks-194747876.html",
+      "published": 1798746467,
       "publisher": "24/7 Wall St.",
-      "ticker": "CMCSA",
-      "title": "5 Dividend Stocks That Usually Kick Off the New Year With a Raise"
+      "ticker": "AMT",
+      "title": "3 Cell Tower Dividend Stocks to Buy in January Including One That Has More Than Tripled Its Payout Since 2019"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-smashes-37-nfl-record-132827035.html",
-      "published": 1798723707,
-      "publisher": "GuruFocus.com",
-      "ticker": "CMCSA",
-      "title": "Netflix Smashes 37-Year NFL Record, but Michael Burry Sees Trouble"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ts-device-offers-draw-dividends-125037435.html",
+      "published": 1798635037,
+      "publisher": "Trefis",
+      "ticker": "AMT",
+      "title": "AT&T's Device Offers Draw On Your Dividend's Cash"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/roth-ira-could-save-retirees-151756713.html",
+      "published": 1798557476,
+      "publisher": "24/7 Wall St.",
+      "ticker": "AMT",
+      "title": "How a Roth IRA Could Save Retirees Nearly $3,000 a Year in Taxes on These 2 Cell Tower Dividend Stocks"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rtx-paid-dividends-since-1936-204736660.html",
+      "published": 1798750056,
+      "publisher": "24/7 Wall St.",
+      "ticker": "RTX",
+      "title": "RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rtx-lands-another-massive-defense-153700182.html",
+      "published": 1798731420,
+      "publisher": "TheStreet",
+      "ticker": "RTX",
+      "title": "RTX lands another massive defense contract from the US Navy"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-outperformed-rtx-l3harris-132914997.html",
+      "published": 1798723754,
+      "publisher": "Stocktwits",
+      "ticker": "RTX",
+      "title": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally?"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html",
+      "published": 1798762218,
+      "publisher": "Simply Wall St.",
+      "ticker": "AMZN",
+      "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html",
+      "published": 1798758811,
+      "publisher": "Simply Wall St.",
+      "ticker": "AMZN",
+      "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-vs-shopify-stock-better-223602486.html",
+      "published": 1798756562,
+      "publisher": "Motley Fool",
+      "ticker": "AMZN",
+      "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
+      "published": 1798748426,
+      "publisher": "MT Newswires",
+      "ticker": "GM",
+      "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-thursday-181126314.html",
+      "published": 1798740686,
+      "publisher": "MT Newswires",
+      "ticker": "GM",
+      "title": "Sector Update: Consumer Stocks Decline Thursday Afternoon"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-175504852.html",
+      "published": 1798739704,
+      "publisher": "MT Newswires",
+      "ticker": "GM",
+      "title": "Sector Update: Consumer"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html",
+      "published": 1798758811,
+      "publisher": "Simply Wall St.",
+      "ticker": "META",
+      "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/bad-timing-meta-ai-chief-212027146.html",
+      "published": 1798752027,
+      "publisher": "TIKR",
+      "ticker": "META",
+      "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-half-off-never-191002290.html",
@@ -27,62 +104,6 @@
       "publisher": "Trefis",
       "ticker": "META",
       "title": "Netflix Stock At Half Off Was Never The Bottom"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-1-2-trillion-190205684.html",
-      "published": 1798743725,
-      "publisher": "24/7 Wall St.",
-      "ticker": "META",
-      "title": "Big Tech\u2019s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-media-4-today-still-185530119.html",
-      "published": 1798743330,
-      "publisher": "24/7 Wall St.",
-      "ticker": "META",
-      "title": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ups-yields-nearly-6-dividend-201759040.html",
-      "published": 1798748279,
-      "publisher": "24/7 Wall St.",
-      "ticker": "UPS",
-      "title": "UPS Yields Nearly 6% and Its Dividend Eats Up 90% of Projected Adjusted Earnings"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/does-united-parcel-ups-prove-200826669.html",
-      "published": 1798747706,
-      "publisher": "Simply Wall St.",
-      "ticker": "UPS",
-      "title": "What Does United Parcel Service (UPS) Need To Prove After 160,000 Parcels Were Stranded?"
-    },
-    {
-      "link": "https://finance.yahoo.com/economy/articles/100-000-robots-made-next-144211121.html",
-      "published": 1798728131,
-      "publisher": "24/7 Wall St.",
-      "ticker": "UPS",
-      "title": "Who Will Use The 100,000 Robots Made Next Year?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ups-yields-nearly-6-dividend-201759040.html",
-      "published": 1798748279,
-      "publisher": "24/7 Wall St.",
-      "ticker": "AMZN",
-      "title": "UPS Yields Nearly 6% and Its Dividend Eats Up 90% of Projected Adjusted Earnings"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-bust-plan-1-201024534.html",
-      "published": 1798747824,
-      "publisher": "Trefis",
-      "ticker": "AMZN",
-      "title": "AI Boom Or Bust? Plan $1 Million For Both"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html",
-      "published": 1798747638,
-      "publisher": "TipRanks",
-      "ticker": "AMZN",
-      "title": "IonQ\u2019s Index Inclusion Is Not Why I\u2019m Bullish on the Stock"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/9-3-billion-fund-16-125155736.html",
@@ -127,130 +148,11 @@
       "title": "Does Danaher (DHR) Look Reasonable After Raised Guidance And Cash Flow?"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
-      "published": 1798748426,
-      "publisher": "MT Newswires",
-      "ticker": "GM",
-      "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-thursday-181126314.html",
-      "published": 1798740686,
-      "publisher": "MT Newswires",
-      "ticker": "GM",
-      "title": "Sector Update: Consumer Stocks Decline Thursday Afternoon"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-175504852.html",
-      "published": 1798739704,
-      "publisher": "MT Newswires",
-      "ticker": "GM",
-      "title": "Sector Update: Consumer"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/4-best-dividend-stocks-buy-164201982.html",
-      "published": 1798735321,
-      "publisher": "Motley Fool",
-      "ticker": "VZ",
-      "title": "The 4 Best Dividend Stocks to Buy for 2027 With Yields Above 5%"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/retire-dividends-5-high-yield-163242108.html",
-      "published": 1798734762,
-      "publisher": "24/7 Wall St.",
-      "ticker": "VZ",
-      "title": "Retire on Dividends: 5 High-Yield Stocks Built to Pay You for Life"
-    },
-    {
-      "link": "https://finance.yahoo.com/technology/articles/verizon-hiking-prices-11-cellphone-150047370.html",
-      "published": 1798729247,
-      "publisher": "NY Post",
-      "ticker": "VZ",
-      "title": "Verizon hiking prices on 11 cellphone plans starting next week \u2014 some families could pay $240 more a year"
-    },
-    {
-      "link": "https://finance.yahoo.com/real-estate/articles/3-cell-tower-dividend-stocks-194747876.html",
-      "published": 1798746467,
-      "publisher": "24/7 Wall St.",
-      "ticker": "AMT",
-      "title": "3 Cell Tower Dividend Stocks to Buy in January Including One That Has More Than Tripled Its Payout Since 2019"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ts-device-offers-draw-dividends-125037435.html",
-      "published": 1798635037,
-      "publisher": "Trefis",
-      "ticker": "AMT",
-      "title": "AT&T's Device Offers Draw On Your Dividend's Cash"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/roth-ira-could-save-retirees-151756713.html",
-      "published": 1798557476,
-      "publisher": "24/7 Wall St.",
-      "ticker": "AMT",
-      "title": "How a Roth IRA Could Save Retirees Nearly $3,000 a Year in Taxes on These 2 Cell Tower Dividend Stocks"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html",
-      "published": 1798744500,
-      "publisher": "Zacks",
-      "ticker": "CVX",
-      "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-31-173925812.html",
-      "published": 1798738765,
-      "publisher": "Motley Fool",
-      "ticker": "CVX",
-      "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain"
-    },
-    {
-      "link": "https://finance.yahoo.com/energy/articles/high-crude-prices-exploration-successes-160800603.html",
-      "published": 1798733280,
-      "publisher": "Zacks",
-      "ticker": "CVX",
-      "title": "Can High Crude Prices and Exploration Successes Support BP's Growth?"
-    },
-    {
-      "link": "https://finance.yahoo.com/healthcare/articles/own-abbott-sensor-price-cuts-201506925.html",
-      "published": 1798748106,
-      "publisher": "Trefis",
-      "ticker": "ABT",
-      "title": "Own Abbott? Its Sensor Price Cuts Are The Risk"
-    },
-    {
-      "link": "https://finance.yahoo.com/healthcare/articles/2-healthcare-giants-declared-dividend-192002085.html",
-      "published": 1798744802,
-      "publisher": "Motley Fool",
-      "ticker": "ABT",
-      "title": "These 2 Healthcare Giants Declared Dividend Raises in Time for 2027"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-stock-turned-100-000-163004679.html",
-      "published": 1798734604,
-      "publisher": "Trefis",
-      "ticker": "ABT",
-      "title": "Abbott Stock Turned $100,000 Into $87,000 In Five Years"
-    },
-    {
-      "link": "https://finance.yahoo.com/energy/articles/bp-conocophillips-rejoin-u-west-161954635.html",
-      "published": 1798733994,
-      "publisher": "Investing.com",
-      "ticker": "COP",
-      "title": "BP and ConocoPhillips to rejoin U.S. West Coast oil lobby group"
-    },
-    {
-      "link": "https://finance.yahoo.com/energy/articles/exxon-stock-162-americas-oil-160510911.html",
-      "published": 1798733110,
-      "publisher": "Trefis",
-      "ticker": "COP",
-      "title": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?"
-    },
-    {
-      "link": "https://finance.yahoo.com/energy/articles/market-chatter-bp-conocophillips-rejoin-155923893.html",
-      "published": 1798732763,
-      "publisher": "MT Newswires",
-      "ticker": "COP",
-      "title": "Market Chatter: BP, ConocoPhillips to Rejoin Western US Oil Lobbying Group"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/were-hottest-p-500-stocks-215736940.html",
+      "published": 1798754256,
+      "publisher": "Kiplinger",
+      "ticker": "CSCO",
+      "title": "These Were the Hottest S&P 500 Stocks of 2026"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/arista-74-2026-record-highs-183636433.html",
@@ -267,11 +169,39 @@
       "title": "Best Momentum Stocks to Buy for December 31st"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-cisco-csco-133003205.html",
-      "published": 1798723803,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-build-civilization-moon-171245900.html",
+      "published": 1798737165,
+      "publisher": "TIKR",
+      "ticker": "LMT",
+      "title": "Musk: \u201cSpaceX Will Build a Civilization on the Moon.\u201d Critics Say SpaceX Is Why the US Is Losing. Who\u2019s Right?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-outperformed-rtx-l3harris-132914997.html",
+      "published": 1798723754,
+      "publisher": "Stocktwits",
+      "ticker": "LMT",
+      "title": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally?"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/articles/redwires-esa-selection-expand-orbit-113300041.html",
+      "published": 1798716780,
       "publisher": "Zacks",
-      "ticker": "CSCO",
-      "title": "Brokers Suggest Investing in Cisco (CSCO): Read This Before Placing a Bet"
+      "ticker": "LMT",
+      "title": "Can Redwire's ESA Selection Expand Its In-Orbit Servicing Business?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dogs-dow-2027-213842127.html",
+      "published": 1798753122,
+      "publisher": "Kiplinger",
+      "ticker": "MCD",
+      "title": "What Are the Dogs of the Dow for 2027?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-watermark-210751898.html",
+      "published": 1798751271,
+      "publisher": "TIKR",
+      "ticker": "MCD",
+      "title": "Better Dividend Stock for Retirees: Watermark Utilities vs. McDonald\u2019s"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-stock-flashes-bullish-signal-155032848.html",
@@ -281,18 +211,11 @@
       "title": "McDonald's Stock Flashes Bullish Signal After 25% Recovery"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-pre-141024818.html",
-      "published": 1798726224,
-      "publisher": "MT Newswires",
-      "ticker": "MCD",
-      "title": "Sector Update: Consumer Stocks Mixed Pre-Bell Thursday"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-insider-sold-shares-worth-134715097.html",
-      "published": 1798724835,
-      "publisher": "MT Newswires",
-      "ticker": "MCD",
-      "title": "Mcdonalds Insider Sold Shares Worth $514,460, According to a Recent SEC Filing"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-record-high-strong-204739027.html",
+      "published": 1798750059,
+      "publisher": "Motley Fool",
+      "ticker": "PLTR",
+      "title": "Palantir Stock at a Record High: Strong Business, Steep Price"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-just-hit-record-190701761.html",
@@ -309,74 +232,46 @@
       "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nearly-doubled-june-144257884.html",
-      "published": 1798728177,
-      "publisher": "24/7 Wall St.",
-      "ticker": "PLTR",
-      "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-down-12-week-082247368.html",
-      "published": 1798705367,
+      "link": "https://finance.yahoo.com/technology/articles/shots-fired-no-satellite-competitor-234207565.html",
+      "published": 1798760527,
       "publisher": "TIKR",
-      "ticker": "TMUS",
-      "title": "AST SpaceMobile Is Down 12% in a Week. What Will It Take to Get ASTS Stock Back to $28?"
+      "ticker": "VZ",
+      "title": "Shots Fired: \u201cThere Is No Satellite Competitor,\u201d Says Verizon\u2019s CEO. Is He Underestimating Starlink?"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/starlink-sucking-oxygen-carriers-hedge-013758093.html",
-      "published": 1798681078,
-      "publisher": "TIKR",
-      "ticker": "TMUS",
-      "title": "Starlink Is \u201cSucking Up All the Oxygen,\u201d but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-best-space-stock-2027-012103062.html",
-      "published": 1798680063,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/4-best-dividend-stocks-buy-164201982.html",
+      "published": 1798735321,
       "publisher": "Motley Fool",
-      "ticker": "TMUS",
-      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast."
+      "ticker": "VZ",
+      "title": "The 4 Best Dividend Stocks to Buy for 2027 With Yields Above 5%"
     },
     {
-      "link": "https://finance.yahoo.com/markets/options/articles/roth-conversions-tax-bracket-only-201506739.html",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/retire-dividends-5-high-yield-163242108.html",
+      "published": 1798734762,
+      "publisher": "24/7 Wall St.",
+      "ticker": "VZ",
+      "title": "Retire on Dividends: 5 High-Yield Stocks Built to Pay You for Life"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/higher-medicare-test-payment-require-220644219.html",
+      "published": 1798754804,
+      "publisher": "Simply Wall St.",
+      "ticker": "ABT",
+      "title": "Should Higher Medicare Test Payment Require Action From Abbott Stock Investors?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/abbott-abt-sees-more-significant-220003721.html",
+      "published": 1798754403,
+      "publisher": "Zacks",
+      "ticker": "ABT",
+      "title": "Abbott (ABT) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
+    },
+    {
+      "link": "https://finance.yahoo.com/healthcare/articles/own-abbott-sensor-price-cuts-201506925.html",
       "published": 1798748106,
       "publisher": "Trefis",
-      "ticker": "AVGO",
-      "title": "Roth Conversions: Your Tax Bracket Is Only A Start"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/arista-74-2026-record-highs-183636433.html",
-      "published": 1798742196,
-      "publisher": "TIKR",
-      "ticker": "AVGO",
-      "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?"
-    },
-    {
-      "link": "https://finance.yahoo.com/technology/ai/articles/2028-anthropic-broadcom-largest-customer-182659743.html",
-      "published": 1798741619,
-      "publisher": "TIKR",
-      "ticker": "AVGO",
-      "title": "In 2028, Anthropic \u201cWill Be Broadcom\u2019s Largest Customer,\u201d per Gil Luria. Broadcom\u2019s Growth Now Rides on Two AI Labs"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-down-12-week-082247368.html",
-      "published": 1798705367,
-      "publisher": "TIKR",
-      "ticker": "T",
-      "title": "AST SpaceMobile Is Down 12% in a Week. What Will It Take to Get ASTS Stock Back to $28?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/starlink-sucking-oxygen-carriers-hedge-013758093.html",
-      "published": 1798681078,
-      "publisher": "TIKR",
-      "ticker": "T",
-      "title": "Starlink Is \u201cSucking Up All the Oxygen,\u201d but Carriers Need a Hedge, per Steve Grasso. Time to Buy AST SpaceMobile?"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-best-space-stock-2027-012103062.html",
-      "published": 1798680063,
-      "publisher": "Motley Fool",
-      "ticker": "T",
-      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast."
+      "ticker": "ABT",
+      "title": "Own Abbott? Its Sensor Price Cuts Are The Risk"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html",
@@ -400,6 +295,55 @@
       "title": "He Sells His 20-Year-Old Supercar at 66 After Prices Jump 28% in a Year. Buying the Next One Inside His 401(k) Looks Like the Perfect Tax Shelter, and It\u2019s the Opposite"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/own-netflix-stock-watch-slowing-201506002.html",
+      "published": 1798748106,
+      "publisher": "Trefis",
+      "ticker": "CMCSA",
+      "title": "Own Netflix Stock? Watch Its Slowing Sales Growth"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-stocks-usually-kick-143249012.html",
+      "published": 1798727569,
+      "publisher": "24/7 Wall St.",
+      "ticker": "CMCSA",
+      "title": "5 Dividend Stocks That Usually Kick Off the New Year With a Raise"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-smashes-37-nfl-record-132827035.html",
+      "published": 1798723707,
+      "publisher": "GuruFocus.com",
+      "ticker": "CMCSA",
+      "title": "Netflix Smashes 37-Year NFL Record, but Michael Burry Sees Trouble"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/gd-ge-better-value-stock-154003513.html",
+      "published": 1798731603,
+      "publisher": "Zacks",
+      "ticker": "GD",
+      "title": "GD or GE: Which Is the Better Value Stock Right Now?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-5-aerospace-giant-stocks-120900259.html",
+      "published": 1798718940,
+      "publisher": "Zacks",
+      "ticker": "GD",
+      "title": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-general-dynamics-stock-back-220822699.html",
+      "published": 1798668502,
+      "publisher": "Simply Wall St.",
+      "ticker": "GD",
+      "title": "Why General Dynamics Stock Is Back In Focus As Geopolitical Risks Rise"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-vernova-gev-220004062.html",
+      "published": 1798754404,
+      "publisher": "Zacks",
+      "ticker": "GE",
+      "title": "Here's Why GE Vernova (GEV) Fell More Than Broader Market"
+    },
+    {
       "link": "https://finance.yahoo.com/markets/stocks/articles/gd-ge-better-value-stock-154003513.html",
       "published": 1798731603,
       "publisher": "Zacks",
@@ -414,12 +358,68 @@
       "title": "Caterpillar Buyers Are \u201cGetting Data Centers for Free Now.\u201d Its $78 Billion Backlog Makes the Case"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/howmets-capital-distribution-strategy-sustain-135100824.html",
-      "published": 1798725060,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ibm-ibm-declines-more-market-214503092.html",
+      "published": 1798753503,
       "publisher": "Zacks",
-      "ticker": "GE",
-      "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts?"
+      "ticker": "IBM",
+      "title": "IBM (IBM) Declines More Than Market: Some Information for Investors"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dogs-dow-2027-213842127.html",
+      "published": 1798753122,
+      "publisher": "Kiplinger",
+      "ticker": "IBM",
+      "title": "What Are the Dogs of the Dow for 2027?"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-slides-441-points-final-210915575.html",
+      "published": 1798751355,
+      "publisher": "Kiplinger",
+      "ticker": "IBM",
+      "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/own-netflix-stock-watch-slowing-201506002.html",
+      "published": 1798748106,
+      "publisher": "Trefis",
+      "ticker": "NFLX",
+      "title": "Own Netflix Stock? Watch Its Slowing Sales Growth"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-half-off-never-191002290.html",
+      "published": 1798744202,
+      "publisher": "Trefis",
+      "ticker": "NFLX",
+      "title": "Netflix Stock At Half Off Was Never The Bottom"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-worried-growth-netflix-140004226.html",
+      "published": 1798725604,
+      "publisher": "Barchart",
+      "ticker": "NFLX",
+      "title": "Michael Burry Is Worried About Growth at Netflix, But Its Fundamentals Remain Solid"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-212025271.html",
+      "published": 1798752025,
+      "publisher": "TIKR",
+      "ticker": "AVGO",
+      "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI\u2019s Chips as Nvidia Pushes Back. That\u2019s More OpenAI Risk for Broadcom"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html",
+      "published": 1798751315,
+      "publisher": "Simply Wall St.",
+      "ticker": "AVGO",
+      "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today"
+    },
+    {
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
+      "published": 1798751276,
+      "publisher": "Simply Wall St.",
+      "ticker": "AVGO",
+      "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips"
     }
   ],
-  "last_updated": "2026-12-31T20:36:25.172289+00:00"
+  "last_updated": "2027-01-01T01:44:24.226136+00:00"
 }
