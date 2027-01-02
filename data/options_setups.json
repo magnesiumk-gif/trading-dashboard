@@ -3,7 +3,7 @@
   "cc_only_candidates_evaluated": 10,
   "count": 6,
   "dropped_by_sector_cap": 3,
-  "last_updated": "2027-01-01T20:56:05.874283+00:00",
+  "last_updated": "2027-01-02T02:02:50.969715+00:00",
   "liquidity_thresholds": {
     "effective_min_volume_now": 100,
     "max_leg_spread_pct": 8.0,
@@ -15,7 +15,7 @@
   "regime": "RISK_OFF",
   "setups": [
     {
-      "atm_iv": 38.6,
+      "atm_iv": 40.0,
       "avg_spread_pct": 5.35,
       "breakeven": 713.42,
       "contracts": {
@@ -23,7 +23,7 @@
         "short_call": "META270115C00730000"
       },
       "covered_call": null,
-      "dte": 13,
+      "dte": 12,
       "earnings_date": "2027-01-27",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -34,13 +34,13 @@
       "est_max_profit": 1658.25,
       "ex_div_warning": null,
       "expiration": "2027-01-15",
-      "fcf_yield_pct": 2.58,
+      "fcf_yield_pct": 2.57,
       "fundamental_score": 90.7,
       "horizon": "short",
       "horizon_label": "Short (7-14d)",
       "hv30": 44.4,
       "is_credit": false,
-      "iv_hv_ratio": 0.87,
+      "iv_hv_ratio": 0.9,
       "leg_details": {
         "long_call": {
           "ask": 23.5,
@@ -86,13 +86,13 @@
       "name": "Meta Platforms, Inc.",
       "net_credit": null,
       "net_debit": 13.4175,
-      "pop_pct": 41.5,
+      "pop_pct": 41.4,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "+50% of debit",
       "profit_target_price": 20.1262,
       "rationale": [
-        "Implied volatility 38.6% vs recent actual 44.4% \u2014 options are cheap (ratio 0.87)",
+        "Implied volatility 40.0% vs recent actual 44.4% \u2014 options are cheap (ratio 0.90)",
         "Strong Uptrend on the daily chart; underlying $703.13",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -102,7 +102,7 @@
       "ror": 1.2359,
       "score": 4.75,
       "sector": "Communication Services",
-      "signal_date": "2027-01-01",
+      "signal_date": "2027-01-02",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 8.0505,
       "strategy": "Bull Call Debit Spread",
@@ -112,7 +112,7 @@
       "underlying_price": 703.13
     },
     {
-      "atm_iv": 60.3,
+      "atm_iv": 60.4,
       "avg_spread_pct": 2.03,
       "breakeven": 225.44,
       "contracts": {
@@ -120,7 +120,7 @@
         "short_call": "PLTR270917C00250000"
       },
       "covered_call": null,
-      "dte": 258,
+      "dte": 257,
       "earnings_date": "2027-02-01",
       "earnings_note": "Long-term hold \u2014 earnings on 2027-02-01 (hold through or hedge)",
       "earnings_source": "yahoo",
@@ -189,7 +189,7 @@
       "profit_target": "+50% of debit",
       "profit_target_price": 23.1638,
       "rationale": [
-        "Implied volatility 60.3% vs recent actual 54.8% \u2014 options are priced richly (ratio 1.10)",
+        "Implied volatility 60.4% vs recent actual 54.8% \u2014 options are priced richly (ratio 1.10)",
         "Strong Uptrend on the daily chart; underlying $210.54",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -199,7 +199,7 @@
       "ror": 1.5903,
       "score": 4.0,
       "sector": "Technology",
-      "signal_date": "2027-01-01",
+      "signal_date": "2027-01-02",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 9.2655,
       "strategy": "Bull Call Debit Spread",
@@ -209,7 +209,7 @@
       "underlying_price": 210.54
     },
     {
-      "atm_iv": 48.1,
+      "atm_iv": 49.8,
       "avg_spread_pct": 6.53,
       "breakeven": 214.39,
       "contracts": {
@@ -217,7 +217,7 @@
         "short_call": "PLTR270115C00220000"
       },
       "covered_call": null,
-      "dte": 13,
+      "dte": 12,
       "earnings_date": "2027-02-01",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -234,7 +234,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 54.8,
       "is_credit": false,
-      "iv_hv_ratio": 0.88,
+      "iv_hv_ratio": 0.91,
       "leg_details": {
         "long_call": {
           "ask": 8.45,
@@ -280,13 +280,13 @@
       "name": "Palantir Technologies Inc.",
       "net_credit": null,
       "net_debit": 4.3875,
-      "pop_pct": 41.0,
+      "pop_pct": 40.9,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "+50% of debit",
       "profit_target_price": 6.5813,
       "rationale": [
-        "Implied volatility 48.1% vs recent actual 54.8% \u2014 options are cheap (ratio 0.88)",
+        "Implied volatility 49.8% vs recent actual 54.8% \u2014 options are cheap (ratio 0.91)",
         "Strong Uptrend on the daily chart; underlying $210.54",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -296,7 +296,7 @@
       "ror": 1.2792,
       "score": 4.0,
       "sector": "Technology",
-      "signal_date": "2027-01-01",
+      "signal_date": "2027-01-02",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 2.6325,
       "strategy": "Bull Call Debit Spread",
@@ -306,7 +306,7 @@
       "underlying_price": 210.54
     },
     {
-      "atm_iv": 32.0,
+      "atm_iv": 33.1,
       "avg_spread_pct": 4.44,
       "breakeven": 272.48,
       "contracts": {
@@ -314,7 +314,7 @@
         "short_call": "AMZN270115C00275000"
       },
       "covered_call": null,
-      "dte": 13,
+      "dte": 12,
       "earnings_date": "2027-02-04",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -331,7 +331,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 33.9,
       "is_credit": false,
-      "iv_hv_ratio": 0.94,
+      "iv_hv_ratio": 0.98,
       "leg_details": {
         "long_call": {
           "ask": 7.0,
@@ -377,13 +377,13 @@
       "name": "Amazon.com, Inc.",
       "net_credit": null,
       "net_debit": 2.475,
-      "pop_pct": 43.9,
+      "pop_pct": 43.8,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "+50% of debit",
       "profit_target_price": 3.7125,
       "rationale": [
-        "Implied volatility 32.0% vs recent actual 33.9% \u2014 options are cheap (ratio 0.94)",
+        "Implied volatility 33.1% roughly matches recent actual 33.9%",
         "Strong Uptrend on the daily chart; underlying $270.02",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -393,7 +393,7 @@
       "ror": 1.0202,
       "score": 3.5,
       "sector": "Consumer Cyclical",
-      "signal_date": "2027-01-01",
+      "signal_date": "2027-01-02",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 1.485,
       "strategy": "Bull Call Debit Spread",
@@ -403,20 +403,20 @@
       "underlying_price": 270.02
     },
     {
-      "atm_iv": 43.7,
+      "atm_iv": 45.2,
       "avg_spread_pct": 4.08,
       "breakeven": 383.2,
       "contracts": {
         "short_call": "AVGO270115C00415000"
       },
       "covered_call": {
-        "annualized_yield_pct": 26.5,
+        "annualized_yield_pct": 28.7,
         "lot_cost": 38685.0,
         "premium_dollars": 365.25,
         "return_if_called_pct": 8.22,
         "upside_buffer_pct": 7.28
       },
-      "dte": 13,
+      "dte": 12,
       "earnings_date": "2027-03-03",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -433,7 +433,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 66.4,
       "is_credit": true,
-      "iv_hv_ratio": 0.66,
+      "iv_hv_ratio": 0.68,
       "leg_details": {
         "short_call": {
           "ask": 3.75,
@@ -466,13 +466,13 @@
       "name": "Broadcom Inc.",
       "net_credit": 3.6525,
       "net_debit": null,
-      "pop_pct": 82.1,
+      "pop_pct": 82.3,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "50% of max profit",
       "profit_target_price": 1.8262,
       "rationale": [
-        "Implied volatility 43.7% vs recent actual 66.4% \u2014 options are cheap (ratio 0.66)",
+        "Implied volatility 45.2% vs recent actual 66.4% \u2014 options are cheap (ratio 0.68)",
         "Uptrend (developing) on the daily chart; underlying $386.85",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -482,7 +482,7 @@
       "ror": 0.0095,
       "score": 2.75,
       "sector": "Technology",
-      "signal_date": "2027-01-01",
+      "signal_date": "2027-01-02",
       "stop_loss": "1.75x credit",
       "stop_loss_price": 6.3919,
       "strategy": "Covered Call",
@@ -492,7 +492,7 @@
       "underlying_price": 386.85
     },
     {
-      "atm_iv": 43.7,
+      "atm_iv": 45.2,
       "avg_spread_pct": 4.04,
       "breakeven": 394.77,
       "contracts": {
@@ -500,7 +500,7 @@
         "short_call": "AVGO270115C00405000"
       },
       "covered_call": null,
-      "dte": 13,
+      "dte": 12,
       "earnings_date": "2027-03-03",
       "earnings_note": null,
       "earnings_source": "yahoo",
@@ -517,7 +517,7 @@
       "horizon_label": "Short (7-14d)",
       "hv30": 66.4,
       "is_credit": false,
-      "iv_hv_ratio": 0.66,
+      "iv_hv_ratio": 0.68,
       "leg_details": {
         "long_call": {
           "ask": 13.35,
@@ -563,13 +563,13 @@
       "name": "Broadcom Inc.",
       "net_credit": null,
       "net_debit": 7.2725,
-      "pop_pct": 39.4,
+      "pop_pct": 39.3,
       "post_earnings_reentry": false,
       "pre_earnings_exit_date": null,
       "profit_target": "+50% of debit",
       "profit_target_price": 10.9087,
       "rationale": [
-        "Implied volatility 43.7% vs recent actual 66.4% \u2014 options are cheap (ratio 0.66)",
+        "Implied volatility 45.2% vs recent actual 66.4% \u2014 options are cheap (ratio 0.68)",
         "Uptrend (developing) on the daily chart; underlying $386.85",
         "Fills assume a 30% slippage haircut from mid \u2014 not optimistic pricing."
       ],
@@ -579,7 +579,7 @@
       "ror": 1.4063,
       "score": 2.75,
       "sector": "Technology",
-      "signal_date": "2027-01-01",
+      "signal_date": "2027-01-02",
       "stop_loss": "-40% of debit",
       "stop_loss_price": 4.3635,
       "strategy": "Bull Call Debit Spread",
@@ -591,7 +591,7 @@
   ],
   "slippage_pct_from_mid": 0.3,
   "suppressed_by_earnings": 0,
-  "suppressed_by_liquidity": 50,
+  "suppressed_by_liquidity": 47,
   "suppressed_by_quality": 2,
   "suppressed_by_regime": 6,
   "suppressed_by_ror": 0

@@ -1,6 +1,6 @@
 {
-  "coverage": 100,
-  "last_updated": "2027-01-01T20:56:05.874283+00:00",
+  "coverage": 99,
+  "last_updated": "2027-01-02T02:02:50.969715+00:00",
   "profiles": {
     "AAPL": {
       "ceo": "John Ternus",
@@ -1434,7 +1434,7 @@
       "fundamentals": {
         "fcf_yield_pct": 4.76,
         "fundamental_score": 47.7,
-        "margin_of_safety_pct": -45.0,
+        "margin_of_safety_pct": -45.1,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 20.99,
@@ -1695,9 +1695,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.58,
+        "fcf_yield_pct": 2.57,
         "fundamental_score": 90.7,
-        "margin_of_safety_pct": -31.4,
+        "margin_of_safety_pct": -31.8,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 22.2,
@@ -1708,22 +1708,22 @@
       "name": "Meta Platforms, Inc.",
       "news": [
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html",
-          "published": 1798834021,
+          "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+          "published": 1798843020,
+          "publisher": "Fortune",
+          "title": "Hochul gives OpenAI, Google and Musk\u2019s SpaceX 72 hours to report AI disasters\u2014but most of the law\u2019s triggers require the damage to be done first"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html",
+          "published": 1798837675,
           "publisher": "Simply Wall St.",
-          "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?"
+          "title": "Meta (META) Stock Looks Like A Bargain On Earnings"
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html",
-          "published": 1798830901,
-          "publisher": "Motley Fool",
-          "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-vs-reddit-look-growth-184033007.html",
-          "published": 1798828833,
-          "publisher": "Motley Fool",
-          "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027"
+          "link": "https://finance.yahoo.com/technology/ai/articles/opinion-meta-could-benefit-ai-210501612.html",
+          "published": 1798837501,
+          "publisher": "TIKR",
+          "title": "Opinion: \u201cMeta Could Benefit From an AI Bust,\u201d per Dan Niles. Here Are His Other 2027 Picks"
         }
       ],
       "performance_1m": 8.51,
@@ -2224,7 +2224,7 @@
       "fundamentals": {
         "fcf_yield_pct": 4.91,
         "fundamental_score": 26.5,
-        "margin_of_safety_pct": -42.3,
+        "margin_of_safety_pct": -42.4,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 15.77,
@@ -2487,7 +2487,7 @@
       "fundamentals": {
         "fcf_yield_pct": 0.41,
         "fundamental_score": 92.4,
-        "margin_of_safety_pct": -95.0,
+        "margin_of_safety_pct": -94.9,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 17.23,
@@ -2748,9 +2748,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.37,
+        "fcf_yield_pct": 2.36,
         "fundamental_score": 38.7,
-        "margin_of_safety_pct": -75.4,
+        "margin_of_safety_pct": -75.5,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 8.46,
@@ -3011,9 +3011,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.17,
+        "fcf_yield_pct": 3.16,
         "fundamental_score": 52.7,
-        "margin_of_safety_pct": -63.3,
+        "margin_of_safety_pct": -63.4,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 5.39,
@@ -3275,9 +3275,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 9.3,
+        "fcf_yield_pct": 9.28,
         "fundamental_score": 39.6,
-        "margin_of_safety_pct": -72.7,
+        "margin_of_safety_pct": -72.8,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 8.68,
@@ -3552,6 +3552,12 @@
       "name": "Amazon.com, Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/1-reason-buy-amazon-stock-205001563.html",
+          "published": 1798836601,
+          "publisher": "Motley Fool",
+          "title": "1 Reason to Buy Amazon Stock for the New Year"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html",
           "published": 1798830901,
           "publisher": "Motley Fool",
@@ -3562,12 +3568,6 @@
           "published": 1798830000,
           "publisher": "TipRanks",
           "title": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/much-risk-ai-market-concentration-180000925.html",
-          "published": 1798826400,
-          "publisher": "Kiplinger",
-          "title": "How Much Risk is AI Market Concentration Posing?"
         }
       ],
       "performance_1m": 2.87,
@@ -4046,9 +4046,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.18,
+        "fcf_yield_pct": 4.17,
         "fundamental_score": 61.6,
-        "margin_of_safety_pct": -93.2,
+        "margin_of_safety_pct": -93.3,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": null,
@@ -4309,9 +4309,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.96,
+        "fcf_yield_pct": 3.94,
         "fundamental_score": 52.7,
-        "margin_of_safety_pct": -45.2,
+        "margin_of_safety_pct": -45.4,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 6.03,
@@ -4321,6 +4321,12 @@
       "macd_histogram": 1.971,
       "name": "Chevron Corporation",
       "news": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/were-entering-2027-60s-d-225302075.html",
+          "published": 1798843982,
+          "publisher": "Motley Fool",
+          "title": "If I Were Entering 2027 in My 60s, I\u2019d Anchor It With These 3 Rock-Solid Dividend Stocks."
+        },
         {
           "link": "https://finance.yahoo.com/markets/stocks/articles/dow-10-highest-yielders-beat-193254247.html",
           "published": 1798831974,
@@ -4332,12 +4338,6 @@
           "published": 1798813235,
           "publisher": "TIKR",
           "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon"
-        },
-        {
-          "link": "https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html",
-          "published": 1798812546,
-          "publisher": "Simply Wall St.",
-          "title": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?"
         }
       ],
       "performance_1m": 1.06,
@@ -4574,7 +4574,7 @@
       "fundamentals": {
         "fcf_yield_pct": 3.88,
         "fundamental_score": 45.6,
-        "margin_of_safety_pct": -53.1,
+        "margin_of_safety_pct": -53.0,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 10.61,
@@ -4835,9 +4835,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.41,
+        "fcf_yield_pct": 4.39,
         "fundamental_score": 53.9,
-        "margin_of_safety_pct": -43.0,
+        "margin_of_safety_pct": -43.1,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 10.36,
@@ -5112,6 +5112,12 @@
       "name": "Cisco Systems, Inc.",
       "news": [
         {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html",
+          "published": 1798827850,
+          "publisher": "Investing.com",
+          "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-anthropic-being-still-cost-133145431.html",
           "published": 1798810305,
           "publisher": "Trefis",
@@ -5122,12 +5128,6 @@
           "published": 1798754256,
           "publisher": "Kiplinger",
           "title": "These Were the Hottest S&P 500 Stocks of 2026"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/arista-74-2026-record-highs-183636433.html",
-          "published": 1798742196,
-          "publisher": "TIKR",
-          "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?"
         }
       ],
       "performance_1m": 32.09,
@@ -5362,9 +5362,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.54,
+        "fcf_yield_pct": 3.53,
         "fundamental_score": 60.4,
-        "margin_of_safety_pct": -71.8,
+        "margin_of_safety_pct": -71.9,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 25.68,
@@ -5892,7 +5892,7 @@
       "fundamentals": {
         "fcf_yield_pct": 1.45,
         "fundamental_score": 93.2,
-        "margin_of_safety_pct": -74.8,
+        "margin_of_safety_pct": -74.7,
         "piotroski_max": 4,
         "piotroski_score": 4,
         "roic_pct": null,
@@ -6154,7 +6154,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 25.13,
+        "fcf_yield_pct": 25.2,
         "fundamental_score": 17.2,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -6167,6 +6167,12 @@
       "name": "Ford Motor Company",
       "news": [
         {
+          "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-strike-again-trump-raises-234631013.html",
+          "published": 1798847191,
+          "publisher": "TIKR",
+          "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford?"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/ford-sends-clear-message-americans-203700823.html",
           "published": 1798835820,
           "publisher": "TheStreet",
@@ -6177,12 +6183,6 @@
           "published": 1798831595,
           "publisher": "TIKR",
           "title": "Forget Ford: Stellantis Has More to Lose From Trump\u2019s 35% Canadian Auto Tariff"
-        },
-        {
-          "link": "https://finance.yahoo.com/economy/policy/articles/wrong-direction-industry-democrats-slam-020926019.html",
-          "published": 1798769366,
-          "publisher": "Detroit Free Press",
-          "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike"
         }
       ],
       "performance_1m": 0.57,
@@ -6418,9 +6418,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 2.07,
+        "fcf_yield_pct": 2.06,
         "fundamental_score": 70.1,
-        "margin_of_safety_pct": -64.7,
+        "margin_of_safety_pct": -64.8,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 23.79,
@@ -6682,7 +6682,7 @@
       "fundamentals": {
         "fcf_yield_pct": 3.7,
         "fundamental_score": 82.2,
-        "margin_of_safety_pct": -37.9,
+        "margin_of_safety_pct": -38.0,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 28.36,
@@ -6943,9 +6943,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.79,
+        "fcf_yield_pct": 4.78,
         "fundamental_score": 59.9,
-        "margin_of_safety_pct": -49.2,
+        "margin_of_safety_pct": -49.4,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 6.98,
@@ -7188,7 +7188,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.13,
+        "fcf_yield_pct": 7.12,
         "fundamental_score": 63.3,
         "margin_of_safety_pct": -21.0,
         "piotroski_max": 9,
@@ -7434,7 +7434,7 @@
       "fundamentals": {
         "fcf_yield_pct": 2.01,
         "fundamental_score": 58.0,
-        "margin_of_safety_pct": -67.5,
+        "margin_of_safety_pct": -67.6,
         "piotroski_max": 8,
         "piotroski_score": 5,
         "roic_pct": 22.25,
@@ -7916,9 +7916,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.86,
+        "fcf_yield_pct": 3.85,
         "fundamental_score": 51.5,
-        "margin_of_safety_pct": -30.6,
+        "margin_of_safety_pct": -30.9,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 13.5,
@@ -8161,7 +8161,7 @@
       "fundamentals": {
         "fcf_yield_pct": 2.66,
         "fundamental_score": 55.2,
-        "margin_of_safety_pct": -76.8,
+        "margin_of_safety_pct": -76.9,
         "piotroski_max": 9,
         "piotroski_score": 9,
         "roic_pct": 8.29,
@@ -8402,9 +8402,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 11.92,
+        "fcf_yield_pct": 11.89,
         "fundamental_score": 50.6,
-        "margin_of_safety_pct": -26.8,
+        "margin_of_safety_pct": -27.0,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 11.87,
@@ -8647,9 +8647,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.66,
+        "fcf_yield_pct": 3.65,
         "fundamental_score": 52.8,
-        "margin_of_safety_pct": -51.7,
+        "margin_of_safety_pct": -51.9,
         "piotroski_max": 9,
         "piotroski_score": 4,
         "roic_pct": 19.07,
@@ -9133,7 +9133,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.09,
+        "fcf_yield_pct": 7.08,
         "fundamental_score": 34.8,
         "margin_of_safety_pct": -82.5,
         "piotroski_max": 9,
@@ -9377,9 +9377,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 12.87,
+        "fcf_yield_pct": 12.85,
         "fundamental_score": 26.9,
-        "margin_of_safety_pct": -19.3,
+        "margin_of_safety_pct": -19.4,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": -5.65,
@@ -9863,7 +9863,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -6.8,
+        "fcf_yield_pct": -6.79,
         "fundamental_score": 62.1,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -11081,7 +11081,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 13.93,
+        "fcf_yield_pct": 13.89,
         "fundamental_score": 38.0,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -11325,9 +11325,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.66,
+        "fcf_yield_pct": 4.65,
         "fundamental_score": 68.3,
-        "margin_of_safety_pct": -46.2,
+        "margin_of_safety_pct": -46.3,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 19.73,
@@ -11571,7 +11571,7 @@
       "fundamentals": {
         "fcf_yield_pct": 4.34,
         "fundamental_score": 61.8,
-        "margin_of_safety_pct": -52.2,
+        "margin_of_safety_pct": -52.1,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 11.75,
@@ -12057,9 +12057,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 1.01,
+        "fcf_yield_pct": 1.0,
         "fundamental_score": 56.6,
-        "margin_of_safety_pct": -93.1,
+        "margin_of_safety_pct": -93.2,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 18.06,
@@ -12544,9 +12544,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.05,
+        "fcf_yield_pct": 4.04,
         "fundamental_score": 44.4,
-        "margin_of_safety_pct": -64.6,
+        "margin_of_safety_pct": -64.7,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 13.22,
@@ -13030,7 +13030,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 0.88,
+        "fcf_yield_pct": 0.87,
         "fundamental_score": 79.9,
         "margin_of_safety_pct": -90.2,
         "piotroski_max": 9,
@@ -13276,9 +13276,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.66,
+        "fcf_yield_pct": 4.65,
         "fundamental_score": 64.8,
-        "margin_of_safety_pct": -52.5,
+        "margin_of_safety_pct": -52.6,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 7.74,
@@ -13520,9 +13520,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.51,
+        "fcf_yield_pct": 7.52,
         "fundamental_score": 35.1,
-        "margin_of_safety_pct": -38.1,
+        "margin_of_safety_pct": -38.0,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 11.48,
@@ -14251,9 +14251,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.73,
+        "fcf_yield_pct": 3.72,
         "fundamental_score": 57.1,
-        "margin_of_safety_pct": -56.2,
+        "margin_of_safety_pct": -56.3,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 31.97,
@@ -14494,7 +14494,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -2.73,
+        "fcf_yield_pct": -2.72,
         "fundamental_score": 40.1,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -14980,9 +14980,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.55,
+        "fcf_yield_pct": 3.54,
         "fundamental_score": 45.5,
-        "margin_of_safety_pct": -41.0,
+        "margin_of_safety_pct": -41.3,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 10.18,
@@ -15957,9 +15957,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.05,
+        "fcf_yield_pct": 4.04,
         "fundamental_score": 59.8,
-        "margin_of_safety_pct": -52.5,
+        "margin_of_safety_pct": -52.6,
         "piotroski_max": 9,
         "piotroski_score": 9,
         "roic_pct": 9.21,
@@ -16202,9 +16202,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.13,
+        "fcf_yield_pct": 3.12,
         "fundamental_score": 60.7,
-        "margin_of_safety_pct": -55.6,
+        "margin_of_safety_pct": -55.7,
         "piotroski_max": 9,
         "piotroski_score": 4,
         "roic_pct": 21.32,
@@ -16691,7 +16691,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.1,
+        "fcf_yield_pct": 3.09,
         "fundamental_score": 47.0,
         "margin_of_safety_pct": -75.2,
         "piotroski_max": 9,
@@ -16935,9 +16935,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.19,
+        "fcf_yield_pct": 3.18,
         "fundamental_score": 65.1,
-        "margin_of_safety_pct": -36.2,
+        "margin_of_safety_pct": -36.3,
         "piotroski_max": 9,
         "piotroski_score": 8,
         "roic_pct": 15.93,
@@ -17667,7 +17667,7 @@
       "fundamentals": {
         "fcf_yield_pct": 2.12,
         "fundamental_score": 75.7,
-        "margin_of_safety_pct": -49.3,
+        "margin_of_safety_pct": -49.4,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 28.75,
@@ -18397,7 +18397,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 0.51,
+        "fcf_yield_pct": 0.5,
         "fundamental_score": 78.2,
         "margin_of_safety_pct": -92.0,
         "piotroski_max": 9,
@@ -19130,9 +19130,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 5.14,
+        "fcf_yield_pct": 5.12,
         "fundamental_score": 44.1,
-        "margin_of_safety_pct": 44.9,
+        "margin_of_safety_pct": 44.4,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 9.45,
@@ -19376,7 +19376,7 @@
       "fundamentals": {
         "fcf_yield_pct": 3.99,
         "fundamental_score": 43.0,
-        "margin_of_safety_pct": -46.4,
+        "margin_of_safety_pct": -46.5,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 12.42,
@@ -19618,9 +19618,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.87,
+        "fcf_yield_pct": 4.86,
         "fundamental_score": 57.6,
-        "margin_of_safety_pct": -41.1,
+        "margin_of_safety_pct": -41.3,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 30.57,
@@ -19865,7 +19865,7 @@
       "fundamentals": {
         "fcf_yield_pct": 2.22,
         "fundamental_score": 51.7,
-        "margin_of_safety_pct": -78.4,
+        "margin_of_safety_pct": -78.5,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 11.14,
@@ -20351,9 +20351,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 5.13,
+        "fcf_yield_pct": 5.11,
         "fundamental_score": 58.2,
-        "margin_of_safety_pct": 4.1,
+        "margin_of_safety_pct": 3.7,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 19.98,
@@ -20840,7 +20840,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -1.69,
+        "fcf_yield_pct": -1.68,
         "fundamental_score": 25.5,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -21571,9 +21571,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 6.05,
+        "fcf_yield_pct": 6.03,
         "fundamental_score": 34.2,
-        "margin_of_safety_pct": -54.3,
+        "margin_of_safety_pct": -54.4,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 6.1,
@@ -22059,9 +22059,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 7.7,
+        "fcf_yield_pct": 7.66,
         "fundamental_score": 32.1,
-        "margin_of_safety_pct": 0.9,
+        "margin_of_safety_pct": 0.5,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 3.04,
@@ -22791,9 +22791,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 12.48,
+        "fcf_yield_pct": 12.52,
         "fundamental_score": 79.5,
-        "margin_of_safety_pct": 95.2,
+        "margin_of_safety_pct": 95.8,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 41.19,
@@ -23210,250 +23210,6 @@
         "The price (158.98) is below its 20-day (160.02), 50-day (167.10) and 200-day (202.49) averages all at once. That is a full breakdown, not a dip.",
         "The short-term trend is pulling away from the longer-term trend by +0.917. In plain terms, the move is speeding up.",
         "Lagging the S&P 500 by 6.3 points over the past month. Weakness that large usually means holders are selling."
-      ]
-    },
-    {
-      "accuracy": {
-        "hit_rate_pct": 41.3,
-        "label": "Acc 41% (46)",
-        "n": 46,
-        "source": "historical"
-      },
-      "atr": 1.88,
-      "atr_percent": 1.71,
-      "bollinger": {
-        "lower": 103.88,
-        "mid": 110.78,
-        "upper": 117.68
-      },
-      "direction": "down",
-      "earnings_date": null,
-      "entry_zone": {
-        "high": 110.64,
-        "low": 109.32
-      },
-      "factors": [
-        {
-          "name": "Trend",
-          "points": -2.0,
-          "reason": "The price (109.70) is below its 20-day (110.78), 50-day (116.41) and 200-day (126.94) averages all at once. That is a full breakdown, not a dip.",
-          "threshold": "20 > 50 > 200 day averages",
-          "value": "Breakdown"
-        },
-        {
-          "name": "Momentum",
-          "points": 0.0,
-          "reason": "A momentum reading of 52.3 is neutral \u2014 neither pushing higher nor washed out.",
-          "threshold": "55\u201370 preferred",
-          "value": 52.3
-        },
-        {
-          "name": "Trend acceleration",
-          "points": 0.75,
-          "reason": "The short-term trend is pulling away from the longer-term trend by +0.555. In plain terms, the move is speeding up.",
-          "threshold": "> 0",
-          "value": 0.555
-        },
-        {
-          "name": "Strength vs market",
-          "points": -1.0,
-          "reason": "Lagging the S&P 500 by 5.8 points over the past month. Weakness that large usually means holders are selling.",
-          "threshold": "> +1.0",
-          "value": -5.77
-        },
-        {
-          "name": "Volume",
-          "points": -0.25,
-          "reason": "Trading volume is only 0.52 times normal. Very little conviction behind the current move.",
-          "threshold": "\u2265 1.5x with positive slope",
-          "value": 0.52
-        },
-        {
-          "name": "Daily swing size",
-          "points": 0.0,
-          "reason": "This stock typically moves 1.71% a day \u2014 a normal range, so no size reduction is needed.",
-          "threshold": "\u2264 5.0%",
-          "value": 1.71
-        }
-      ],
-      "fundamentals": {
-        "fcf_yield_pct": null,
-        "fundamental_score": 49.8,
-        "margin_of_safety_pct": null,
-        "piotroski_max": 7,
-        "piotroski_score": 3,
-        "roic_pct": null,
-        "verdict": "AVOID",
-        "verdict_key": "avoid"
-      },
-      "macd_histogram": 0.555,
-      "name": "Citigroup Inc.",
-      "news": [],
-      "performance_1m": -7.88,
-      "performance_1w": -1.6,
-      "performance_3m": -13.62,
-      "price": 109.7,
-      "profile": {
-        "ceo": "Jane Nind Fraser Ph.D.",
-        "city": "New York",
-        "country": "United States",
-        "description": "Citigroup Inc., a diversified financial service holding company, provides various financial products and services to consumers, corporations, governments, and institutions. It operates through five segments: Services, Markets, Banking, U.S. Personal Banking, and Wealth. The Services segment includes treasury and trade solutions, which provides cash management, trade, and working capital solutions to multinational corporations, financial institutions, and public sector organizations; and securities services, such as cross-border support for clients, local market expertise, post-trade technologies, data solutions, and various securities services solutions. The Markets segment offers sales and trading services for equities, foreign exchange, rates, spread products, and commodities to corporate, institutional, and public sector clients; and market-making services, including asset classes, risk management solutions, financing, and prime brokerage. The Banking segment includes investment banking services comprising equity and debt capital markets-related strategic financing solutions; advisory services related to mergers and acquisitions, divestitures, restructurings, and corporate defense activities; and corporate lending consists of corporate and commercial banking. The U.S. Personal Banking segment provides proprietary and co-branded card portfolios; and traditional banking services to retail and small business customers. The Wealth segment offers financial services to high-net-worth clients through banking, lending, mortgages, investment, custody, and trust product\u2026",
-        "employees": 217000,
-        "founded": "1998",
-        "industry": "Banks - Diversified",
-        "sector": "Financial Services",
-        "state": "NY",
-        "website": "https://www.citigroup.com"
-      },
-      "relative_strength_1m": -5.77,
-      "rsi": 52.3,
-      "rvol": 0.52,
-      "score": -2.5,
-      "score_breakdown": {
-        "max_possible": 5.0,
-        "min_possible": -5.0,
-        "negative": -3.25,
-        "positive": 0.75,
-        "total": -2.5
-      },
-      "signal": "AVOID",
-      "slope_14": 0.46,
-      "sma_20": 110.78,
-      "sma_200": 126.94,
-      "sma_50": 116.41,
-      "sparkline": [
-        127.32,
-        128.08,
-        129.64,
-        131.92,
-        124.53,
-        122.27,
-        123.21,
-        124.26,
-        121.69,
-        122.51,
-        123.85,
-        122.51,
-        120.62,
-        121.04,
-        122.69,
-        124.11,
-        125.76,
-        122.64,
-        123.1,
-        122.71,
-        124.74,
-        118.45,
-        119.05,
-        121.97,
-        122.27,
-        124.21,
-        124.06,
-        124.01,
-        121.32,
-        119.94,
-        117.34,
-        115.28,
-        110.62,
-        114.35,
-        113.85,
-        113.33,
-        115.59,
-        117.12,
-        119.09,
-        119.17,
-        117.62,
-        116.59,
-        115.24,
-        113.36,
-        112.55,
-        108.99,
-        107.68,
-        106.32,
-        104.29,
-        105.46,
-        108.27,
-        110.44,
-        110.65,
-        110.43,
-        111.48,
-        112.22,
-        112.05,
-        111.68,
-        110.65,
-        109.7
-      ],
-      "sparkline_dates": [
-        "2026-10-07",
-        "2026-10-08",
-        "2026-10-09",
-        "2026-10-12",
-        "2026-10-13",
-        "2026-10-14",
-        "2026-10-15",
-        "2026-10-16",
-        "2026-10-19",
-        "2026-10-20",
-        "2026-10-21",
-        "2026-10-22",
-        "2026-10-23",
-        "2026-10-26",
-        "2026-10-27",
-        "2026-10-28",
-        "2026-10-29",
-        "2026-10-30",
-        "2026-11-02",
-        "2026-11-03",
-        "2026-11-04",
-        "2026-11-05",
-        "2026-11-06",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31"
-      ],
-      "stop_loss": 113.46,
-      "target": 104.06,
-      "ticker": "C",
-      "trend": "Breakdown",
-      "why": [
-        "The price (109.70) is below its 20-day (110.78), 50-day (116.41) and 200-day (126.94) averages all at once. That is a full breakdown, not a dip.",
-        "The short-term trend is pulling away from the longer-term trend by +0.555. In plain terms, the move is speeding up.",
-        "Lagging the S&P 500 by 5.8 points over the past month. Weakness that large usually means holders are selling.",
-        "Trading volume is only 0.52 times normal. Very little conviction behind the current move."
       ]
     },
     {
@@ -24009,7 +23765,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 11.37,
+        "fcf_yield_pct": 11.36,
         "fundamental_score": 56.0,
         "margin_of_safety_pct": 24.6,
         "piotroski_max": 9,
@@ -24253,9 +24009,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 4.54,
+        "fcf_yield_pct": 4.52,
         "fundamental_score": 26.0,
-        "margin_of_safety_pct": 10.9,
+        "margin_of_safety_pct": 10.6,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 13.27,
@@ -24741,9 +24497,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 11.83,
+        "fcf_yield_pct": 11.86,
         "fundamental_score": 77.0,
-        "margin_of_safety_pct": 54.3,
+        "margin_of_safety_pct": 54.7,
         "piotroski_max": 9,
         "piotroski_score": 7,
         "roic_pct": 9.49,
@@ -24985,9 +24741,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 8.36,
+        "fcf_yield_pct": 8.41,
         "fundamental_score": 79.1,
-        "margin_of_safety_pct": 75.9,
+        "margin_of_safety_pct": 76.8,
         "piotroski_max": 8,
         "piotroski_score": 6,
         "roic_pct": 50.79,
@@ -25229,7 +24985,7 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": -5.1,
+        "fcf_yield_pct": -5.09,
         "fundamental_score": 39.5,
         "margin_of_safety_pct": null,
         "piotroski_max": 9,
@@ -25474,9 +25230,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 3.97,
+        "fcf_yield_pct": 3.96,
         "fundamental_score": 35.6,
-        "margin_of_safety_pct": -56.7,
+        "margin_of_safety_pct": -56.8,
         "piotroski_max": 9,
         "piotroski_score": 5,
         "roic_pct": 23.32,
@@ -25718,9 +25474,9 @@
         }
       ],
       "fundamentals": {
-        "fcf_yield_pct": 6.42,
+        "fcf_yield_pct": 6.41,
         "fundamental_score": 39.1,
-        "margin_of_safety_pct": -52.4,
+        "margin_of_safety_pct": -52.5,
         "piotroski_max": 9,
         "piotroski_score": 6,
         "roic_pct": 26.05,

@@ -32,18 +32,18 @@
     }
   ],
   "breadth": {
-    "avg_score": 0.41,
+    "avg_score": 0.44,
     "counts": {
       "ACCUMULATE": 11,
-      "AVOID": 17,
+      "AVOID": 16,
       "NEUTRAL": 19,
       "STRONG BUY": 18,
       "TRIM / SELL": 17,
       "WATCH": 18
     },
-    "pct_above_sma50": 38.0
+    "pct_above_sma50": 38.4
   },
-  "last_updated": "2027-01-01T20:56:05.874283+00:00",
+  "last_updated": "2027-01-02T02:02:50.969715+00:00",
   "regime": {
     "label": "RISK_OFF",
     "rule_effect": "Defensive: bull put credit spreads and long calls suppressed unless score >= 3.5 (high-conviction override).",

@@ -43,25 +43,25 @@
       "title": "Musk: \u201cSpaceX Will Build a Civilization on the Moon.\u201d Critics Say SpaceX Is Why the US Is Losing. Who\u2019s Right?"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html",
-      "published": 1798834021,
+      "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+      "published": 1798843020,
+      "publisher": "Fortune",
+      "ticker": "META",
+      "title": "Hochul gives OpenAI, Google and Musk\u2019s SpaceX 72 hours to report AI disasters\u2014but most of the law\u2019s triggers require the damage to be done first"
+    },
+    {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html",
+      "published": 1798837675,
       "publisher": "Simply Wall St.",
       "ticker": "META",
-      "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?"
+      "title": "Meta (META) Stock Looks Like A Bargain On Earnings"
     },
     {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html",
-      "published": 1798830901,
-      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/technology/ai/articles/opinion-meta-could-benefit-ai-210501612.html",
+      "published": 1798837501,
+      "publisher": "TIKR",
       "ticker": "META",
-      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-vs-reddit-look-growth-184033007.html",
-      "published": 1798828833,
-      "publisher": "Motley Fool",
-      "ticker": "META",
-      "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027"
+      "title": "Opinion: \u201cMeta Could Benefit From an AI Bust,\u201d per Dan Niles. Here Are His Other 2027 Picks"
     },
     {
       "link": "https://finance.yahoo.com/news/byd-ends-2026-brazils-fourth-163827655.html",
@@ -190,6 +190,13 @@
       "title": "AT&T, Verizon, and T-Mobile customers hit with 2027 price hike"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/1-reason-buy-amazon-stock-205001563.html",
+      "published": 1798836601,
+      "publisher": "Motley Fool",
+      "ticker": "AMZN",
+      "title": "1 Reason to Buy Amazon Stock for the New Year"
+    },
+    {
       "link": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html",
       "published": 1798830901,
       "publisher": "Motley Fool",
@@ -202,13 +209,6 @@
       "publisher": "TipRanks",
       "ticker": "AMZN",
       "title": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/much-risk-ai-market-concentration-180000925.html",
-      "published": 1798826400,
-      "publisher": "Kiplinger",
-      "ticker": "AMZN",
-      "title": "How Much Risk is AI Market Concentration Posing?"
     },
     {
       "link": "https://finance.yahoo.com/real-estate/articles/3-cell-tower-dividend-stocks-194747876.html",
@@ -232,6 +232,13 @@
       "title": "How a Roth IRA Could Save Retirees Nearly $3,000 a Year in Taxes on These 2 Cell Tower Dividend Stocks"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/were-entering-2027-60s-d-225302075.html",
+      "published": 1798843982,
+      "publisher": "Motley Fool",
+      "ticker": "CVX",
+      "title": "If I Were Entering 2027 in My 60s, I\u2019d Anchor It With These 3 Rock-Solid Dividend Stocks."
+    },
+    {
       "link": "https://finance.yahoo.com/markets/stocks/articles/dow-10-highest-yielders-beat-193254247.html",
       "published": 1798831974,
       "publisher": "24/7 Wall St.",
@@ -244,13 +251,6 @@
       "publisher": "TIKR",
       "ticker": "CVX",
       "title": "Oil Ends 2026 With \u201cLittle Stock Buffer\u201d as Brent Jumps 7%. That\u2019s Good News for Exxon"
-    },
-    {
-      "link": "https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html",
-      "published": 1798812546,
-      "publisher": "Simply Wall St.",
-      "ticker": "CVX",
-      "title": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-medtronic-101251763.html",
@@ -295,6 +295,13 @@
       "title": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?"
     },
     {
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html",
+      "published": 1798827850,
+      "publisher": "Investing.com",
+      "ticker": "CSCO",
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst"
+    },
+    {
       "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-anthropic-being-still-cost-133145431.html",
       "published": 1798810305,
       "publisher": "Trefis",
@@ -307,13 +314,6 @@
       "publisher": "Kiplinger",
       "ticker": "CSCO",
       "title": "These Were the Hottest S&P 500 Stocks of 2026"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/stocks/articles/arista-74-2026-record-highs-183636433.html",
-      "published": 1798742196,
-      "publisher": "TIKR",
-      "ticker": "CSCO",
-      "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/hercules-capital-mcdonalds-one-dividend-172128571.html",
@@ -379,6 +379,13 @@
       "title": "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?"
     },
     {
+      "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-strike-again-trump-raises-234631013.html",
+      "published": 1798847191,
+      "publisher": "TIKR",
+      "ticker": "F",
+      "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford?"
+    },
+    {
       "link": "https://finance.yahoo.com/markets/stocks/articles/ford-sends-clear-message-americans-203700823.html",
       "published": 1798835820,
       "publisher": "TheStreet",
@@ -391,13 +398,6 @@
       "publisher": "TIKR",
       "ticker": "F",
       "title": "Forget Ford: Stellantis Has More to Lose From Trump\u2019s 35% Canadian Auto Tariff"
-    },
-    {
-      "link": "https://finance.yahoo.com/economy/policy/articles/wrong-direction-industry-democrats-slam-020926019.html",
-      "published": 1798769366,
-      "publisher": "Detroit Free Press",
-      "ticker": "F",
-      "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike"
     },
     {
       "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-vernova-gev-220004062.html",
@@ -421,5 +421,5 @@
       "title": "Caterpillar Buyers Are \u201cGetting Data Centers for Free Now.\u201d Its $78 Billion Backlog Makes the Case"
     }
   ],
-  "last_updated": "2027-01-01T20:56:05.874283+00:00"
+  "last_updated": "2027-01-02T02:02:50.969715+00:00"
 }
